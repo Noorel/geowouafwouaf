@@ -1,35 +1,42 @@
 {
   "insee": "17121",
   "nom": "La Couarde-sur-Mer",
-  "fiabilite": "indicatif",
+  "fiabilite": "verifie",
   "verifieLe": "2026-12-24",
   "regles": [
     {
       "statut": "interdit",
       "du": "07-01",
       "au": "08-31",
-      "source": "https://www.iledere.com/sinformer/informations-utiles-et-pratiques/chiens-sur-les-plages/"
+      "source": "https://www.lacouardesurmer.fr/experimentation-2026-pour-les-chiens/"
     },
     {
       "statut": "autorise",
       "du": "06-01",
       "au": "06-30",
-      "source": "https://ulysse.com/news/chiens-plages-interdiction-ete-2026"
+      "source": "https://www.lacouardesurmer.fr/experimentation-2026-pour-les-chiens/"
     },
     {
       "statut": "autorise",
       "du": "09-01",
       "au": "09-30",
-      "source": "https://ulysse.com/news/chiens-plages-interdiction-ete-2026"
+      "source": "https://www.lacouardesurmer.fr/experimentation-2026-pour-les-chiens/"
     },
     {
       "statut": "autorise",
       "implicite": true,
-      "source": "https://www.iledere.com/sinformer/informations-utiles-et-pratiques/chiens-sur-les-plages/"
+      "source": "https://www.lacouardesurmer.fr/experimentation-2026-pour-les-chiens/"
     }
   ],
   "zones": [],
   "sources": [
+    {
+      "type": "mairie",
+      "url": "https://www.lacouardesurmer.fr/experimentation-2026-pour-les-chiens/",
+      "titre": "Mairie de La Couarde-sur-Mer, expérimentation 2026 pour les chiens",
+      "extrait": "Chiens « autorisés sur les plages durant les mois de juin et de septembre ».",
+      "date": "2026"
+    },
     {
       "type": "office-tourisme",
       "url": "https://www.iledere.com/sinformer/informations-utiles-et-pratiques/chiens-sur-les-plages/",
@@ -42,14 +49,8 @@
       "titre": "Chiens interdits sur les plages, été 2026 (presse)",
       "date": "2026",
       "extrait": "La Couarde : expérimentation d'un an, chiens admis en juin et septembre."
-    },
-    {
-      "type": "mairie",
-      "url": "https://www.lacouardesurmer.fr/experimentation-2026-pour-les-chiens/",
-      "titre": "Mairie de La Couarde-sur-Mer, expérimentation 2026 pour les chiens",
-      "extrait": "Chiens « autorisés sur les plages durant les mois de juin et de septembre »."
     }
   ],
-  "note": "Assouplissement expérimental d'un an en 2026 (auparavant interdit du 01/06 au 30/09) : à revérifier au printemps 2027. L'autorisation peut être suspendue selon la qualité de l'eau. Page de la mairie lue par le premier relecteur seulement : le site a refusé la seconde ouverture, d'où le maintien en indicatif.",
+  "note": "Expérimentation d'un an en 2026 (auparavant interdit du 01/06 au 30/09), qui peut être suspendue selon la qualité de l'eau : à revérifier au printemps 2027. Page de la mairie relue dans un navigateur le 24/12/2026. D'octobre à mai, la mairie n'écrit pas de règle.",
   "reluLe": "2026-12-24"
 }
