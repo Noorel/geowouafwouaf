@@ -1,0 +1,70 @@
+{
+  "insee": "76552",
+  "nom": "Sainte-Adresse",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "interdit",
+      "du": "05-01",
+      "au": "10-30",
+      "condition": "Selon les arrêtés 10 P 23 et 11 P 23 (2023), toujours publiés ; hors du front de mer, l'arrêté 6 P 26 (2026) admet les chiens en laisse",
+      "source": "https://www.ville-sainte-adresse.fr/wp-content/uploads/2023/10/10-P-23.pdf"
+    },
+    {
+      "statut": "laisse",
+      "source": "https://www.ville-sainte-adresse.fr/wp-content/uploads/2026/08/6P26.pdf"
+    }
+  ],
+  "zones": [
+    {
+      "nom": "Plage au droit du boulevard Foch, de la promenade François Lebel et de la place des Régates",
+      "plages": [
+        "w74395533"
+      ],
+      "partielle": true,
+      "regles": [
+        {
+          "statut": "interdit",
+          "source": "https://www.ville-sainte-adresse.fr/wp-content/uploads/2026/08/6P26.pdf"
+        }
+      ],
+      "note": "Art. 11 : accès des animaux à la plage interdit sur ce front.",
+      "entre": [
+        [
+          0.06932,
+          49.50669
+        ],
+        [
+          0.0852,
+          49.5019
+        ]
+      ],
+      "repere": "du début du boulevard Foch à la fin de la promenade François Lebel, limite du Havre ; rues OpenStreetMap"
+    }
+  ],
+  "sources": [
+    {
+      "type": "arrete",
+      "url": "https://www.ville-sainte-adresse.fr/wp-content/uploads/2026/08/6P26.pdf",
+      "titre": "Arrêté n° 6 P 26, police et sécurité de la plage de Sainte-Adresse",
+      "date": "2026-07-09",
+      "extrait": "Boulevard Foch, promenade Lebel, place des Régates : aucun animal sur la plage ; ailleurs, laisse."
+    },
+    {
+      "type": "arrete",
+      "url": "https://www.ville-sainte-adresse.fr/wp-content/uploads/2023/10/10-P-23.pdf",
+      "titre": "Arrêté permanent n° 10 P 23, réglementation des chiens",
+      "date": "2023-10-10",
+      "extrait": "Chiens interdits sur la plage du 01/05 au 30/10, même en laisse ; laisse ailleurs."
+    },
+    {
+      "type": "arrete",
+      "url": "https://www.ville-sainte-adresse.fr/wp-content/uploads/2022/11/Arrete-permanent-plage-sainte-adresse-11-P-23.pdf",
+      "titre": "Arrêté permanent n° 11 P 23, réglementation sur la plage",
+      "date": "2023-10-10",
+      "extrait": "Art. 2 : chiens interdits sur la plage du 01/05 au 30/10, même en laisse."
+    }
+  ],
+  "note": "Doute non levé : les arrêtés se contredisent. Le 6 P 26 (juillet 2026, police de la plage) interdit les animaux sur le front de mer sans période et les admet en laisse ailleurs ; il n'abroge que le 3 P 23. Les 10 P 23 et 11 P 23 (octobre 2023), toujours affichés avec lui sur le site de la mairie, interdisent toute la plage du 1er mai au 30 octobre ; la presse (2026) suit cette période et l'office de tourisme (2024) n'admet les chiens que l'hiver. Le front interdit couvre probablement l'essentiel de la plage."
+}

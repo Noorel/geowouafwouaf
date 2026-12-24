@@ -1,0 +1,24 @@
+{
+  "insee": "56118",
+  "nom": "Locmiquélic",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "laisse",
+      "source": "https://www.ville-locmiquelic.fr/fileadmin/user_upload/AR2026-106_Chiens.pdf"
+    }
+  ],
+  "zones": [],
+  "sources": [
+    {
+      "type": "arrete",
+      "url": "https://www.ville-locmiquelic.fr/fileadmin/user_upload/AR2026-106_Chiens.pdf",
+      "titre": "Arrêté municipal 2026/106, circulation et divagation des chiens (Locmiquélic)",
+      "date": "2026-05-21",
+      "extrait": "Les chiens devront être tenus en laisse sur la voie publique et dans les espaces ouverts au public."
+    }
+  ],
+  "note": "Arrêté général : les plages n'y sont pas nommées (espaces ouverts au public). Aucun arrêté propre aux plages vu sur la page des arrêtés municipaux 2026. Le plan 2019 de l'office de tourisme annonçait les animaux interdits sur toutes les plages en juillet et août ; l'édition 2026-2027 ne le dit plus.",
+  "reluLe": "2026-12-24"
+}

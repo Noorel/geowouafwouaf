@@ -1,0 +1,31 @@
+{
+ "insee": "29109",
+ "nom": "Landunvez",
+ "fiabilite": "verifie",
+ "verifieLe": "2026-12-24",
+ "reluLe": "2026-12-24",
+ "regles": [
+  {
+   "statut": "interdit",
+   "du": "06-01",
+   "au": "09-30",
+   "source": "https://landunvez.fr/app/uploads/sites/2/2023/05/BULLETIN-MUNICIPAL-N1862.pdf"
+  },
+  {
+   "statut": "autorise",
+   "implicite": true,
+   "source": "https://landunvez.fr/app/uploads/sites/2/2023/05/BULLETIN-MUNICIPAL-N1862.pdf"
+  }
+ ],
+ "zones": [],
+ "sources": [
+  {
+   "type": "mairie",
+   "url": "https://landunvez.fr/app/uploads/sites/2/2023/05/BULLETIN-MUNICIPAL-N1862.pdf",
+   "titre": "Bulletin d'informations municipales de Landunvez n° 1862",
+   "date": "2023-05-26",
+   "extrait": "l'accès aux plages est interdit aux animaux du 1er juin au 30 septembre"
+  }
+ ],
+ "note": "Rappel par la commune de l'arrêté préfectoral n° 2018019-0003. Aucune plage nommée, rien sur la période hors saison. Aucun arrêté municipal trouvé."
+}

@@ -1,0 +1,24 @@
+{
+  "insee": "50403",
+  "nom": "Pirou",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "laisse",
+      "source": "https://www.ville-pirou.fr/page/actualites/103/chiens-reglementation"
+    }
+  ],
+  "zones": [],
+  "sources": [
+    {
+      "type": "mairie",
+      "url": "https://www.ville-pirou.fr/page/actualites/103/chiens-reglementation",
+      "titre": "Ville de Pirou : chiens, réglementation",
+      "date": "2022-08-04",
+      "extrait": "« La Commune de PIROU autorise les chiens en laisse sur l'estran. »"
+    }
+  ],
+  "note": "L'office de tourisme du Cotentin (page « Plage de la Cale Louis Robert à Pirou », 2026) annonce une interdiction du 01/07 au 31/08 à cette cale, non reprise par la mairie ni par l'office de tourisme local, qui dit en laisse toute l'année."
+}

@@ -1,0 +1,61 @@
+{
+ "insee": "06104",
+ "nom": "Roquebrune-Cap-Martin",
+ "fiabilite": "verifie",
+ "verifieLe": "2026-12-24",
+ "reluLe": "2026-12-24",
+ "regles": [],
+ "zones": [
+  {
+   "nom": "Plage du Golfe Bleu (plage dédiée aux chiens)",
+   "plages": [
+    "w24648192"
+   ],
+   "partielle": true,
+   "regles": [
+    {
+     "statut": "autorise",
+     "source": "https://www.roquebrune-cap-martin.fr/16545-les-bons-gestes-pour-une-ville-plus-propre.htm"
+    }
+   ],
+   "note": "Étendue de l'espace dédié non précisée."
+  },
+  {
+   "nom": "Plages dédiées près des Bains du Cap",
+   "plages": [],
+   "regles": [
+    {
+     "statut": "autorise",
+     "source": "https://www.roquebrune-cap-martin.fr/16545-les-bons-gestes-pour-une-ville-plus-propre.htm"
+    }
+   ],
+   "note": "Citées par la mairie."
+  },
+  {
+   "nom": "Plage de la piscine (vers Menton)",
+   "plages": [],
+   "regles": [
+    {
+     "statut": "autorise",
+     "source": "https://www.menton-riviera-merveilles.fr/offres/plage-de-la-piscine-roquebrune-cap-martin-fr-4202100/"
+    }
+   ],
+   "note": "Citée par l'office de tourisme ; lien avec les « Bains du Cap » non confirmé. Position donnée juste à l'ouest de la plage du Gorbio, à Menton."
+  }
+ ],
+ "sources": [
+  {
+   "type": "mairie",
+   "url": "https://www.roquebrune-cap-martin.fr/16545-les-bons-gestes-pour-une-ville-plus-propre.htm",
+   "titre": "Les bons gestes pour une ville plus propre (Mairie)",
+   "extrait": "Plages dédiées aux chiens près des Bains du Cap et au Golfe Bleu."
+  },
+  {
+   "type": "office-tourisme",
+   "url": "https://www.menton-riviera-merveilles.fr/offres/plage-de-la-piscine-roquebrune-cap-martin-fr-4202100/",
+   "titre": "Plage de la piscine (OT Menton Riviera)",
+   "extrait": "Entre la piscine et la sortie vers Menton, plage spécialement pour les chiens."
+  }
+ ],
+ "note": "Aucune période publiée. La page ne dit rien des autres plages de la commune et aucun arrêté n'a été trouvé : elles restent sans règle."
+}

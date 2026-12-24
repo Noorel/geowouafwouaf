@@ -1,0 +1,67 @@
+{
+  "insee": "97416",
+  "nom": "Saint-Pierre",
+  "fiabilite": "indicatif",
+  "verifieLe": "2026-12-24",
+  "regles": [],
+  "zones": [
+    {
+      "nom": "Plage du centre-ville : zone surveillée du lagon (plateau basaltique de l'Alizé Plage au barrage ouest du port Lislet Geoffroy) et plages attenantes",
+      "plages": [
+        "r1774745"
+      ],
+      "partielle": true,
+      "regles": [
+        {
+          "statut": "interdit",
+          "source": "https://www.saintpierre.re/sites/default/files/2025-09/Arr%C3%AAt%C3%A9%20municipal%20n%20177PG2014-1.pdf"
+        }
+      ],
+      "note": "Toute l'année, même tenus en laisse (art. 24, sans période ni horaire) ; chiens guides tenus en laisse exceptés. Surveillance de la baignade (art. 1) : 8 h-18 h du 1/10 au 31/3, 8 h-17 h 30 du 1/4 au 30/9."
+    },
+    {
+      "nom": "Plage de la Ravine Blanche",
+      "plages": [
+        "r1774745"
+      ],
+      "partielle": true,
+      "regles": [
+        {
+          "statut": "interdit",
+          "source": "https://www.linfo.re/la-reunion/societe/plage-a-st-pierre-les-chiens-sont-interdits"
+        }
+      ],
+      "note": "Toute l'année, même tenus en laisse, selon la presse (2021) : panneau d'interdiction posé sur place. Arrêté non trouvé. Limites non précisées ; plage située à l'ouest du centre-ville, vers la gendarmerie, d'après le site de la Ville."
+    },
+    {
+      "nom": "Plage de Grand-Bois",
+      "plages": [
+        "FRY4097416M974080"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "source": "https://www.linfo.re/la-reunion/societe/plage-a-st-pierre-les-chiens-sont-interdits"
+        }
+      ],
+      "note": "Toute l'année, même tenus en laisse, selon la presse (2021) : panneau d'interdiction posé sur place. Arrêté non trouvé."
+    }
+  ],
+  "sources": [
+    {
+      "type": "arrete",
+      "url": "https://www.saintpierre.re/sites/default/files/2025-09/Arr%C3%AAt%C3%A9%20municipal%20n%20177PG2014-1.pdf",
+      "titre": "Arrêté municipal n° 177/PG/2014 (police du littoral, des baignades et activités nautiques), art. 1 et 24, PDF scanné publié par la mairie",
+      "date": "2014-03-24",
+      "extrait": "Les chiens, même tenus en laisse, sont interdits dans les zones surveillées et plages attenantes."
+    },
+    {
+      "type": "autre",
+      "url": "https://www.linfo.re/la-reunion/societe/plage-a-st-pierre-les-chiens-sont-interdits",
+      "titre": "Linfo.re : plage à Saint-Pierre, les chiens sont interdits",
+      "date": "2021-01-04",
+      "extrait": "Interdits « même en laisse » ; panneaux à la Ravine Blanche, au centre-ville et à Grand-Bois."
+    }
+  ],
+  "note": "Centre-ville : interdiction écrite dans l'arrêté n° 177/PG/2014, art. 24 (zone surveillée et plages attenantes), relu le 24/12/2026. Ravine Blanche et Grand-Bois : panneaux d'interdiction rapportés par la presse en 2021, aucun arrêté lu, d'où une fiche indicative. Terre Sainte, les Banians, La Source et la Pointe du Diable : sans statut. L'article dit les chiens interdits « sur les plages de Saint-Pierre » en général, mais ne les nomme pas, et l'arrêté lu ne vise que la zone surveillée : regarder le panneau sur place. La Ville a remis cet arrêté en ligne en septembre 2025. Aucun arrêté plus récent trouvé sur le site de la Ville (24/12/2026, page des autres arrêtés et pages des plages). L'art. 22 interdit d'abandonner les déjections sur tout le rivage."
+}

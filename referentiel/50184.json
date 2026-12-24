@@ -1,0 +1,10 @@
+{
+  "insee": "50184",
+  "nom": "Flamanville",
+  "fiabilite": "introuvable",
+  "verifieLe": "2026-12-24",
+  "regles": [],
+  "zones": [],
+  "sources": [],
+  "note": "Aucune règle sur les chiens trouvée : site flamanville.fr (arrêtés permanents, actualités), office de tourisme du Cotentin et recherche web. Seconde recherche : parcours de flamanville.fr (pages et PDF) : seulement les distributeurs de sacs à déjections. Troisième recherche (24/12/2026) : la plage du Platé (Diélette), dite autorisée par deux sites, est à Tréauville et Siouville-Hague selon l'office de tourisme et OpenStreetMap, pas à Flamanville."
+}

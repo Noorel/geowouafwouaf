@@ -1,0 +1,38 @@
+{
+  "insee": "29284",
+  "nom": "Treffiagat",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "laisse",
+      "du": "05-01",
+      "au": "09-30",
+      "de": "20:00",
+      "a": "10:00",
+      "source": "https://www.destination-paysbigouden.com/app/uploads/otpaysbigouden/2026/09/Arrete-prefectoral-et-arretes-municipaux-Reglementation-des-chiens-sur-les-plages-02-09-2026.pdf"
+    },
+    {
+      "statut": "interdit",
+      "du": "05-01",
+      "au": "09-30",
+      "source": "https://www.destination-paysbigouden.com/app/uploads/otpaysbigouden/2026/09/Arrete-prefectoral-et-arretes-municipaux-Reglementation-des-chiens-sur-les-plages-02-09-2026.pdf"
+    },
+    {
+      "statut": "laisse",
+      "source": "https://www.destination-paysbigouden.com/app/uploads/otpaysbigouden/2026/09/Arrete-prefectoral-et-arretes-municipaux-Reglementation-des-chiens-sur-les-plages-02-09-2026.pdf"
+    }
+  ],
+  "zones": [],
+  "sources": [
+    {
+      "type": "arrete",
+      "url": "https://www.destination-paysbigouden.com/app/uploads/otpaysbigouden/2026/09/Arrete-prefectoral-et-arretes-municipaux-Reglementation-des-chiens-sur-les-plages-02-09-2026.pdf",
+      "titre": "Arrêté n° 70/2026 du maire de Treffiagat (compilation, p. 42)",
+      "date": "2026-06-25",
+      "extrait": "Du 1er mai au 30 septembre, chiens admis uniquement de 20 h à 10 h, en laisse."
+    }
+  ],
+  "note": "Arrêté daté des années 2026-2027 ; à revérifier chaque printemps.",
+  "reluLe": "2026-12-24"
+}

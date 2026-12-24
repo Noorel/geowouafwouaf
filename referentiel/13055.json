@@ -1,0 +1,109 @@
+{
+  "insee": "13055",
+  "nom": "Marseille",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "interdit",
+      "source": "https://www.marseille.fr/mer/preservation-du-littoral/reglementation-des-plages"
+    }
+  ],
+  "zones": [
+    {
+      "nom": "Criques du Frioul autres que Saint-Estève",
+      "plages": [
+        "w28401060",
+        "w159062997",
+        "w159062999",
+        "w159063001",
+        "w169579348",
+        "w554047624",
+        "w1119211662",
+        "w1119211663",
+        "w1119211664",
+        "w1119211665",
+        "w1119211666",
+        "w1119211667",
+        "w1119211668",
+        "w1119211669",
+        "w1119211670",
+        "w1119211671",
+        "w1119211672",
+        "w1119211673",
+        "w1119211675",
+        "w1119211676",
+        "w1119211677",
+        "w1119211681",
+        "w1119211682",
+        "w1119211683",
+        "w1119211684",
+        "w1119211685"
+      ],
+      "regles": [
+        {
+          "statut": "laisse",
+          "condition": "hors zone balnéaire seulement : la ville ne dit pas si cette crique en est une, et y interdit alors les chiens toute l'année",
+          "source": "https://www.marseille.fr/mer/preservation-du-littoral/reglementation-des-plages"
+        }
+      ],
+      "note": "Crique naturelle absente de la liste des zones de baignade de l'arrêté 2025. Sur les sentiers du Parc national, laisse obligatoire selon l'office de tourisme."
+    },
+    {
+      "nom": "Calanques et criques du massif, hors Sormiou",
+      "plages": [
+        "n1723311236",
+        "w97284408",
+        "w97284411",
+        "w97901799",
+        "w97901801",
+        "w117581331",
+        "w160942464",
+        "w170990548",
+        "w170990549",
+        "w244545135",
+        "w563605309",
+        "w1052545080",
+        "w1057377546",
+        "w1171762786",
+        "w1171762787"
+      ],
+      "regles": [
+        {
+          "statut": "laisse",
+          "condition": "hors zone balnéaire seulement : la ville ne dit pas si cette crique en est une, et y interdit alors les chiens toute l'année",
+          "source": "https://www.marseille.fr/mer/preservation-du-littoral/reglementation-des-plages"
+        }
+      ],
+      "note": "Crique naturelle absente de la liste des zones de baignade de l'arrêté 2025. Sur les sentiers du Parc national, laisse obligatoire selon l'office de tourisme."
+    }
+  ],
+  "sources": [
+    {
+      "type": "mairie",
+      "url": "https://www.marseille.fr/mer/preservation-du-littoral/reglementation-des-plages",
+      "titre": "Ville de Marseille, Règlementation des plages",
+      "extrait": "Les animaux domestiques et notamment, les chiens, sont interdits toute l'année sur toutes les zones balnéaires. […] Hors des sites balnéaires, les animaux domestiques sont autorisés, notamment les chiens qui doivent être tenus en laisse."
+    },
+    {
+      "type": "autre",
+      "url": "https://nageursduprado.fr/reglementation/plages-saison-2025/",
+      "titre": "Arrêté n° 2025_01593_VDM (surveillance baignade 2025), art. 2-2, reproduit par les Nageurs du Prado",
+      "date": "2025-05-13",
+      "extrait": "Chiens « interdits toute l'année » sur toutes les zones balnéaires."
+    },
+    {
+      "type": "arrete",
+      "url": "https://marsactu.fr/wp-content/uploads/2016/08/arrete-baignade-2016-ville-marseille.pdf",
+      "titre": "Ancien arrêté baignade 2016 (copie, dépassé)",
+      "date": "2016",
+      "extrait": "Accès des animaux interdit sur tous les sites balnéaires."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://www.marseille-tourisme.com/organisez-votre-sejour/visiter-marseille-avec-un-chien/",
+      "titre": "Visiter Marseille avec un chien"
+    }
+  ],
+  "note": "Page de la ville lue le 24/12/2026 (sans date de mise à jour). L'interdiction vaut toute l'année sur toutes les zones balnéaires ; exceptions : chiens guides, d'assistance, de police et de sauvetage. L'arrêté 2025 n'est connu que par une copie, qui dit la même chose ; aucun arrêté 2026 lu. Pour les criques du Frioul et des Calanques, aucun texte lu ne dit si l'interdiction s'applique : vérifier l'affichage sur place."
+}

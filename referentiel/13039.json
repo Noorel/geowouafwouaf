@@ -1,0 +1,39 @@
+{
+ "insee": "13039",
+ "nom": "Fos-sur-Mer",
+ "fiabilite": "indicatif",
+ "verifieLe": "2026-12-24",
+ "reluLe": "2026-12-24",
+ "regles": [],
+ "zones": [
+  {
+   "nom": "La Grande Plage",
+   "plages": [
+    "w113114731",
+    "w165296469"
+   ],
+   "regles": [
+    {
+     "statut": "interdit",
+     "condition": "période non précisée par la source : vérifier l'affichage sur place",
+     "source": "https://www.myprovence.fr/les-guides/loisirs/paysages-de-provence/fos-sur-mer/la-grande-plage"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "type": "office-tourisme",
+   "url": "https://www.myprovence.fr/les-guides/loisirs/paysages-de-provence/fos-sur-mer/la-grande-plage",
+   "titre": "MyProvence (Provence Tourisme) : La Grande Plage",
+   "extrait": "Animaux : non acceptés."
+  },
+  {
+   "type": "office-tourisme",
+   "url": "https://provence-alpes-cotedazur.com/en/things-to-do/leisure-relaxation/all-relaxation-and-leisure-activities/la-grande-plage-fos-sur-mer-en-3310466/",
+   "titre": "Provence-Alpes-Côte d'Azur Tourisme : La Grande Plage",
+   "extrait": "« Animals not accepted » (animaux non acceptés)."
+  }
+ ],
+ "note": "Arrêté n° 2026-333 (surveillance, été 2026) lu : rien sur les animaux ; il ferme la plage du Cavaou du 01/09/2026 au 31/05/2027 (art. 4). Des sites tiers se contredisent sur les chiens. Les fiches de Provence Tourisme et de la région reprennent la même base : une seule source. Arrêté municipal sur les chiens non trouvé."
+}

@@ -1,0 +1,39 @@
+{
+ "insee": "80533",
+ "nom": "Mers-les-Bains",
+ "fiabilite": "verifie",
+ "verifieLe": "2026-12-24",
+ "regles": [],
+ "zones": [
+  {
+   "nom": "Plage de Mers-les-Bains (front de mer)",
+   "plages": [
+    "w176268735",
+    "w647482945"
+   ],
+   "regles": [
+    {
+     "statut": "interdit",
+     "source": "https://www.merslesbains.fr/protection-villas-mers-les-bains/"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "type": "mairie",
+   "url": "https://www.merslesbains.fr/protection-villas-mers-les-bains/",
+   "titre": "La plage de Mers-les-Bains",
+   "extrait": "Les chiens sont interdits sur la plage, même tenus en laisse."
+  },
+  {
+   "type": "office-tourisme",
+   "url": "https://www.destination-letreport-mers.fr/app/uploads/le-treport/2026/07/2026.-Je-voyage-avec-mon-chien.pdf",
+   "titre": "Guide Je voyage avec mon chien (Destination Le Tréport-Mers)",
+   "date": "2026",
+   "extrait": "Interdits sur la plage du 15/05 au 15/09."
+  }
+ ],
+ "note": "La page de la mairie ne donne pas de période ; l'office de tourisme limite l'interdiction au 15/05 - 15/09. La mairie est retenue.",
+ "reluLe": "2026-12-24"
+}

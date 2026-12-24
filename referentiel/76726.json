@@ -1,0 +1,40 @@
+{
+ "insee": "76726",
+ "nom": "Vattetot-sur-Mer",
+ "fiabilite": "indicatif",
+ "verifieLe": "2026-12-24",
+ "regles": [],
+ "zones": [
+  {
+   "nom": "Plage de Vaucottes",
+   "plages": [
+    "n7772396844",
+    "r14459018"
+   ],
+   "regles": [
+    {
+     "statut": "laisse",
+     "source": "https://www.tendanceouest.com/actualite-441591-pratique-quelles-sont-les-plages-de-seine-maritime-accessibles-avec-votre-chien"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "type": "autre",
+   "url": "https://www.tendanceouest.com/actualite-441591-pratique-quelles-sont-les-plages-de-seine-maritime-accessibles-avec-votre-chien",
+   "titre": "Tendance Ouest : plages de Seine-Maritime accessibles avec votre chien",
+   "date": "2026-08-07",
+   "extrait": "Vaucottes : autorisé en laisse toute l'année"
+  },
+  {
+   "type": "office-tourisme",
+   "url": "https://lehavre-etretat-tourisme.com/uploads/2024/07/Plages-autorisees-aux-chiens-saison-2024.pdf",
+   "titre": "Le Havre Étretat Tourisme : plages autorisées aux chiens, saison 2024",
+   "date": "2024",
+   "extrait": "Vaucottes : accessible toute l'année"
+  }
+ ],
+ "note": "Aucun arrêté retrouvé. L'office de tourisme (2024) ne mentionne pas la laisse ; la presse (2026) la mentionne.",
+ "reluLe": "2026-12-24"
+}

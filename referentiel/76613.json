@@ -1,0 +1,37 @@
+{
+  "insee": "76613",
+  "nom": "Saint-Martin-aux-Buneaux",
+  "fiabilite": "indicatif",
+  "verifieLe": "2026-12-24",
+  "regles": [],
+  "zones": [
+    {
+      "nom": "Les Petites-Dalles",
+      "plages": [
+        "FRD2276613M076263"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "source": "https://canitourismenormandie.com/les-plages-autorisees-aux-chiens-en-seine-maritime-en-normandie-en-2023/"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "type": "autre",
+      "url": "https://canitourismenormandie.com/les-plages-autorisees-aux-chiens-en-seine-maritime-en-normandie-en-2023/",
+      "titre": "Canitourisme Normandie : plages autorisées aux chiens en Seine-Maritime (vérifié en 2024)",
+      "date": "2024",
+      "extrait": "Saint-Martin-aux-Buneaux : chiens interdits toute l'année."
+    },
+    {
+      "type": "autre",
+      "url": "https://www.plages.tv/chiens/liste-seine-maritime",
+      "titre": "plages.tv : plages autorisées aux chiens, Seine-Maritime",
+      "extrait": "Chiens non autorisés sur la plage de « Petit Dalle »."
+    }
+  ],
+  "note": "À confirmer en mairie : l'interdiction ne vient que de deux sites privés, et un seul la dit valable toute l'année. Il dit avoir interrogé les mairies. Aucun arrêté trouvé ; sites de la commune, de l'office de tourisme et de la CC Côte d'Albâtre sans mention des chiens."
+}

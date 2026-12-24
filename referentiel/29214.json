@@ -1,0 +1,38 @@
+{
+  "insee": "29214",
+  "nom": "Plovan",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "interdit",
+      "du": "06-01",
+      "au": "09-30",
+      "source": "https://www.destination-paysbigouden.com/app/uploads/otpaysbigouden/2026/09/Arrete-prefectoral-et-arretes-municipaux-Reglementation-des-chiens-sur-les-plages-02-09-2026.pdf"
+    },
+    {
+      "statut": "laisse",
+      "du": "03-01",
+      "au": "05-31",
+      "source": "https://www.destination-paysbigouden.com/app/uploads/otpaysbigouden/2026/09/Arrete-prefectoral-et-arretes-municipaux-Reglementation-des-chiens-sur-les-plages-02-09-2026.pdf"
+    },
+    {
+      "statut": "autorise",
+      "du": "10-01",
+      "au": "02-29",
+      "source": "https://www.destination-paysbigouden.com/app/uploads/otpaysbigouden/2026/09/Arrete-prefectoral-et-arretes-municipaux-Reglementation-des-chiens-sur-les-plages-02-09-2026.pdf"
+    }
+  ],
+  "zones": [],
+  "sources": [
+    {
+      "type": "arrete",
+      "url": "https://www.destination-paysbigouden.com/app/uploads/otpaysbigouden/2026/09/Arrete-prefectoral-et-arretes-municipaux-Reglementation-des-chiens-sur-les-plages-02-09-2026.pdf",
+      "titre": "Arrêté municipal, accueil et protection du public sur les espaces littoraux de Plovan",
+      "date": "2022-07-01",
+      "extrait": "Plage et galets : liberté d'octobre à février, laisse mars-mai, interdits juin-septembre."
+    }
+  ],
+  "note": "Dunes : chiens interdits toute l'année hors chemins d'accès balisés ; laisse sur les sentiers."
+}

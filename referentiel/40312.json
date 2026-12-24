@@ -1,0 +1,93 @@
+{
+  "insee": "40312",
+  "nom": "Tarnos",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "laisse",
+      "source": "https://www.tourismelandes.com/decouvrir-la-destination/atmospheres-landaises/partir-en-vacances-avec-son-chien-dans-les-landes/les-chiens-autorises-sur-les-plages-landaises/les-plages-qui-tolerent-les-chiens/"
+    }
+  ],
+  "zones": [
+    {
+      "nom": "Plage du Métro : zone réglementée (200 m au nord à 400 m au sud du poste) et accès",
+      "plages": [
+        "n5396554794",
+        "w303968640",
+        "w512630064"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "06-13",
+          "au": "09-13",
+          "source": "https://www.ville-tarnos.fr/wp-content/uploads/2026/06/ARRETE-199-ACTIVITES-NAUTIQUES-ET-SECURITE-DES-BAIGNADES.-Abroge-arrete-n%C2%B0-187.pdf"
+        },
+        {
+          "statut": "laisse",
+          "source": "https://www.tourismelandes.com/decouvrir-la-destination/atmospheres-landaises/partir-en-vacances-avec-son-chien-dans-les-landes/les-chiens-autorises-sur-les-plages-landaises/les-plages-qui-tolerent-les-chiens/"
+        }
+      ],
+      "partielle": true,
+      "entre": [
+        [
+          -1.50258,
+          43.55669
+        ],
+        [
+          -1.49918,
+          43.5615
+        ]
+      ],
+      "repere": "Poste de secours du Métro (OpenStreetMap) ; 400 m au sud et 200 m au nord selon l'arrêté 2026/199"
+    },
+    {
+      "nom": "Plage de la Digue : zone réglementée (de la digue à 600 m au nord) et accès",
+      "plages": [
+        "w303968639"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "07-01",
+          "au": "08-30",
+          "source": "https://www.ville-tarnos.fr/wp-content/uploads/2026/06/ARRETE-199-ACTIVITES-NAUTIQUES-ET-SECURITE-DES-BAIGNADES.-Abroge-arrete-n%C2%B0-187.pdf"
+        },
+        {
+          "statut": "laisse",
+          "source": "https://www.tourismelandes.com/decouvrir-la-destination/atmospheres-landaises/partir-en-vacances-avec-son-chien-dans-les-landes/les-chiens-autorises-sur-les-plages-landaises/les-plages-qui-tolerent-les-chiens/"
+        }
+      ],
+      "partielle": true,
+      "entre": [
+        [
+          -1.5219,
+          43.53067
+        ],
+        [
+          -1.51857,
+          43.53551
+        ]
+      ],
+      "repere": "De la digue de la Barre (IGN) à 600 m au nord, distance de l'arrêté 2026/199"
+    }
+  ],
+  "sources": [
+    {
+      "type": "arrete",
+      "url": "https://www.ville-tarnos.fr/wp-content/uploads/2026/06/ARRETE-199-ACTIVITES-NAUTIQUES-ET-SECURITE-DES-BAIGNADES.-Abroge-arrete-n%C2%B0-187.pdf",
+      "titre": "Arrêté 2026/199 : activités nautiques et baignades",
+      "date": "2026-06-22",
+      "extrait": "Animaux interdits dans les zones réglementées et accès, Métro 13/06-13/09, Digue 01/07-30/08."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://www.tourismelandes.com/decouvrir-la-destination/atmospheres-landaises/partir-en-vacances-avec-son-chien-dans-les-landes/les-chiens-autorises-sur-les-plages-landaises/les-plages-qui-tolerent-les-chiens/",
+      "titre": "Tourisme Landes : les plages qui tolèrent les chiens",
+      "extrait": "Hors périodes de surveillance : en laisse. Pendant : pas de promenade, même hors zones réglementées."
+    }
+  ],
+  "note": "Dates de la saison 2026 ; dans les zones réglementées l'interdiction vaut pendant et hors des horaires de surveillance, accès compris. La laisse vient de l'office de tourisme. Il ajoute, « en déduction » de l'interdiction des zones à traverser, que les chiens ne peuvent pas être promenés hors zones réglementées pendant les périodes et horaires de surveillance ; l'arrêté ne l'écrit pas."
+}

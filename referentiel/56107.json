@@ -1,0 +1,42 @@
+{
+  "insee": "56107",
+  "nom": "Larmor-Plage",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [],
+  "zones": [
+    {
+      "nom": "Plages de Port-Maria, Toulhars, Locqueltas et Kerguelen",
+      "plages": [
+        "w957872978",
+        "w414774701",
+        "w957870757",
+        "w957868280"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "07-01",
+          "au": "08-31",
+          "source": "https://www.larmor-plage.bzh/medias/2026/07/2026_246_Interdiction-des-chiens-sur-les-plages_2026.pdf"
+        },
+        {
+          "statut": "autorise",
+          "implicite": true,
+          "source": "https://www.larmor-plage.bzh/medias/2026/07/2026_246_Interdiction-des-chiens-sur-les-plages_2026.pdf"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "type": "arrete",
+      "url": "https://www.larmor-plage.bzh/medias/2026/07/2026_246_Interdiction-des-chiens-sur-les-plages_2026.pdf",
+      "titre": "Arrêté temporaire 2026_246, interdiction des chiens sur les plages",
+      "date": "2026-06-30",
+      "extrait": "Interdit, même en laisse, du 1er juillet 2026 au 31 août 2026."
+    }
+  ],
+  "note": "Arrêté annuel, valable pour 2026 : à revérifier au printemps. L'arrêté 2025-078 du 30 avril 2025 interdisait « de chaque année », du 1er juin au 30 septembre, ces quatre plages, celle de Kerpape et la grève de la Nourriguel. Les arrêtés de 2026, plus récents, ne citent ni Kerpape ni la Nourriguel et n'abrogent pas expressément celui de 2025, que la mairie n'affiche plus dans sa liste : aucune règle notée pour ces deux lieux."
+}

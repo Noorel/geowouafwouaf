@@ -1,0 +1,29 @@
+{
+  "insee": "33009",
+  "nom": "Arcachon",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "interdit",
+      "du": "03-31",
+      "au": "12-01",
+      "source": "https://www.ville-arcachon.fr/les-animaux/"
+    },
+    {
+      "statut": "laisse",
+      "source": "https://www.ville-arcachon.fr/les-animaux/"
+    }
+  ],
+  "zones": [],
+  "sources": [
+    {
+      "type": "mairie",
+      "url": "https://www.ville-arcachon.fr/les-animaux/",
+      "titre": "Mairie d'Arcachon : les animaux",
+      "extrait": "Chiens non admis sur les plages « du 31 mars au 1er décembre » ; bienvenus du 1er décembre au 31 mars, en laisse."
+    }
+  ],
+  "note": "La page donne les deux bornes dans les deux périodes : 31 mars et 1er décembre sont comptés interdits. Le SIBA (2023) indiquait une autorisation du 1er octobre au 30 avril : la page de la mairie est retenue. L'arrêté n° 2026-249 du 7 avril 2026 (police des plages) n'a pas été trouvé en ligne."
+}

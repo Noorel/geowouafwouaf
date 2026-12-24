@@ -1,0 +1,40 @@
+{
+  "insee": "29075",
+  "nom": "Guipavas",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [],
+  "zones": [
+    {
+      "nom": "Plage du Moulin Blanc",
+      "plages": ["w23432320", "w401799083"],
+      "regles": [
+        {
+          "statut": "interdit",
+          "source": "https://guipavas.bzh/les-plages-de-guipavas/"
+        }
+      ]
+    },
+    {
+      "nom": "Plage de Pen an Traon (Douvez)",
+      "plages": ["w287516882"],
+      "regles": [
+        {
+          "statut": "interdit",
+          "source": "https://guipavas.bzh/les-plages-de-guipavas/"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "type": "mairie",
+      "url": "https://guipavas.bzh/les-plages-de-guipavas/",
+      "titre": "Ville de Guipavas, Les plages de Guipavas",
+      "date": "2025-10-27",
+      "extrait": "Les animaux ne sont pas autorisés sur les plages de Pen an Traon et du Moulin Blanc."
+    }
+  ],
+  "note": "La page n'indique aucune période : interdiction lue comme valable toute l'année. Autres rivages de la commune non visés."
+}

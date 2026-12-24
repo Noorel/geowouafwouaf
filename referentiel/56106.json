@@ -1,0 +1,80 @@
+{
+  "insee": "56106",
+  "nom": "Larmor-Baden",
+  "fiabilite": "indicatif",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [],
+  "zones": [
+    {
+      "nom": "Plage de Locmiquel",
+      "plages": [
+        "w1441726286",
+        "w1441726287"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "05-01",
+          "au": "09-30",
+          "source": "https://www.golfedumorbihan.bzh/que-faire-avec-un-chien-dans-le-golfe-du-morbihan/"
+        },
+        {
+          "statut": "autorise",
+          "du": "10-01",
+          "au": "04-30",
+          "source": "https://www.golfedumorbihan.bzh/que-faire-avec-un-chien-dans-le-golfe-du-morbihan/"
+        }
+      ]
+    },
+    {
+      "nom": "La Fontaine",
+      "plages": [
+        "FRH0456106M056345"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "05-01",
+          "au": "09-30",
+          "source": "https://www.golfedumorbihan.bzh/que-faire-avec-un-chien-dans-le-golfe-du-morbihan/"
+        },
+        {
+          "statut": "autorise",
+          "du": "10-01",
+          "au": "04-30",
+          "source": "https://www.golfedumorbihan.bzh/que-faire-avec-un-chien-dans-le-golfe-du-morbihan/"
+        }
+      ]
+    },
+    {
+      "nom": "Plage de Berchis",
+      "plages": [
+        "w365053734"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "05-01",
+          "au": "09-30",
+          "source": "https://www.golfedumorbihan.bzh/que-faire-avec-un-chien-dans-le-golfe-du-morbihan/"
+        },
+        {
+          "statut": "autorise",
+          "du": "10-01",
+          "au": "04-30",
+          "source": "https://www.golfedumorbihan.bzh/que-faire-avec-un-chien-dans-le-golfe-du-morbihan/"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "type": "office-tourisme",
+      "url": "https://www.golfedumorbihan.bzh/que-faire-avec-un-chien-dans-le-golfe-du-morbihan/",
+      "titre": "Golfe du Morbihan Vannes Tourisme : les plages accessibles avec un chien",
+      "extrait": "Larmor-Baden : Locmiquel, La Fontaine et Berchis accessibles du 1er octobre au 30 avril, pas en dehors."
+    }
+  ],
+  "note": "L'office de tourisme précise que les plages ne sont pas accessibles aux chiens en dehors de la période ; il signale que sa liste peut varier et conseille la laisse en général. Aucun arrêté trouvé ; site de la mairie sans résultat. Larmor-Plage est une autre commune."
+}

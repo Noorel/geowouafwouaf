@@ -1,0 +1,65 @@
+{
+  "insee": "83048",
+  "nom": "La Croix-Valmer",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "interdit",
+      "source": "https://www.lacroixvalmer.fr/Plages"
+    }
+  ],
+  "zones": [],
+  "sources": [
+    {
+      "type": "mairie",
+      "url": "https://www.lacroixvalmer.fr/Plages",
+      "titre": "Les plages (Ville de La Croix Valmer)",
+      "date": "2025-02-12",
+      "extrait": "Interdits : animaux, sauf chiens de sauvetage aquatique, guides ou d'assistance."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://www.ramatuelle-tourisme.com/wp-content/uploads/2025/04/Dog-friendly-2025.pdf",
+      "titre": "Ramatuelle, destination dog friendly (office de tourisme)",
+      "date": "2025",
+      "extrait": "Chiens autorisés de 22 h à 7 h tenus en laisse ; baignade interdite."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://cotedazurfrance.fr/offres/plage-du-debarquement-la-croix-valmer-fr-3008487/",
+      "titre": "Plage du Débarquement (Côte d'Azur France)",
+      "date": "2026-10-07",
+      "extrait": "Animaux non acceptés ; chiens en laisse autorisés de 22 h à 7 h."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://cotedazurfrance.fr/offres/plage-dheraclee-la-croix-valmer-fr-3010030",
+      "titre": "Plage d'Héraclée (Côte d'Azur France)",
+      "date": "2026-10-07",
+      "extrait": "Animaux non acceptés ; chiens en laisse autorisés de 22 h à 7 h."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://cotedazurfrance.fr/offres/plage-de-gigaro-la-croix-valmer-fr-3008461/",
+      "titre": "Plage de Gigaro (Côte d'Azur France)",
+      "date": "2026-10-07",
+      "extrait": "Animaux non acceptés ; chiens en laisse autorisés de 22 h à 7 h."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://cotedazurfrance.fr/offres/plage-de-sylvabelle-la-croix-valmer-fr-3009879/",
+      "titre": "Plage de Sylvabelle (Côte d'Azur France)",
+      "date": "2026-05-19",
+      "extrait": "Animaux non acceptés ; chiens en laisse autorisés de 22 h à 7 h."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://cotedazurfrance.fr/offres/plage-du-vergeron-la-croix-valmer-fr-3009777/",
+      "titre": "Plage du Vergeron (Côte d'Azur France)",
+      "date": "2026-10-07",
+      "extrait": "Animaux non acceptés ; chiens en laisse autorisés de 22 h à 7 h."
+    }
+  ],
+  "note": "Doute non levé. La mairie interdit les animaux sur les plages, sans période ni horaire. Les fiches 2026 de l'office de tourisme (Débarquement, Héraclée, Gigaro, Sylvabelle, Vergeron) admettent pourtant les chiens en laisse de 22 h à 7 h, sans baignade : tolérance absente de la page de la mairie, donc non inscrite comme règle. Le magazine municipal de l'été 2024 confirme que l'accueil des chiens sur les plages est suspendu. Arrêté non trouvé."
+}

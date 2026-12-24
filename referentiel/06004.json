@@ -1,0 +1,37 @@
+{
+ "insee": "06004",
+ "nom": "Antibes",
+ "fiabilite": "verifie",
+ "verifieLe": "2026-12-24",
+ "reluLe": "2026-12-24",
+ "regles": [
+  {
+   "statut": "interdit",
+   "source": "https://deliberations.antibes-juanlespins.com/jsp/summary_orders.jsp?role=usager&date=06-2024"
+  }
+ ],
+ "zones": [],
+ "sources": [
+  {
+   "type": "arrete",
+   "url": "https://deliberations.antibes-juanlespins.com/jsp/summary_orders.jsp?role=usager&date=06-2024",
+   "titre": "Arrêté n° 2254/24, règlement général de police des plages, art. 24 (registre des arrêtés de la Ville d'Antibes)",
+   "date": "2024-06-26",
+   "extrait": "L'accès de la plage est interdit aux animaux, tenus ou non en laisse."
+  },
+  {
+   "type": "autre",
+   "url": "https://antibes-info.fr/plages-antibes/",
+   "titre": "Plages d'Antibes (antibes-info.fr), citant l'arrêté n° 2254/24 du 26 juin 2024, art. 24",
+   "date": "2026",
+   "extrait": "L'article 24 interdit la plage aux animaux, tenus en laisse ou non."
+  },
+  {
+   "type": "office-tourisme",
+   "url": "https://cotedazurfrance.fr/offres/handi-plage-antibes-fr-5374276/",
+   "titre": "Handiplage d'Antibes (Côte d'Azur France)",
+   "extrait": "Chiens interdits sur les plages et dans l'eau, sauf guides et assistance."
+  }
+ ],
+ "note": "Seconde lecture : le texte officiel de l'arrêté 2254/24 a été ouvert depuis le registre des arrêtés de juin 2024 (entrée « 2254/24 ») ; il ne fixe ni période ni horaire. Terrasses des plages concédées : animal en laisse ou attaché, toléré au gré de l'exploitant (art. 24)."
+}

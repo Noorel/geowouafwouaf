@@ -1,0 +1,25 @@
+{
+  "insee": "29259",
+  "nom": "Saint-Pol-de-Léon",
+  "fiabilite": "indicatif",
+  "verifieLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "interdit",
+      "du": "06-01",
+      "au": "09-30",
+      "source": "https://www.roscoff-tourisme.com/fr/fiche/equipements-de-loisirs/plage-sainte-anne-saint-pol-de-leon_TFOLOIBRE029FS0006K/"
+    }
+  ],
+  "zones": [],
+  "sources": [
+    {
+      "type": "office-tourisme",
+      "url": "https://www.roscoff-tourisme.com/fr/fiche/equipements-de-loisirs/plage-sainte-anne-saint-pol-de-leon_TFOLOIBRE029FS0006K/",
+      "titre": "Office de tourisme, plage Sainte-Anne",
+      "extrait": "Animaux interdits sur les plages du 1er juin au 30 septembre."
+    }
+  ],
+  "note": "Fiche touristique qui reprend la période de l'arrêté préfectoral du 19/01/2018 ; hors été, voir la fiche départementale. Site de la mairie inaccessible (certificat invalide).",
+  "reluLe": "2026-12-24"
+}

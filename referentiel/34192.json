@@ -1,0 +1,30 @@
+{
+  "insee": "34192",
+  "nom": "Palavas-les-Flots",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "interdit",
+      "source": "https://palavaslesflots.com/app/uploads/2024/08/GUIDE-FAMILLE-2024-VF.pdf"
+    }
+  ],
+  "zones": [],
+  "sources": [
+    {
+      "type": "mairie",
+      "url": "https://palavaslesflots.com/app/uploads/2024/08/GUIDE-FAMILLE-2024-VF.pdf",
+      "titre": "Guide famille 2024 de la ville de Palavas-les-Flots",
+      "date": "2024",
+      "extrait": "« Les plages palavasiennes sont interdites aux chiens. »"
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://www.montpellier-tourisme.fr/sejourner/nos-sejours/idees-sejours-et-week-ends/montpellier-dog-friendly-vacances-avec-mon-chien/",
+      "titre": "Montpellier dog friendly, Office de tourisme de Montpellier",
+      "extrait": "Plages de Palavas et Villeneuve interdites aux chiens, même en laisse."
+    }
+  ],
+  "note": "Aucune période indiquée ; arrêté municipal non trouvé. La page de l'office de tourisme de Montpellier, modifiée en juillet 2026, dit la même chose. En 2026, la mairie envisage d'ouvrir une plage aux chiens : simple projet."
+}

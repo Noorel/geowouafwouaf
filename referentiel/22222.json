@@ -1,0 +1,123 @@
+{
+  "insee": "22222",
+  "nom": "Plouha",
+  "fiabilite": "indicatif",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [],
+  "zones": [
+    {
+      "nom": "Plage Bonaparte",
+      "plages": [
+        "w451766760"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "06-15",
+          "au": "09-15",
+          "de": "10:00",
+          "a": "20:00",
+          "source": "https://www.cotesdarmor.com/fr/fiche/equipements-de-loisirs/plage-bonaparte-plouha_TFOLOIBRE022FS000AK/"
+        },
+        {
+          "statut": "autorise",
+          "implicite": true,
+          "source": "https://www.cotesdarmor.com/fr/fiche/equipements-de-loisirs/plage-bonaparte-plouha_TFOLOIBRE022FS000AK/"
+        }
+      ]
+    },
+    {
+      "nom": "Plage du Palus",
+      "plages": [
+        "w167327413",
+        "w514090292"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "06-15",
+          "au": "09-15",
+          "de": "10:00",
+          "a": "20:00",
+          "source": "https://www.cotesdarmor.com/fr/fiche/equipements-de-loisirs/plage-du-palus-plouha_TFOLOIBRE022FS000AL/"
+        },
+        {
+          "statut": "autorise",
+          "implicite": true,
+          "source": "https://www.cotesdarmor.com/fr/fiche/equipements-de-loisirs/plage-du-palus-plouha_TFOLOIBRE022FS000AL/"
+        }
+      ]
+    },
+    {
+      "nom": "Plage de Bréhec",
+      "plages": [
+        "w1193331068",
+        "w362758975"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "06-15",
+          "au": "09-15",
+          "de": "10:00",
+          "a": "20:00",
+          "source": "https://www.cotesdarmor.com/fr/fiche/equipements-de-loisirs/plage-de-brehec-plouha_TFOLOIBRE022FS000AJ/"
+        },
+        {
+          "statut": "autorise",
+          "implicite": true,
+          "source": "https://www.cotesdarmor.com/fr/fiche/equipements-de-loisirs/plage-de-brehec-plouha_TFOLOIBRE022FS000AJ/"
+        }
+      ]
+    },
+    {
+      "nom": "Plage de Port Moguer",
+      "plages": [
+        "w169562523"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "06-15",
+          "au": "09-15",
+          "de": "10:00",
+          "a": "20:00",
+          "source": "https://www.cotesdarmor.com/fr/fiche/equipements-de-loisirs/plage-de-port-moguer-plouha_TFOLOIBRE022FS000AM/"
+        },
+        {
+          "statut": "autorise",
+          "implicite": true,
+          "source": "https://www.cotesdarmor.com/fr/fiche/equipements-de-loisirs/plage-de-port-moguer-plouha_TFOLOIBRE022FS000AM/"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "type": "office-tourisme",
+      "url": "https://www.cotesdarmor.com/fr/fiche/equipements-de-loisirs/plage-bonaparte-plouha_TFOLOIBRE022FS000AK/",
+      "titre": "Côtes d'Armor Tourisme, plage Bonaparte",
+      "extrait": "Chiens interdits du 15 juin au 15 septembre de 10h à 20h."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://www.cotesdarmor.com/fr/fiche/equipements-de-loisirs/plage-du-palus-plouha_TFOLOIBRE022FS000AL/",
+      "titre": "Côtes d'Armor Tourisme, plage du Palus",
+      "extrait": "Même règle."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://www.cotesdarmor.com/fr/fiche/equipements-de-loisirs/plage-de-brehec-plouha_TFOLOIBRE022FS000AJ/",
+      "titre": "Côtes d'Armor Tourisme, plage de Bréhec",
+      "extrait": "Même règle."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://www.cotesdarmor.com/fr/fiche/equipements-de-loisirs/plage-de-port-moguer-plouha_TFOLOIBRE022FS000AM/",
+      "titre": "Côtes d'Armor Tourisme, plage de Port Moguer",
+      "extrait": "Même règle."
+    }
+  ],
+  "note": "Arrêté municipal non trouvé."
+}

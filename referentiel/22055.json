@@ -1,0 +1,75 @@
+{
+  "insee": "22055",
+  "nom": "Binic-Étables-sur-Mer",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [],
+  "zones": [
+    {
+      "nom": "Plages de la Banche et du Moulin",
+      "plages": [
+        "w76017099",
+        "w110153410"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "source": "https://www.binic-etables-sur-mer.fr/wp-content/uploads/2026/05/091-Portant-reglementation-de-la-presence-des-chiens-sur-les-plages-de-la-commune-003.pdf"
+        }
+      ]
+    },
+    {
+      "nom": "Plages du Port-Es-Leu, des Godelins, du Corps de Garde et de l'Avant-Port",
+      "plages": [
+        "w126196903",
+        "w452781321",
+        "w106561998"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "06-15",
+          "au": "09-15",
+          "de": "10:00",
+          "a": "19:00",
+          "source": "https://www.binic-etables-sur-mer.fr/wp-content/uploads/2026/05/091-Portant-reglementation-de-la-presence-des-chiens-sur-les-plages-de-la-commune-003.pdf"
+        },
+        {
+          "statut": "autorise",
+          "implicite": true,
+          "source": "https://www.binic-etables-sur-mer.fr/wp-content/uploads/2026/05/091-Portant-reglementation-de-la-presence-des-chiens-sur-les-plages-de-la-commune-003.pdf"
+        }
+      ]
+    },
+    {
+      "nom": "Plage du Vau Chaperon",
+      "plages": [
+        "w1202329764"
+      ],
+      "regles": [
+        {
+          "statut": "autorise",
+          "source": "https://www.binic-etables-sur-mer.fr/wp-content/uploads/2026/05/091-Portant-reglementation-de-la-presence-des-chiens-sur-les-plages-de-la-commune-003.pdf"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "type": "arrete",
+      "url": "https://www.binic-etables-sur-mer.fr/wp-content/uploads/2026/05/091-Portant-reglementation-de-la-presence-des-chiens-sur-les-plages-de-la-commune-003.pdf",
+      "titre": "Arrêté n° 2026/ARR/R/PM/091",
+      "date": "2026-05-04",
+      "extrait": "Banche et Moulin : interdits toute l'année ; quatre autres plages : 15/06-15/09, 10h-19h ; Vau Chaperon : autorisés."
+    },
+    {
+      "type": "arrete",
+      "url": "https://www.binic-etables-sur-mer.fr/wp-content/uploads/2026/06/Arrete-n%C2%B02026_ARR_R_ST_159-de-securite-et-police-des-plages-saison-2026.pdf",
+      "titre": "Arrêté n° 2026/ARR/R/ST/159, sécurité et police des plages 2026 (art. 10)",
+      "date": "2026-06-03",
+      "extrait": "Reprend les mêmes règles, sans citer la plage du Corps de Garde."
+    }
+  ],
+  "note": "Plage du Port-Es-Leu citée par le texte mais absente de la carte. La « piscine du quai » n'est pas citée par l'arrêté. Ramassage des déjections obligatoire. L'arrêté de police des plages 2026 (n° 159) reprend ces règles en visant l'arrêté 091, mais ne cite pas le Corps de Garde : l'arrêté 091, propre aux chiens, est retenu."
+}

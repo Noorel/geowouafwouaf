@@ -1,0 +1,44 @@
+{
+  "insee": "50066",
+  "nom": "Jullouville",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "interdit",
+      "du": "07-01",
+      "au": "08-31",
+      "source": "https://www.jullouville.com/wp-content/uploads/2026/01/24-154_arrete_circulation_et_activites_plages_et_leurs_abords.pdf"
+    },
+    {
+      "statut": "autorise",
+      "source": "https://www.tourisme-granville-terre-mer.com/sejourner/a-faire-sur-place/voyagez-malin-avec-votre-chien/"
+    }
+  ],
+  "zones": [],
+  "sources": [
+    {
+      "type": "arrete",
+      "url": "https://www.jullouville.com/wp-content/uploads/2026/01/24-154_arrete_circulation_et_activites_plages_et_leurs_abords.pdf",
+      "titre": "Arrêté 24/154, circulation et activités sur les plages de Jullouville",
+      "date": "2024-06-14",
+      "extrait": "Du 1er juillet au 31 août la présence et la circulation des chiens est interdite sur la plage"
+    },
+    {
+      "type": "arrete",
+      "url": "https://www.jullouville.com/wp-content/uploads/2026/01/arrete_08-009_circulation-chiens.pdf",
+      "titre": "Arrêté 08/009, circulation des chiens",
+      "date": "2008-01-10",
+      "extrait": "Chiens en laisse dans l'agglomération, hors plage et promenade."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://www.tourisme-granville-terre-mer.com/sejourner/a-faire-sur-place/voyagez-malin-avec-votre-chien/",
+      "titre": "Voyagez malin avec votre chien (Granville Terre et Mer)",
+      "date": "2026-09-17",
+      "extrait": "Jullouville : autorisés du 1er/09 au 30/06"
+    }
+  ],
+  "note": "L'arrêté 24/154 abroge les arrêtés antérieurs sur les plages (dont 19/045). L'arrêté 08/009 de 2008 (15/06 au 15/09) est plus ancien et dépassé sur ce point. Seconde lecture : la laisse de l'arrêté 08/009 vaut « hors de cette zone » (plage et promenade), elle est donc retirée de la règle de plage ; hors été, l'autorisation vient de l'office de tourisme."
+}

@@ -1,0 +1,30 @@
+{
+  "insee": "66053",
+  "nom": "Collioure",
+  "fiabilite": "indicatif",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "interdit",
+      "source": "https://www.tourisme-collioure.com/voyager-avec-mon-chien-a-collioure/"
+    }
+  ],
+  "zones": [],
+  "sources": [
+    {
+      "type": "office-tourisme",
+      "url": "https://www.tourisme-collioure.com/voyager-avec-mon-chien-a-collioure/",
+      "titre": "Collioure Tourisme : voyager avec mon chien à Collioure",
+      "date": "2024-04-09",
+      "extrait": "Plages et criques « restent interdites aux chiens tout au long de l'année »."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://www.tourisme-pyrenees-mediterranee.com/vacances-avec-son-chien/",
+      "titre": "Vacances avec son chien, Office de tourisme Pyrénées Méditerranée",
+      "extrait": "À Collioure et Cerbère, les chiens ne sont pas non plus autorisés sur les plages."
+    }
+  ],
+  "note": "Interdiction toute l'année selon l'office de tourisme ; arrêté municipal non trouvé."
+}

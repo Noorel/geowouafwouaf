@@ -1,0 +1,30 @@
+{
+  "insee": "50433",
+  "nom": "Réville",
+  "fiabilite": "indicatif",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [],
+  "zones": [
+    {
+      "nom": "Plage de Jonville",
+      "plages": ["w100976322"],
+      "regles": [
+        {
+          "statut": "laisse",
+          "source": "https://www.encotentin.fr/activites/plages-chiens/"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "type": "office-tourisme",
+      "url": "https://www.encotentin.fr/activites/plages-chiens/",
+      "titre": "Accessibilité aux chiens des plages du Cotentin",
+      "extrait": "Plage de Jonville : chiens uniquement tenus en laisse",
+      "date": "2026-07-02"
+    }
+  ],
+  "note": "Seule la plage de Jonville est documentée. Aucun arrêté municipal lu."
+}

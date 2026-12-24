@@ -1,0 +1,37 @@
+{
+  "insee": "17093",
+  "nom": "Le Château-d'Oléron",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "regles": [],
+  "zones": [
+    {
+      "nom": "Plage du Château d'Oléron (plage du Mail), dans la réserve de Moëze-Oléron",
+      "plages": [
+        "w1384964493"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "source": "https://www.lechateaudoleron.fr/tourisme/plage-et-phibie/"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "type": "mairie",
+      "url": "https://www.lechateaudoleron.fr/tourisme/plage-et-phibie/",
+      "titre": "Mairie du Château-d'Oléron, plage et Phibie",
+      "extrait": "Située dans la réserve naturelle, les chiens n'y sont pas admis"
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://www.ile-oleron-marennes.com/preparer-mes-vacances/quoi-faire/activites-nautiques/plages/plage-du-mail",
+      "titre": "Office de tourisme, plage du Mail",
+      "extrait": "Du fait de la réserve, les animaux ne sont pas admis"
+    }
+  ],
+  "note": "Aucun texte lu pour le plan d'eau de la Phibie, voisin de la plage.",
+  "reluLe": "2026-12-24"
+}

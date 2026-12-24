@@ -1,0 +1,29 @@
+{
+  "insee": "62056",
+  "nom": "Audresselles",
+  "fiabilite": "indicatif",
+  "verifieLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "interdit",
+      "source": "https://www.pas-de-calais-tourisme.com/faq/"
+    }
+  ],
+  "zones": [],
+  "sources": [
+    {
+      "type": "office-tourisme",
+      "url": "https://www.pas-de-calais-tourisme.com/faq/",
+      "titre": "FAQ Pas-de-Calais Tourisme",
+      "extrait": "Audresselles : accès interdit aux chiens sur la plage."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://www.visitpasdecalais.com/newsroom/dog-friendly-beaches",
+      "titre": "Dog friendly beaches on the Opal Coast (Pas-de-Calais Tourisme)",
+      "extrait": "Audresselles does not allow dogs on its beach."
+    }
+  ],
+  "note": "L'office de tourisme interdit la plage aux chiens sans indiquer de période ; aucun arrêté municipal trouvé. Une compilation de presse (2024) limite l'interdiction à juillet-août : à confirmer en mairie.",
+  "reluLe": "2026-12-24"
+}

@@ -1,0 +1,54 @@
+{
+  "insee": "50218",
+  "nom": "Granville",
+  "fiabilite": "indicatif",
+  "verifieLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "interdit",
+      "du": "06-15",
+      "au": "09-15",
+      "source": "https://www.tourisme-granville-terre-mer.com/sejourner/a-faire-sur-place/voyagez-malin-avec-votre-chien/"
+    },
+    {
+      "statut": "autorise",
+      "source": "https://www.tourisme-granville-terre-mer.com/sejourner/a-faire-sur-place/voyagez-malin-avec-votre-chien/"
+    }
+  ],
+  "zones": [
+    {
+      "nom": "Plage du Plat Gousset et promenades",
+      "plages": ["w155188182"],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "06-15",
+          "au": "09-15",
+          "source": "https://www.tourisme-granville-terre-mer.com/sejourner/a-faire-sur-place/voyagez-malin-avec-votre-chien/"
+        },
+        {
+          "statut": "interdit",
+          "condition": "Interdit toute l'année selon le guide 2025 ; la page de 2026 ne reprend pas cette exception. À vérifier sur place.",
+          "source": "https://www.tourisme-granville-terre-mer.com/app/uploads/granville/2025/03/destination-guide-2025.pdf"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "type": "office-tourisme",
+      "url": "https://www.tourisme-granville-terre-mer.com/sejourner/a-faire-sur-place/voyagez-malin-avec-votre-chien/",
+      "titre": "Voyagez malin avec votre chien (Granville Terre et Mer)",
+      "date": "2026-09-17",
+      "extrait": "Granville : autorisés du 16/09 au 14/06 sur toutes les plages"
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://www.tourisme-granville-terre-mer.com/app/uploads/granville/2025/03/destination-guide-2025.pdf",
+      "titre": "Granville Terre et Mer, Destination Guide 2025",
+      "date": "2025",
+      "extrait": "Autorisés du 15/09 au 15/06, sauf Plat Gousset et promenades (interdits)."
+    }
+  ],
+  "note": "Dates corrigées selon la page la plus récente (2026) ; le guide 2025 disait 15/09 au 15/06. La source donne la période autorisée ; l'interdiction du reste de l'année en est déduite. Aucun arrêté retrouvé sur le site de la ville. La source dit « toutes les plages » : la règle colore aussi les plages de Chausey."
+}

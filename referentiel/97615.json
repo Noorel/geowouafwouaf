@@ -1,0 +1,40 @@
+{
+ "insee": "97615",
+ "nom": "Pamandzi",
+ "fiabilite": "indicatif",
+ "verifieLe": "2026-12-24",
+ "reluLe": "2026-12-24",
+ "regles": [],
+ "zones": [
+  {
+   "nom": "Plage de Moya (Moya 2)",
+   "plages": [
+    "w757944817"
+   ],
+   "regles": [
+    {
+     "statut": "interdit",
+     "source": "https://la1ere.franceinfo.fr/mayotte/une-tortue-marine-tuee-par-une-attaque-de-chiens-a-boueni-1500059.html"
+    }
+   ],
+   "note": "Interdits même tenus en laisse."
+  }
+ ],
+ "sources": [
+  {
+   "type": "autre",
+   "url": "https://www.mayottehebdo.com/actualite/breves/le-remmat-alerte-sur-les-attaques-de-tortues-par-les-chiens/",
+   "titre": "Mayotte Hebdo : le Remmat alerte sur les attaques de tortues par les chiens",
+   "date": "2024-06-26",
+   "extrait": "Des arrêtés préfectoraux interdisent les chiens sur les plages de Charifou, Saziley, Moya et Papani."
+  },
+  {
+   "type": "autre",
+   "url": "https://la1ere.franceinfo.fr/mayotte/une-tortue-marine-tuee-par-une-attaque-de-chiens-a-boueni-1500059.html",
+   "titre": "Mayotte La 1ère : une tortue marine tuée par une attaque de chiens à Bouéni",
+   "date": "2024-06-25",
+   "extrait": "Des arrêtés préfectoraux interdisent les chiens, même en laisse, à Charifou, Saziley, Moya et Papani."
+  }
+ ],
+ "note": "Deux articles de presse, qui relaient le même communiqué du Remmat ; le texte des arrêtés préfectoraux n'a pas pu être lu (site de la préfecture injoignable). Ni période ni horaire dans ces articles. Moya 2 est rattachée d'après son nom ; les articles disent seulement « Moya ». Moya 3, qu'aucune page lue ne cite, a été retirée en seconde lecture."
+}

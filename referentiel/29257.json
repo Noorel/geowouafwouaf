@@ -1,0 +1,67 @@
+{
+  "insee": "29257",
+  "nom": "Saint-Pabu",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "interdit",
+      "du": "06-01",
+      "au": "09-30",
+      "source": "https://www.saint-pabu.bzh/download/19/kannadig-hebdos/2905/n26-26-juin-2026/"
+    },
+    {
+      "statut": "autorise",
+      "implicite": true,
+      "source": "https://www.saint-pabu.bzh/decouvrir-saint-pabu/laber-benoit-et-les-plages/"
+    }
+  ],
+  "zones": [
+    {
+      "nom": "Plage de Koulouarn",
+      "plages": [
+        "FRH0229257M029348"
+      ],
+      "regles": [
+        {
+          "statut": "autorise",
+          "du": "06-01",
+          "au": "09-30",
+          "de": "21:00",
+          "a": "10:00",
+          "source": "https://www.saint-pabu.bzh/download/19/kannadig-hebdos/2905/n26-26-juin-2026/",
+          "condition": "exception accordée pour l'été 2026 seulement ; ensuite, un nouvel arrêté est nécessaire"
+        },
+        {
+          "statut": "interdit",
+          "du": "06-01",
+          "au": "09-30",
+          "source": "https://www.saint-pabu.bzh/download/19/kannadig-hebdos/2905/n26-26-juin-2026/"
+        },
+        {
+          "statut": "autorise",
+          "implicite": true,
+          "source": "https://www.saint-pabu.bzh/download/19/kannadig-hebdos/2905/n26-26-juin-2026/"
+        }
+      ],
+      "note": "Exception prévue pour l'été 2026 seulement. Chien en laisse ou sous la surveillance effective et immédiate de son maître. Nommée « Coulouarn » sur la carte (IGN)."
+    }
+  ],
+  "sources": [
+    {
+      "type": "mairie",
+      "url": "https://www.saint-pabu.bzh/decouvrir-saint-pabu/laber-benoit-et-les-plages/",
+      "titre": "L'Aber Benoît et les plages (mairie de Saint-Pabu)",
+      "extrait": "Il est interdit de les y emmener du 1er juin au 30 septembre inclus chaque année"
+    },
+    {
+      "type": "mairie",
+      "url": "https://www.saint-pabu.bzh/download/19/kannadig-hebdos/2905/n26-26-juin-2026/",
+      "titre": "Bulletin municipal n° 26 du 26 juin 2026 : arrêté n° 2026-91 du 24 juin 2026",
+      "date": "2026-06-26",
+      "extrait": "Plage de Koulouarn : autorisé du 1er juin au 30 septembre 2026, de 21 h à 10 h."
+    }
+  ],
+  "note": "Seconde lecture : arrêté municipal n° 2026-91 ajouté (lu dans le bulletin municipal). Exception de Koulouarn à revérifier chaque printemps.",
+  "reluLe": "2026-12-24"
+}

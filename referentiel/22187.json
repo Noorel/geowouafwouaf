@@ -1,0 +1,46 @@
+{
+  "insee": "22187",
+  "nom": "Plérin",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "interdit",
+      "du": "06-15",
+      "au": "09-15",
+      "de": "10:00",
+      "a": "19:00",
+      "source": "https://www.ville-plerin.fr/wp-content/uploads/2026/05/PM202605112.pdf"
+    },
+    {
+      "statut": "laisse",
+      "du": "06-15",
+      "au": "09-15",
+      "condition": "Dérogation prise pour l'été 2026 seulement (avant 10 h et après 19 h, en laisse) ; sans nouvel arrêté, interdit",
+      "source": "https://www.ville-plerin.fr/wp-content/uploads/2026/06/2605018_ponctuelle_chiens.pdf"
+    },
+    {
+      "statut": "autorise",
+      "source": "https://www.ville-plerin.fr/wp-content/uploads/2026/05/PM202605112.pdf"
+    }
+  ],
+  "zones": [],
+  "sources": [
+    {
+      "type": "arrete",
+      "url": "https://www.ville-plerin.fr/wp-content/uploads/2026/05/PM202605112.pdf",
+      "titre": "Arrêté n° PM 202605112, réglementation permanente",
+      "date": "2026-05-18",
+      "extrait": "Animaux autorisés sur les plages du 16/09 au 14/06, interdits du 15/06 au 15/09 sauf dérogation."
+    },
+    {
+      "type": "arrete",
+      "url": "https://www.ville-plerin.fr/wp-content/uploads/2026/06/2605018_ponctuelle_chiens.pdf",
+      "titre": "Arrêté n° DGST 2605018, dérogation été 2026",
+      "date": "2026-05-20",
+      "extrait": "Chiens en laisse autorisés du 15/06 au 15/09/2026, avant 10 h et après 19 h."
+    }
+  ],
+  "note": "Animaux interdits toute l'année sur les digues des Rosaires, des Bleuets et des Nouëlles et sur les quais du Légué, sauf accès à la plage en période autorisée ; la partie est de la digue des Rosaires (avenue Olivier de Clisson vers le GR) reste ouverte aux chiens en laisse."
+}

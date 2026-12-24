@@ -1,0 +1,45 @@
+{
+  "insee": "22282",
+  "nom": "Saint-Cast-le-Guildo",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "interdit",
+      "du": "06-15",
+      "au": "09-15",
+      "de": "09:00",
+      "a": "20:00",
+      "source": "https://villedesaintcastleguildo.fr/wp-content/uploads/2026/06/07.2026-Arrete-Grande-Plage-Saison-Estivale-2026.pdf"
+    },
+    {
+      "statut": "laisse",
+      "source": "https://villedesaintcastleguildo.fr/wp-content/uploads/2026/06/07.2026-Arrete-Grande-Plage-Saison-Estivale-2026.pdf"
+    }
+  ],
+  "zones": [],
+  "sources": [
+    {
+      "type": "arrete",
+      "url": "https://villedesaintcastleguildo.fr/wp-content/uploads/2026/06/07.2026-Arrete-Grande-Plage-Saison-Estivale-2026.pdf",
+      "titre": "Arrêté n° 07/2026, Grande Plage, saison estivale 2026",
+      "date": "2026-05-27",
+      "extrait": "Art. 9 : sur les plages communales, du 15/06 au 15/09 chiens en laisse avant 9h et après 20h."
+    },
+    {
+      "type": "arrete",
+      "url": "https://villedesaintcastleguildo.fr/wp-content/uploads/2024/05/10.2022-Presence-animaux-domestiques-chiens-sur-les-plages.pdf",
+      "titre": "Arrêté n° 10/2022, chiens sur les plages et sentiers côtiers",
+      "date": "2022-06-27",
+      "extrait": "En laisse toute l'année ; du 15/06 au 15/09 seulement avant 9h et après 20h."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://www.dinan-capfrehel.com/faq/",
+      "titre": "Dinan-Cap Fréhel Tourisme, foire aux questions",
+      "extrait": "Interdits du 15 juin au 15 septembre de 9h à 20h ; sinon tenus en laisse."
+    }
+  ],
+  "note": "Les arrêtés écrivent « autorisés avant 9h et après 20h, uniquement en laisse » ; l'interdiction de 9h à 20h en saison est confirmée par la foire aux questions de Dinan-Cap Fréhel Tourisme."
+}

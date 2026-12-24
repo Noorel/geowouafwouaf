@@ -1,0 +1,35 @@
+{
+ "insee": "97133",
+ "nom": "Vieux-Fort",
+ "fiabilite": "verifie",
+ "verifieLe": "2026-12-24",
+ "reluLe": "2026-12-24",
+ "regles": [],
+ "zones": [
+  {
+   "nom": "Anse-Dupuy",
+   "plages": [
+    "n11261201835"
+   ],
+   "regles": [
+    {
+     "statut": "autorise",
+     "implicite": true,
+     "condition": "baignade des chiens interdite toute l'année ; l'arrêté ne dit rien de leur présence sur le sable",
+     "source": "https://ville-vieux-fort.com/wp-content/uploads/2026/10/Arrete-de-police-n%C2%B0P2026-53-Portant-intercdiction-de-baignade-des-chiens-a-lAnse-Dupuy-ActeTampon.pdf"
+    }
+   ],
+   "note": "Plage rattachée par sa position : à 80 m du lieu-dit Anse Dupuy (OpenStreetMap). Le maître doit empêcher son chien d'entrer dans l'eau."
+  }
+ ],
+ "sources": [
+  {
+   "type": "arrete",
+   "url": "https://ville-vieux-fort.com/wp-content/uploads/2026/10/Arrete-de-police-n%C2%B0P2026-53-Portant-intercdiction-de-baignade-des-chiens-a-lAnse-Dupuy-ActeTampon.pdf",
+   "titre": "Arrêté n° P/2026-53 portant interdiction de baignade des chiens à l'Anse-Dupuy",
+   "date": "2026-10-02",
+   "extrait": "« La baignade des chiens est interdite dans les eaux de baignade de l'Anse-Dupuy. »"
+  }
+ ],
+ "note": "L'arrêté d'octobre 2026 n'interdit que la baignade des chiens, à l'Anse-Dupuy seulement. Aucun texte trouvé sur leur présence sur les plages de la commune."
+}

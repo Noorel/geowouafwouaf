@@ -1,0 +1,66 @@
+{
+  "insee": "29236",
+  "nom": "Riec-sur-Bélon",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "interdit",
+      "du": "06-01",
+      "au": "09-30",
+      "source": "https://www.riecsurbelon.bzh/post/rappel-de-l-interdiction-de-pr%C3%A9sence-des-canid%C3%A9s-sur-la-plage-de-questelan"
+    }
+  ],
+  "zones": [
+    {
+      "nom": "Plage de Questélan",
+      "plages": [
+        "w1204009634"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "source": "https://www.riecsurbelon.bzh/post/rappel-de-l-interdiction-de-pr%C3%A9sence-des-canid%C3%A9s-sur-la-plage-de-questelan"
+        }
+      ],
+      "note": "Plage de la carte située au lieu-dit Questélan (environ 350 m du point d'adresse)."
+    },
+    {
+      "nom": "Plage de Saint-Léger",
+      "plages": [
+        "w165492536"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "06-01",
+          "au": "09-30",
+          "source": "https://30cd97df-a757-4d44-9c54-994147747289.filesusr.com/ugd/663791_e7ef2937a814493bb38d249706f43051.pdf"
+        },
+        {
+          "statut": "interdit",
+          "condition": "interdiction à l'année annoncée par le magazine municipal de janvier 2026, arrêté non lu",
+          "source": "https://30cd97df-a757-4d44-9c54-994147747289.filesusr.com/ugd/663791_e7ef2937a814493bb38d249706f43051.pdf"
+        }
+      ],
+      "note": "La page de la mairie ne cite que Questelan pour l'interdiction à l'année ; le magazine annonce aussi Saint-Léger."
+    }
+  ],
+  "sources": [
+    {
+      "type": "mairie",
+      "url": "https://www.riecsurbelon.bzh/post/rappel-de-l-interdiction-de-pr%C3%A9sence-des-canid%C3%A9s-sur-la-plage-de-questelan",
+      "titre": "Riec-sur-Bélon, rappel de l'interdiction des canidés sur la plage de Questelan",
+      "extrait": "Arrêté municipal du 29 août 2025 : interdiction toute l'année à Questelan.",
+      "date": "2025-08-29"
+    },
+    {
+      "type": "mairie",
+      "url": "https://30cd97df-a757-4d44-9c54-994147747289.filesusr.com/ugd/663791_e7ef2937a814493bb38d249706f43051.pdf",
+      "titre": "Riec Infos Le Mag, janvier 2026, p. 13",
+      "date": "2026-01",
+      "extrait": "Questelan et Saint-Léger : interdiction du 1er juin au 30 septembre « étendue à l'ensemble de l'année » (annonce)."
+    }
+  ],
+  "note": "L'arrêté 2025-A236 du 29/08/2025 n'a pas pu être ouvert (accès refusé) : son titre et la page de la mairie ne visent que Questelan. Portée à Saint-Léger à confirmer auprès de la mairie."
+}

@@ -1,0 +1,23 @@
+{
+  "insee": "34337",
+  "nom": "Villeneuve-lès-Maguelone",
+  "fiabilite": "indicatif",
+  "verifieLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "interdit",
+      "source": "https://www.montpellier-tourisme.fr/sejourner/nos-sejours/idees-sejours-et-week-ends/montpellier-dog-friendly-vacances-avec-mon-chien/"
+    }
+  ],
+  "zones": [],
+  "sources": [
+    {
+      "type": "office-tourisme",
+      "url": "https://www.montpellier-tourisme.fr/sejourner/nos-sejours/idees-sejours-et-week-ends/montpellier-dog-friendly-vacances-avec-mon-chien/",
+      "titre": "Montpellier dog friendly, Office de tourisme de Montpellier",
+      "extrait": "Plages de Palavas et Villeneuve interdites aux chiens, même en laisse."
+    }
+  ],
+  "note": "Aucune période indiquée par la source ; arrêté municipal non lu.",
+  "reluLe": "2026-12-24"
+}

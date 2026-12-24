@@ -1,0 +1,31 @@
+{
+ "insee": "29077",
+ "nom": "Guissény",
+ "fiabilite": "verifie",
+ "verifieLe": "2026-12-24",
+ "reluLe": "2026-12-24",
+ "regles": [
+  {
+   "statut": "interdit",
+   "du": "06-01",
+   "au": "09-30",
+   "source": "https://www.guisseny.net/_files/ugd/5cba4e_428ea748c0da489fae56eae7a2e477c8.pdf"
+  },
+  {
+   "statut": "autorise",
+   "implicite": true,
+   "source": "https://www.guisseny.net/_files/ugd/5cba4e_428ea748c0da489fae56eae7a2e477c8.pdf"
+  }
+ ],
+ "zones": [],
+ "sources": [
+  {
+   "type": "mairie",
+   "url": "https://www.guisseny.net/_files/ugd/5cba4e_428ea748c0da489fae56eae7a2e477c8.pdf",
+   "titre": "Guiss'Hebdo du 5 juin 2026 : arrêté municipal 2026-74 (police des plages, rivages et littoral)",
+   "date": "2026-06-05",
+   "extrait": "interdit les chiens [...] du 1er juin au 30 septembre inclus. Il n'y a plus de tolérance horaire"
+  }
+ ],
+ "note": "Résumé de l'arrêté 2026-74 publié par la commune ; le texte de l'arrêté lui-même n'a pas été lu. Il remplace la règle de 2025 (arrêté 2025-35 : interdit de 10 h à 20 h), citée dans les Guiss'Hebdo de l'été 2025. Rien de lu sur la période hors saison."
+}

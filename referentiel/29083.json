@@ -1,0 +1,10 @@
+{
+ "insee": "29083",
+ "nom": "Île-de-Sein",
+ "fiabilite": "introuvable",
+ "verifieLe": "2026-12-24",
+ "regles": [],
+ "zones": [],
+ "sources": [],
+ "note": "Aucun arrêté ni page officielle de la commune sur les chiens et les plages trouvé (recherche web ; le site de la mairie refuse les robots). La règle préfectorale du département s'applique par défaut. Seconde recherche le 2026-12-24 : mairie-iledesein.com refuse toujours les robots (403) ; recherche web : rien."
+}

@@ -1,0 +1,85 @@
+{
+  "insee": "98826",
+  "nom": "Poum",
+  "fiabilite": "indicatif",
+  "verifieLe": "2026-12-24",
+  "regles": [],
+  "zones": [
+    {
+      "nom": "Plage de Nénon",
+      "plages": [],
+      "regles": [
+        {
+          "statut": "autorise",
+          "source": "https://www.nouvellecaledonie.travel/offres/plage-de-nenon-poum-fr-5765178/"
+        }
+      ]
+    },
+    {
+      "nom": "Îlots du lagon suivis pour les oiseaux marins : Néamgambo, Ouanne, Carrey",
+      "plages": [],
+      "regles": [
+        {
+          "statut": "interdit",
+          "condition": "À moins de 100 m d'un regroupement d'oiseaux marins",
+          "source": "https://www.province-nord.nc/sites/default/files/actions/thematiques/codenv-pn-jour-010922.pdf"
+        }
+      ],
+      "note": "Reproduction de mai à septembre (sterne néréis) et d'octobre à mars (la plupart des autres espèces). Débarquement interdit, avec ou sans chien, si un mât à drapeau rouge est dressé. Îlots non rattachés aux plages de la carte."
+    },
+    {
+      "nom": "Île Nééva",
+      "plages": [],
+      "regles": [
+        {
+          "statut": "interdit",
+          "condition": "Sur les plages de ponte des tortues, en période de ponte et d'éclosion (surtout de décembre à mars)",
+          "source": "https://www.province-nord.nc/sites/default/files/actions/thematiques/codenv-pn-jour-010922.pdf"
+        }
+      ],
+      "note": "Le plan de gestion 2017-2021 y signale des pontes chaque année. Île non rattachée aux plages de la carte."
+    },
+    {
+      "nom": "Îlot Tiya",
+      "plages": [],
+      "regles": [
+        {
+          "statut": "interdit",
+          "condition": "Sur les plages de ponte des tortues, en période de ponte et d'éclosion (surtout de décembre à mars) ; toute l'année à moins de 100 m de la colonie de puffins",
+          "source": "https://www.province-nord.nc/sites/default/files/actions/thematiques/codenv-pn-jour-010922.pdf"
+        }
+      ],
+      "note": "Pontes chaque année et grande colonie de puffins, selon le plan de gestion 2017-2021. Îlot non rattaché aux plages de la carte."
+    }
+  ],
+  "sources": [
+    {
+      "type": "office-tourisme",
+      "url": "https://www.nouvellecaledonie.travel/offres/plage-de-nenon-poum-fr-5765178/",
+      "titre": "Nouvelle-Calédonie Tourisme : Plage de Nénon",
+      "extrait": "Prestations : « Animaux acceptés »."
+    },
+    {
+      "type": "autre",
+      "url": "https://www.province-nord.nc/sites/default/files/actions/thematiques/codenv-pn-jour-010922.pdf",
+      "titre": "Code de l'environnement de la province Nord (site de la province, à jour au 01/09/2022)",
+      "date": "2022-09-01",
+      "extrait": "Art. 252-3 et 252-5 : chiens sur les sites de ponte des tortues (déc.-mars) et à moins de 100 m des regroupements d'oiseaux marins. Art. 241-2 : îlot à mât, débarquement interdit."
+    },
+    {
+      "type": "autre",
+      "url": "https://www.province-nord.nc/environnement/ilots-lagon",
+      "titre": "Province Nord : Îlots du lagon",
+      "date": "2026-07-03",
+      "extrait": "Îlots suivis pour la reproduction des oiseaux marins, par commune ; débarquement interdit là où un mât à drapeau rouge est dressé."
+    },
+    {
+      "type": "autre",
+      "url": "https://www.province-nord.nc/sites/default/files/actions/thematiques/plan-gestion-poum.pdf",
+      "titre": "Province Nord : plan de gestion environnemental de Poum 2017-2021",
+      "date": "2017",
+      "extrait": "« Les tortues pondent tous les ans » sur les îlots de la côte ouest, surtout Nééva et Tiya."
+    }
+  ],
+  "note": "Nénon : animaux acceptés, sans précision sur la laisse. Lieu non rattaché à une plage de la carte. Fiches de l'office de tourisme, sans période ni arrêté cité ; règles limitées aux lieux nommés. Recherche web groupée nommant la commune (chiens, plage, arrêté) : aucun arrêté trouvé. Code de la province Nord : chiens interdits sur les sites de ponte des tortues (décembre à mars) et à moins de 100 m des regroupements d'oiseaux marins. Seconde recherche (24/12/2026) : mairie-poum.nc : liste des pages et articles (plan du site) sans arrêté sur les chiens ou les plages ; recherche limitée aux titres. Recherche du site de la mairie (24/12/2026) : site officiel mairie-poum.nc parcouru (35 pages) : rien sur les chiens. Îlots suivis par la province et îles de ponte ajoutés le 24/12/2026. Code lu dans sa version du 01/09/2022, publiée par la province ; version plus récente (juridoc.gouv.nc) fermée à la lecture automatisée. Contrôle du 24/12/2026 : le code dit « en particulier de décembre à mars » et le plan de gestion situe les pontes de novembre à mars : période non bornée dans la règle. Îlot Tiambouen déplacé dans la fiche de Koumac : la province et le contour communal l'y placent."
+}

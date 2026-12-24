@@ -1,0 +1,29 @@
+{
+  "insee": "29178",
+  "nom": "Ploudalmézeau",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "interdit",
+      "du": "06-01",
+      "au": "09-30",
+      "source": "https://www.ploudalmezeau.fr/mairie/actualites/reglementation-chiens-a-la-plage/"
+    },
+    {
+      "statut": "autorise",
+      "implicite": true,
+      "source": "https://www.ploudalmezeau.fr/mairie/actualites/reglementation-chiens-a-la-plage/"
+    }
+  ],
+  "zones": [],
+  "sources": [
+    {
+      "type": "mairie",
+      "url": "https://www.ploudalmezeau.fr/mairie/actualites/reglementation-chiens-a-la-plage/",
+      "titre": "Règlementation chiens à la plage (mairie de Ploudalmézeau)",
+      "extrait": "en application de l'arrêté préfectoral, accès des chiens aux plages interdit du 1er juin au 30 septembre inclus"
+    }
+  ]
+}

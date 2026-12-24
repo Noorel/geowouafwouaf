@@ -1,0 +1,28 @@
+{
+  "insee": "22353",
+  "nom": "Trégastel",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "interdit",
+      "du": "05-01",
+      "au": "09-30",
+      "source": "https://www.tregastel.fr/Lieux"
+    },
+    {
+      "statut": "autorise",
+      "source": "https://www.tregastel.fr/Lieux"
+    }
+  ],
+  "zones": [],
+  "sources": [
+    {
+      "type": "mairie",
+      "url": "https://www.tregastel.fr/Lieux",
+      "titre": "Mairie de Trégastel, plages",
+      "extrait": "Chiens autorisés du 1er octobre au 30 avril, interdits du 1er mai au 30 septembre."
+    }
+  ],
+  "note": "Plage Sainte-Anne : une pétition du 16 juin 2026 dit qu'un arrêté récent y interdit totalement les chiens ; ce texte n'a pas été trouvé, vérifiez sur place même hors saison. Ailleurs, la page de la mairie est retenue ; des fiches touristiques indiquent encore 1er juin-30 septembre."
+}

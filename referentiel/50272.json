@@ -1,0 +1,23 @@
+{
+  "insee": "50272",
+  "nom": "Tourneville-sur-Mer",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "laisse",
+      "source": "https://www.tournevillesurmer.fr/vie-quotidienne/"
+    }
+  ],
+  "zones": [],
+  "sources": [
+    {
+      "type": "mairie",
+      "url": "https://www.tournevillesurmer.fr/vie-quotidienne/",
+      "titre": "Vie quotidienne, vos animaux de compagnie",
+      "extrait": "Les chiens sont admis sur la plage à condition d'être tenus en laisse.",
+      "date": "2026-11-04"
+    }
+  ],
+  "note": "Conflit non levé pour Annoville : le guide 2024 de Coutances Tourisme (p. 11) et Normandie Tourisme annoncent une interdiction du 15/06 au 15/09, le guide citant un arrêté municipal non retrouvé. La page officielle de la mairie (2026), retenue ici, admet les chiens en laisse sans restriction saisonnière. Pour Lingreville, le guide dit aussi en laisse toute l'année."
+}

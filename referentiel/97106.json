@@ -1,0 +1,48 @@
+{
+ "insee": "97106",
+ "nom": "Bouillante",
+ "fiabilite": "verifie",
+ "verifieLe": "2026-12-24",
+ "regles": [],
+ "zones": [
+  {
+   "nom": "Plages des îlets Pigeon (cœur du Parc national)",
+   "plages": [
+    "w572397368",
+    "w572397369",
+    "w572397370"
+   ],
+   "regles": [
+    {
+     "statut": "interdit",
+     "source": "https://ville-petitbourg.fr/wp-content/uploads/2024/11/a.-Decret-delimitation-et-reglementation-PNG.pdf"
+    }
+   ],
+   "note": "Chiens guides ou d'assistance exceptés, sauf zones définies par le directeur du parc. Position contrôlée sur la couche IGN du cœur de parc."
+  }
+ ],
+ "sources": [
+  {
+   "type": "arrete",
+   "url": "https://ville-petitbourg.fr/wp-content/uploads/2024/11/a.-Decret-delimitation-et-reglementation-PNG.pdf",
+   "titre": "Décret n° 2009-614 du 3 juin 2009 (Parc national de la Guadeloupe), art. 3",
+   "date": "2009-06-03",
+   "extrait": "Interdit d'introduire des chiens à l'intérieur du cœur du parc national."
+  },
+  {
+   "type": "autre",
+   "url": "https://www.guadeloupe-parcnational.fr/sites/guadeloupe/files/2024-05/20240524%20CP_Activite%cc%81s%20commerciales%20en%20coeur%20de%20parc%20marin_f.pdf",
+   "titre": "Parc national de la Guadeloupe : communiqué sur les activités commerciales en cœur de parc marin",
+   "date": "2024-05-24",
+   "extrait": "Les îlets Pigeon sont désignés comme cœur de parc marin."
+  },
+  {
+   "type": "autre",
+   "url": "https://www.guadeloupe-parcnational.fr/sites/guadeloupe/files/atoms/files/livret_presentation_du_png_fr.pdf",
+   "titre": "Parc national de la Guadeloupe : livret de présentation",
+   "extrait": "Les chiens « ne sont pas admis dans le Parc »."
+  }
+ ],
+ "note": "Seuls les îlets Pigeon sont couverts, par le décret du Parc national. La plage de Malendure est hors du cœur de parc ; sa voisine de galets (w286983851) le touche seulement en lisière d'après la couche IGN, alors que les coordonnées marines du décret l'englobent : limite incertaine, elle n'est pas rattachée. Aucune règle trouvée pour les plages de la côte. Aucun texte communal sur les chiens et les plages trouvé le 24/12/2026. Recherché : requête dédiée Bouillante (Malendure) et requête sur les sites de mairies. Seuls des textes sur la baignade, le mouillage et l'aménagement ont été trouvés. Seconde recherche (24/12/2026) : ville-bouillante.fr : recherche du site (« chien », « plage ») : aucune règle sur les chiens à la plage. Piste relue (24/12/2026) : l'annuaire Outre-Mer Spot indique « animaux interdits » à Petite Anse ; source privée seule, non retenue.",
+ "reluLe": "2026-12-24"
+}

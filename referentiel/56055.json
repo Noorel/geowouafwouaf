@@ -1,0 +1,32 @@
+{
+  "insee": "56055",
+  "nom": "Étel",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [],
+  "zones": [
+    {
+      "nom": "Plages le long de la Rivière et au bord du plan d'eau",
+      "plages": [
+        "n13070323795",
+        "w231687966"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "source": "https://www.mairie-etel.fr/la-police-municipale"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "type": "mairie",
+      "url": "https://www.mairie-etel.fr/la-police-municipale",
+      "titre": "Police municipale, rubrique Animaux, mairie d'Étel",
+      "extrait": "l'accès des plages le long de la Rivière [et du] plan d'eau est interdit toute l'année aux chiens"
+    }
+  ],
+  "note": "Page sans date ; elle cite un arrêté du 17/12/2007 qui porte sur les déjections, pas sur cette interdiction. Rattachement : Le Stang et plage des Enfants, toutes deux au bord de la ria."
+}

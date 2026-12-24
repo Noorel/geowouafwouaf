@@ -1,0 +1,60 @@
+{
+  "insee": "97608",
+  "nom": "Dzaoudzi",
+  "fiabilite": "indicatif",
+  "verifieLe": "2026-12-24",
+  "regles": [],
+  "zones": [
+    {
+      "nom": "Plage de Papani",
+      "plages": [
+        "w823400932"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "source": "https://especes-envahissantes-outremer.fr/wp-content/uploads/2017/03/strategie_eee_faune_mayotte.pdf"
+        }
+      ],
+      "note": "Interdits même tenus en laisse, selon l'ONCFS. Interdiction confirmée par la presse en 2024."
+    },
+    {
+      "nom": "Plages de Moya",
+      "plages": [
+        "w150056792",
+        "FRY5097608M976025"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "source": "https://www.mayottehebdo.com/actualite/breves/le-remmat-alerte-sur-les-attaques-de-tortues-par-les-chiens/"
+        }
+      ],
+      "note": "Même tenus en laisse, selon Mayotte La 1ère (article lu en première lecture, pas rouvert depuis)."
+    }
+  ],
+  "sources": [
+    {
+      "type": "autre",
+      "url": "https://especes-envahissantes-outremer.fr/wp-content/uploads/2017/03/strategie_eee_faune_mayotte.pdf",
+      "titre": "ONCFS : stratégie de lutte contre les espèces animales invasives à Mayotte 2015-2020",
+      "date": "2015-07-17",
+      "extrait": "L'arrêté de biotope de Papani (n° 40/DAF/2005) interdit de circuler avec des animaux domestiques, même en laisse."
+    },
+    {
+      "type": "autre",
+      "url": "https://www.mayottehebdo.com/actualite/breves/le-remmat-alerte-sur-les-attaques-de-tortues-par-les-chiens/",
+      "titre": "Mayotte Hebdo : le Remmat alerte sur les attaques de tortues par les chiens",
+      "date": "2024-06-26",
+      "extrait": "Des arrêtés préfectoraux interdisent les chiens sur les plages de Charifou, Saziley, Moya et Papani."
+    },
+    {
+      "type": "autre",
+      "url": "https://la1ere.franceinfo.fr/mayotte/une-tortue-marine-tuee-par-une-attaque-de-chiens-a-boueni-1500059.html",
+      "titre": "Mayotte La 1ère : une tortue marine tuée par une attaque de chiens à Bouéni",
+      "date": "2024-06-25",
+      "extrait": "Des arrêtés préfectoraux interdisent les chiens, même en laisse, à Charifou, Saziley, Moya et Papani."
+    }
+  ],
+  "note": "Le texte des arrêtés préfectoraux n'a pas pu être lu, d'où une fiche indicative : le site de la préfecture limite l'accès. Papani : arrêté de protection de biotope n° 40/DAF/2005, cité par un rapport de l'ONCFS (2015). L'arrêté de 2022 l'a peut-être remplacé. Papani et Moya : arrêté de biotope signé en 2022 selon Outremers 360, et deux articles de juin 2024 relayant le même communiqué du Remmat, sans période ni horaire. Les articles disent seulement « Moya » : sont rattachés Moya 1 et le site de baignade officiel nommé « Moya ». L'interdiction d'accès de nuit mentionnée auparavant ici n'a pas été retrouvée dans l'article de Mayotte Hebdo : retirée. Recueils R06-2022-023 à 061 parcourus (sommaires) sans trouver le texte ; 034, 035 et 060 manquent. dzaoudzi-labattoir.fr présente un certificat invalide."
+}

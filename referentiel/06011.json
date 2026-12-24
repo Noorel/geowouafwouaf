@@ -1,0 +1,57 @@
+{
+ "insee": "06011",
+ "nom": "Beaulieu-sur-Mer",
+ "fiabilite": "indicatif",
+ "verifieLe": "2026-12-24",
+ "regles": [],
+ "zones": [
+  {
+   "nom": "Plage de la baie des Fourmis",
+   "plages": [
+    "r288007"
+   ],
+   "regles": [
+    {
+     "statut": "interdit",
+     "condition": "période non précisée par la source : vérifier l'affichage sur place",
+     "source": "https://www.explorenicecotedazur.com/en/structure/baie-des-fourmis-beach/"
+    }
+   ]
+  },
+  {
+   "nom": "Plage de la Petite Afrique",
+   "plages": [
+    "r288006"
+   ],
+   "regles": [
+    {
+     "statut": "interdit",
+     "condition": "période non précisée par la source : vérifier l'affichage sur place",
+     "source": "https://www.explorenicecotedazur.com/en/structure/plage-de-la-petite-afrique/"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "type": "office-tourisme",
+   "url": "https://www.explorenicecotedazur.com/en/structure/baie-des-fourmis-beach/",
+   "titre": "Office de tourisme Nice Côte d'Azur : baie des Fourmis",
+   "extrait": "« Pets are not allowed » (animaux non admis)."
+  },
+  {
+   "type": "office-tourisme",
+   "url": "https://www.explorenicecotedazur.com/en/structure/plage-de-la-petite-afrique/",
+   "titre": "Office de tourisme Nice Côte d'Azur : plage de la Petite Afrique",
+   "extrait": "« Pets are not allowed » (animaux non admis)."
+  },
+  {
+   "type": "office-tourisme",
+   "url": "https://www.explorenicecotedazur.com/sejourner/votre-sejour-pet-friendly/plages-autorisees-pour-les-chiens/",
+   "titre": "Plages autorisées pour les chiens (Office de tourisme Nice Côte d'Azur)",
+   "extrait": "En dehors de ces zones, les chiens ne sont pas admis sur les autres plages."
+  }
+ ],
+ "note": "Fiches de l'office métropolitain, sans période ni arrêté cité ; sa page générale dit aussi les chiens non admis hors des plages qu'il liste. À Cagnes, l'arrêté n'interdit que l'été : la période reste à vérifier. Arrêté municipal non trouvé.",
+ "reluLe": "2026-12-24"
+}

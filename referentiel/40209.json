@@ -1,0 +1,63 @@
+{
+  "insee": "40209",
+  "nom": "Ondres",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "laisse",
+      "source": "https://www.ondres.fr/wp-content/uploads/2026/08/2026-40-am-securite-baignade-2026-smgbl-executoire-4.pdf"
+    }
+  ],
+  "zones": [
+    {
+      "nom": "Zone réglementée d'Ondres-Océan (150 m au sud et 250 m au nord du poste de secours)",
+      "plages": [
+        "n5396519212",
+        "w552158217"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "05-30",
+          "au": "09-13",
+          "source": "https://www.ondres.fr/wp-content/uploads/2026/08/2026-40-am-securite-baignade-2026-smgbl-executoire-4.pdf"
+        },
+        {
+          "statut": "laisse",
+          "source": "https://www.ondres.fr/wp-content/uploads/2026/08/2026-40-am-securite-baignade-2026-smgbl-executoire-4.pdf"
+        }
+      ],
+      "partielle": true,
+      "entre": [
+        [
+          -1.489064,
+          43.576345
+        ],
+        [
+          -1.486992,
+          43.579614
+        ]
+      ],
+      "repere": "Poste de secours (OpenStreetMap) : 150 m au sud et 250 m au nord selon l'arrêté ST2025-41",
+      "note": "Dates de la saison 2026 (30 mai-13 septembre), fixées chaque année par arrêté. L'arrêté dit « pendant la période de surveillance », sans préciser si l'interdiction s'arrête aux heures de surveillance : elle est comptée toute la journée."
+    }
+  ],
+  "sources": [
+    {
+      "type": "mairie",
+      "url": "https://www.ondres.fr/la-plage/le-poste-de-secours-et-la-baignade/",
+      "titre": "Ondres : le poste de secours et la baignade",
+      "extrait": "Laisse constante sur accès et parking ; en été, tolérés hors zone réglementée, en laisse."
+    },
+    {
+      "type": "arrete",
+      "url": "https://www.ondres.fr/wp-content/uploads/2026/08/2026-40-am-securite-baignade-2026-smgbl-executoire-4.pdf",
+      "titre": "Arrêté ST2026-40 : sécurité des baignades, saison estivale 2026 (Ondres)",
+      "date": "2026-05-22",
+      "extrait": "Art. 19 : animaux interdits en zone réglementée « pendant la période de surveillance » ; ailleurs, tolérés en laisse."
+    }
+  ],
+  "note": "L'arrêté de 2026 abroge et remplace les précédents. Son article 19 interdit les animaux dans la zone réglementée pendant la période de surveillance, les tolère en laisse en dehors de cette zone, et impose la laisse sur tous les espaces accessibles au public."
+}

@@ -1,0 +1,44 @@
+{
+ "insee": "2A212",
+ "nom": "Piana",
+ "fiabilite": "indicatif",
+ "verifieLe": "2026-12-24",
+ "reluLe": "2026-12-24",
+ "regles": [],
+ "zones": [
+  {
+   "nom": "Ficaghjola",
+   "plages": [
+    "w41736880"
+   ],
+   "regles": [
+    {
+     "statut": "autorise",
+     "source": "https://www.corsenetinfos.corsica/Sur-quelles-plages-corses-peut-on-promener-son-chien-l-ete_a78523.html"
+    }
+   ]
+  },
+  {
+   "nom": "Plage d'Arone",
+   "plages": [
+    "w130448426"
+   ],
+   "regles": [
+    {
+     "statut": "autorise",
+     "source": "https://www.corsenetinfos.corsica/Sur-quelles-plages-corses-peut-on-promener-son-chien-l-ete_a78523.html"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "type": "autre",
+   "url": "https://www.corsenetinfos.corsica/Sur-quelles-plages-corses-peut-on-promener-son-chien-l-ete_a78523.html",
+   "titre": "Corse Net Infos : Sur quelles plages corses peut-on promener son chien l'été ?",
+   "date": "2024-06-29",
+   "extrait": "En passant par les plages de Ficajola et d'Arone, les chiens sont les bienvenus."
+  }
+ ],
+ "note": "Presse locale seule, sans texte cité ; aucun arrêté ni page de mairie trouvés (piana.fr parcouru). À confirmer en mairie."
+}

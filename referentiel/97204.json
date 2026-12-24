@@ -1,0 +1,23 @@
+{
+ "insee": "97204",
+ "nom": "Le Carbet",
+ "fiabilite": "verifie",
+ "verifieLe": "2026-12-24",
+ "reluLe": "2026-12-24",
+ "regles": [
+  {
+   "statut": "interdit",
+   "source": "https://www.villeducarbet.fr/chiens-interdits-sur-les-plages"
+  }
+ ],
+ "zones": [],
+ "sources": [
+  {
+   "type": "mairie",
+   "url": "https://www.villeducarbet.fr/chiens-interdits-sur-les-plages",
+   "titre": "Chiens interdits sur les plages (Ville du Carbet)",
+   "extrait": "« L'accès à la plage et aux places publiques » interdit aux chiens, même en laisse."
+  }
+ ],
+ "note": "Communiqué du maire publié sur le site de la mairie, sans date ni numéro d'arrêté. Il écrit « la plage » au singulier, sans en nommer : lu comme visant les plages de la commune."
+}

@@ -1,0 +1,31 @@
+{
+  "insee": "50471",
+  "nom": "Saint-Georges-de-la-Rivière",
+  "fiabilite": "indicatif",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "interdit",
+      "du": "07-01",
+      "au": "08-31",
+      "de": "09:00",
+      "a": "19:00",
+      "source": "https://www.encotentin.fr/activites/plages-chiens/"
+    },
+    {
+      "statut": "laisse",
+      "source": "https://www.encotentin.fr/activites/plages-chiens/"
+    }
+  ],
+  "zones": [],
+  "sources": [
+    {
+      "type": "office-tourisme",
+      "url": "https://www.encotentin.fr/activites/plages-chiens/",
+      "titre": "Office de tourisme du Cotentin : les plages et les chiens",
+      "extrait": "Denneville, sémaphore, Lindbergh, St-Georges, St-Jean, Baubigny : interdits 1/07-31/08, 9h-19h."
+    }
+  ],
+  "note": "Plage citée par l'office de tourisme sous la rubrique « Port-Bail » ; arrêté non retrouvé. Recherche du site de la mairie le 24/12/2026 (web, Wikidata, essais d'adresses) : aucun site officiel trouvé."
+}

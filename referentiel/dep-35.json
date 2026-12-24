@@ -1,0 +1,14 @@
+{
+  "dep": "35",
+  "verifieLe": "2026-12-24",
+  "regles": [],
+  "sources": [
+    {
+      "type": "prefecture",
+      "url": "https://www.bretagne.ars.sante.fr/sites/default/files/2016-12/rsd35_0.pdf",
+      "titre": "Règlement sanitaire départemental d'Ille-et-Vilaine",
+      "extrait": "Art. 99.6 : voie publique seulement ; rien sur les chiens sur les plages."
+    }
+  ],
+  "note": "Aucun texte départemental visant les chiens sur toutes les plages. Le seul texte préfectoral trouvé (protection des cordons coquilliers, baie du Mont-Saint-Michel, 24/06/2025) est local et reporté dans les fiches communales concernées."
+}

@@ -1,0 +1,64 @@
+{
+  "insee": "40046",
+  "nom": "Biscarrosse",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "laisse",
+      "source": "https://www.ville-biscarrosse.fr/wp-content/uploads/2025/06/AM49-10-AVRIL-2025-REGLEMENTATION-ANIMAUX-DOMESTIQUES.pdf"
+    }
+  ],
+  "zones": [
+    {
+      "nom": "Lieux de baignade réglementés (lac nord et océan)",
+      "plages": [
+        "w119944348",
+        "w894331124",
+        "w894331125",
+        "n8339020976",
+        "w267262210",
+        "w541589855"
+      ],
+      "partielle": true,
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "06-01",
+          "au": "09-30",
+          "de": "10:00",
+          "a": "20:00",
+          "source": "https://www.ville-biscarrosse.fr/wp-content/uploads/2025/06/AM49-10-AVRIL-2025-REGLEMENTATION-ANIMAUX-DOMESTIQUES.pdf"
+        },
+        {
+          "statut": "laisse",
+          "source": "https://www.ville-biscarrosse.fr/wp-content/uploads/2025/06/AM49-10-AVRIL-2025-REGLEMENTATION-ANIMAUX-DOMESTIQUES.pdf"
+        }
+      ],
+      "note": "Zones délimitées par panneaux, aux postes de secours : quatre à l'océan, deux au lac."
+    }
+  ],
+  "sources": [
+    {
+      "type": "arrete",
+      "url": "https://www.ville-biscarrosse.fr/wp-content/uploads/2025/06/AM49-10-AVRIL-2025-REGLEMENTATION-ANIMAUX-DOMESTIQUES.pdf",
+      "titre": "Arrêté n° 2025/49, réglementation des animaux domestiques",
+      "date": "2025-04-10",
+      "extrait": "Art. 8 et 9 : interdits 10h-20h dans les baignades réglementées, 1er juin-30 septembre ; ailleurs en laisse."
+    },
+    {
+      "type": "mairie",
+      "url": "https://www.ville-biscarrosse.fr/reglementation-animaux/",
+      "titre": "Réglementation animaux, Ville de Biscarrosse",
+      "extrait": "Zones de baignade réglementées : animaux interdits de 10h à 20h ; ailleurs en laisse."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://www.tourismelandes.com/decouvrir-la-destination/atmospheres-landaises/partir-en-vacances-avec-son-chien-dans-les-landes/les-chiens-autorises-sur-les-plages-landaises/les-plages-qui-tolerent-les-chiens/",
+      "titre": "Tourisme Landes : les plages qui tolèrent les chiens",
+      "extrait": "Juin-septembre : avant 10h et après 20h partout, sinon hors zones réglementées."
+    }
+  ],
+  "note": "Seconde lecture : fiche refaite d'après l'arrêté municipal, qui remplace l'office de tourisme comme preuve. Muselière « en fonction de la réglementation ».",
+  "reluLe": "2026-12-24"
+}

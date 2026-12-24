@@ -1,0 +1,67 @@
+{
+  "insee": "29276",
+  "nom": "Sibiril",
+  "fiabilite": "indicatif",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [],
+  "zones": [
+    {
+      "nom": "Plage de Pors Misclic",
+      "plages": [
+        "w232900318"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "06-01",
+          "au": "09-30",
+          "source": "https://www.saint-pabu.bzh/wp-content/uploads/arrete-prefectoral.pdf"
+        },
+        {
+          "statut": "autorise",
+          "source": "https://www.roscoff-tourisme.com/fr/fiche/equipements-de-loisirs/plage-de-pors-misclic-sibiril_TFOLOIBRE029V527U8C/"
+        }
+      ]
+    },
+    {
+      "nom": "Plage de Port Neuf",
+      "plages": [],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "06-01",
+          "au": "09-30",
+          "source": "https://www.saint-pabu.bzh/wp-content/uploads/arrete-prefectoral.pdf"
+        },
+        {
+          "statut": "autorise",
+          "source": "https://www.roscoff-tourisme.com/fr/fiche/equipements-de-loisirs/plage-de-port-neuf-sibiril_TFOLOIBRE029V527U6W/"
+        }
+      ],
+      "note": "Absente de la carte."
+    }
+  ],
+  "sources": [
+    {
+      "type": "office-tourisme",
+      "url": "https://www.roscoff-tourisme.com/fr/fiche/equipements-de-loisirs/plage-de-pors-misclic-sibiril_TFOLOIBRE029V527U8C/",
+      "titre": "Office de tourisme Roscoff Côte des Sables : Plage de Pors Misclic",
+      "extrait": "Les animaux sont autorisés sur les plages du 1er octobre au 31 mai uniquement."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://www.roscoff-tourisme.com/fr/fiche/equipements-de-loisirs/plage-de-port-neuf-sibiril_TFOLOIBRE029V527U6W/",
+      "titre": "Office de tourisme Roscoff Côte des Sables : Plage de Port Neuf",
+      "extrait": "Les animaux sont autorisés sur les plages du 1er octobre au 31 mai uniquement."
+    },
+    {
+      "type": "prefecture",
+      "url": "https://www.saint-pabu.bzh/wp-content/uploads/arrete-prefectoral.pdf",
+      "titre": "Arrêté préfectoral n° 2018019-0003, chevaux et chiens sur les plages du Finistère (copie de la mairie de Saint-Pabu)",
+      "date": "2018-01-19",
+      "extrait": "Accès des chiens aux plages du Finistère interdit du 1er juin au 30 septembre inclus."
+    }
+  ],
+  "note": "Interdiction du 1er juin au 30 septembre : arrêté préfectoral de 2018, valable sur toutes les plages du Finistère. Reste de l'année : chiens autorisés selon les fiches de l'office de tourisme, sans date. Autres plages : règle départementale. Aucun texte municipal trouvé (sibiril.com, bulletins et page réglementation lus)."
+}

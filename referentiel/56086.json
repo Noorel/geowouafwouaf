@@ -1,0 +1,31 @@
+{
+  "insee": "56086",
+  "nom": "Île-d'Houat",
+  "fiabilite": "indicatif",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "laisse",
+      "source": "https://oceane.breizhgo.bzh/vacances-avec-son-animal-dans-les-iles-bretonnes/"
+    }
+  ],
+  "zones": [],
+  "sources": [
+    {
+      "type": "office-tourisme",
+      "url": "https://www.baiedequiberon.bzh/sites/default/files/2023-06/CARTE%20HOUAT_WEB.pdf",
+      "titre": "Baie de Quiberon, carte de l'île de Houat",
+      "date": "2023-06",
+      "extrait": "Les chiens doivent être tenus en laisse."
+    },
+    {
+      "type": "autre",
+      "url": "https://oceane.breizhgo.bzh/vacances-avec-son-animal-dans-les-iles-bretonnes/",
+      "titre": "BreizhGo Océane (Région Bretagne) : vacances avec son animal dans les îles",
+      "date": "2025-02-06",
+      "extrait": "Plages de Houat et Hoëdic : chiens obligatoirement tenus en laisse, pour protéger les oiseaux."
+    }
+  ],
+  "note": "BreizhGo (2025) cite les plages ; la carte de l'office de tourisme donne la même consigne pour toute l'île. Aucun arrêté municipal lu. Date de la carte : celle du dossier de mise en ligne."
+}

@@ -1,0 +1,31 @@
+{
+  "insee": "29195",
+  "nom": "Plouguerneau",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "interdit",
+      "du": "06-01",
+      "au": "09-30",
+      "source": "https://plouguerneau.bzh/questions-reponses/"
+    },
+    {
+      "statut": "autorise",
+      "implicite": true,
+      "source": "https://plouguerneau.bzh/questions-reponses/"
+    }
+  ],
+  "zones": [],
+  "sources": [
+    {
+      "type": "mairie",
+      "url": "https://plouguerneau.bzh/questions-reponses/",
+      "titre": "Questions-réponses du conseil municipal de Plouguerneau (réponse du maire)",
+      "date": "2025",
+      "extrait": "l'arrêté préfectoral interdit la présence des chiens sur les plages du 1er juin au 30 septembre"
+    }
+  ],
+  "note": "La mairie rappelle l'arrêté préfectoral du 19/01/2018, sans règle communale propre. Le texte ne dit rien hors période.",
+  "reluLe": "2026-12-24"
+}

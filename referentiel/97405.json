@@ -1,0 +1,51 @@
+{
+  "insee": "97405",
+  "nom": "Petite-Île",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "regles": [],
+  "zones": [
+    {
+      "nom": "Plage de Grande Anse",
+      "plages": [
+        "w1017371910"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "source": "https://www.civis.re/index.php/telechargements-dec?task=callelement&format=raw&item_id=426&element=66ee2aab-52fc-40ab-9e91-2f53a8b1b57c&method=download"
+        }
+      ],
+      "note": "Toute l'année, tous les animaux."
+    },
+    {
+      "nom": "Site de Grande Anse hors plage : aire de pique-nique et abords",
+      "plages": [],
+      "partielle": true,
+      "regles": [
+        {
+          "statut": "laisse",
+          "source": "https://www.civis.re/index.php/telechargements-dec?task=callelement&format=raw&item_id=426&element=66ee2aab-52fc-40ab-9e91-2f53a8b1b57c&method=download"
+        }
+      ],
+      "note": "« Tenus en laisse et/ou sous le contrôle immédiat de leurs gardiens ». Site délimité par la plage « Velours » à l'est, le lieu-dit « L'Abri » à l'ouest et le parking de la RD73 au nord."
+    }
+  ],
+  "sources": [
+    {
+      "type": "arrete",
+      "url": "https://www.civis.re/index.php/telechargements-dec?task=callelement&format=raw&item_id=426&element=66ee2aab-52fc-40ab-9e91-2f53a8b1b57c&method=download",
+      "titre": "Commune de Petite-Île, arrêté n° 175/2023 réglementant les activités de plein air sur le site de Grande Anse, art. 8 (publié par la CIVIS)",
+      "date": "2023-05-22",
+      "extrait": "« Les animaux sont interdits sur la plage. »"
+    },
+    {
+      "type": "autre",
+      "url": "https://www.civis.re/infrastructures/212-le-site-de-grande-anse",
+      "titre": "CIVIS : le site touristique de Grande Anse, règles affichées sur place",
+      "extrait": "Animaux strictement interdits sur la plage ; en laisse ou sous contrôle immédiat sur l'aire de pique-nique."
+    }
+  ],
+  "note": "L'arrêté n° 175/2023 abroge celui de 2014 (n° 90/2014). Il ne vise que le site de Grande Anse : aucune règle lue pour le reste du littoral de la commune.",
+  "reluLe": "2026-12-24"
+}

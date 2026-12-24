@@ -1,0 +1,38 @@
+{
+  "insee": "14079",
+  "nom": "Blonville-sur-Mer",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "laisse",
+      "du": "04-01",
+      "au": "09-30",
+      "de": "19:00",
+      "a": "10:00",
+      "condition": "sur le sable mouillé, de 2 h avant à 2 h après la basse mer, à plus de 100 m des planches et des villas",
+      "source": "https://www.blonville.fr/fr/rb/696490/la-plage-de-blonville-sur-mer"
+    },
+    {
+      "statut": "interdit",
+      "du": "04-01",
+      "au": "09-30",
+      "source": "https://www.blonville.fr/fr/rb/696490/la-plage-de-blonville-sur-mer"
+    },
+    {
+      "statut": "laisse",
+      "source": "https://www.blonville.fr/fr/rb/696490/la-plage-de-blonville-sur-mer"
+    }
+  ],
+  "zones": [],
+  "sources": [
+    {
+      "type": "mairie",
+      "url": "https://www.blonville.fr/fr/rb/696490/la-plage-de-blonville-sur-mer",
+      "titre": "La plage de Blonville-sur-Mer",
+      "extrait": "1er avril-30 septembre : interdits, sauf sable mouillé à marée basse hors 10h-19h."
+    }
+  ],
+  "note": "La page ne dit rien d'octobre à mars, mais écrit sans limite de période que les chiens doivent être tenus en laisse."
+}

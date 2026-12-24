@@ -1,0 +1,39 @@
+{
+  "insee": "17286",
+  "nom": "Les Portes-en-Ré",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "interdit",
+      "du": "06-01",
+      "au": "09-30",
+      "de": "10:00",
+      "a": "19:30",
+      "source": "https://lesportesenre.fr/wp-content/uploads/2024/07/ARR-PM-2024-071-Divagation-des-chients.-sur-les-plages.pdf"
+    },
+    {
+      "statut": "autorise",
+      "implicite": true,
+      "source": "https://lesportesenre.fr/wp-content/uploads/2024/07/ARR-PM-2024-071-Divagation-des-chients.-sur-les-plages.pdf"
+    }
+  ],
+  "zones": [],
+  "sources": [
+    {
+      "type": "arrete",
+      "url": "https://lesportesenre.fr/wp-content/uploads/2024/07/ARR-PM-2024-071-Divagation-des-chients.-sur-les-plages.pdf",
+      "titre": "Arrêté permanent 2024-71-PM : accès des plages aux animaux",
+      "date": "2024-04-24",
+      "extrait": "Animaux interdits sur toutes les plages de 10h à 19h30, du 1er juin au 30 septembre."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://www.iledere.com/sinformer/informations-utiles-et-pratiques/chiens-sur-les-plages/",
+      "titre": "Chiens sur les plages, Destination Île de Ré",
+      "extrait": "Règles village par village."
+    }
+  ],
+  "note": "L'office de tourisme (9h-20h) reprend d'anciens horaires ; l'arrêté de 2024 les remplace."
+}

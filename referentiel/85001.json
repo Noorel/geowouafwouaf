@@ -1,0 +1,169 @@
+{
+ "insee": "85001",
+ "nom": "L'Aiguillon-la-Presqu'île",
+ "fiabilite": "verifie",
+ "verifieLe": "2026-12-24",
+ "reluLe": "2026-12-24",
+ "regles": [],
+ "zones": [
+  {
+   "nom": "Plage du plan d'eau et plages de la Pointe de l'Aiguillon (L'Aiguillon-sur-Mer)",
+   "plages": [
+    "n3075423012",
+    "n8983767511",
+    "n8983767512",
+    "FRG0585001M085397",
+    "w85060116"
+   ],
+   "regles": [
+    {
+     "statut": "interdit",
+     "source": "https://www.laiguillonlapresquile.fr/wp-content/uploads/2026/06/20260611_DG_024_Arrete_permanent_plages.pdf"
+    }
+   ]
+  },
+  {
+   "nom": "Plages de La Faute-sur-Mer, hors zones de baignade surveillée",
+   "plages": [
+    "w508775453",
+    "w508775456",
+    "w85068829",
+    "w1484689902",
+    "w1484689901",
+    "w1484689900",
+    "w1484689899"
+   ],
+   "regles": [
+    {
+     "statut": "laisse",
+     "source": "https://www.laiguillonlapresquile.fr/wp-content/uploads/2026/06/20260611_DG_024_Arrete_permanent_plages.pdf"
+    }
+   ],
+   "note": "Le plan touristique 2026 conseille les accès n°8, 10, 11, 13, 14 et 16. Les réserves naturelles (Belle Henriette, Pointe d'Arçay) peuvent avoir leurs propres règles."
+  },
+  {
+   "nom": "Zone de baignade surveillée (environ 300 m), Grand'Plage, accès n°7",
+   "plages": [
+    "w508775453"
+   ],
+   "partielle": true,
+   "regles": [
+    {
+     "statut": "interdit",
+     "du": "07-05",
+     "au": "08-31",
+     "source": "https://www.laiguillonlapresquile.fr/wp-content/uploads/2026/06/20260611_DG_024_Arrete_permanent_plages.pdf"
+    },
+    {
+     "statut": "laisse",
+     "source": "https://www.laiguillonlapresquile.fr/wp-content/uploads/2026/06/20260611_DG_024_Arrete_permanent_plages.pdf"
+    }
+   ],
+   "note": "L'ouverture des postes peut varier de quelques jours ; le plan touristique annonce le 1er juillet. Interdiction liée à la zone balisée, sans horaire dans l'arrêté."
+  },
+  {
+   "nom": "Zone de baignade surveillée (environ 300 m), plage des Bélugas, accès n°9",
+   "plages": [
+    "w85068829"
+   ],
+   "partielle": true,
+   "regles": [
+    {
+     "statut": "interdit",
+     "du": "07-05",
+     "au": "08-31",
+     "source": "https://www.laiguillonlapresquile.fr/wp-content/uploads/2026/06/20260611_DG_024_Arrete_permanent_plages.pdf"
+    },
+    {
+     "statut": "interdit",
+     "du": "06-15",
+     "au": "09-07",
+     "condition": "les week-ends surveillés : les deux derniers de juin et le premier de septembre",
+     "source": "https://www.laiguillonlapresquile.fr/wp-content/uploads/2026/06/20260611_DG_024_Arrete_permanent_plages.pdf"
+    },
+    {
+     "statut": "laisse",
+     "source": "https://www.laiguillonlapresquile.fr/wp-content/uploads/2026/06/20260611_DG_024_Arrete_permanent_plages.pdf"
+    }
+   ],
+   "note": "L'ouverture des postes peut varier de quelques jours ; le plan touristique annonce le 1er juillet. Interdiction liée à la zone balisée, sans horaire dans l'arrêté."
+  },
+  {
+   "nom": "Zone de baignade surveillée (environ 300 m), plage des Chardons, accès n°12",
+   "plages": [
+    "w1484689902"
+   ],
+   "partielle": true,
+   "regles": [
+    {
+     "statut": "interdit",
+     "du": "07-05",
+     "au": "08-31",
+     "source": "https://www.laiguillonlapresquile.fr/wp-content/uploads/2026/06/20260611_DG_024_Arrete_permanent_plages.pdf"
+    },
+    {
+     "statut": "laisse",
+     "source": "https://www.laiguillonlapresquile.fr/wp-content/uploads/2026/06/20260611_DG_024_Arrete_permanent_plages.pdf"
+    }
+   ],
+   "note": "L'ouverture des postes peut varier de quelques jours ; le plan touristique annonce le 1er juillet. Interdiction liée à la zone balisée, sans horaire dans l'arrêté."
+  },
+  {
+   "nom": "Zone de baignade surveillée (environ 300 m), plage de la Barrique, accès n°15",
+   "plages": [
+    "w1484689901"
+   ],
+   "partielle": true,
+   "regles": [
+    {
+     "statut": "interdit",
+     "du": "07-05",
+     "au": "08-31",
+     "source": "https://www.laiguillonlapresquile.fr/wp-content/uploads/2026/06/20260611_DG_024_Arrete_permanent_plages.pdf"
+    },
+    {
+     "statut": "laisse",
+     "source": "https://www.laiguillonlapresquile.fr/wp-content/uploads/2026/06/20260611_DG_024_Arrete_permanent_plages.pdf"
+    }
+   ],
+   "note": "L'ouverture des postes peut varier de quelques jours ; le plan touristique annonce le 1er juillet. Interdiction liée à la zone balisée, sans horaire dans l'arrêté."
+  },
+  {
+   "nom": "Zone de baignade surveillée (environ 300 m), plage des Amourettes, accès n°17",
+   "plages": [
+    "w1484689900"
+   ],
+   "partielle": true,
+   "regles": [
+    {
+     "statut": "interdit",
+     "du": "07-05",
+     "au": "08-31",
+     "source": "https://www.laiguillonlapresquile.fr/wp-content/uploads/2026/06/20260611_DG_024_Arrete_permanent_plages.pdf"
+    },
+    {
+     "statut": "laisse",
+     "source": "https://www.laiguillonlapresquile.fr/wp-content/uploads/2026/06/20260611_DG_024_Arrete_permanent_plages.pdf"
+    }
+   ],
+   "note": "L'ouverture des postes peut varier de quelques jours ; le plan touristique annonce le 1er juillet. Interdiction liée à la zone balisée, sans horaire dans l'arrêté."
+  }
+ ],
+ "sources": [
+  {
+   "type": "arrete",
+   "url": "https://www.laiguillonlapresquile.fr/wp-content/uploads/2026/06/20260611_DG_024_Arrete_permanent_plages.pdf",
+   "titre": "Arrêté permanent 20260611-DG-024, police et sécurité des plages, art. 1, 2 et 19",
+   "date": "2026-06-11",
+   "extrait": "La Faute : chiens interdits « dans les zones de plage surveillées », tolérés en dehors, en laisse."
+  },
+  {
+   "type": "mairie",
+   "url": "https://www.vendeedusud.com/wp-content/uploads/2026/06/Plan-touristique-LAiguillon-la-Presquile-2026_1.pdf",
+   "titre": "Plan touristique 2026, édité par la commune de L'Aiguillon-la-Presqu'île",
+   "date": "2026-05",
+   "extrait": "La Faute : laisse aux accès 8, 10, 11, 13, 14, 16 ; L'Aiguillon : interdit."
+  }
+ ],
+ "note": "Seconde lecture : l'arrêté permanent de juin 2026, trouvé sur le site de la mairie, remplace le plan touristique comme base."
+}

@@ -1,0 +1,48 @@
+{
+  "insee": "29091",
+  "nom": "Kerlouan",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "interdit",
+      "du": "06-01",
+      "au": "09-30",
+      "source": "https://www.kerlouan.fr/decouvrir/le-littoral/"
+    },
+    {
+      "statut": "autorise",
+      "implicite": true,
+      "source": "https://www.kerlouan.fr/decouvrir/le-littoral/"
+    }
+  ],
+  "zones": [
+    {
+      "nom": "Plage du Lerret",
+      "plages": ["w1103126091"],
+      "regles": [
+        {
+          "statut": "autorise",
+          "source": "https://www.kerlouan.fr/wp-content/uploads/2026/06/Prone-du-26-juin-2026.pdf"
+        }
+      ],
+      "note": "La source ne précise ni laisse ni période ; arrêté affiché en mairie."
+    }
+  ],
+  "sources": [
+    {
+      "type": "mairie",
+      "url": "https://www.kerlouan.fr/decouvrir/le-littoral/",
+      "titre": "Mairie de Kerlouan, Le littoral",
+      "extrait": "Accès des chevaux et chiens interdit du 1er juin au 30 septembre inclus."
+    },
+    {
+      "type": "mairie",
+      "url": "https://www.kerlouan.fr/wp-content/uploads/2026/06/Prone-du-26-juin-2026.pdf",
+      "titre": "Bulletin municipal de Kerlouan du 26 juin 2026",
+      "date": "2026-06-26",
+      "extrait": "La plage du Lerret est autorisée aux chiens par arrêté municipal."
+    }
+  ]
+}

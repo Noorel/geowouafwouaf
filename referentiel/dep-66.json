@@ -1,0 +1,14 @@
+{
+ "dep": "66",
+ "verifieLe": "2026-12-24",
+ "regles": [],
+ "sources": [
+  {
+   "type": "prefecture",
+   "url": "https://www.pyrenees-orientales.gouv.fr/content/download/31352/223886/file/reglement_sanitaire_departemental-1.pdf",
+   "titre": "Règlement sanitaire départemental des Pyrénées-Orientales",
+   "extrait": "Art. 99.6 : laisse sur la voie publique en zone urbaine ; aucune mention des plages."
+  }
+ ],
+ "note": "Aucun texte départemental visant les plages trouvé. Le règlement sanitaire départemental lu (site de la préfecture) n'en parle pas : son article 99.6 interdit seulement la divagation et impose la laisse sur la voie publique en zone urbaine. La police des plages relève des communes."
+}

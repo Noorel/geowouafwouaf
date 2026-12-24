@@ -1,0 +1,49 @@
+{
+ "insee": "06079",
+ "nom": "Mandelieu-la-Napoule",
+ "fiabilite": "indicatif",
+ "verifieLe": "2026-12-24",
+ "regles": [
+  {
+   "statut": "interdit",
+   "source": "https://cotedazurfrance.fr/offres/plage-de-la-rague-et-des-mineurs-plage-publique-mandelieu-la-napoule-fr-3009665/"
+  }
+ ],
+ "zones": [
+  {
+   "nom": "Plage des Mineurs (partie ouverte aux chiens)",
+   "plages": [],
+   "regles": [
+    {
+     "statut": "laisse",
+     "du": "06-01",
+     "au": "09-30",
+     "condition": "Expérimentation annoncée pour l'été 2026 seulement. Uniquement la zone dédiée : laisse sur le sable jusqu'au rivage, baignade sans laisse dans la zone.",
+     "source": "https://www.mandelieu.fr/26638-plage-accessible-aux-chiens.htm"
+    },
+    {
+     "statut": "interdit",
+     "source": "https://cotedazurfrance.fr/offres/plage-de-la-rague-et-des-mineurs-plage-publique-mandelieu-la-napoule-fr-3009665/"
+    }
+   ],
+   "note": "Expérimentation annoncée pour 2026 seulement ; reconduction à vérifier. Correspondance avec la carte non certaine."
+  }
+ ],
+ "sources": [
+  {
+   "type": "mairie",
+   "url": "https://www.mandelieu.fr/26638-plage-accessible-aux-chiens.htm",
+   "titre": "Plage accessible aux chiens, expérimentation 2026 (Ville de Mandelieu)",
+   "date": "2026",
+   "extrait": "Partie de la plage des Mineurs, 1er juin au 30 septembre, laisse jusqu'au rivage."
+  },
+  {
+   "type": "office-tourisme",
+   "url": "https://cotedazurfrance.fr/offres/plage-de-la-rague-et-des-mineurs-plage-publique-mandelieu-la-napoule-fr-3009665/",
+   "titre": "Plage de la Rague et des Mineurs (Côte d'Azur France)",
+   "extrait": "Toutes les plages de la ville sont interdites aux chiens.",
+   "date": "2020-06-24"
+  }
+ ],
+ "note": "Interdiction générale tirée d'une fiche touristique de 2020 seulement, qui ne donne aucune période ; arrêté municipal non trouvé. La zone de la plage des Mineurs n'est annoncée que pour l'été 2026 : vérifier l'affichage."
+}

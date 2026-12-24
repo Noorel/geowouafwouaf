@@ -1,0 +1,23 @@
+{
+ "insee": "66171",
+ "nom": "Saint-Cyprien",
+ "fiabilite": "verifie",
+ "verifieLe": "2026-12-24",
+ "reluLe": "2026-12-24",
+ "regles": [
+  {
+   "statut": "interdit",
+   "source": "https://saint-cyprien.com/vivre-a-saint-cyprien/environnement/"
+  }
+ ],
+ "zones": [],
+ "sources": [
+  {
+   "type": "mairie",
+   "url": "https://saint-cyprien.com/vivre-a-saint-cyprien/environnement/",
+   "titre": "Environnement, Mairie de Saint-Cyprien",
+   "extrait": "les chiens sont interdits sur les plages de Saint-Cyprien"
+  }
+ ],
+ "note": "La page de la mairie n'indique ni période ni arrêté : interdiction lue comme valable toute l'année."
+}

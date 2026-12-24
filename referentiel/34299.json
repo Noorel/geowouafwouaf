@@ -1,0 +1,71 @@
+{
+  "insee": "34299",
+  "nom": "Sérignan",
+  "fiabilite": "indicatif",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "autorise",
+      "du": "09-15",
+      "au": "03-14",
+      "source": "https://www.herault-tribune.com/articles/serignan-la-presence-des-chiens-sur-la-plage-accordee-cette-annee/"
+    }
+  ],
+  "zones": [
+    {
+      "nom": "Du poste de secours de la Séoune jusqu'à la Maïre",
+      "plages": [
+        "w230833231",
+        "n9022469891"
+      ],
+      "regles": [
+        {
+          "statut": "laisse",
+          "du": "03-15",
+          "au": "09-14",
+          "source": "https://www.herault-tribune.com/articles/serignan-la-presence-des-chiens-sur-la-plage-accordee-cette-annee/"
+        },
+        {
+          "statut": "autorise",
+          "source": "https://www.herault-tribune.com/articles/serignan-la-presence-des-chiens-sur-la-plage-accordee-cette-annee/"
+        }
+      ],
+      "note": "Laisse courte à la Maïre : longes et laisses extensibles exclues (2026)."
+    },
+    {
+      "nom": "Secteur protégé des Orpellières",
+      "plages": [],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "03-15",
+          "au": "09-14",
+          "source": "https://www.herault-tribune.com/articles/serignan-la-presence-des-chiens-sur-la-plage-accordee-cette-annee/"
+        },
+        {
+          "statut": "autorise",
+          "source": "https://www.herault-tribune.com/articles/serignan-la-presence-des-chiens-sur-la-plage-accordee-cette-annee/"
+        }
+      ],
+      "partielle": true
+    }
+  ],
+  "sources": [
+    {
+      "type": "autre",
+      "url": "https://www.herault-tribune.com/articles/serignan-la-presence-des-chiens-sur-la-plage-accordee-cette-annee/",
+      "titre": "Sérignan : la présence des chiens sur la plage accordée cette année, Hérault Tribune",
+      "date": "2021-05-03",
+      "extrait": "Laisse de la Séoune à la Maïre ; Orpellières interdites du 15 mars au 15 septembre"
+    },
+    {
+      "type": "autre",
+      "url": "https://echo-des-tribunes.com/herault-tribune/articles/chiens-en-laisse-a-la-maire-interdits-aux-orpellieres-une-reglementation-pour-proteger-les-oiseaux-nicheurs",
+      "titre": "Hérault Tribune : chiens en laisse à la Maïre, interdits aux Orpellières",
+      "date": "2026-04-08",
+      "extrait": "Maïre : laisse courte seulement ; Orpellières : interdits, y compris en laisse."
+    }
+  ],
+  "note": "Dates de l'article de 2021 sur un arrêté municipal non lu ; celui d'avril 2026 confirme la laisse à la Maïre et l'interdiction aux Orpellières depuis le 15 mars, sans date de fin. Rien n'est écrit pour la plage naturiste du 15 mars au 14 septembre."
+}

@@ -1,0 +1,75 @@
+{
+  "insee": "59668",
+  "nom": "Zuydcoote",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [],
+  "zones": [
+    {
+      "nom": "Plage de Zuydcoote",
+      "plages": [
+        "w234116167"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "05-01",
+          "au": "09-30",
+          "source": "https://www.zuydcoote.fr/wp-content/uploads/2016/09/PLAGE.pdf"
+        },
+        {
+          "statut": "laisse",
+          "source": "https://www.zuydcoote.fr/wp-content/uploads/2016/09/PLAGE.pdf"
+        }
+      ]
+    },
+    {
+      "nom": "Entre la limite est du chenal de mise à l'eau et la limite communale avec Bray-Dunes",
+      "plages": [
+        "w234116167"
+      ],
+      "partielle": true,
+      "regles": [
+        {
+          "statut": "laisse",
+          "du": "05-01",
+          "au": "09-30",
+          "source": "https://www.dunkerque-tourisme.fr/app/uploads/dunkerque/2022/11/SPIRIT_OF_DUNKERQUE_CARTE_LITTORAL_CHIENS.pdf"
+        },
+        {
+          "statut": "laisse",
+          "source": "https://www.zuydcoote.fr/wp-content/uploads/2016/09/PLAGE.pdf"
+        }
+      ],
+      "entre": [
+        [
+          2.48766,
+          51.07236
+        ],
+        [
+          2.49386,
+          51.07364
+        ]
+      ],
+      "repere": "Ouest : axe de la descente à bateaux (IGN), largeur du chenal non publiée ; est : limite de Bray-Dunes"
+    }
+  ],
+  "sources": [
+    {
+      "type": "arrete",
+      "url": "https://www.zuydcoote.fr/wp-content/uploads/2016/09/PLAGE.pdf",
+      "titre": "Arrêté municipal M31/2005, art. 6",
+      "date": "2005-07-06",
+      "extrait": "Interdit du 1er mai au 30 septembre aux chiens, même tenus en laisse ; laisse hors période."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://www.dunkerque-tourisme.fr/app/uploads/dunkerque/2022/11/SPIRIT_OF_DUNKERQUE_CARTE_LITTORAL_CHIENS.pdf",
+      "titre": "Plages et espaces accessibles aux chiens (Dunkerque Tourisme)",
+      "date": "2022-11",
+      "extrait": "Interdiction du 1er mai au 30 septembre ; est de la plage autorisé en laisse."
+    }
+  ],
+  "note": "Seconde lecture : arrêté trouvé sur le site de la mairie, qui le cite toujours ; il impose la laisse hors période. Il excepte la portion est de l'interdiction d'été ; la laisse y est alors indiquée par la carte de l'office de tourisme."
+}

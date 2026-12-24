@@ -1,0 +1,32 @@
+{
+  "insee": "29188",
+  "nom": "Plougasnou",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "interdit",
+      "du": "06-01",
+      "au": "09-30",
+      "source": "https://www.destination-paysbigouden.com/app/uploads/otpaysbigouden/2026/09/Arrete-prefectoral-et-arretes-municipaux-Reglementation-des-chiens-sur-les-plages-02-09-2026.pdf"
+    }
+  ],
+  "zones": [],
+  "sources": [
+    {
+      "type": "mairie",
+      "url": "https://www.plougasnou.fr/environnement/les-bons-gestes/",
+      "titre": "Plougasnou, Les bons gestes",
+      "extrait": "Du 1er juin au 15 septembre, chiens interdits (arrêté préfectoral)."
+    },
+    {
+      "type": "prefecture",
+      "url": "https://www.destination-paysbigouden.com/app/uploads/otpaysbigouden/2026/09/Arrete-prefectoral-et-arretes-municipaux-Reglementation-des-chiens-sur-les-plages-02-09-2026.pdf",
+      "titre": "Arrêté préfectoral n° 2018019-0003 du 19 janvier 2018 (copie, p. 39-40 de la compilation du Pays bigouden)",
+      "date": "2018-01-19",
+      "extrait": "accès des chiens aux plages du Finistère interdit du 1er juin au 30 septembre inclus"
+    }
+  ],
+  "note": "La page de la mairie dit 15 septembre mais renvoie à l'arrêté préfectoral, dont le texte dit 30 septembre : c'est lui qui est retenu. Hors été, voir la fiche départementale."
+}

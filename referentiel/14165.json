@@ -1,0 +1,53 @@
+{
+  "insee": "14165",
+  "nom": "Colleville-sur-Mer",
+  "fiabilite": "indicatif",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "laisse",
+      "source": "https://isigny-omaha-tourisme.fr/ma-destination/vacances-avec-mon-chien-toutourisme/"
+    }
+  ],
+  "zones": [
+    {
+      "nom": "Zone de baignade surveillée (150 m face au poste de secours)",
+      "plages": [
+        "w610822998"
+      ],
+      "partielle": true,
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "07-01",
+          "au": "08-31",
+          "de": "12:00",
+          "a": "19:00",
+          "source": "https://isigny-omaha-tourisme.fr/wp-content/uploads/sites/2/2026/03/Vacances-avec-mon-chien-Isigny-Omaha-2026.pdf"
+        },
+        {
+          "statut": "laisse",
+          "source": "https://isigny-omaha-tourisme.fr/ma-destination/vacances-avec-mon-chien-toutourisme/"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "type": "office-tourisme",
+      "url": "https://isigny-omaha-tourisme.fr/wp-content/uploads/sites/2/2026/03/Vacances-avec-mon-chien-Isigny-Omaha-2026.pdf",
+      "titre": "Guide « Les vacances avec mon chien » 2026, p. 11",
+      "date": "2026",
+      "extrait": "Autorisés, sauf en juillet et août de midi à 19h sur la zone surveillée."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://isigny-omaha-tourisme.fr/ma-destination/vacances-avec-mon-chien-toutourisme/",
+      "titre": "Isigny Omaha Tourisme : mes vacances avec mon chien",
+      "extrait": "Autorisés en laisse sur les plages, hors zone de baignade.",
+      "date": "2026-04-09"
+    }
+  ],
+  "note": "Arrêté municipal non trouvé. Le guide 2026 donne les dates et heures de la zone surveillée ; la laisse vient de la page de l'office, qui exclut la zone de baignade sans préciser de dates. La réserve naturelle nationale des falaises jurassiques (décret n° 2026-848, en vigueur depuis le 10 septembre 2026) couvre l'extrémité est de la plage : la laisse y est obligatoire toute l'année, sans changer la règle ci-dessus, et les interdictions restent."
+}

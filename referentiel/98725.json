@@ -1,0 +1,33 @@
+{
+  "insee": "98725",
+  "nom": "Mahina",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [],
+  "zones": [
+    {
+      "nom": "Site de la pointe Vénus",
+      "plages": [
+        "n5536883221"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "source": "https://www.service-public.pf/sdt/wp-content/uploads/sites/40/2021/07/Reglement-interieur-Pointe-Venus.pdf"
+        }
+      ],
+      "note": "Site public géré par le Service du tourisme (ouvert de 7 h à 19 h selon sa page générale)."
+    }
+  ],
+  "sources": [
+    {
+      "type": "arrete",
+      "url": "https://www.service-public.pf/sdt/wp-content/uploads/sites/40/2021/07/Reglement-interieur-Pointe-Venus.pdf",
+      "titre": "Arrêté n° 1472 CM du 31/10/2013, règlement intérieur du site de la pointe Vénus",
+      "date": "2013-10-31",
+      "extrait": "Art. 8 : « L'entrée et la circulation de tout animal même de compagnie sont interdites. »"
+    }
+  ],
+  "note": "Autres plages (Ahonu, Orofara) : la presse (Tahiti Infos, 05/11/2019) cite un arrêté communal contre la divagation des chiens, texte non consulté ; aucune règle retenue."
+}

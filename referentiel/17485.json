@@ -1,0 +1,29 @@
+{
+  "insee": "17485",
+  "nom": "Le Grand-Village-Plage",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "interdit",
+      "du": "06-15",
+      "au": "09-30",
+      "source": "https://legrandvillageplage.fr/index.php?option=com_dropfiles&format=&task=frontfile.download&catid=103&id=647"
+    },
+    {
+      "statut": "laisse",
+      "source": "https://legrandvillageplage.fr/index.php?option=com_dropfiles&format=&task=frontfile.download&catid=103&id=647"
+    }
+  ],
+  "zones": [],
+  "sources": [
+    {
+      "type": "arrete",
+      "url": "https://legrandvillageplage.fr/index.php?option=com_dropfiles&format=&task=frontfile.download&catid=103&id=647",
+      "titre": "Arrêté 17/2024/P, circulation des animaux",
+      "date": "2024-09-06",
+      "extrait": "Interdits sur toutes les plages du 15 juin au 30 septembre ; divagation interdite toute l'année"
+    }
+  ]
+}

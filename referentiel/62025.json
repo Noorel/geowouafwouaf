@@ -1,0 +1,72 @@
+{
+  "insee": "62025",
+  "nom": "Ambleteuse",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "autorise",
+      "source": "https://ambleteuse.org/wp-content/uploads/2026/07/Arrete-n°2025.064.pdf"
+    }
+  ],
+  "zones": [
+    {
+      "nom": "Zone de bains principale surveillée, du n° 4 boulevard de la Liberté à la descente rue de la Source",
+      "plages": [
+        "FRE1262025M062130"
+      ],
+      "partielle": true,
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "07-04",
+          "au": "08-31",
+          "de": "10:00",
+          "a": "19:00",
+          "source": "https://ambleteuse.org/wp-content/uploads/2026/07/Arrete-n°2025.064.pdf"
+        },
+        {
+          "statut": "autorise",
+          "source": "https://ambleteuse.org/wp-content/uploads/2026/07/Arrete-n°2025.064.pdf"
+        }
+      ],
+      "note": "La limite nord (rue de la Source) touche l'extrémité sud de la plage sans nom située au nord ; position estimée d'après l'adresse de la rue.",
+      "entre": [
+        [
+          1.60008,
+          50.80619
+        ],
+        [
+          1.5982,
+          50.8099
+        ]
+      ],
+      "repere": "Du 4 boulevard de la Liberté (adresse nationale) à la descente de la rue de la Source (IGN)"
+    }
+  ],
+  "sources": [
+    {
+      "type": "arrete",
+      "url": "https://ambleteuse.org/wp-content/uploads/2026/07/Arrete-n°2025.064.pdf",
+      "titre": "Arrêté n° 2025/064, règlement de la plage d'Ambleteuse (art. 16)",
+      "date": "2025-06-27",
+      "extrait": "Pendant la surveillance, chiens interdits en zone de bains principale, tolérés dehors."
+    },
+    {
+      "type": "arrete",
+      "url": "https://ambleteuse.org/wp-content/uploads/2026/07/Arrete-n°2026.128.pdf",
+      "titre": "Arrêté n° 2026/128, surveillance de la baignade et de la plage",
+      "date": "2026-06-17",
+      "extrait": "Surveillance du 4 juillet au 31 août 2026, de 10 h à 19 h ; renvoie à l'arrêté 2025/064."
+    },
+    {
+      "type": "mairie",
+      "url": "https://ambleteuse.org/surveillance-de-la-baignade-2026-a-ambleteuse/",
+      "titre": "Surveillance de la baignade 2026",
+      "date": "2026-07-02",
+      "extrait": "Surveillance du 4 juillet au 31 août, 10h à 19h."
+    }
+  ],
+  "note": "Interdiction : arrêté 2025/064 ; dates et heures : page de la mairie sur la surveillance 2026, qui prévoit aussi une vigilance du 27/06 au 3/07 et du 1er au 6/09. Cette page dit les chiens interdits sans préciser la zone, et l'office de tourisme toute la plage en juillet-août puis la laisse : l'arrêté, qui les tolère hors zone, est retenu. L'arrêté 2026/128 confirme ces dates et n'ajoute rien sur les chiens."
+}

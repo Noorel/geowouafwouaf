@@ -1,0 +1,50 @@
+{
+  "insee": "56087",
+  "nom": "Île-aux-Moines",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [],
+  "zones": [
+    {
+      "nom": "Plage du Drehen ou « Grande Plage »",
+      "plages": [
+        "w167159857"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "source": "https://www.mairie-ileauxmoines.fr/le-port-et-le-littoral/zones-de-baignade/"
+        }
+      ]
+    },
+    {
+      "nom": "Plage de Port-Miquel",
+      "plages": [
+        "w414770176"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "source": "https://www.mairie-ileauxmoines.fr/le-port-et-le-littoral/zones-de-baignade/"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "type": "mairie",
+      "url": "https://www.mairie-ileauxmoines.fr/le-port-et-le-littoral/zones-de-baignade/",
+      "titre": "Mairie de l'Île-aux-Moines : zones de baignade",
+      "extrait": "« La présence de chiens, même tenus en laisse, y est interdite par arrêté municipal. »"
+    },
+    {
+      "type": "mairie",
+      "url": "https://www.mairie-ileauxmoines.fr/wp-content/uploads/2024/07/48c.pdf",
+      "titre": "Mairie de l'Île-aux-Moines : Gazette municipale n° 48, divagation des chiens (p. 8)",
+      "date": "2024-12",
+      "extrait": "Plages du Drehen et de Port-Miquel « totalement interdites » aux chiens ; laisse sur la voie publique."
+    }
+  ],
+  "note": "Interdiction toute l'année : la mairie ne donne aucune période, et sa Gazette de décembre 2024 dit ces deux plages « totalement interdites », même si une certaine tolérance est appliquée hors saison. L'arrêté municipal lui-même n'a pas été lu. Pour les autres rivages, non aménagés, la mairie ne dit rien des plages ; elle demande la laisse sur la voie publique."
+}

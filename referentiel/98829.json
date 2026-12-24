@@ -1,0 +1,160 @@
+{
+  "insee": "98829",
+  "nom": "Thio",
+  "fiabilite": "indicatif",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [],
+  "zones": [
+    {
+      "nom": "Aire de gestion durable de l'îlot Moindé-Ouémié",
+      "plages": [
+        "w22574227"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "source": "https://www.province-sud.nc/codenvweb/codenv/CodenvArticle/static/pdf"
+        }
+      ]
+    },
+    {
+      "nom": "Aire de gestion durable des ressources de la Baie de Port Bouquet",
+      "plages": [],
+      "regles": [
+        {
+          "statut": "interdit",
+          "source": "https://www.province-sud.nc/codenvweb/codenv/CodenvArticle/static/pdf"
+        }
+      ],
+      "note": "Aucune plage de la carte dans ses limites (art. 214-9)."
+    },
+    {
+      "nom": "Plage de Botaméré",
+      "plages": [],
+      "regles": [
+        {
+          "statut": "interdit",
+          "source": "https://www.nouvellecaledonie.travel/offres/plage-de-botamere-thio-fr-5899726/"
+        }
+      ]
+    },
+    {
+      "nom": "Plage d'Ouroué",
+      "plages": [],
+      "regles": [
+        {
+          "statut": "interdit",
+          "source": "https://www.nouvellecaledonie.travel/offres/plage-douroue-thio-fr-5899534/"
+        }
+      ]
+    },
+    {
+      "nom": "Plage de la tribu de Port Bouquet (St Roch)",
+      "plages": [],
+      "regles": [
+        {
+          "statut": "interdit",
+          "source": "https://www.nouvellecaledonie.travel/offres/plage-de-la-tribu-de-port-bouquet-st-roch-thio-fr-5899621/"
+        }
+      ],
+      "note": "Plage de tribu : s'adresser à la structure d'accueil sur place avant d'y accéder."
+    },
+    {
+      "nom": "Plage de la tribu de St Jean-Baptiste",
+      "plages": [],
+      "regles": [
+        {
+          "statut": "interdit",
+          "source": "https://www.nouvellecaledonie.travel/offres/plage-de-la-tribu-de-st-jean-baptiste-thio-fr-5900016/"
+        }
+      ],
+      "note": "Plage de tribu : s'adresser à la structure d'accueil sur place avant d'y accéder."
+    },
+    {
+      "nom": "Îlot Saint-Thomas (Némou)",
+      "plages": [],
+      "regles": [
+        {
+          "statut": "interdit",
+          "source": "https://www.nouvellecaledonie.travel/offres/ilot-saint-thomas-thio-fr-5899932/"
+        }
+      ],
+      "note": "La position donnée par l'office tombe dans l'aire de gestion durable de la Baie de Port Bouquet (art. 214-9), où les animaux domestiques sont aussi interdits."
+    },
+    {
+      "nom": "Plage Fô pas rêver",
+      "plages": [],
+      "regles": [
+        {
+          "statut": "laisse",
+          "source": "https://www.nouvellecaledonie.travel/offres/plage-fo-pas-rever-accueil-en-tribu-thio-fr-5899989/"
+        }
+      ],
+      "note": "Accès payant ; règle affichée par la structure d'accueil."
+    },
+    {
+      "nom": "Plage du camping Dallas",
+      "plages": [],
+      "regles": [
+        {
+          "statut": "laisse",
+          "source": "https://www.nouvellecaledonie.travel/offres/plage-du-camping-dallas-thio-fr-5899799/"
+        }
+      ],
+      "note": "Petite plage en baie de Port Bouquet ; accès payant."
+    }
+  ],
+  "sources": [
+    {
+      "type": "autre",
+      "url": "https://www.province-sud.nc/codenvweb/codenv/CodenvArticle/static/pdf",
+      "titre": "Code de l'environnement de la province Sud (version en ligne de la province, modifiée jusqu'en mars 2026)",
+      "date": "2026-03",
+      "extrait": "Art. 211-13, I, e : interdit « de faire circuler toute espèce animale domestique » ; aires créées par les art. 214-9 et 214-10."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://www.nouvellecaledonie.travel/offres/plage-de-botamere-thio-fr-5899726/",
+      "titre": "Nouvelle-Calédonie Tourisme : Plage de Botaméré",
+      "extrait": "Prestations : « Animaux non acceptés »."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://www.nouvellecaledonie.travel/offres/plage-douroue-thio-fr-5899534/",
+      "titre": "Nouvelle-Calédonie Tourisme : Plage d'Ouroué",
+      "extrait": "Prestations : « Animaux non acceptés »."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://www.nouvellecaledonie.travel/offres/plage-de-la-tribu-de-port-bouquet-st-roch-thio-fr-5899621/",
+      "titre": "Nouvelle-Calédonie Tourisme : Plage de la tribu de Port Bouquet (St Roch)",
+      "extrait": "Prestations : « Animaux non acceptés »."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://www.nouvellecaledonie.travel/offres/plage-de-la-tribu-de-st-jean-baptiste-thio-fr-5900016/",
+      "titre": "Nouvelle-Calédonie Tourisme : Plage de la tribu de St Jean-Baptiste",
+      "extrait": "Prestations : « Animaux non acceptés »."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://www.nouvellecaledonie.travel/offres/ilot-saint-thomas-thio-fr-5899932/",
+      "titre": "Nouvelle-Calédonie Tourisme : Îlot Saint-Thomas (Némou)",
+      "extrait": "Prestations : « Animaux non acceptés »."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://www.nouvellecaledonie.travel/offres/plage-fo-pas-rever-accueil-en-tribu-thio-fr-5899989/",
+      "titre": "Nouvelle-Calédonie Tourisme : Plage Fô pas rêver",
+      "extrait": "Prestations : « Animaux acceptés en laisse uniquement »."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://www.nouvellecaledonie.travel/offres/plage-du-camping-dallas-thio-fr-5899799/",
+      "titre": "Nouvelle-Calédonie Tourisme : Plage du camping Dallas",
+      "extrait": "Prestations : « Animaux acceptés en laisse uniquement »."
+    }
+  ],
+  "note": "Recherche web groupée nommant la commune (chiens, plage, arrêté) : aucun arrêté trouvé. Aires protégées et interdictions relues dans la version en ligne du code provincial (modifiée jusqu'en mars 2026). Autres plages : fiches de l'office de tourisme, sans période ni arrêté cité, non rattachées à une plage de la carte. La fiche du point de vue « Baie de Bota Méré » accepte les animaux en laisse ; celle de la plage, retenue ici, les refuse. Plage de la Moara : fiche muette sur les animaux. Recherche du site de la mairie (24/12/2026) : aucun site officiel trouvé, seulement des annuaires privés. Relecture (24/12/2026) : fiches de l'office rouvertes et confirmées ; code provincial rouvert en ligne et relu (art. 211-13, 214-9 et 214-10). Plage du camping Dallas ajoutée à la relecture. La fiche générale « Baie de Port Bouquet » de l'office refuse les animaux ; les fiches propres à chaque plage sont retenues."
+}

@@ -1,0 +1,108 @@
+{
+  "insee": "40157",
+  "nom": "Lit-et-Mixe",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [],
+  "zones": [
+    {
+      "nom": "Plage du Cap de l'Homy",
+      "plages": [
+        "w222345105"
+      ],
+      "regles": [
+        {
+          "statut": "autorise",
+          "source": "https://www.tourismelandes.com/decouvrir-la-destination/atmospheres-landaises/partir-en-vacances-avec-son-chien-dans-les-landes/les-chiens-autorises-sur-les-plages-landaises/les-plages-qui-tolerent-les-chiens/"
+        }
+      ]
+    },
+    {
+      "nom": "Zone réglementée du Cap de l'Homy : de la descente de la « Pinasse », au sud, à l'escalier nord du camping",
+      "plages": [
+        "w222345105"
+      ],
+      "partielle": true,
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "05-01",
+          "au": "05-03",
+          "source": "https://www.lit-et-mixe.com/content/download/42089/file/ARR_RE_37_2026%20R%C3%A9glementation%20activit%C3%A9s%20nautiques%20et%20s%C3%A9curit%C3%A9%20des%20baignades%20avant-saison%202026.pdf"
+        },
+        {
+          "statut": "interdit",
+          "du": "05-08",
+          "au": "05-10",
+          "source": "https://www.lit-et-mixe.com/content/download/42089/file/ARR_RE_37_2026%20R%C3%A9glementation%20activit%C3%A9s%20nautiques%20et%20s%C3%A9curit%C3%A9%20des%20baignades%20avant-saison%202026.pdf"
+        },
+        {
+          "statut": "interdit",
+          "du": "05-14",
+          "au": "05-17",
+          "source": "https://www.lit-et-mixe.com/content/download/42089/file/ARR_RE_37_2026%20R%C3%A9glementation%20activit%C3%A9s%20nautiques%20et%20s%C3%A9curit%C3%A9%20des%20baignades%20avant-saison%202026.pdf"
+        },
+        {
+          "statut": "interdit",
+          "du": "05-23",
+          "au": "05-25",
+          "source": "https://www.lit-et-mixe.com/content/download/42089/file/ARR_RE_37_2026%20R%C3%A9glementation%20activit%C3%A9s%20nautiques%20et%20s%C3%A9curit%C3%A9%20des%20baignades%20avant-saison%202026.pdf"
+        },
+        {
+          "statut": "interdit",
+          "du": "05-30",
+          "au": "05-31",
+          "source": "https://www.lit-et-mixe.com/content/download/42089/file/ARR_RE_37_2026%20R%C3%A9glementation%20activit%C3%A9s%20nautiques%20et%20s%C3%A9curit%C3%A9%20des%20baignades%20avant-saison%202026.pdf"
+        },
+        {
+          "statut": "interdit",
+          "du": "06-06",
+          "au": "06-07",
+          "source": "https://www.lit-et-mixe.com/content/download/42089/file/ARR_RE_37_2026%20R%C3%A9glementation%20activit%C3%A9s%20nautiques%20et%20s%C3%A9curit%C3%A9%20des%20baignades%20avant-saison%202026.pdf"
+        },
+        {
+          "statut": "interdit",
+          "du": "06-13",
+          "au": "09-27",
+          "source": "https://www.lit-et-mixe.com/content/download/42090/file/ARR_RE_38_2026%20R%C3%A9glementation%20activit%C3%A9s%20nautiques%20et%20s%C3%A9curit%C3%A9%20des%20baignades%20-%20basse%20et%20haute%20saison%202026%20%28du%2013%20juin%20au%2027%20sept%202026%29.pdf"
+        },
+        {
+          "statut": "autorise",
+          "implicite": true,
+          "source": "https://www.lit-et-mixe.com/content/download/42090/file/ARR_RE_38_2026%20R%C3%A9glementation%20activit%C3%A9s%20nautiques%20et%20s%C3%A9curit%C3%A9%20des%20baignades%20-%20basse%20et%20haute%20saison%202026%20%28du%2013%20juin%20au%2027%20sept%202026%29.pdf"
+        }
+      ],
+      "note": "Panneaux triangulaires jaune et noir. Périodes de surveillance 2026."
+    }
+  ],
+  "sources": [
+    {
+      "type": "arrete",
+      "url": "https://www.lit-et-mixe.com/content/download/42090/file/ARR_RE_38_2026%20R%C3%A9glementation%20activit%C3%A9s%20nautiques%20et%20s%C3%A9curit%C3%A9%20des%20baignades%20-%20basse%20et%20haute%20saison%202026%20%28du%2013%20juin%20au%2027%20sept%202026%29.pdf",
+      "titre": "Arrêté 38/2026, baignades, basse et haute saison",
+      "date": "2026-04-30",
+      "extrait": "Art. 6 : dans toute la zone réglementée, chiens interdits même tenus en laisse."
+    },
+    {
+      "type": "arrete",
+      "url": "https://www.lit-et-mixe.com/content/download/42089/file/ARR_RE_37_2026%20R%C3%A9glementation%20activit%C3%A9s%20nautiques%20et%20s%C3%A9curit%C3%A9%20des%20baignades%20avant-saison%202026.pdf",
+      "titre": "Arrêté 37/2026, baignades, avant-saison",
+      "date": "2026-04-30",
+      "extrait": "Art. 2 et 6 : même interdiction, week-ends et ponts de mai au 7 juin."
+    },
+    {
+      "type": "mairie",
+      "url": "https://www.lit-et-mixe.com/lit-et-mixe/le-cap-de-l-homy-plage-de-lit-et-mixe/informations-pratiques-et-numeros-utiles",
+      "titre": "Mairie de Lit-et-Mixe : Cap de l'Homy, informations pratiques",
+      "extrait": "Dans la totalité de la zone réglementée, chiens interdits, même tenus en laisse."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://www.tourismelandes.com/decouvrir-la-destination/atmospheres-landaises/partir-en-vacances-avec-son-chien-dans-les-landes/les-chiens-autorises-sur-les-plages-landaises/les-plages-qui-tolerent-les-chiens/",
+      "titre": "Tourisme Landes : les plages qui tolèrent les chiens",
+      "extrait": "Cap de l'Homy : interdits dans les zones balisées."
+    }
+  ],
+  "note": "L'interdiction vaut « durant la surveillance de la baignade » : les périodes 2026 sont notées sur la journée entière, alors que la surveillance va de 12h30 à 18h30 (11 h-19 h du 1er juillet au 30 août). Hors de la zone, l'autorisation vient de l'office de tourisme ; les arrêtés sont muets."
+}

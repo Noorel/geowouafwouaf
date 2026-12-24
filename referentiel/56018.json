@@ -1,0 +1,29 @@
+{
+  "insee": "56018",
+  "nom": "Billiers",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "interdit",
+      "du": "04-01",
+      "au": "09-30",
+      "source": "https://www.billiers.fr/plages-et-marees"
+    },
+    {
+      "statut": "autorise",
+      "implicite": true,
+      "source": "https://www.billiers.fr/plages-et-marees"
+    }
+  ],
+  "zones": [],
+  "sources": [
+    {
+      "type": "mairie",
+      "url": "https://www.billiers.fr/plages-et-marees",
+      "titre": "Mairie de Billiers : plages et marées",
+      "extrait": "Animaux domestiques interdits sur les plages du 1er avril au 30 septembre."
+    }
+  ]
+}

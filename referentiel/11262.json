@@ -1,0 +1,51 @@
+{
+ "insee": "11262",
+ "nom": "Narbonne",
+ "fiabilite": "verifie",
+ "verifieLe": "2026-12-24",
+ "reluLe": "2026-12-24",
+ "regles": [
+  {
+   "statut": "interdit",
+   "du": "05-01",
+   "au": "09-30",
+   "source": "https://www.narbonne.fr/sites/default/files/arrete-np-surveillance.pdf"
+  },
+  {
+   "statut": "autorise",
+   "source": "https://www.narbonne.fr/sites/default/files/arrete-np-surveillance.pdf"
+  }
+ ],
+ "zones": [
+  {
+   "nom": "Portion du créneau naturel entre le parking du Languedoc et le parking du créneau naturel",
+   "plages": [
+    "n1724005026"
+   ],
+   "regles": [
+    {
+     "statut": "laisse",
+     "du": "05-01",
+     "au": "09-30",
+     "source": "https://www.narbonne.fr/sites/default/files/arrete-np-surveillance.pdf"
+    },
+    {
+     "statut": "autorise",
+     "source": "https://www.narbonne.fr/sites/default/files/arrete-np-surveillance.pdf"
+    }
+   ],
+   "partielle": true,
+   "note": "Matérialisée par des ganivelles et une signalétique. En dehors du 1er mai au 30 septembre, présence tolérée sur toutes les plages."
+  }
+ ],
+ "sources": [
+  {
+   "type": "arrete",
+   "url": "https://www.narbonne.fr/sites/default/files/arrete-np-surveillance.pdf",
+   "titre": "Arrêté n° 20260148T, police de la plage de Narbonne-Plage",
+   "date": "2026-04-13",
+   "extrait": "Du 1er mai au 30 septembre, accès interdit sauf portion du créneau naturel"
+  }
+ ],
+ "note": "Chiens catégorisés : laisse et muselière."
+}

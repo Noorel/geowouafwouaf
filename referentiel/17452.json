@@ -1,0 +1,49 @@
+{
+  "insee": "17452",
+  "nom": "La Tremblade",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "interdit",
+      "du": "06-15",
+      "au": "09-15",
+      "source": "https://www.la-tremblade.fr/plages-de-la-tremblade/"
+    },
+    {
+      "statut": "laisse",
+      "source": "https://www.la-tremblade.fr/plages-de-la-tremblade/"
+    }
+  ],
+  "zones": [],
+  "sources": [
+    {
+      "type": "mairie",
+      "url": "https://www.la-tremblade.fr/plages-de-la-tremblade/",
+      "titre": "Mairie de La Tremblade, les plages",
+      "extrait": "Interdits du 15 juin au 15 septembre sur toutes les plages ; en laisse le reste de l'année"
+    },
+    {
+      "type": "arrete",
+      "url": "https://www.la-tremblade.fr/medias/2024/04/2024-233-Reglementation-des-activites-aquatiques-nautiques-et-terrestres-du-secteur-Plages-urbaines.pdf",
+      "titre": "Arrêté 2024-233, secteur Plages urbaines",
+      "date": "2024-04-10",
+      "extrait": "Animaux domestiques interdits du 15 juin au 15 septembre, en laisse sinon"
+    },
+    {
+      "type": "arrete",
+      "url": "https://www.la-tremblade.fr/medias/2024/04/2024-234-Reglementation-des-activites-aquatiques-nautiques-et-terrestres-du-secteur-Galon-dOr-Embellie.pdf",
+      "titre": "Arrêté 2024-234, secteur Galon d'Or - Embellie",
+      "date": "2024-04-10",
+      "extrait": "Art. 5 : animaux domestiques interdits du 15 juin au 15 septembre, en laisse sinon"
+    },
+    {
+      "type": "arrete",
+      "url": "https://www.la-tremblade.fr/medias/2024/04/2024-235-Reglementation-des-activites-aquatiques-nautiques-et-terrestres-du-secteur-de-la-Cote-Sauvage.pdf",
+      "titre": "Arrêté 2024-235, secteur de la Côte Sauvage",
+      "date": "2024-04-10",
+      "extrait": "Art. 5 : animaux domestiques interdits du 15 juin au 15 septembre, en laisse sinon"
+    }
+  ]
+}

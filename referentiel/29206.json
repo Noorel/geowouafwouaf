@@ -1,0 +1,25 @@
+{
+  "insee": "29206",
+  "nom": "Plounévez-Lochrist",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "interdit",
+      "du": "06-01",
+      "au": "09-30",
+      "source": "https://plounevez-lochrist.fr/images/stories/documents/ECHO_4_VALLEES/bulletin_communal_du_27_juillet.pdf"
+    }
+  ],
+  "zones": [],
+  "sources": [
+    {
+      "type": "mairie",
+      "url": "https://plounevez-lochrist.fr/images/stories/documents/ECHO_4_VALLEES/bulletin_communal_du_27_juillet.pdf",
+      "titre": "Écho des 4 vallées, bulletin communal de Plounévez-Lochrist",
+      "extrait": "Arrêté préfectoral : interdits du 1er juin au 30 septembre."
+    }
+  ],
+  "note": "La commune relaie l'arrêté préfectoral du 19/01/2018, sans règle propre ; hors été, voir la fiche départementale. Bulletin d'un 27 juillet, sans année lisible (vers 2022).",
+  "reluLe": "2026-12-24"
+}

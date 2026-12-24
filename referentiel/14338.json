@@ -1,0 +1,56 @@
+{
+  "insee": "14338",
+  "nom": "Houlgate",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "laisse",
+      "source": "https://www.ville-houlgate.fr/wp-content/uploads/2026/03/2025-06-30-ap25-13-arrete-reglementation-chiens-plage-et-abords.pdf"
+    }
+  ],
+  "zones": [
+    {
+      "nom": "Entre les postes de secours « Temple » et « Casino » (plage et digue promenade Roland Garros)",
+      "plages": [
+        "r11199900"
+      ],
+      "partielle": true,
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "05-01",
+          "au": "09-30",
+          "source": "https://www.ville-houlgate.fr/wp-content/uploads/2026/03/2025-06-30-ap25-13-arrete-reglementation-chiens-plage-et-abords.pdf"
+        },
+        {
+          "statut": "laisse",
+          "source": "https://www.ville-houlgate.fr/wp-content/uploads/2026/03/2025-06-30-ap25-13-arrete-reglementation-chiens-plage-et-abords.pdf"
+        }
+      ],
+      "note": "À l'ouest du poste Temple et à l'est du poste Casino : autorisés en laisse toute l'année.",
+      "entre": [
+        [
+          -0.08297,
+          49.30189
+        ],
+        [
+          -0.07434,
+          49.30559
+        ]
+      ],
+      "repere": "Du poste de secours du Temple (ouest) au poste de secours du Casino (est)"
+    }
+  ],
+  "sources": [
+    {
+      "type": "arrete",
+      "url": "https://www.ville-houlgate.fr/wp-content/uploads/2026/03/2025-06-30-ap25-13-arrete-reglementation-chiens-plage-et-abords.pdf",
+      "titre": "Arrêté municipal permanent AP25/13, présence des chiens sur la plage",
+      "date": "2025-06-30",
+      "extrait": "Du 1er mai au 30 septembre, interdits entre les deux postes de secours."
+    }
+  ],
+  "note": "L'arrêté AP22-08 de 2022 admettait en saison les chiens en laisse sur le sable humide à marée basse ; celui de 2025, plus récent, interdit sans cette exception et est retenu, bien qu'il n'abroge pas expressément le précédent. La réserve naturelle nationale des falaises jurassiques (décret n° 2026-848, en vigueur depuis le 10 septembre 2026) couvre l'extrémité est de la plage, côté Vaches Noires : la laisse y est obligatoire toute l'année, sans changer la règle ci-dessus, et les interdictions restent."
+}

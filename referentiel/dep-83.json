@@ -1,0 +1,14 @@
+{
+ "dep": "83",
+ "verifieLe": "2026-12-24",
+ "regles": [],
+ "sources": [
+  {
+   "type": "prefecture",
+   "url": "https://www.paca.ars.sante.fr/media/4330/download",
+   "titre": "Règlement sanitaire départemental - Var (ARS Paca)",
+   "extrait": "Chiens : laisse sur la voie publique en zone urbaine ; aucun article sur leur accès aux plages."
+  }
+ ],
+ "note": "RSD lu (recherche des mots plage, baignade, chien) : aucune règle sur les chiens sur les plages. Aucun arrêté préfectoral départemental sur ce sujet trouvé par recherche. Les règles relèvent des maires."
+}

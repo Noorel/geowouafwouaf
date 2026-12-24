@@ -1,0 +1,170 @@
+{
+  "insee": "85226",
+  "nom": "Saint-Hilaire-de-Riez",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [],
+  "zones": [
+    {
+      "nom": "Plage des Mouettes, partie nord",
+      "plages": [
+        "w1307993623"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "03-15",
+          "au": "09-15",
+          "source": "https://www.sainthilairederiez.fr/wp-content/uploads/2026/05/Arrete-reglementation-et-surveillance-des-plages-2026.pdf"
+        },
+        {
+          "statut": "laisse",
+          "source": "https://www.sainthilairederiez.fr/wp-content/uploads/2026/05/Arrete-reglementation-et-surveillance-des-plages-2026.pdf"
+        }
+      ],
+      "partielle": true,
+      "note": "Le texte ne donne pas la limite exacte de la partie nord."
+    },
+    {
+      "nom": "Zone canine, 200 m situés 300 m au sud de la plage des Mouettes",
+      "plages": [
+        "w1307993623",
+        "w1493526782"
+      ],
+      "regles": [
+        {
+          "statut": "laisse",
+          "source": "https://www.sainthilairederiez.fr/wp-content/uploads/2026/05/Arrete-reglementation-et-surveillance-des-plages-2026.pdf"
+        }
+      ],
+      "partielle": true,
+      "note": "Sans restriction horaire, en laisse.",
+      "entre": [
+        [
+          -2.01816,
+          46.7466
+        ],
+        [
+          -2.0164,
+          46.74526
+        ]
+      ],
+      "repere": "De 300 à 500 m au sud du poste de secours des Mouettes, distances de la mairie mesurées le long de la plage"
+    },
+    {
+      "nom": "Plage des Becs",
+      "plages": [
+        "w570010062"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "03-15",
+          "au": "09-15",
+          "source": "https://www.sainthilairederiez.fr/wp-content/uploads/2026/05/Arrete-reglementation-et-surveillance-des-plages-2026.pdf"
+        },
+        {
+          "statut": "laisse",
+          "source": "https://www.sainthilairederiez.fr/wp-content/uploads/2026/05/Arrete-reglementation-et-surveillance-des-plages-2026.pdf"
+        }
+      ]
+    },
+    {
+      "nom": "De la Pelle à Porteau au blockhaus de la plage de Riez (Cinq Pineaux, Bussoleries, Sion) et plage des Demoiselles",
+      "plages": [
+        "w223273710",
+        "w490414914",
+        "w1307993627",
+        "FRG0585226M085147"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "05-15",
+          "au": "09-15",
+          "source": "https://www.sainthilairederiez.fr/wp-content/uploads/2026/05/Arrete-reglementation-et-surveillance-des-plages-2026.pdf"
+        },
+        {
+          "statut": "laisse",
+          "source": "https://www.sainthilairederiez.fr/wp-content/uploads/2026/05/Arrete-reglementation-et-surveillance-des-plages-2026.pdf"
+        }
+      ]
+    },
+    {
+      "nom": "Plage de Riez, au sud du blockhaus",
+      "plages": [
+        "w1307993626"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "05-15",
+          "au": "09-15",
+          "source": "https://www.sainthilairederiez.fr/wp-content/uploads/2026/05/Arrete-reglementation-et-surveillance-des-plages-2026.pdf"
+        },
+        {
+          "statut": "laisse",
+          "source": "https://www.sainthilairederiez.fr/wp-content/uploads/2026/05/Arrete-reglementation-et-surveillance-des-plages-2026.pdf"
+        }
+      ],
+      "partielle": true
+    },
+    {
+      "nom": "Plage de Riez à partir du blockhaus vers le nord ; plages de la Parée Préneau, de la Pège, des Salins et des 60 Bornes",
+      "plages": [
+        "w1307993626",
+        "w1307993625",
+        "w1307993624",
+        "w570010065",
+        "w570010066"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "05-15",
+          "au": "09-15",
+          "de": "10:00",
+          "a": "20:00",
+          "source": "https://www.sainthilairederiez.fr/wp-content/uploads/2026/05/Arrete-reglementation-et-surveillance-des-plages-2026.pdf"
+        },
+        {
+          "statut": "laisse",
+          "source": "https://www.sainthilairederiez.fr/wp-content/uploads/2026/05/Arrete-reglementation-et-surveillance-des-plages-2026.pdf"
+        }
+      ],
+      "note": "Du 15/05 au 15/09, admis de 20 h à 10 h."
+    },
+    {
+      "nom": "Plage des Mouettes, hors partie nord et zone canine",
+      "plages": [
+        "w1307993623"
+      ],
+      "regles": [
+        {
+          "statut": "laisse",
+          "du": "09-16",
+          "au": "03-14",
+          "source": "https://www.sainthilairederiez.fr/wp-content/uploads/2026/05/Arrete-reglementation-et-surveillance-des-plages-2026.pdf"
+        }
+      ],
+      "note": "L'arrêté ne dit rien de cette partie du 15 mars au 15 septembre."
+    }
+  ],
+  "sources": [
+    {
+      "type": "arrete",
+      "url": "https://www.sainthilairederiez.fr/wp-content/uploads/2026/05/Arrete-reglementation-et-surveillance-des-plages-2026.pdf",
+      "titre": "Arrêté 2026.023, police et surveillance des plages",
+      "date": "2026-05-27",
+      "extrait": "Art. 19 : animaux interdits ou admis de 20h à 10h selon la plage."
+    },
+    {
+      "type": "mairie",
+      "url": "https://www.sainthilairederiez.fr/les-plages/",
+      "titre": "Les plages, Saint-Hilaire-de-Riez",
+      "extrait": "Reprend le tableau plage par plage."
+    }
+  ],
+  "note": "Bain et dressage des chiens dans l'eau interdits du 15/05 au 15/09. Laisse hors période : retenue car le texte l'impose sur la voie publique et interdit la divagation."
+}

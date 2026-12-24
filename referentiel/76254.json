@@ -1,0 +1,46 @@
+{
+  "insee": "76254",
+  "nom": "Étretat",
+  "fiabilite": "indicatif",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [],
+  "zones": [
+    {
+      "nom": "Plage d'Étretat",
+      "plages": [
+        "r12029990"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "source": "https://www.tendanceouest.com/actualite-441591-pratique-quelles-sont-les-plages-de-seine-maritime-accessibles-avec-votre-chien"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "type": "autre",
+      "url": "https://www.tendanceouest.com/actualite-441591-pratique-quelles-sont-les-plages-de-seine-maritime-accessibles-avec-votre-chien",
+      "titre": "Tendance Ouest : plages de Seine-Maritime accessibles avec votre chien",
+      "date": "2026-08-07",
+      "extrait": "Étretat : interdit sur la plage toute l'année, en laisse sur la promenade"
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://lehavre-etretat-tourisme.com/uploads/2024/07/Plages-autorisees-aux-chiens-saison-2024.pdf",
+      "titre": "Le Havre Étretat Tourisme : plages autorisées aux chiens, saison 2024",
+      "date": "2024",
+      "extrait": "Accessible en laisse sur la promenade mais pas sur la plage"
+    },
+    {
+      "type": "arrete",
+      "url": "https://etretat.fr/download/4541/",
+      "titre": "Arrêté n° 242/2026, circulation des animaux domestiques sur le domaine public",
+      "date": "2026-07-16",
+      "extrait": "Chiens tenus en laisse sur le domaine public ; rien sur la plage."
+    }
+  ],
+  "note": "Aucun texte officiel d'interdiction sur la plage retrouvé. Les criques au sud-ouest ne sont pas rattachées."
+}

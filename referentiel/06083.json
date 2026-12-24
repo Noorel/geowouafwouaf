@@ -1,0 +1,91 @@
+{
+ "insee": "06083",
+ "nom": "Menton",
+ "fiabilite": "verifie",
+ "verifieLe": "2026-12-24",
+ "reluLe": "2026-12-24",
+ "regles": [
+  {
+   "statut": "interdit",
+   "source": "https://www.menton.fr/le-bord-de-mer-les-plages.html"
+  }
+ ],
+ "zones": [
+  {
+   "nom": "Plage du Casino (espace dédié aux chiens)",
+   "plages": [
+    "w151945351"
+   ],
+   "regles": [
+    {
+     "statut": "autorise",
+     "condition": "Espace dédié aux chiens, signalé par des voiles et panneaux ; limites non publiées.",
+     "source": "https://www.menton.fr/Installations-pour-les-proprietaires-de-chiens.html"
+    }
+   ]
+  },
+  {
+   "nom": "Plage Hawaï, Garavan : côté droit (espace dédié aux chiens)",
+   "plages": [
+    "w476319928"
+   ],
+   "regles": [
+    {
+     "statut": "autorise",
+     "source": "https://cotedazurfrance.fr/offres/plage-hawai-menton-fr-3008517/"
+    }
+   ],
+   "partielle": true,
+   "note": "Espace signalé par des voiles et panneaux ; côté droit selon Côte d'Azur France."
+  },
+  {
+   "nom": "Plage du Gorbio, limite Roquebrune (espace dédié aux chiens)",
+   "plages": [
+    "w1161014185"
+   ],
+   "regles": [
+    {
+     "statut": "autorise",
+     "condition": "Espace dédié aux chiens, signalé par des voiles et panneaux ; limites non publiées.",
+     "source": "https://www.menton.fr/Installations-pour-les-proprietaires-de-chiens.html"
+    }
+   ],
+   "note": "La page « Le bord de mer » ne cite que Hawaï et Casino ; les deux autres pages indiquent trois plages."
+  }
+ ],
+ "sources": [
+  {
+   "type": "mairie",
+   "url": "https://www.menton.fr/le-bord-de-mer-les-plages.html",
+   "titre": "Le bord de mer, les plages (Ville de Menton)",
+   "extrait": "Plages Hawaï et Casino accessibles ; toutes les autres interdites, même en laisse."
+  },
+  {
+   "type": "mairie",
+   "url": "https://www.menton.fr/Installations-pour-les-proprietaires-de-chiens.html",
+   "titre": "Installations pour les propriétaires de chiens (Ville de Menton)",
+   "extrait": "Trois plages dédiées : Gorbio, Casino, Hawaï (Garavan)."
+  },
+  {
+   "type": "mairie",
+   "url": "https://www.menton.fr/la-ville-soucieuse-de-la-protection-et-du-bien-etre-animal.html",
+   "titre": "La Ville soucieuse de la protection et du bien-être animal",
+   "extrait": "Une troisième plage dédiée aux chiens a été désignée.",
+   "date": "2023-12"
+  },
+  {
+   "type": "mairie",
+   "url": "https://www.menton.fr/chiens-sur-les-plages-de-menton-rappel-des-regles-en-vigueur.html",
+   "titre": "Chiens sur les plages de Menton : rappel des règles en vigueur (Ville de Menton)",
+   "date": "2026-04-29",
+   "extrait": "Plages aménagées pour les chiens : Gorbio, Casino, Hawaï ; verbalisation en cas de non-respect."
+  },
+  {
+   "type": "office-tourisme",
+   "url": "https://cotedazurfrance.fr/offres/plage-hawai-menton-fr-3008517/",
+   "titre": "Plage Hawaï (Côte d'Azur France)",
+   "extrait": "Animaux admis uniquement sur le côté droit de la plage."
+  }
+ ],
+ "note": "Aucune période ni horaire publiés. Trois plages confirmées par la Ville le 29 avril 2026. Arrêté de police des plages non trouvé."
+}

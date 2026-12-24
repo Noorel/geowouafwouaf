@@ -1,0 +1,61 @@
+{
+  "insee": "2B033",
+  "nom": "Bastia",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [],
+  "zones": [
+    {
+      "nom": "Plage de l'Arinella",
+      "plages": [
+        "w130705514",
+        "w243337611"
+      ],
+      "regles": [
+        {
+          "statut": "laisse",
+          "source": "https://www.bastia.corsica/wp-content/uploads/2026/06/99_ar-arinella-02062026164225_compressed.pdf"
+        }
+      ],
+      "note": "Les animaux admis ne peuvent pas entrer dans l'eau. Les deux tronçons contigus de la carte portent le nom d'Arinella."
+    },
+    {
+      "nom": "Plage de Ficaghjola",
+      "plages": [
+        "w1185847945"
+      ],
+      "regles": [
+        {
+          "statut": "laisse",
+          "source": "https://www.bastia.corsica/wp-content/uploads/2026/06/99_ai-ficaghjola-02062026163850_compressed.pdf"
+        }
+      ],
+      "note": "Les animaux admis ne peuvent pas entrer dans l'eau."
+    }
+  ],
+  "sources": [
+    {
+      "type": "arrete",
+      "url": "https://www.bastia.corsica/wp-content/uploads/2026/06/99_ar-arinella-02062026164225_compressed.pdf",
+      "titre": "Arrêté n° 2026/277, surveillance de la plage de l'Arinella 2026",
+      "date": "2026-05-28",
+      "extrait": "Art. 7 : aucun animal « non tenu en laisse » admis ; pas d'accès à l'eau."
+    },
+    {
+      "type": "arrete",
+      "url": "https://www.bastia.corsica/wp-content/uploads/2026/06/99_ai-ficaghjola-02062026163850_compressed.pdf",
+      "titre": "Arrêté n° 2026/278, surveillance de la plage de Ficaghjola 2026",
+      "date": "2026-05-28",
+      "extrait": "Art. 6 : aucun animal « non tenu en laisse » admis ; pas d'accès à l'eau."
+    },
+    {
+      "type": "autre",
+      "url": "https://www.corsenetinfos.corsica/Sur-quelles-plages-corses-peut-on-promener-son-chien-l-ete_a78523.html",
+      "titre": "Corse Net Infos : sur quelles plages corses peut-on promener son chien l'été ?",
+      "date": "2024-06-29",
+      "extrait": "« de Bastia à la Côte Orientale, avec les plages de l'Arinella […] les chiens sont les bienvenus »"
+    }
+  ],
+  "note": "Arrêtés pris pour la saison estivale 2026, publiés le 2 juin 2026 dans l'affichage légal de la Ville ; l'article sur les animaux ne donne ni période ni heure : laisse notée toute l'année. Mêmes termes dans les arrêtés de 2023. Seconde lecture : les textes de 2026, d'abord crus inaccessibles, remplacent ceux de 2023, et la fiche passe d'« indicatif » à « verifie ». PDF scannés, lus par reconnaissance de caractères. La presse (2024) dit aussi les chiens bienvenus à l'Arinella."
+}

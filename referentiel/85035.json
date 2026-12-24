@@ -1,0 +1,82 @@
+{
+  "insee": "85035",
+  "nom": "Bretignolles-sur-Mer",
+  "fiabilite": "indicatif",
+  "verifieLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "interdit",
+      "du": "06-01",
+      "au": "09-30",
+      "de": "10:00",
+      "a": "20:00",
+      "source": "https://www.vendee-tourisme.com/plages-accessibles-aux-chiens-en-vendee"
+    },
+    {
+      "statut": "laisse",
+      "source": "https://www.vendee-tourisme.com/plages-accessibles-aux-chiens-en-vendee"
+    }
+  ],
+  "zones": [
+    {
+      "nom": "Plage du Petit Pont",
+      "plages": [
+        "w440858563"
+      ],
+      "regles": [
+        {
+          "statut": "laisse",
+          "source": "https://www.vendee-tourisme.com/plages-accessibles-aux-chiens-en-vendee"
+        }
+      ]
+    },
+    {
+      "nom": "Plage des Dunes, au sud des Dunes 2, après la zone de baignade surveillée",
+      "plages": [
+        "w1112019511"
+      ],
+      "regles": [
+        {
+          "statut": "laisse",
+          "source": "https://www.vendee-tourisme.com/plages-accessibles-aux-chiens-en-vendee"
+        }
+      ],
+      "partielle": true
+    },
+    {
+      "nom": "Criques au nord de la Sauzaie",
+      "plages": [],
+      "regles": [
+        {
+          "statut": "laisse",
+          "source": "https://www.vendee-tourisme.com/plages-accessibles-aux-chiens-en-vendee"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "type": "mairie",
+      "url": "https://www.bretignolles-sur-mer.fr/plages-et-dunes/",
+      "titre": "Plages et dunes, mairie de Bretignolles-sur-Mer",
+      "extrait": "Chiens bienvenus sur la plage avant 10h et après 20h.",
+      "date": "2026-06-30"
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://www.payssaintgilles-tourisme.fr/preparer-son-sejour/a-voir-a-faire/en-vacances-avec-mon-chien/",
+      "titre": "En vacances avec mon chien, Pays de Saint Gilles Croix de Vie",
+      "extrait": "De la Sauzaie aux Dunes 2 : tolérés en laisse de 20h à 10h, 1er juin-30 septembre.",
+      "date": "2026-11-09"
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://www.vendee-tourisme.com/plages-accessibles-aux-chiens-en-vendee",
+      "titre": "Plages accessibles aux chiens en Vendée, Vendée Tourisme",
+      "extrait": "Sauzaie - Dunes 2 : interdits du 1er juin au 30 septembre, 10 h-20 h ; ailleurs, en laisse.",
+      "date": "2026-08-03"
+    }
+  ],
+  "note": "La mairie ne donne que les heures (avant 10 h et après 20 h) ; les dates et les exceptions viennent de l'office de tourisme et de Vendée Tourisme (août 2026), qui concordent : à vérifier sur place.",
+  "reluLe": "2026-12-24"
+}

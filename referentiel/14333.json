@@ -1,0 +1,45 @@
+{
+  "insee": "14333",
+  "nom": "Honfleur",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "interdit",
+      "du": "07-01",
+      "au": "08-31",
+      "de": "10:00",
+      "a": "19:00",
+      "source": "https://www.ville-honfleur.com/wp-content/uploads/2022/06/2022291-ACCES-PLAGES-HONFLEUR-VASOUY.pdf"
+    },
+    {
+      "statut": "laisse",
+      "du": "07-01",
+      "au": "08-31",
+      "source": "https://www.ville-honfleur.com/decouvrir-honfleur/honfleur-et-ses-visiteurs/plage/"
+    },
+    {
+      "statut": "laisse",
+      "condition": "à marée basse seulement",
+      "source": "https://www.ville-honfleur.com/wp-content/uploads/2022/06/2022291-ACCES-PLAGES-HONFLEUR-VASOUY.pdf"
+    }
+  ],
+  "zones": [],
+  "sources": [
+    {
+      "type": "arrete",
+      "url": "https://www.ville-honfleur.com/wp-content/uploads/2022/06/2022291-ACCES-PLAGES-HONFLEUR-VASOUY.pdf",
+      "titre": "Arrêté n°2022-291, accès aux plages de Honfleur et de Vasouy (art. 2 et 3)",
+      "date": "2022-07-18",
+      "extrait": "Juillet-août : interdits de 10h à 19h. Sinon tolérés à marée basse, en laisse."
+    },
+    {
+      "type": "mairie",
+      "url": "https://www.ville-honfleur.com/decouvrir-honfleur/honfleur-et-ses-visiteurs/plage/",
+      "titre": "La plage (plage du Butin)",
+      "extrait": "Chiens autorisés avant 10h et après 19h, en laisse."
+    }
+  ],
+  "note": "L'arrêté vaut pour les plages de Honfleur et de Vasouy ; hors juillet-août, il exclut aussi les chiens de 1re catégorie. En juillet et août, il ne dit rien avant 10 h et après 19 h : la laisse vient de la page de la mairie sur la plage du Butin. Un arrêté « plage saison 2025 » (2025-353) n'est plus en ligne et n'a pas pu être lu."
+}

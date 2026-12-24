@@ -1,0 +1,159 @@
+{
+  "insee": "17297",
+  "nom": "Rivedoux-Plage",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "interdit",
+      "du": "06-01",
+      "au": "09-30",
+      "de": "10:00",
+      "a": "20:00",
+      "source": "https://www.rivedoux-plage.fr/sites/mairie-rivedoux/files/content/files/arrete_du_maire_regl2025009.pdf"
+    },
+    {
+      "statut": "laisse",
+      "du": "06-01",
+      "au": "09-30",
+      "source": "https://www.rivedoux-plage.fr/sites/mairie-rivedoux/files/content/files/arrete_du_maire_regl2025009.pdf"
+    },
+    {
+      "statut": "autorise",
+      "implicite": true,
+      "source": "https://www.rivedoux-plage.fr/sites/mairie-rivedoux/files/content/files/arrete_du_maire_regl2025009.pdf"
+    }
+  ],
+  "zones": [
+    {
+      "nom": "Plage sud (du pont au Pas de la Fontaine)",
+      "plages": [
+        "w193632750",
+        "n8003180984"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "06-01",
+          "au": "09-30",
+          "source": "https://www.rivedoux-plage.fr/sites/mairie-rivedoux/files/content/files/arrete_du_maire_regl2025009.pdf"
+        },
+        {
+          "statut": "autorise",
+          "implicite": true,
+          "source": "https://www.rivedoux-plage.fr/sites/mairie-rivedoux/files/content/files/arrete_du_maire_regl2025009.pdf"
+        }
+      ]
+    },
+    {
+      "nom": "Plage nord",
+      "plages": [
+        "w1497408059"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "06-01",
+          "au": "09-30",
+          "de": "10:00",
+          "a": "20:00",
+          "source": "https://www.rivedoux-plage.fr/sites/mairie-rivedoux/files/content/files/arrete_du_maire_regl2025009.pdf"
+        },
+        {
+          "statut": "laisse",
+          "du": "06-01",
+          "au": "09-30",
+          "source": "https://www.rivedoux-plage.fr/sites/mairie-rivedoux/files/content/files/arrete_du_maire_regl2025009.pdf"
+        },
+        {
+          "statut": "autorise",
+          "implicite": true,
+          "source": "https://www.rivedoux-plage.fr/sites/mairie-rivedoux/files/content/files/arrete_du_maire_regl2025009.pdf"
+        }
+      ]
+    },
+    {
+      "nom": "Plage nord, promenade Théodore-Porsain",
+      "plages": [
+        "w1497408060"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "06-01",
+          "au": "09-30",
+          "source": "https://www.rivedoux-plage.fr/sites/mairie-rivedoux/files/content/files/arrete_du_maire_regl2025009.pdf"
+        },
+        {
+          "statut": "autorise",
+          "implicite": true,
+          "source": "https://www.rivedoux-plage.fr/sites/mairie-rivedoux/files/content/files/arrete_du_maire_regl2025009.pdf"
+        }
+      ],
+      "note": "Plage à l'ouest du port, située d'après le tracé de la promenade Théodore-Porsain (IGN)."
+    },
+    {
+      "nom": "Plage du Défend",
+      "plages": [
+        "w193632509"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "06-01",
+          "au": "09-30",
+          "de": "10:00",
+          "a": "20:00",
+          "source": "https://www.rivedoux-plage.fr/sites/mairie-rivedoux/files/content/files/arrete_du_maire_regl2025009.pdf"
+        },
+        {
+          "statut": "laisse",
+          "du": "06-01",
+          "au": "09-30",
+          "source": "https://www.rivedoux-plage.fr/sites/mairie-rivedoux/files/content/files/arrete_du_maire_regl2025009.pdf"
+        },
+        {
+          "statut": "autorise",
+          "implicite": true,
+          "source": "https://www.rivedoux-plage.fr/sites/mairie-rivedoux/files/content/files/arrete_du_maire_regl2025009.pdf"
+        }
+      ],
+      "note": "Plage située au droit du lieu-dit Le Défend (IGN), à la suite de la plage sud."
+    }
+  ],
+  "sources": [
+    {
+      "type": "arrete",
+      "url": "https://www.rivedoux-plage.fr/sites/mairie-rivedoux/files/content/files/arrete_du_maire_regl2025009.pdf",
+      "titre": "Arrêté n° REGL/2025/009, police des plages, article 15 (animaux domestiques)",
+      "date": "2025-10-16",
+      "extrait": "1er juin-30 septembre : plage sud et promenade Porsain interdites jour et nuit ; ailleurs toléré de 20h à 10h, en laisse."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://www.iledere.com/en/information/local-practical-information/coming-to-the-island-of-re-with-your-pet/",
+      "titre": "Île de Ré Tourisme, venir avec son animal",
+      "extrait": "1er juin-30 septembre : interdit jour et nuit plage sud et promenade Théodore-Porsain"
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://www.iledere.com/en/organizing-activities-and-leisure/sport-and-sensation/schools-clubs-associations/north-beach-of-rivedoux-plage-rivedoux-plage-en-441566/",
+      "titre": "Île de Ré Tourisme, plage nord de Rivedoux",
+      "extrait": "1er juin-30 septembre : interdit de 10h à 20h, en laisse de 20h à 10h"
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://www.iledere.com/en/organizing-activities-and-leisure/sport-and-sensation/schools-clubs-associations/south-beach-rivedoux-plage-rivedoux-plage-en-4286189/",
+      "titre": "Île de Ré Tourisme, plage sud de Rivedoux",
+      "extrait": "Chiens interdits sur cette plage (aucune période indiquée)"
+    },
+    {
+      "type": "autre",
+      "url": "https://plan-gestion.parc-marin-gironde-pertuis.fr/drupal/sites/default/files/2022-09/Rapport_facteurs_influence_GCI_PNM_EGMP_LPO_2022.pdf",
+      "titre": "Parc naturel marin / LPO : réglementation communale des chiens (2021)",
+      "date": "2022",
+      "extrait": "Arrêté de 2021 : plage sud et promenade Porsain interdites 1/06-30/09 ; laisse hors période."
+    }
+  ],
+  "note": "L'arrêté du 16 octobre 2025 abroge celui de 2021 (REGL/2021/012) et reprend les mêmes règles pour les chiens. Il ne dit rien du 1er octobre au 31 mai ; l'office de tourisme dit alors l'accès « toléré » plage nord, une étude du Parc marin dit en laisse. La fiche de l'office sur la plage sud interdit les chiens sans période : l'arrêté est retenu. Seconde lecture à confirmer dans un navigateur : le site de la mairie demande aux robots de ne pas lire ses PDF."
+}

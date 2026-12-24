@@ -1,0 +1,169 @@
+{
+  "insee": "97415",
+  "nom": "Saint-Paul",
+  "fiabilite": "indicatif",
+  "verifieLe": "2026-12-24",
+  "regles": [],
+  "zones": [
+    {
+      "nom": "Plages de Boucan Canot et des Roches Noires",
+      "plages": [
+        "r4055818",
+        "w229266643"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "de": "08:00",
+          "a": "18:00",
+          "source": "https://www.ouest-lareunion.com/sur-la-cote/les-plages"
+        },
+        {
+          "statut": "laisse",
+          "condition": "Sources en désaccord : l'office de tourisme cite un arrêté admettant les chiens en laisse de 18 h à 8 h ; Pavillon Bleu 2026 les dit interdits sur cette plage, sans horaire. Le panneau sur place tranche.",
+          "source": "https://www.ouest-lareunion.com/sur-la-cote/les-plages"
+        }
+      ],
+      "note": "De 8 h à 18 h, interdit selon les deux sources. Le soir et la nuit, regarder le panneau. L'eau reste interdite (réserve marine)."
+    },
+    {
+      "nom": "Plage de l'Ermitage, secteur centre-la passe",
+      "plages": [
+        "r3100496"
+      ],
+      "partielle": true,
+      "regles": [
+        {
+          "statut": "interdit",
+          "de": "08:00",
+          "a": "18:00",
+          "source": "https://www.ouest-lareunion.com/sur-la-cote/les-plages"
+        },
+        {
+          "statut": "laisse",
+          "condition": "Sources en désaccord : l'office de tourisme cite un arrêté admettant les chiens en laisse de 18 h à 8 h ; Pavillon Bleu 2026 les dit interdits sur cette plage, sans horaire. Le panneau sur place tranche.",
+          "source": "https://www.ouest-lareunion.com/sur-la-cote/les-plages"
+        }
+      ],
+      "note": "De 8 h à 18 h, interdit selon les deux sources. Le soir et la nuit, regarder le panneau. L'eau reste interdite (réserve marine)."
+    },
+    {
+      "nom": "Plages de la ravine Trois Bassins au cap La Houssaye",
+      "plages": [
+        "n4685295889",
+        "n4987057298",
+        "n4987059891",
+        "n4987069877",
+        "w231100738",
+        "w442018453",
+        "r3100496",
+        "r3100497",
+        "r4055819",
+        "r4055820",
+        "w926106161-97415"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "de": "08:00",
+          "a": "18:00",
+          "source": "https://www.ouest-lareunion.com/sur-la-cote/les-plages"
+        },
+        {
+          "statut": "laisse",
+          "source": "https://www.ouest-lareunion.com/sur-la-cote/les-plages"
+        }
+      ],
+      "note": "Promenade en laisse admise seulement de 18 h à 8 h, ramassage obligatoire. L'accès à l'eau reste interdit (réserve marine)."
+    },
+    {
+      "nom": "Réserve naturelle marine : lagon et mer jusqu'au rivage",
+      "plages": [
+        "n4685295889",
+        "n4987057298",
+        "n4987059891",
+        "n4987069877",
+        "w229266643",
+        "w231100738",
+        "w442018453",
+        "r3100496",
+        "r3100497",
+        "r4055818",
+        "r4055819",
+        "r4055820",
+        "w926106161-97415"
+      ],
+      "partielle": true,
+      "regles": [
+        {
+          "statut": "interdit",
+          "source": "https://aida.ineris.fr/reglementation/decret-ndeg-2007-236-210207-portant-creation-reserve-naturelle-nationale-marine"
+        }
+      ],
+      "note": "Toute l'année. Exceptions : animaux en mission de police, de recherche, de sauvetage ou de gestion de la réserve. Vaut dans l'eau et sur le rivage couvert par la mer, pas sur la plage en arrière."
+    }
+  ],
+  "sources": [
+    {
+      "type": "arrete",
+      "url": "https://aida.ineris.fr/reglementation/decret-ndeg-2007-236-210207-portant-creation-reserve-naturelle-nationale-marine",
+      "titre": "Décret n° 2007-236 du 21 février 2007 créant la réserve naturelle nationale marine de La Réunion, art. 1 et 4 (copie AIDA)",
+      "date": "2007-02-21",
+      "extrait": "Il est interdit de laisser pénétrer des animaux domestiques dans la réserve."
+    },
+    {
+      "type": "prefecture",
+      "url": "https://www.reunion.developpement-durable.gouv.fr/IMG/pdf/200901Activites_autorisees___interdites_cle0b4513.pdf",
+      "titre": "DEAL Réunion : réserve naturelle marine, tableau des activités autorisées et interdites (non daté)",
+      "extrait": "Baigneurs et usagers de la plage : interdit d'« amener des animaux domestiques »."
+    },
+    {
+      "type": "autre",
+      "url": "https://www.reservemarinereunion.fr/faq/53/faq/",
+      "titre": "Réserve naturelle marine de La Réunion : foire aux questions",
+      "extrait": "Le pouvoir des agents de la réserve commence où débute la mer ; la plage relève des collectivités."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://www.ouest-lareunion.com/sur-la-cote/les-plages",
+      "titre": "Office de tourisme de l'Ouest : les plages de La Réunion, questions fréquentes",
+      "extrait": "Arrêté municipal : animaux sur la plage uniquement de 18 h à 8 h, en laisse, de la ravine Trois Bassins au cap Lahoussaye."
+    },
+    {
+      "type": "autre",
+      "url": "https://pavillonbleu.org/laureats/plage-boucan-canot/",
+      "titre": "Pavillon Bleu : plage Boucan Canot, lauréat 2026",
+      "date": "2026",
+      "extrait": "« Les chiens ne sont pas autorisés sur la plage »."
+    },
+    {
+      "type": "autre",
+      "url": "https://pavillonbleu.org/laureats/plage-roches-noires/",
+      "titre": "Pavillon Bleu : plage Roches Noires, lauréat 2026",
+      "date": "2026",
+      "extrait": "Les chiens sont interdits sur la plage."
+    },
+    {
+      "type": "autre",
+      "url": "https://pavillonbleu.org/laureats/plage-ermitage-centre-la-passe/",
+      "titre": "Pavillon Bleu : plage Ermitage centre-la passe, lauréat 2026",
+      "date": "2026",
+      "extrait": "« Les chiens et le camping sauvage sont interdits »."
+    },
+    {
+      "type": "mairie",
+      "url": "https://www.mairie-saintpaul.re/nouvel-an-gadiamb-2026-un-dispositif-renforce-pour-faire-la-fete-en-toute-securite-et-preserver-le-littoral/",
+      "titre": "Ville de Saint-Paul : Nouvel An Gadiamb 2026",
+      "date": "2026-12-22",
+      "extrait": "Pour la nuit du réveillon, il est « recommandé de laisser les animaux domestiques à la maison »."
+    },
+    {
+      "type": "autre",
+      "url": "https://www.linfo.re/la-reunion/societe/la-balade-des-animaux-reglementee-sur-la-plage",
+      "titre": "Linfo.re : la balade des animaux réglementée sur la plage (mairie de Saint-Paul interrogée)",
+      "date": "2012-03-07",
+      "extrait": "Arrêté municipal du 10 août 2009 : 18 h à 8 h, en laisse, de la ravine Trois Bassins au cap La Houssaye."
+    }
+  ],
+  "note": "Le texte de l'arrêté municipal n'a pas été trouvé, d'où une fiche indicative. L'office de tourisme le cite avec son périmètre et ses heures : chiens en laisse de 18 h à 8 h, de la ravine Trois Bassins au cap La Houssaye. Pavillon Bleu (2026) dit les chiens interdits à Boucan Canot, aux Roches Noires et à l'Ermitage centre, sans horaire ni texte cité. La version de l'office, plus précise, semble la plus probable, mais ni l'une ni l'autre n'est un texte officiel : sur ces trois plages, la laisse du soir est donnée sous réserve du panneau. Pour le réveillon, la Ville recommande seulement de laisser les animaux à la maison. Le portail des actes de la Ville (titres depuis juillet 2023) ne montre aucun arrêté sur les animaux ou la police générale des plages : l'arrêté cité date du 10 août 2009, selon la mairie interrogée par Linfo.re en 2012. Baie de Saint-Paul et plages au nord du cap La Houssaye : hors de cette zone et hors réserve, aucune règle lue. La réserve (décret n° 2007-236, art. 4) interdit d'y laisser pénétrer des animaux domestiques ; sa limite côté terre est le rivage de la mer, et sa foire aux questions précise que la plage relève des collectivités. La fiche de la DEAL adresse la même interdiction aux « usagers de la plage », sans en fixer la limite."
+}

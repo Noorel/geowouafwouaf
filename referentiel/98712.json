@@ -1,0 +1,45 @@
+{
+  "insee": "98712",
+  "nom": "Arue",
+  "fiabilite": "indicatif",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [],
+  "zones": [
+    {
+      "nom": "Atoll de Tetiaroa",
+      "plages": [
+        "w743261849"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "source": "https://web.archive.org/web/20250523012853/https://www.tetiaroasociety.org/fr/media/211"
+        }
+      ],
+      "note": "Atoll privé rattaché à Arue. Règle du gestionnaire (Tetiaroa Society et hôtel The Brando), pas un arrêté."
+    }
+  ],
+  "sources": [
+    {
+      "type": "autre",
+      "url": "https://web.archive.org/web/20250523012853/https://www.tetiaroasociety.org/fr/media/211",
+      "titre": "Tetiaroa Society : règlement intérieur de la vie sur l'atoll (copie archivée)",
+      "extrait": "Point 9 : « Pets are not allowed on Tetiaroa Atoll. »"
+    },
+    {
+      "type": "autre",
+      "url": "https://web.archive.org/web/20250805062205/https://www.tetiaroasociety.org/fr/media/89",
+      "titre": "Tetiaroa Society : information aux collaborateurs et prestataires (copie archivée)",
+      "extrait": "« animals are not allowed on Tetiaroa and at The Brando hotel »"
+    },
+    {
+      "type": "autre",
+      "url": "https://cdn.sanity.io/files/ondha1qz/production/3cb3d503cb6f3c88c4242e17c5324c36ea30f2c9.pdf",
+      "titre": "Tetiaroa Society : code de conduite de la station (PDF en ligne sur tetiaroasociety.org)",
+      "date": "2023-05-07",
+      "extrait": "II. g. « Les animaux domestiques sont interdits. »"
+    }
+  ],
+  "note": "Aucune règle trouvée (dont plages Lafayette et Radisson) : recherches arrêtés communaux et presse. Seconde recherche (24/12/2026) : page des arrêtés du maire (www.arue.pf/votre-mairie/arretes-du-maire/) ouverte, PDF 2024-2026 parcourus (voirie, travaux, délégation, etc. ; scans lus par OCR, pas intégralement), recherche interne « chien » et « plage » : aucune règle sur les plages. Troisième recherche (24/12/2026) : site arue.pf relu (27 pages) : rien sur les chiens aux plages. Atoll de Tetiaroa ajouté (règles du gestionnaire). Le code de conduite de la station est toujours en ligne (mis à jour le 7 mai 2023) ; les deux autres documents ne le sont plus, lus dans leur copie archivée. Ils visent les résidents, prestataires et usagers de la station ; aucun texte public n'a été trouvé pour les autres visiteurs. Les deux documents archivés sont sans date (PDF créés en 2023 et 2024). Seconde lecture (24/12/2026) : les trois textes relus, règle confirmée ; source du code de conduite remplacée par sa version en ligne."
+}

@@ -1,0 +1,30 @@
+{
+  "insee": "56260",
+  "nom": "Vannes",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "laisse",
+      "source": "https://www.mairie-vannes.fr/sites/default/files/2025-09/Arr%C3%ABt%C3%A9%2020%20f%C3%A9vrier%202025%20arr%C3%AAt%C3%A9%20relatif%20%C3%A0%20la%20circulation%20des%20chiens%20dans%20l%27espace%20Public.pdf"
+    }
+  ],
+  "zones": [],
+  "sources": [
+    {
+      "type": "arrete",
+      "url": "https://www.mairie-vannes.fr/sites/default/files/2025-09/Arr%C3%ABt%C3%A9%2020%20f%C3%A9vrier%202025%20arr%C3%AAt%C3%A9%20relatif%20%C3%A0%20la%20circulation%20des%20chiens%20dans%20l%27espace%20Public.pdf",
+      "titre": "Arrêté municipal du 20 février 2025, circulation des chiens dans l'espace public (Vannes)",
+      "date": "2025-02-20",
+      "extrait": "Art. 2 : laisse obligatoire dans l'espace public, espaces naturels et de promenade compris."
+    },
+    {
+      "type": "mairie",
+      "url": "https://www.mairie-vannes.fr/index.php/actualites/chiens-en-ville-la-laisse-est-de-mise",
+      "titre": "Ville de Vannes : chiens en ville, la laisse est de mise",
+      "extrait": "Tous les chiens dans l'espace public doivent être tenus en laisse."
+    }
+  ],
+  "note": "Arrêté général : les plages n'y sont pas nommées. Aucun arrêté propre à Conleau trouvé ; un guide privé (Ryo) y signale un accès restreint en juillet et août sur la portion surveillée, non confirmé : à vérifier sur place."
+}

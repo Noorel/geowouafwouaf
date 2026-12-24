@@ -1,0 +1,214 @@
+{
+  "insee": "33540",
+  "nom": "Vendays-Montalivet",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [],
+  "zones": [
+    {
+      "nom": "Plages Nord et Centrale de Montalivet",
+      "plages": [
+        "w160781411"
+      ],
+      "regles": [
+        {
+          "statut": "laisse",
+          "source": "https://www.medocpleinsud.com/plages-ou-les-chiens-sont-acceptes-medoc/"
+        }
+      ]
+    },
+    {
+      "nom": "Zone réglementée de Montalivet, secteur Centre / Nord (de la descente à bateaux à l'épi sud, plus la zone des groupes au nord)",
+      "plages": [
+        "w160781411"
+      ],
+      "partielle": true,
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "04-04",
+          "au": "04-19",
+          "source": "https://www.vendays-montalivet.fr/wp-content/uploads/2026/07/D-2026-235.pdf"
+        },
+        {
+          "statut": "interdit",
+          "du": "04-25",
+          "au": "04-26",
+          "source": "https://www.vendays-montalivet.fr/wp-content/uploads/2026/07/D-2026-235.pdf"
+        },
+        {
+          "statut": "interdit",
+          "du": "05-01",
+          "au": "05-03",
+          "source": "https://www.vendays-montalivet.fr/wp-content/uploads/2026/07/D-2026-235.pdf"
+        },
+        {
+          "statut": "interdit",
+          "du": "05-08",
+          "au": "05-10",
+          "source": "https://www.vendays-montalivet.fr/wp-content/uploads/2026/07/D-2026-235.pdf"
+        },
+        {
+          "statut": "interdit",
+          "du": "05-14",
+          "au": "05-17",
+          "source": "https://www.vendays-montalivet.fr/wp-content/uploads/2026/07/D-2026-235.pdf"
+        },
+        {
+          "statut": "interdit",
+          "du": "05-23",
+          "au": "05-25",
+          "source": "https://www.vendays-montalivet.fr/wp-content/uploads/2026/07/D-2026-235.pdf"
+        },
+        {
+          "statut": "interdit",
+          "du": "05-30",
+          "au": "09-13",
+          "source": "https://www.vendays-montalivet.fr/wp-content/uploads/2026/07/D-2026-235.pdf"
+        },
+        {
+          "statut": "interdit",
+          "du": "09-19",
+          "au": "09-20",
+          "source": "https://www.vendays-montalivet.fr/wp-content/uploads/2026/07/D-2026-235.pdf"
+        },
+        {
+          "statut": "interdit",
+          "du": "09-26",
+          "au": "09-27",
+          "source": "https://www.vendays-montalivet.fr/wp-content/uploads/2026/07/D-2026-235.pdf"
+        },
+        {
+          "statut": "interdit",
+          "du": "10-03",
+          "au": "10-04",
+          "source": "https://www.vendays-montalivet.fr/wp-content/uploads/2026/07/D-2026-235.pdf"
+        },
+        {
+          "statut": "interdit",
+          "du": "10-10",
+          "au": "10-11",
+          "source": "https://www.vendays-montalivet.fr/wp-content/uploads/2026/07/D-2026-235.pdf"
+        },
+        {
+          "statut": "interdit",
+          "du": "10-17",
+          "au": "11-01",
+          "source": "https://www.vendays-montalivet.fr/wp-content/uploads/2026/07/D-2026-235.pdf"
+        },
+        {
+          "statut": "laisse",
+          "source": "https://www.medocpleinsud.com/plages-ou-les-chiens-sont-acceptes-medoc/"
+        }
+      ],
+      "note": "Zone des groupes : 200 m de long, à partir de 100 m au nord de la descente à bateaux (soit de 100 à 300 m) ; surveillée seulement en juillet et août."
+    },
+    {
+      "nom": "Zone réglementée de Montalivet, secteur Sud (de l'épi sud à 450 m au sud)",
+      "plages": [
+        "w160781411"
+      ],
+      "partielle": true,
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "06-29",
+          "au": "08-30",
+          "source": "https://www.vendays-montalivet.fr/wp-content/uploads/2026/07/D-2026-235.pdf"
+        },
+        {
+          "statut": "laisse",
+          "source": "https://www.medocpleinsud.com/plages-ou-les-chiens-sont-acceptes-medoc/"
+        }
+      ]
+    },
+    {
+      "nom": "Zones réglementées de la plage naturiste du Centre Hélio-Marin (C.H.M)",
+      "plages": [
+        "w160781433"
+      ],
+      "partielle": true,
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "05-01",
+          "au": "05-03",
+          "source": "https://www.vendays-montalivet.fr/wp-content/uploads/2026/07/D-2026-235.pdf"
+        },
+        {
+          "statut": "interdit",
+          "du": "05-08",
+          "au": "05-10",
+          "source": "https://www.vendays-montalivet.fr/wp-content/uploads/2026/07/D-2026-235.pdf"
+        },
+        {
+          "statut": "interdit",
+          "du": "05-14",
+          "au": "05-17",
+          "source": "https://www.vendays-montalivet.fr/wp-content/uploads/2026/07/D-2026-235.pdf"
+        },
+        {
+          "statut": "interdit",
+          "du": "05-23",
+          "au": "05-25",
+          "source": "https://www.vendays-montalivet.fr/wp-content/uploads/2026/07/D-2026-235.pdf"
+        },
+        {
+          "statut": "interdit",
+          "du": "05-30",
+          "au": "05-31",
+          "source": "https://www.vendays-montalivet.fr/wp-content/uploads/2026/07/D-2026-235.pdf"
+        },
+        {
+          "statut": "interdit",
+          "du": "06-06",
+          "au": "09-13",
+          "source": "https://www.vendays-montalivet.fr/wp-content/uploads/2026/07/D-2026-235.pdf"
+        },
+        {
+          "statut": "autorise",
+          "implicite": true,
+          "source": "https://www.vendays-montalivet.fr/wp-content/uploads/2026/07/D-2026-235.pdf"
+        }
+      ],
+      "note": "Plage 1 ; la plage 2 n'est surveillée que du 4 juillet au 30 août."
+    },
+    {
+      "nom": "Zone réglementée de la plage Atlantic Club de Montalivet (A.C.M)",
+      "plages": [
+        "FRI1233540M033034"
+      ],
+      "partielle": true,
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "06-07",
+          "au": "09-12",
+          "source": "https://www.vendays-montalivet.fr/wp-content/uploads/2026/07/D-2026-235.pdf"
+        },
+        {
+          "statut": "autorise",
+          "implicite": true,
+          "source": "https://www.vendays-montalivet.fr/wp-content/uploads/2026/07/D-2026-235.pdf"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "type": "arrete",
+      "url": "https://www.vendays-montalivet.fr/wp-content/uploads/2026/07/D-2026-235.pdf",
+      "titre": "Arrêté D-2026-235, activités nautiques et sécurité des baignades",
+      "date": "2026-06-30",
+      "extrait": "Art. 12 : dans toute la zone réglementée, chiens interdits même tenus en laisse."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://www.medocpleinsud.com/plages-ou-les-chiens-sont-acceptes-medoc/",
+      "titre": "OT Médoc Plein Sud : plages autorisées aux chiens (informations recueillies auprès des mairies)",
+      "extrait": "Nord et Centrale : laisse hors zones surveillées en été, partout hors surveillance."
+    }
+  ],
+  "note": "L'article qui interdit les chiens ne donne ni date ni heure : les périodes notées sont celles de la surveillance 2026, sur la journée entière. Zones délimitées par des panneaux triangulaires orange et noir. Hors zones, la laisse à Montalivet vient de l'office de tourisme ; l'arrêté est muet. Des guides non officiels annoncent une interdiction de la plage centrale du 01/04 au 30/11 : non confirmée par l'arrêté."
+}

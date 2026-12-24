@@ -1,0 +1,104 @@
+{
+  "insee": "22210",
+  "nom": "Ploubazlanec",
+  "fiabilite": "indicatif",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "interdit",
+      "du": "06-15",
+      "au": "09-15",
+      "de": "10:00",
+      "a": "19:00",
+      "source": "https://www.guingamp-paimpol.com/explorer/le-plein-dactivites/cote-mer/les-plages-et-greves/"
+    },
+    {
+      "statut": "autorise",
+      "source": "https://www.guingamp-paimpol.com/explorer/le-plein-dactivites/cote-mer/les-plages-et-greves/"
+    }
+  ],
+  "zones": [
+    {
+      "nom": "Baie de Launay",
+      "plages": [
+        "w576060228"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "06-15",
+          "au": "09-15",
+          "de": "10:00",
+          "a": "19:00",
+          "source": "https://www.guingamp-paimpol.com/explorer/le-plein-dactivites/cote-mer/les-plages-et-greves/"
+        },
+        {
+          "statut": "interdit",
+          "du": "06-15",
+          "au": "09-15",
+          "de": "09:00",
+          "a": "10:00",
+          "condition": "Sources divergentes : interdit dès 9 h selon Côtes d'Armor Tourisme, dès 10 h selon l'office de Guingamp - Baie de Paimpol",
+          "source": "https://www.cotesdarmor.com/fr/fiche/equipements-de-loisirs/baie-de-launay-ploubazlanec_TFOLOIBRE022V50D5HN/"
+        },
+        {
+          "statut": "autorise",
+          "source": "https://www.guingamp-paimpol.com/explorer/le-plein-dactivites/cote-mer/les-plages-et-greves/"
+        }
+      ],
+      "note": "La fiche de Côtes d'Armor Tourisme dit « interdits de 9 h à 19 h » sans période ; les dates viennent de l'office de tourisme local."
+    },
+    {
+      "nom": "Plage de Roc'h Hir",
+      "plages": [
+        "w300003345"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "06-15",
+          "au": "09-15",
+          "de": "10:00",
+          "a": "19:00",
+          "source": "https://www.guingamp-paimpol.com/explorer/le-plein-dactivites/cote-mer/les-plages-et-greves/"
+        },
+        {
+          "statut": "interdit",
+          "du": "06-15",
+          "au": "09-15",
+          "de": "09:00",
+          "a": "10:00",
+          "condition": "Sources divergentes : interdit dès 9 h selon Côtes d'Armor Tourisme, dès 10 h selon l'office de Guingamp - Baie de Paimpol",
+          "source": "https://www.cotesdarmor.com/fr/fiche/equipements-de-loisirs/plage-de-roc-h-hir-ploubazlanec_TFOLOIBRE022V53LWT0/"
+        },
+        {
+          "statut": "autorise",
+          "source": "https://www.guingamp-paimpol.com/explorer/le-plein-dactivites/cote-mer/les-plages-et-greves/"
+        }
+      ],
+      "note": "La fiche de Côtes d'Armor Tourisme dit « autorisés de 19 h à 9 h en saison » ; les dates viennent de l'office de tourisme local."
+    }
+  ],
+  "sources": [
+    {
+      "type": "office-tourisme",
+      "url": "https://www.guingamp-paimpol.com/explorer/le-plein-dactivites/cote-mer/les-plages-et-greves/",
+      "titre": "Office de tourisme Guingamp - Baie de Paimpol : les plages et grèves",
+      "extrait": "À Ploubazlanec, admis du 16 septembre au 14 juin ; avant 10 h et après 19 h du 15 juin au 15 septembre."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://www.cotesdarmor.com/fr/fiche/equipements-de-loisirs/baie-de-launay-ploubazlanec_TFOLOIBRE022V50D5HN/",
+      "titre": "Côtes d'Armor Tourisme, baie de Launay",
+      "extrait": "Animaux interdits de 9h à 19h."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://www.cotesdarmor.com/fr/fiche/equipements-de-loisirs/plage-de-roc-h-hir-ploubazlanec_TFOLOIBRE022V53LWT0/",
+      "titre": "Côtes d'Armor Tourisme, plage de Roc'h Hir",
+      "extrait": "Chiens autorisés de 19h à 9h en saison."
+    }
+  ],
+  "note": "Arrêté municipal non trouvé, y compris sur la page des arrêtés de la mairie. Les dates et heures viennent de l'office de tourisme, qui invite à vérifier auprès de la commune."
+}

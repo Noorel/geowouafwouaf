@@ -1,0 +1,37 @@
+{
+  "insee": "76595",
+  "nom": "Saint-Jouin-Bruneval",
+  "fiabilite": "indicatif",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "interdit",
+      "du": "07-01",
+      "au": "08-31",
+      "source": "https://lehavre-etretat-tourisme.com/uploads/2024/07/Plages-autorisees-aux-chiens-saison-2024.pdf"
+    },
+    {
+      "statut": "laisse",
+      "source": "https://lehavre-etretat-tourisme.com/uploads/2024/07/Plages-autorisees-aux-chiens-saison-2024.pdf"
+    }
+  ],
+  "zones": [],
+  "sources": [
+    {
+      "type": "office-tourisme",
+      "url": "https://lehavre-etretat-tourisme.com/uploads/2024/07/Plages-autorisees-aux-chiens-saison-2024.pdf",
+      "titre": "Le Havre Étretat Tourisme : plages autorisées aux chiens, saison 2024",
+      "date": "2024",
+      "extrait": "Accessible en laisse sauf du 1er juillet au 31 août"
+    },
+    {
+      "type": "autre",
+      "url": "https://www.tendanceouest.com/actualite-441591-pratique-quelles-sont-les-plages-de-seine-maritime-accessibles-avec-votre-chien",
+      "titre": "Tendance Ouest : plages de Seine-Maritime accessibles avec votre chien",
+      "date": "2026-08-07",
+      "extrait": "Saint-Jouin-Bruneval : interdit du 1er juillet au 31 août"
+    }
+  ],
+  "note": "Aucun arrêté retrouvé."
+}

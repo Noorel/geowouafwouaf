@@ -1,0 +1,45 @@
+{
+ "insee": "62193",
+ "nom": "Calais",
+ "fiabilite": "verifie",
+ "verifieLe": "2026-12-24",
+ "reluLe": "2026-12-24",
+ "regles": [],
+ "zones": [
+  {
+   "nom": "Plage de Calais",
+   "plages": [
+    "w35894485"
+   ],
+   "regles": [
+    {
+     "statut": "interdit",
+     "du": "06-16",
+     "au": "09-14",
+     "source": "https://www.pas-de-calais-tourisme.com/faq/"
+    },
+    {
+     "statut": "autorise",
+     "source": "https://www.calais.fr/decouvrir-calais/calais-la-plage/reglementation-sur-les-chiens"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "type": "mairie",
+   "url": "https://www.calais.fr/decouvrir-calais/calais-la-plage/reglementation-sur-les-chiens",
+   "titre": "Règlementation sur les chiens - Plage de Calais",
+   "extrait": "Chiens autorisés sur la plage hors été, du 15 septembre au 15 juin.",
+   "date": "2026-05"
+  },
+  {
+   "type": "office-tourisme",
+   "url": "https://www.pas-de-calais-tourisme.com/faq/",
+   "titre": "FAQ Pas-de-Calais Tourisme",
+   "extrait": "Interdite sur la plage du 15 mai au 15 octobre.",
+   "date": "2026-11-02"
+  }
+ ],
+ "note": "La ville écrit seulement « autorisés du 15 septembre au 15 juin » ; l'interdiction d'été est formulée par Pas-de-Calais Tourisme, qui la donne du 15 mai au 15 octobre. Les dates de la ville sont retenues : prudence du 15 mai au 15 juin et du 15 septembre au 15 octobre."
+}

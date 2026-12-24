@@ -1,0 +1,45 @@
+{
+  "insee": "40266",
+  "nom": "Saint-Julien-en-Born",
+  "fiabilite": "indicatif",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [],
+  "zones": [
+    {
+      "nom": "Plage de Contis, hors zones balisées",
+      "plages": [
+        "w201270695"
+      ],
+      "regles": [
+        {
+          "statut": "autorise",
+          "implicite": true,
+          "source": "https://www.tourismelandes.com/decouvrir-la-destination/atmospheres-landaises/partir-en-vacances-avec-son-chien-dans-les-landes/les-chiens-autorises-sur-les-plages-landaises/les-plages-qui-tolerent-les-chiens/"
+        }
+      ]
+    },
+    {
+      "nom": "Plage de Contis : zones balisées (panneaux à l'entrée de la plage)",
+      "plages": [
+        "w201270695"
+      ],
+      "partielle": true,
+      "regles": [
+        {
+          "statut": "interdit",
+          "source": "https://www.tourismelandes.com/decouvrir-la-destination/atmospheres-landaises/partir-en-vacances-avec-son-chien-dans-les-landes/les-chiens-autorises-sur-les-plages-landaises/les-plages-qui-tolerent-les-chiens/"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "type": "office-tourisme",
+      "url": "https://www.tourismelandes.com/decouvrir-la-destination/atmospheres-landaises/partir-en-vacances-avec-son-chien-dans-les-landes/les-chiens-autorises-sur-les-plages-landaises/les-plages-qui-tolerent-les-chiens/",
+      "titre": "Tourisme Landes : les plages qui tolèrent les chiens",
+      "extrait": "Contis : interdits dans les zones balisées."
+    }
+  ],
+  "note": "Seconde lecture : la page n'écrit que l'interdiction dans les zones balisées, sans dates ; ailleurs elle ne dit rien, l'autorisation est donc notée implicite."
+}

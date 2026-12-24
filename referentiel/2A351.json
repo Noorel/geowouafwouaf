@@ -1,0 +1,59 @@
+{
+  "insee": "2A351",
+  "nom": "Villanova",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [],
+  "zones": [
+    {
+      "nom": "Plages du hameau de I Costi di Villanova",
+      "plages": [
+        "w664753070"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "05-15",
+          "au": "09-30",
+          "source": "https://www.villanova-mairie.fr/wp-content/uploads/2018/02/Arrete-interdiction-chien-plage.pdf"
+        },
+        {
+          "statut": "autorise",
+          "implicite": true,
+          "source": "https://www.villanova-mairie.fr/wp-content/uploads/2018/02/Arrete-interdiction-chien-plage.pdf"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "type": "arrete",
+      "url": "https://www.villanova-mairie.fr/wp-content/uploads/arr%C3%AAt%C3%A9-interdiction-des-chien-sur-la-plage.pdf",
+      "titre": "Arrêté A 0002/2019, chiens sur la plage de I Costi di Villanova (publié par la mairie)",
+      "date": "2019-06-18",
+      "extrait": "Chiens, même en laisse, interdits du 18 juin au 15 octobre 2019."
+    },
+    {
+      "type": "arrete",
+      "url": "https://www.villanova-mairie.fr/wp-content/uploads/2018/02/A001-2016-chiens-plage.pdf",
+      "titre": "Arrêté A 001/2016, chiens sur les plages des Costi di Villanova",
+      "date": "2016-04-30",
+      "extrait": "Interdits du 30 avril au 30 septembre 2016."
+    },
+    {
+      "type": "arrete",
+      "url": "https://www.villanova-mairie.fr/wp-content/uploads/2018/02/Arrete-interdiction-chien-plage.pdf",
+      "titre": "Arrêté du 4 mai 2009, chiens sur les plages des Costi di Villanova",
+      "date": "2009-05-04",
+      "extrait": "Interdits du 15 mai au 30 septembre."
+    },
+    {
+      "type": "mairie",
+      "url": "https://www.villanova-mairie.fr/les-arretes-municipaux-permanents/",
+      "titre": "Mairie de Villanova : les arrêtés municipaux",
+      "extrait": "L'arrêté de 2009 est rangé sous « Permanents », ceux de 2016 et 2019 par année."
+    }
+  ],
+  "note": "L'arrêté de 2009 (15 mai au 30 septembre) ne porte pas d'année, et la mairie le classe parmi ses arrêtés permanents : il fonde la règle. Ceux de 2016 (30 avril au 30 septembre) et de 2019 (18 juin au 15 octobre) ne visaient que leur année ; aucun texte plus récent trouvé. Une prolongation saisonnière reste possible : vérifier l'affichage. Rien pour les autres plages."
+}

@@ -1,0 +1,126 @@
+{
+  "insee": "22195",
+  "nom": "Pleubian",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [],
+  "zones": [
+    {
+      "nom": "Plage de Pors Rand",
+      "plages": [
+        "w79507424"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "04-15",
+          "au": "09-15",
+          "source": "https://www.mairie-pleubian.fr/decouvrir-pleubian/plages"
+        },
+        {
+          "statut": "autorise",
+          "implicite": true,
+          "source": "https://www.mairie-pleubian.fr/decouvrir-pleubian/plages"
+        }
+      ]
+    },
+    {
+      "nom": "Plage de Kermagen",
+      "plages": [
+        "w964408497",
+        "w964408498"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "04-15",
+          "au": "09-15",
+          "source": "https://www.mairie-pleubian.fr/decouvrir-pleubian/plages"
+        },
+        {
+          "statut": "autorise",
+          "implicite": true,
+          "source": "https://www.mairie-pleubian.fr/decouvrir-pleubian/plages"
+        }
+      ]
+    },
+    {
+      "nom": "Plage de Port la Chaîne",
+      "plages": [],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "04-15",
+          "au": "09-15",
+          "source": "https://www.mairie-pleubian.fr/decouvrir-pleubian/plages"
+        },
+        {
+          "statut": "autorise",
+          "implicite": true,
+          "source": "https://www.mairie-pleubian.fr/decouvrir-pleubian/plages"
+        }
+      ],
+      "note": "Peut-être la plage nommée « Le Drizec » sur la carte (même endroit, autre nom) : non rattachée."
+    },
+    {
+      "nom": "Plage de Port Béni",
+      "plages": [],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "06-15",
+          "au": "09-15",
+          "source": "https://www.cotesdarmor.com/fr/fiche/equipements-de-loisirs/plage-de-port-beni-pleubian_TFOLOIBRE022FS000A7/"
+        },
+        {
+          "statut": "laisse",
+          "source": "https://www.cotesdarmor.com/fr/fiche/equipements-de-loisirs/plage-de-port-beni-pleubian_TFOLOIBRE022FS000A7/"
+        }
+      ],
+      "note": "Non citée parmi les trois plages de la page de la mairie : règle lue auprès de l'office de tourisme."
+    },
+    {
+      "nom": "Sillon de Talbert (domaine du Conservatoire du littoral)",
+      "plages": [
+        "w964408490",
+        "w1280639214"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "04-15",
+          "au": "09-15",
+          "source": "https://cdn.prod.website-files.com/6548b3f4b1880ea3b222b20e/671f8621cf3842fd37e510f0_A2021-075%20Divagation%20chiens%20sur%20le%20DPM%20du%20Sillon%20de%20Talbert.pdf"
+        },
+        {
+          "statut": "laisse",
+          "source": "https://cdn.prod.website-files.com/6548b3f4b1880ea3b222b20e/671f8621cf3842fd37e510f0_A2021-075%20Divagation%20chiens%20sur%20le%20DPM%20du%20Sillon%20de%20Talbert.pdf"
+        }
+      ],
+      "note": "Les deux plages de la carte sont entièrement dans les parcelles du Conservatoire du littoral (IGN). Exception : sur le sentier littoral entre le Sillon et Pen Vir, chiens admis sous le contrôle de leur maître, à 50 m au plus."
+    }
+  ],
+  "sources": [
+    {
+      "type": "mairie",
+      "url": "https://www.mairie-pleubian.fr/decouvrir-pleubian/plages",
+      "titre": "Mairie de Pleubian, Les plages",
+      "extrait": "Pors Rand, Port la Chaîne, Kermagen : « interdites aux chiens du 15 avril au 15 septembre »."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://www.cotesdarmor.com/fr/fiche/equipements-de-loisirs/plage-de-port-beni-pleubian_TFOLOIBRE022FS000A7/",
+      "titre": "Côtes d'Armor Tourisme, plage de Port Béni",
+      "extrait": "Interdits du 15/06 au 15/09, en laisse le reste."
+    },
+    {
+      "type": "arrete",
+      "url": "https://cdn.prod.website-files.com/6548b3f4b1880ea3b222b20e/671f8621cf3842fd37e510f0_A2021-075%20Divagation%20chiens%20sur%20le%20DPM%20du%20Sillon%20de%20Talbert.pdf",
+      "titre": "Arrêté municipal A2021-075, chiens sur le Sillon de Talbert (publié par la réserve naturelle)",
+      "date": "2021",
+      "extrait": "Chiens interdits du 15 avril au 15 septembre inclus ; hors période, tenus impérativement en laisse."
+    }
+  ],
+  "note": "Pors Rand, Kermagen, Port la Chaîne : arrêté municipal non trouvé. La mairie (page non datée) interdit dès le 15 avril ; l'office de tourisme écrit 15 juin : la mairie est retenue. Port Béni ne repose que sur l'office de tourisme. Seconde lecture : ajout du Sillon de Talbert, réglé par l'arrêté municipal A2021-075."
+}

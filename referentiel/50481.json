@@ -1,0 +1,51 @@
+{
+  "insee": "50481",
+  "nom": "Saint-Germain-sur-Ay",
+  "fiabilite": "indicatif",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "laisse",
+      "du": "07-01",
+      "au": "08-31",
+      "source": "https://www.tourisme-cocm.fr/la-destination/nature/les-plages/"
+    },
+    {
+      "statut": "autorise",
+      "implicite": true,
+      "source": "https://www.tourisme-cocm.fr/la-destination/nature/les-plages/"
+    }
+  ],
+  "zones": [
+    {
+      "nom": "Zone de baignade surveillée (juillet et août)",
+      "plages": [
+        "w164752570"
+      ],
+      "partielle": true,
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "07-01",
+          "au": "08-31",
+          "source": "https://www.tourisme-cocm.fr/la-destination/nature/les-plages/"
+        },
+        {
+          "statut": "autorise",
+          "implicite": true,
+          "source": "https://www.tourisme-cocm.fr/la-destination/nature/les-plages/"
+        }
+      ],
+      "note": "Limites exactes non précisées par la source. Rattachée à la seule baignade déclarée de la commune."
+    }
+  ],
+  "sources": [
+    {
+      "type": "office-tourisme",
+      "url": "https://www.tourisme-cocm.fr/la-destination/nature/les-plages/",
+      "titre": "Office de tourisme Côte Ouest Centre Manche : les plages",
+      "extrait": "Juillet-août : interdits dans la zone de baignade surveillée, laisse en dehors."
+    }
+  ]
+}

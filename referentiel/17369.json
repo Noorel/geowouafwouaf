@@ -1,0 +1,23 @@
+{
+  "insee": "17369",
+  "nom": "Saint-Martin-de-Ré",
+  "fiabilite": "indicatif",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "interdit",
+      "source": "https://www.iledere.com/sinformer/informations-utiles-et-pratiques/chiens-sur-les-plages/"
+    }
+  ],
+  "zones": [],
+  "sources": [
+    {
+      "type": "office-tourisme",
+      "url": "https://www.iledere.com/sinformer/informations-utiles-et-pratiques/chiens-sur-les-plages/",
+      "titre": "Chiens sur les plages, Destination Île de Ré",
+      "extrait": "Règles village par village."
+    }
+  ],
+  "note": "Texte officiel non trouvé en ligne ; tableau de l'office de tourisme de l'île de Ré."
+}

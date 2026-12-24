@@ -1,0 +1,54 @@
+{
+  "insee": "50236",
+  "nom": "La Haye",
+  "fiabilite": "indicatif",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "interdit",
+      "du": "06-15",
+      "au": "09-15",
+      "source": "https://www.tourisme-cocm.fr/la-destination/nature/les-plages/"
+    },
+    {
+      "statut": "autorise",
+      "implicite": true,
+      "source": "https://www.tourisme-cocm.fr/la-destination/nature/les-plages/"
+    }
+  ],
+  "zones": [
+    {
+      "nom": "Plage de Surville",
+      "plages": ["w194542810"],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "06-15",
+          "au": "09-15",
+          "source": "https://www.tourisme-cocm.fr/la-destination/nature/les-plages/surville/"
+        },
+        {
+          "statut": "laisse",
+          "source": "https://www.tourisme-cocm.fr/la-destination/nature/les-plages/surville/"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "type": "office-tourisme",
+      "url": "https://www.tourisme-cocm.fr/la-destination/nature/les-plages/",
+      "titre": "Office de tourisme Côte Ouest Centre Manche : les plages",
+      "extrait": "Glatigny, Saint-Rémy-des-Landes, Surville : interdit du 15/06 au 15/09.",
+      "date": "2026-08-03"
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://www.tourisme-cocm.fr/la-destination/nature/les-plages/surville/",
+      "titre": "Office de tourisme Côte Ouest Centre Manche : plage de Surville",
+      "extrait": "Surville : interdit du 15 juin au 15 septembre, laisse le reste.",
+      "date": "2025-10-15"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "insee": "14745",
+  "nom": "Vierville-sur-Mer",
+  "fiabilite": "indicatif",
+  "verifieLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "laisse",
+      "source": "https://isigny-omaha-tourisme.fr/ma-destination/vacances-avec-mon-chien-toutourisme/"
+    }
+  ],
+  "zones": [],
+  "sources": [
+    {
+      "type": "office-tourisme",
+      "url": "https://isigny-omaha-tourisme.fr/wp-content/uploads/sites/2/2026/03/Vacances-avec-mon-chien-Isigny-Omaha-2026.pdf",
+      "titre": "Guide « Les vacances avec mon chien » 2026, p. 11",
+      "date": "2026",
+      "extrait": "Autorisés sur l'ensemble de la plage, en laisse sur la période estivale."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://isigny-omaha-tourisme.fr/ma-destination/vacances-avec-mon-chien-toutourisme/",
+      "titre": "Isigny Omaha Tourisme : mes vacances avec mon chien",
+      "date": "2026-04",
+      "extrait": "Autorisés en laisse sur les plages, hors zone de baignade."
+    }
+  ],
+  "note": "Arrêté municipal non trouvé. La page de l'office écrit « en laisse, hors zone de baignade » ; son guide 2026 admet les chiens « sur l'ensemble de la plage », en laisse l'été seulement. La laisse est retenue toute l'année ; pour la zone de baignade, vérifier l'affichage."
+}

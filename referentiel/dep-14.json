@@ -1,0 +1,14 @@
+{
+  "dep": "14",
+  "verifieLe": "2026-12-24",
+  "regles": [],
+  "sources": [
+    {
+      "type": "prefecture",
+      "url": "https://www.normandie.ars.sante.fr/media/2746/download",
+      "titre": "Règlement sanitaire départemental du Calvados",
+      "date": "2011"
+    }
+  ],
+  "note": "Aucun arrêté préfectoral visant les chiens sur les plages trouvé. Le règlement sanitaire départemental n'impose la laisse que sur la voie publique en zone urbaine (art. 99-6) : les règles relèvent des maires."
+}

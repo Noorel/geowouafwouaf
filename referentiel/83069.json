@@ -1,0 +1,52 @@
+{
+  "insee": "83069",
+  "nom": "Hyères",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "interdit",
+      "source": "https://hyeres.fr/wp-content/uploads/2026/07/2026-1420_ARRETE-REGLEMENTATION-PLAGE_BANDE-LITTORALE-DES-300M.pdf"
+    }
+  ],
+  "zones": [
+    {
+      "nom": "Cani-plage de la plage du Mérou, à l'Ayguade (zone délimitée par des ganivelles)",
+      "plages": [
+        "w198196306"
+      ],
+      "partielle": true,
+      "regles": [
+        {
+          "statut": "autorise",
+          "source": "https://hyeres.fr/une-plage-accessible-aux-chiens-a-hyeres/"
+        }
+      ],
+      "note": "Ouverte toute l'année 2026 selon l'office de tourisme."
+    }
+  ],
+  "sources": [
+    {
+      "type": "arrete",
+      "url": "https://hyeres.fr/wp-content/uploads/2026/07/2026-1420_ARRETE-REGLEMENTATION-PLAGE_BANDE-LITTORALE-DES-300M.pdf",
+      "titre": "Arrêté n° 2026-1420, police des plages et de la bande littorale (art. 11)",
+      "date": "2026-07-08",
+      "extrait": "Plages interdites aux chiens, sauf secteurs autorisés par arrêté, notamment le Mérou."
+    },
+    {
+      "type": "mairie",
+      "url": "https://hyeres.fr/une-plage-accessible-aux-chiens-a-hyeres/",
+      "titre": "Une plage accessible aux chiens à Hyères (Ville d'Hyères)",
+      "extrait": "Cani-plage au Mérou, zone délimitée par des ganivelles, baignade des chiens possible."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://cotedazurfrance.fr/offres/cani-plage-zone-reservee-aux-chiens-hyeres-fr-3818422/",
+      "titre": "Cani-plage : zone réservée aux chiens (Côte d'Azur France)",
+      "date": "2026",
+      "extrait": "Plage du Mérou à l'Ayguade : espace de baignade dédié aux chiens, ouvert toute l'année."
+    }
+  ],
+  "note": "Interdiction toute l'année sur les plages de la commune, îles comprises puisque l'arrêté n'en exclut aucune. Chiens en laisse sur le sentier du littoral des Vieux Salins, et sur la route du sel quand elle est fermée à la circulation. À Port-Cros (cœur de parc), l'accès des chiens est aussi réglementé, sans détail lu."
+}

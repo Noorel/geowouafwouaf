@@ -1,0 +1,30 @@
+{
+  "insee": "44131",
+  "nom": "Pornic",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "interdit",
+      "du": "04-01",
+      "au": "09-30",
+      "source": "https://www.pornic.fr/wp-content/uploads/2025/05/ARR-PER-PM-2025-51-REGLEMENTATION-DES-PLAGES.pdf"
+    },
+    {
+      "statut": "laisse",
+      "source": "https://www.pornic.fr/wp-content/uploads/2025/05/ARR-PER-PM-2025-51-REGLEMENTATION-DES-PLAGES.pdf"
+    }
+  ],
+  "zones": [],
+  "sources": [
+    {
+      "type": "arrete",
+      "url": "https://www.pornic.fr/wp-content/uploads/2025/05/ARR-PER-PM-2025-51-REGLEMENTATION-DES-PLAGES.pdf",
+      "titre": "Arrêté ARR-PER-PM-2025-51, réglementation des plages",
+      "date": "2025-04-25",
+      "extrait": "Art. 12 : interdits du 1er avril au 30 septembre sur toutes les plages, sinon en laisse."
+    }
+  ],
+  "note": "D'anciennes fiches (15/06-15/09) sont dépassées par cet arrêté permanent."
+}

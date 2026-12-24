@@ -1,0 +1,55 @@
+{
+  "insee": "98812",
+  "nom": "Koumac",
+  "fiabilite": "indicatif",
+  "verifieLe": "2026-12-24",
+  "regles": [],
+  "zones": [
+    {
+      "nom": "Îlot Tiambouen",
+      "plages": [],
+      "regles": [
+        {
+          "statut": "interdit",
+          "source": "https://www.nouvellecaledonie.travel/offres/ilot-tiambouen-poum-fr-5899988/"
+        }
+      ],
+      "note": "Nommé Tiam'Bouène par la province. L'office de tourisme le classe à Poum ; la province et le contour communal le placent à Koumac. Îlot non rattaché aux plages de la carte."
+    },
+    {
+      "nom": "Îlots du lagon suivis pour les oiseaux marins : Ti-Ac, Goenghu, Nana, Yan'Dagouet, Double, Pouh, Magone, Table (Rat), Tangadiou, Kendec",
+      "plages": [],
+      "regles": [
+        {
+          "statut": "interdit",
+          "condition": "À moins de 100 m d'un regroupement d'oiseaux marins",
+          "source": "https://www.province-nord.nc/sites/default/files/actions/thematiques/codenv-pn-jour-010922.pdf"
+        }
+      ],
+      "note": "Reproduction de mai à septembre (sterne néréis) et d'octobre à mars (la plupart des autres espèces). Débarquement interdit, avec ou sans chien, si un mât à drapeau rouge est dressé. Îlots non rattachés aux plages de la carte."
+    }
+  ],
+  "sources": [
+    {
+      "type": "autre",
+      "url": "https://www.province-nord.nc/sites/default/files/actions/thematiques/codenv-pn-jour-010922.pdf",
+      "titre": "Code de l'environnement de la province Nord (site de la province, à jour au 01/09/2022)",
+      "date": "2022-09-01",
+      "extrait": "Art. 252-3 et 252-5 : chiens sur les sites de ponte des tortues (déc.-mars) et à moins de 100 m des regroupements d'oiseaux marins. Art. 241-2 : îlot à mât, débarquement interdit."
+    },
+    {
+      "type": "autre",
+      "url": "https://www.province-nord.nc/environnement/ilots-lagon",
+      "titre": "Province Nord : Îlots du lagon",
+      "date": "2026-07-03",
+      "extrait": "Îlots suivis pour la reproduction des oiseaux marins, par commune ; débarquement interdit là où un mât à drapeau rouge est dressé."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://www.nouvellecaledonie.travel/offres/ilot-tiambouen-poum-fr-5899988/",
+      "titre": "Nouvelle-Calédonie Tourisme : Îlot Tiambouen",
+      "extrait": "Prestations : « Animaux non acceptés »."
+    }
+  ],
+  "note": "Recherche web groupée nommant la commune (chiens, plage, arrêté) : aucun arrêté trouvé. Code de la province Nord : chiens interdits sur les sites de ponte des tortues (décembre à mars) et à moins de 100 m des regroupements d'oiseaux marins. Seconde recherche (24/12/2026) : mairie-koumac.nc : articles « Avis aux propriétaires de chiens » (2019) et « Rappel des obligations aux propriétaires d'animaux domestiques » (2020) ouverts : divagation interdite, rien sur les plages. Textes de la province relus (24/12/2026) : seuls les îlots nommés par la province ont une règle ; aucune règle trouvée pour les plages de la Grande Terre. Code lu dans sa version du 01/09/2022, publiée par la province ; version plus récente (juridoc.gouv.nc) fermée à la lecture automatisée. Contrôle du 24/12/2026 : textes de la province rouverts et confirmés ; îlot Tiambouen repris de la fiche de Poum."
+}

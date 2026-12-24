@@ -1,0 +1,31 @@
+{
+  "insee": "29256",
+  "nom": "Saint-Nic",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "interdit",
+      "du": "06-01",
+      "au": "09-30",
+      "source": "https://www.saint-nic.fr/download/24/arretes/3049/ap-2018_01_19_0-1.pdf"
+    },
+    {
+      "statut": "autorise",
+      "implicite": true,
+      "source": "https://www.saint-nic.fr/download/24/arretes/3049/ap-2018_01_19_0-1.pdf"
+    }
+  ],
+  "zones": [],
+  "sources": [
+    {
+      "type": "mairie",
+      "url": "https://www.saint-nic.fr/download/24/arretes/3049/ap-2018_01_19_0-1.pdf",
+      "titre": "Arrêté préfectoral n° 2018019-0003, publié par la mairie de Saint-Nic sur la page de la plage de Pentrez",
+      "date": "2018-01-19",
+      "extrait": "l'accès des chevaux et des chiens aux plages du département du Finistère est interdit du 1er juin au 30 septembre inclus"
+    }
+  ],
+  "note": "Texte préfectoral relayé par la commune (PDF scanné lu par OCR). Arrêtés municipaux 2021-27 (activités sur Pentrez), 2023-01 et 2023-54 (fermetures temporaires) lus : rien sur les chiens. Aucune dérogation municipale trouvée. Pages des plages de Pentrez et Caméros : seul l'arrêté préfectoral est cité."
+}

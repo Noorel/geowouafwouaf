@@ -1,0 +1,136 @@
+{
+  "insee": "83019",
+  "nom": "Bormes-les-Mimosas",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "interdit",
+      "du": "06-15",
+      "au": "09-30",
+      "source": "https://www.ville-bormes.fr/ma-ville/environnement/biodiversite-vie-sauvage-et-nuisibles/animaux-domestiques/"
+    },
+    {
+      "statut": "autorise",
+      "implicite": true,
+      "source": "https://www.ville-bormes.fr/ma-ville/environnement/biodiversite-vie-sauvage-et-nuisibles/animaux-domestiques/"
+    }
+  ],
+  "zones": [
+    {
+      "nom": "Plage de Gouron",
+      "plages": [
+        "w589457055",
+        "w589462329"
+      ],
+      "regles": [
+        {
+          "statut": "laisse",
+          "du": "06-15",
+          "au": "09-30",
+          "source": "https://www.ville-bormes.fr/ma-ville/environnement/biodiversite-vie-sauvage-et-nuisibles/animaux-domestiques/"
+        },
+        {
+          "statut": "laisse",
+          "source": "https://cotedazurfrance.fr/offres/plage-du-gouron-bormes-les-mimosas-fr-6640319/"
+        }
+      ]
+    },
+    {
+      "nom": "Plage de la Favière",
+      "plages": [
+        "w241103144"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "06-15",
+          "au": "09-30",
+          "source": "https://www.ville-bormes.fr/ma-ville/environnement/biodiversite-vie-sauvage-et-nuisibles/animaux-domestiques/"
+        },
+        {
+          "statut": "interdit",
+          "condition": "Hors saison : dépliant touristique de 2024, sans période ; la mairie ne parle que du 15 juin au 30 septembre",
+          "source": "https://bormeslesmimosas.com/app/uploads/2024/09/version-finale-web.pdf"
+        }
+      ]
+    },
+    {
+      "nom": "Plage de l'Estagnol",
+      "plages": [
+        "w241103816"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "06-15",
+          "au": "09-30",
+          "source": "https://www.ville-bormes.fr/ma-ville/environnement/biodiversite-vie-sauvage-et-nuisibles/animaux-domestiques/"
+        },
+        {
+          "statut": "interdit",
+          "source": "https://cotedazurfrance.fr/offres/plage-de-lestagnol-bormes-les-mimosas-fr-6640269/"
+        }
+      ]
+    },
+    {
+      "nom": "Plage de Brégançon, après les cabanons de pêcheurs",
+      "plages": [
+        "w589455022"
+      ],
+      "partielle": true,
+      "regles": [
+        {
+          "statut": "laisse",
+          "du": "06-15",
+          "au": "09-30",
+          "source": "https://www.ville-bormes.fr/ma-ville/environnement/biodiversite-vie-sauvage-et-nuisibles/animaux-domestiques/"
+        },
+        {
+          "statut": "autorise",
+          "source": "https://cotedazurfrance.fr/offres/plage-du-fort-de-bregancon-bormes-les-mimosas-fr-3009345/"
+        }
+      ],
+      "note": "Pour la mairie : partie de la plage de Cabasson près du Fort, côté est de l'épi rocheux, en laisse du 15 juin au 30 septembre. L'office de tourisme les dit libres toute l'année dans la zone délimitée, en laisse sur le sentier d'accès : retenu hors saison seulement."
+    }
+  ],
+  "sources": [
+    {
+      "type": "mairie",
+      "url": "https://www.ville-bormes.fr/ma-ville/environnement/biodiversite-vie-sauvage-et-nuisibles/animaux-domestiques/",
+      "titre": "Les animaux domestiques (Ville de Bormes les Mimosas)",
+      "date": "2026-07-20",
+      "extrait": "Du 15 juin au 30 septembre, chiens en laisse uniquement à Cabasson près du Fort et au Gouron."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://bormeslesmimosas.com/app/uploads/2024/09/version-finale-web.pdf",
+      "titre": "Dépliant touristique de Bormes les Mimosas",
+      "date": "2024",
+      "extrait": "Gouron : laisse tolérée ; Favière et Estagnol : non autorisés ; Brégançon : après les cabanons."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://cotedazurfrance.fr/offres/plage-du-gouron-bormes-les-mimosas-fr-6640319/",
+      "titre": "Plage du Gouron (Côte d'Azur France)",
+      "date": "2026-12-14",
+      "extrait": "Chiens bienvenus toute l'année, si tenus en laisse."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://cotedazurfrance.fr/offres/plage-de-lestagnol-bormes-les-mimosas-fr-6640269/",
+      "titre": "Plage de l'Estagnol (Côte d'Azur France)",
+      "date": "2026-12-14",
+      "extrait": "Chiens strictement interdits sur la propriété."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://cotedazurfrance.fr/offres/plage-du-fort-de-bregancon-bormes-les-mimosas-fr-3009345/",
+      "titre": "Plage du Fort de Brégançon (Côte d'Azur France)",
+      "date": "2026-12-14",
+      "extrait": "Chiens autorisés toute l'année, libres dans la zone délimitée."
+    }
+  ],
+  "note": "La page de la mairie ne vise que la saison (15 juin - 30 septembre) et ne dit rien du reste de l'année. Hors saison, les règles de Gouron, Favière, Estagnol (propriété privée) et Brégançon viennent de l'office de tourisme. Pellegrin : chiens en laisse admis seulement sur le parking et le parc. Arrêté non trouvé."
+}

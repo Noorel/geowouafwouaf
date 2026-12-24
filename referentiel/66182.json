@@ -1,0 +1,49 @@
+{
+  "insee": "66182",
+  "nom": "Sainte-Marie-la-Mer",
+  "fiabilite": "indicatif",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [],
+  "zones": [
+    {
+      "nom": "Plage Centrale Agora",
+      "plages": [
+        "r3159050"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "source": "https://www.tourisme-pyreneesorientales.com/plage-centrale-agora/sainte-marie-la-mer/loilar066v50r77p"
+        }
+      ]
+    },
+    {
+      "nom": "Plage du 4ème Épi",
+      "plages": [],
+      "regles": [
+        {
+          "statut": "interdit",
+          "source": "https://www.tourisme-pyreneesorientales.com/activites/plage-du-4eme-epi-sainte-marie-fr-5744278/"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "type": "office-tourisme",
+      "url": "https://www.tourisme-pyreneesorientales.com/plage-centrale-agora/sainte-marie-la-mer/loilar066v50r77p",
+      "titre": "Pyrénées-Orientales Tourisme : plage Centrale Agora",
+      "date": "2026-12-23",
+      "extrait": "Animaux non acceptés."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://www.tourisme-pyreneesorientales.com/activites/plage-du-4eme-epi-sainte-marie-fr-5744278/",
+      "titre": "Pyrénées-Orientales Tourisme : plage du 4ème Épi",
+      "date": "2026-12-15",
+      "extrait": "Animaux non acceptés."
+    }
+  ],
+  "note": "« Animaux non acceptés » est une rubrique de fiche touristique, sans période ni texte cité ; arrêté non lu. 4ème Épi : sa position tombe dans la plage « 1er Épi » de la carte, nom différent, donc non rattaché. Mairie, police municipale et arrêtés 2025-2026 : rien sur les chiens aux plages."
+}

@@ -1,0 +1,36 @@
+{
+  "insee": "29082",
+  "nom": "Île-de-Batz",
+  "fiabilite": "indicatif",
+  "verifieLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "interdit",
+      "du": "06-01",
+      "au": "09-30",
+      "condition": "Interdit par l'arrêté préfectoral ; l'office de tourisme dit pourtant les chiens tenus en laisse admis sur l'île, sans période. Aucune dérogation de la commune trouvée.",
+      "source": "https://www.saint-pabu.bzh/wp-content/uploads/arrete-prefectoral.pdf"
+    },
+    {
+      "statut": "laisse",
+      "source": "https://roscoff-tourisme.com/fr/fiche/equipements-de-loisirs/plage-de-pors-gwenn-ile-de-batz_TFOLOIBRE029V527UFG"
+    }
+  ],
+  "zones": [],
+  "sources": [
+    {
+      "type": "prefecture",
+      "url": "https://www.saint-pabu.bzh/wp-content/uploads/arrete-prefectoral.pdf",
+      "titre": "Arrêté préfectoral n° 2018019-0003, chevaux et chiens sur les plages du Finistère (copie de la mairie de Saint-Pabu)",
+      "date": "2018-01-19",
+      "extrait": "Accès des chiens aux plages du Finistère interdit du 1er juin au 30 septembre inclus."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://roscoff-tourisme.com/fr/fiche/equipements-de-loisirs/plage-de-pors-gwenn-ile-de-batz_TFOLOIBRE029V527UFG",
+      "titre": "Office de tourisme Roscoff Côte des Sables : plage de Pors Gwenn, Île-de-Batz",
+      "extrait": "Accès des animaux non interdit sur les plages de l'île, mais tenus en laisse."
+    }
+  ],
+  "note": "En été, l'office de tourisme et l'arrêté préfectoral se contredisent : à confirmer en mairie avant de venir du 1er juin au 30 septembre. L'office écrit la même chose sur la fiche de Porz Leien, sans date ni période. Aucun arrêté municipal trouvé sur iledebatz.com. Seconde lecture du 24/12/2026 : les deux sources sont confirmées, mais leur désaccord n'est pas levé ; la fiche n'est donc pas marquée relue."
+}

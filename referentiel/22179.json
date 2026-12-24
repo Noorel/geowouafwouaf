@@ -1,0 +1,139 @@
+{
+  "insee": "22179",
+  "nom": "Fréhel",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "interdit",
+      "du": "05-01",
+      "au": "09-30",
+      "de": "09:00",
+      "a": "21:00",
+      "source": "https://frehel.info/fr/rb/2066768/arretes-81"
+    },
+    {
+      "statut": "autorise",
+      "implicite": true,
+      "source": "https://frehel.info/fr/rb/2066768/arretes-81"
+    }
+  ],
+  "zones": [
+    {
+      "nom": "Plage de l'Anse du Croc à Pléhérel-Plage",
+      "plages": [
+        "w689482621"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "05-01",
+          "au": "09-30",
+          "de": "09:00",
+          "a": "21:00",
+          "source": "https://api.neopse.com/site/medias/download/1706266?projectId=170"
+        },
+        {
+          "statut": "autorise",
+          "implicite": true,
+          "source": "https://api.neopse.com/site/medias/download/1706266?projectId=170"
+        }
+      ]
+    },
+    {
+      "nom": "Plages de Sables-d'Or-les-Pins",
+      "plages": [],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "05-01",
+          "au": "09-30",
+          "de": "09:00",
+          "a": "21:00",
+          "source": "https://api.neopse.com/site/medias/download/1706266?projectId=170"
+        },
+        {
+          "statut": "autorise",
+          "implicite": true,
+          "source": "https://api.neopse.com/site/medias/download/1706266?projectId=170"
+        }
+      ]
+    },
+    {
+      "nom": "Plage sud du Marais",
+      "plages": [],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "05-01",
+          "au": "09-30",
+          "de": "09:00",
+          "a": "21:00",
+          "source": "https://api.neopse.com/site/medias/download/1706266?projectId=170"
+        },
+        {
+          "statut": "autorise",
+          "implicite": true,
+          "source": "https://api.neopse.com/site/medias/download/1706266?projectId=170"
+        }
+      ]
+    },
+    {
+      "nom": "Plage des Grèves d'en Bas, côté Plévenon",
+      "plages": [
+        "r9582516"
+      ],
+      "partielle": true,
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "07-01",
+          "au": "08-31",
+          "de": "09:00",
+          "a": "22:00",
+          "source": "https://www.plevenon.fr/wp-content/uploads/2026/05/ARRETE-96-2026-SECURITE-ET-POLICE-DES-PLAGES.pdf"
+        },
+        {
+          "statut": "autorise",
+          "source": "https://www.plevenon.fr/wp-content/uploads/2026/05/ARRETE-96-2026-SECURITE-ET-POLICE-DES-PLAGES.pdf"
+        }
+      ],
+      "note": "Plage à cheval sur les deux communes : la partie située sur Plévenon relève de l'arrêté de cette commune.",
+      "entre": [
+        [
+          -2.352727,
+          48.662362
+        ],
+        [
+          -2.35054,
+          48.664447
+        ]
+      ],
+      "repere": "De la limite communale Fréhel-Plévenon, là où elle atteint la plage, au bout nord-est"
+    }
+  ],
+  "sources": [
+    {
+      "type": "arrete",
+      "url": "https://api.neopse.com/site/medias/download/1706266?projectId=170",
+      "titre": "Arrêté n° 2021-4-089 (accès des plages aux chiens et chevaux)",
+      "date": "2021-05-06",
+      "extrait": "Chiens interdits du 1er mai au 30 septembre de 9h à 21h."
+    },
+    {
+      "type": "mairie",
+      "url": "https://frehel.info/fr/rb/2066768/arretes-81",
+      "titre": "Commune de Fréhel, page Arrêtés",
+      "extrait": "« Les chiens et les chevaux sont interdits sur les plages du 1er mai au 30 septembre de 9h à 21h. »"
+    },
+    {
+      "type": "arrete",
+      "url": "https://www.plevenon.fr/wp-content/uploads/2026/05/ARRETE-96-2026-SECURITE-ET-POLICE-DES-PLAGES.pdf",
+      "titre": "Commune de Plévenon, arrêté n° 96/2026, sécurité et police des plages",
+      "date": "2026-07-06",
+      "extrait": "Animaux interdits de 9h à 22h du 1er juillet au 31 août sur ces trois plages ; tolérés en dehors."
+    }
+  ],
+  "note": "L'article 1 de l'arrêté nomme l'Anse du Croc, Sables-d'Or et la plage sud du Marais ; l'article 2 et la page de la mairie étendent la mesure à l'ensemble des plages."
+}

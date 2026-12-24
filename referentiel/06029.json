@@ -1,0 +1,188 @@
+{
+ "insee": "06029",
+ "nom": "Cannes",
+ "fiabilite": "verifie",
+ "verifieLe": "2026-12-24",
+ "regles": [
+  {
+   "statut": "autorise",
+   "du": "11-01",
+   "au": "03-01",
+   "de": "06:00",
+   "a": "09:00",
+   "source": "https://www.cannes.com/_resource/Documents/Cadre%20de%20vie/S%C3%A9curit%C3%A9%20et%20pr%C3%A9vention/Les%20arr%C3%AAt%C3%A9s%20permanents/Mer%20et%20littoral/24-4640%20-%20Portant%20modification%20du%20r%C3%A8glement%20de%20police,%20de%20s%C3%A9curit%C3%A9%20et%20d%E2%80%99exploitation%20des%20plages%20de%20Cannes%20du%2020%20juillet%201990%20et%20r%C3%A9glementant%20l'acc%C3%A8s%20de%20la%20plage%20aux%20animaux.pdf?download=true"
+  },
+  {
+   "statut": "autorise",
+   "du": "11-01",
+   "au": "03-01",
+   "de": "18:00",
+   "a": "24:00",
+   "source": "https://www.cannes.com/_resource/Documents/Cadre%20de%20vie/S%C3%A9curit%C3%A9%20et%20pr%C3%A9vention/Les%20arr%C3%AAt%C3%A9s%20permanents/Mer%20et%20littoral/24-4640%20-%20Portant%20modification%20du%20r%C3%A8glement%20de%20police,%20de%20s%C3%A9curit%C3%A9%20et%20d%E2%80%99exploitation%20des%20plages%20de%20Cannes%20du%2020%20juillet%201990%20et%20r%C3%A9glementant%20l'acc%C3%A8s%20de%20la%20plage%20aux%20animaux.pdf?download=true"
+  },
+  {
+   "statut": "interdit",
+   "source": "https://www.cannes.com/_resource/Documents/Cadre%20de%20vie/S%C3%A9curit%C3%A9%20et%20pr%C3%A9vention/Les%20arr%C3%AAt%C3%A9s%20permanents/Mer%20et%20littoral/24-4640%20-%20Portant%20modification%20du%20r%C3%A8glement%20de%20police,%20de%20s%C3%A9curit%C3%A9%20et%20d%E2%80%99exploitation%20des%20plages%20de%20Cannes%20du%2020%20juillet%201990%20et%20r%C3%A9glementant%20l'acc%C3%A8s%20de%20la%20plage%20aux%20animaux.pdf?download=true"
+  }
+ ],
+ "zones": [
+  {
+   "nom": "Plage Gazagnaire",
+   "plages": [
+    "w161453422"
+   ],
+   "regles": [
+    {
+     "statut": "autorise",
+     "du": "11-01",
+     "au": "05-01",
+     "source": "https://www.cannes.com/_resource/Documents/Mairie/Espace%20com/Cannesoleil/Archives%20Cannesoleil/Cannesoleil%20-%20Ann%C3%A9e%202026/N%C2%B0275%20-%20Novembre%202026.pdf?download=true"
+    },
+    {
+     "statut": "interdit",
+     "source": "https://www.cannes.com/_resource/Documents/Cadre%20de%20vie/S%C3%A9curit%C3%A9%20et%20pr%C3%A9vention/Les%20arr%C3%AAt%C3%A9s%20permanents/Mer%20et%20littoral/24-4640%20-%20Portant%20modification%20du%20r%C3%A8glement%20de%20police,%20de%20s%C3%A9curit%C3%A9%20et%20d%E2%80%99exploitation%20des%20plages%20de%20Cannes%20du%2020%20juillet%201990%20et%20r%C3%A9glementant%20l'acc%C3%A8s%20de%20la%20plage%20aux%20animaux.pdf?download=true"
+    }
+   ]
+  },
+  {
+   "nom": "Plage Zamenhof",
+   "plages": [
+    "w207986843"
+   ],
+   "partielle": true,
+   "regles": [
+    {
+     "statut": "autorise",
+     "du": "11-01",
+     "au": "05-01",
+     "source": "https://www.cannes.com/_resource/Documents/Mairie/Espace%20com/Cannesoleil/Archives%20Cannesoleil/Cannesoleil%20-%20Ann%C3%A9e%202026/N%C2%B0275%20-%20Novembre%202026.pdf?download=true"
+    },
+    {
+     "statut": "interdit",
+     "source": "https://www.cannes.com/_resource/Documents/Cadre%20de%20vie/S%C3%A9curit%C3%A9%20et%20pr%C3%A9vention/Les%20arr%C3%AAt%C3%A9s%20permanents/Mer%20et%20littoral/24-4640%20-%20Portant%20modification%20du%20r%C3%A8glement%20de%20police,%20de%20s%C3%A9curit%C3%A9%20et%20d%E2%80%99exploitation%20des%20plages%20de%20Cannes%20du%2020%20juillet%201990%20et%20r%C3%A9glementant%20l'acc%C3%A8s%20de%20la%20plage%20aux%20animaux.pdf?download=true"
+    }
+   ],
+   "note": "Partie de la Croisette. Chiens interdits dans la partie payante gérée par la Ville."
+  },
+  {
+   "nom": "Plages du Midi",
+   "plages": [],
+   "regles": [
+    {
+     "statut": "autorise",
+     "du": "11-01",
+     "au": "05-01",
+     "source": "https://www.cannes.com/_resource/Documents/Mairie/Espace%20com/Cannesoleil/Archives%20Cannesoleil/Cannesoleil%20-%20Ann%C3%A9e%202026/N%C2%B0275%20-%20Novembre%202026.pdf?download=true"
+    },
+    {
+     "statut": "interdit",
+     "source": "https://www.cannes.com/_resource/Documents/Cadre%20de%20vie/S%C3%A9curit%C3%A9%20et%20pr%C3%A9vention/Les%20arr%C3%AAt%C3%A9s%20permanents/Mer%20et%20littoral/24-4640%20-%20Portant%20modification%20du%20r%C3%A8glement%20de%20police,%20de%20s%C3%A9curit%C3%A9%20et%20d%E2%80%99exploitation%20des%20plages%20de%20Cannes%20du%2020%20juillet%201990%20et%20r%C3%A9glementant%20l'acc%C3%A8s%20de%20la%20plage%20aux%20animaux.pdf?download=true"
+    }
+   ],
+   "note": "Limites sur la carte non certaines."
+  },
+  {
+   "nom": "Plage Brigitte Bardot (ex-Macé)",
+   "plages": [
+    "w26334200",
+    "w207986839"
+   ],
+   "regles": [
+    {
+     "statut": "autorise",
+     "du": "11-01",
+     "au": "05-01",
+     "source": "https://www.cannes.com/fr/mairie/annuaire-pratique/autres/plage-publique-brigitte-bardot-ex-mace.html"
+    },
+    {
+     "statut": "interdit",
+     "source": "https://www.cannes.com/_resource/Documents/Cadre%20de%20vie/S%C3%A9curit%C3%A9%20et%20pr%C3%A9vention/Les%20arr%C3%AAt%C3%A9s%20permanents/Mer%20et%20littoral/24-4640%20-%20Portant%20modification%20du%20r%C3%A8glement%20de%20police,%20de%20s%C3%A9curit%C3%A9%20et%20d%E2%80%99exploitation%20des%20plages%20de%20Cannes%20du%2020%20juillet%201990%20et%20r%C3%A9glementant%20l'acc%C3%A8s%20de%20la%20plage%20aux%20animaux.pdf?download=true"
+    }
+   ],
+   "note": "L'arrêté 24/4640 excluait la plage Macé ; la Ville l'annonce ouverte depuis (page de la plage et magazine de novembre 2026)."
+  },
+  {
+   "nom": "Bijou Plage",
+   "plages": [
+    "w161443295"
+   ],
+   "regles": [
+    {
+     "statut": "interdit",
+     "source": "https://www.cannes.com/_resource/Documents/Cadre%20de%20vie/S%C3%A9curit%C3%A9%20et%20pr%C3%A9vention/Les%20arr%C3%AAt%C3%A9s%20permanents/Mer%20et%20littoral/24-4640%20-%20Portant%20modification%20du%20r%C3%A8glement%20de%20police,%20de%20s%C3%A9curit%C3%A9%20et%20d%E2%80%99exploitation%20des%20plages%20de%20Cannes%20du%2020%20juillet%201990%20et%20r%C3%A9glementant%20l'acc%C3%A8s%20de%20la%20plage%20aux%20animaux.pdf?download=true"
+    }
+   ]
+  },
+  {
+   "nom": "Plage Favre Le Bret",
+   "plages": [],
+   "regles": [
+    {
+     "statut": "interdit",
+     "source": "https://www.cannes.com/_resource/Documents/Cadre%20de%20vie/S%C3%A9curit%C3%A9%20et%20pr%C3%A9vention/Les%20arr%C3%AAt%C3%A9s%20permanents/Mer%20et%20littoral/24-4640%20-%20Portant%20modification%20du%20r%C3%A8glement%20de%20police,%20de%20s%C3%A9curit%C3%A9%20et%20d%E2%80%99exploitation%20des%20plages%20de%20Cannes%20du%2020%20juillet%201990%20et%20r%C3%A9glementant%20l'acc%C3%A8s%20de%20la%20plage%20aux%20animaux.pdf?download=true"
+    }
+   ]
+  },
+  {
+   "nom": "Plages de l'île Sainte-Marguerite",
+   "plages": [
+    "w978189359",
+    "FRL0306029M006160",
+    "w1494452688",
+    "w1494452690",
+    "w1494452692",
+    "w1494452694"
+   ],
+   "regles": [
+    {
+     "statut": "laisse",
+     "source": "https://www.cannes-france.com/offres/plages-autorisees-aux-chiens-ile-sainte-marguerite-cannes-fr-5321143/"
+    }
+   ],
+   "note": "Source office de tourisme seule (indicatif) : l'arrêté municipal ne mentionne pas les îles."
+  }
+ ],
+ "sources": [
+  {
+   "type": "arrete",
+   "url": "https://www.cannes.com/_resource/Documents/Cadre%20de%20vie/S%C3%A9curit%C3%A9%20et%20pr%C3%A9vention/Les%20arr%C3%AAt%C3%A9s%20permanents/Mer%20et%20littoral/24-4640%20-%20Portant%20modification%20du%20r%C3%A8glement%20de%20police,%20de%20s%C3%A9curit%C3%A9%20et%20d%E2%80%99exploitation%20des%20plages%20de%20Cannes%20du%2020%20juillet%201990%20et%20r%C3%A9glementant%20l'acc%C3%A8s%20de%20la%20plage%20aux%20animaux.pdf?download=true",
+   "titre": "Arrêté municipal n° 24/4640 du 24 juin 2024, accès des animaux aux plages de Cannes",
+   "date": "2024-06-24",
+   "extrait": "Chiens autorisés du 1er novembre au 1er mars, 6h-9h et 18h-minuit, sauf Macé, Favre Le Bret, Bijou."
+  },
+  {
+   "type": "mairie",
+   "url": "https://www.cannes.com/fr/cadre-de-vie/animal-citadin.html",
+   "titre": "L'animal citadin à Cannes (Ville de Cannes)",
+   "extrait": "Plages du Midi, Zamenhof et Gazagnaire : du 1er novembre au 1er mai, sans restriction d'horaires."
+  },
+  {
+   "type": "mairie",
+   "url": "https://www.cannes.com/_resource/Documents/Mairie/Espace%20com/Cannesoleil/Archives%20Cannesoleil/Cannesoleil%20-%20Ann%C3%A9e%202026/N%C2%B0275%20-%20Novembre%202026.pdf?download=true",
+   "titre": "Cannes Soleil n° 275, magazine municipal, p. 18-19",
+   "date": "2026-11",
+   "extrait": "Plages du Midi, Zamenhof, Gazagnaire et Brigitte Bardot du 1er novembre au 1er mai."
+  },
+  {
+   "type": "mairie",
+   "url": "https://www.cannes.com/fr/mairie/annuaire-pratique/autres/plage-publique-brigitte-bardot-ex-mace.html",
+   "titre": "Plage publique Brigitte Bardot, ex-Macé (Ville de Cannes)",
+   "extrait": "Accessible aux chiens hors période estivale, du 1er novembre au 1er mai."
+  },
+  {
+   "type": "office-tourisme",
+   "url": "https://www.cannes-france.com/offres/plages-autorisees-aux-chiens-ile-sainte-marguerite-cannes-fr-5321143/",
+   "titre": "Plages autorisées aux chiens, île Sainte-Marguerite (Cannes Tourisme)",
+   "date": "2026",
+   "extrait": "Toute l'année 2026, chiens autorisés tenus en laisse."
+  },
+  {
+   "type": "autre",
+   "url": "https://cannes-actus.com/vie-locale/societe/cannes-ou-promener-chien/",
+   "titre": "Plages, parc canin et jardins : où promener son chien à Cannes ? (Cannes-Actus)",
+   "date": "2026-11-25",
+   "extrait": "Plage Brigitte Bardot : chiens autorisés du 1er novembre au 1er mai."
+  }
+ ],
+ "note": "Sources municipales contradictoires. L'arrêté 24/4640 (juin 2024) ouvre les plages publiques du 1er novembre au 1er mars, de 6 h à 9 h et de 18 h à minuit. Les publications plus récentes de la Ville (2026) annoncent du 1er novembre au 1er mai, sans horaires, pour Midi, Zamenhof, Gazagnaire et Brigitte Bardot : elles sont retenues pour ces quatre plages, l'arrêté pour les autres. Aucun arrêté postérieur trouvé : se fier aux panneaux. Établissements balnéaires : mêmes heures que l'arrêté, terrasses en laisse. Catégories 1 et 2 muselées et en laisse. L'interdiction hors de ces périodes est déduite : l'arrêté énumère les accès autorisés sans écrire le reste. Doute maintenu : fiche non marquée relue."
+}

@@ -1,0 +1,10 @@
+{
+ "insee": "59359",
+ "nom": "Loon-Plage",
+ "fiabilite": "introuvable",
+ "verifieLe": "2026-12-24",
+ "regles": [],
+ "zones": [],
+ "sources": [],
+ "note": "Recherche d'un arrêté ou d'une page municipale sur les chiens (plage, digue du Clipon) sans résultat. Seconde recherche : ville-loonplage.org exploré (cimetière interdit aux chiens ; rappel sur les déjections ; rien sur la plage) ; carte Dunkerque Tourisme et recherche web (port, digue du Clipon) : rien. Exploration automatique partielle (220 pages et 30 PDF au plus par site, PDF scannés non lus)."
+}

@@ -1,0 +1,37 @@
+{
+  "insee": "2B093",
+  "nom": "Corbara",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "interdit",
+      "du": "07-01",
+      "au": "08-31",
+      "source": "https://www.corbara.fr/catalog_repository/uploads/7/Arrete_nA037-2026_du_15-06-2026.pdf"
+    },
+    {
+      "statut": "interdit",
+      "condition": "Arrêté pris pour la saison de surveillance (1er juillet au 31 août) ; l'article 4 ne précise pas s'il s'applique hors de cette période.",
+      "source": "https://www.corbara.fr/catalog_repository/uploads/7/Arrete_nA037-2026_du_15-06-2026.pdf"
+    }
+  ],
+  "zones": [],
+  "sources": [
+    {
+      "type": "arrete",
+      "url": "https://www.corbara.fr/catalog_repository/uploads/7/Arrete_nA037-2026_du_15-06-2026.pdf",
+      "titre": "Arrêté n° A037-2026 portant ouverture du poste de secours",
+      "date": "2026-06-15",
+      "extrait": "Art. 4 : sur les plages, interdit de faire circuler les chiens, même tenus en laisse."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://balagne-corsica.com/decouvrir-la-balagne/mer-et-plages/bodri-et-ghjunchitu/",
+      "titre": "Bodri et Ghjunchitu (office de tourisme, page non datée)",
+      "extrait": "Les animaux sont interdits sur les plages même tenus en laisse."
+    }
+  ],
+  "note": "L'article 4 vise « les plages » sans les nommer ; les zones surveillées sont Bodri et l'est de Ghjunchitu. L'office de tourisme annonce la même interdiction pour ces deux plages, sans période. Arrêté annuel : revérifier chaque été."
+}

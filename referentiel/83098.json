@@ -1,0 +1,192 @@
+{
+  "insee": "83098",
+  "nom": "Le Pradet",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "laisse",
+      "du": "11-01",
+      "au": "03-31",
+      "source": "https://www.le-pradet.fr/wp-content/uploads/2025/06/2025-ARR-PM-PERM-090-presence_animaux_plages_AR.pdf"
+    }
+  ],
+  "zones": [
+    {
+      "nom": "Cani Plouf, crique du Moulin (extrémité gauche de la plage de la Garonne)",
+      "plages": [
+        "w35786344"
+      ],
+      "partielle": true,
+      "regles": [
+        {
+          "statut": "autorise",
+          "source": "https://www.le-pradet.fr/wp-content/uploads/2025/06/2025-ARR-PM-PERM-090-presence_animaux_plages_AR.pdf"
+        }
+      ],
+      "note": "Chiens sous la responsabilité de leur maître. L'arrêté situe la crique à 100 m au sud de la plage du Moulin (43°05'22,1\"N, 6°01'24,0\"E) : ce point tombe à environ 75 m de la plage la plus proche dessinée sur la carte, qui n'est donc pas rattachée.",
+      "entre": [
+        [
+          6.0245,
+          43.0911
+        ],
+        [
+          6.02383,
+          43.09004
+        ]
+      ],
+      "repere": "toute la petite crique au sud du club nautique de la Garonne, jusqu'aux rochers (OpenStreetMap)"
+    },
+    {
+      "nom": "Plage de la Garonne",
+      "plages": [
+        "w35786343"
+      ],
+      "regles": [
+        {
+          "statut": "laisse",
+          "du": "11-01",
+          "au": "03-31",
+          "source": "https://www.le-pradet.fr/wp-content/uploads/2025/06/2025-ARR-PM-PERM-090-presence_animaux_plages_AR.pdf"
+        },
+        {
+          "statut": "interdit",
+          "source": "https://www.le-pradet.fr/decouvrir-le-pradet/le-littoral/les-plages/"
+        }
+      ]
+    },
+    {
+      "nom": "Plage des Bonnettes",
+      "plages": [
+        "w35786339",
+        "w35786340"
+      ],
+      "regles": [
+        {
+          "statut": "laisse",
+          "du": "11-01",
+          "au": "03-31",
+          "source": "https://www.le-pradet.fr/wp-content/uploads/2025/06/2025-ARR-PM-PERM-090-presence_animaux_plages_AR.pdf"
+        },
+        {
+          "statut": "interdit",
+          "source": "https://provence-alpes-cotedazur.com/que-faire/detente-et-loisirs/toutes-les-activites-detente-et-loisirs/plage-des-bonnettes-le-pradet-fr-3679872/"
+        }
+      ]
+    },
+    {
+      "nom": "Plage des Oursinières",
+      "plages": [
+        "w35786341",
+        "r7670623"
+      ],
+      "regles": [
+        {
+          "statut": "laisse",
+          "du": "11-01",
+          "au": "03-31",
+          "source": "https://www.le-pradet.fr/wp-content/uploads/2025/06/2025-ARR-PM-PERM-090-presence_animaux_plages_AR.pdf"
+        },
+        {
+          "statut": "interdit",
+          "source": "https://provence-alpes-cotedazur.com/que-faire/detente-et-loisirs/toutes-les-activites-detente-et-loisirs/plage-des-oursinieres-le-pradet-fr-4076329/"
+        }
+      ]
+    },
+    {
+      "nom": "Plage du Monaco",
+      "plages": [
+        "w1297772799",
+        "w1297772800"
+      ],
+      "regles": [
+        {
+          "statut": "laisse",
+          "du": "11-01",
+          "au": "03-31",
+          "source": "https://www.le-pradet.fr/wp-content/uploads/2025/06/2025-ARR-PM-PERM-090-presence_animaux_plages_AR.pdf"
+        },
+        {
+          "statut": "interdit",
+          "source": "https://provence-alpes-cotedazur.com/que-faire/detente-et-loisirs/toutes-les-activites-detente-et-loisirs/plage-du-monaco-le-pradet-fr-3680042/"
+        }
+      ]
+    },
+    {
+      "nom": "Plage du Pin de Galle",
+      "plages": [
+        "w35786338"
+      ],
+      "regles": [
+        {
+          "statut": "laisse",
+          "du": "11-01",
+          "au": "03-31",
+          "source": "https://www.le-pradet.fr/wp-content/uploads/2025/06/2025-ARR-PM-PERM-090-presence_animaux_plages_AR.pdf"
+        },
+        {
+          "statut": "interdit",
+          "source": "https://provence-alpes-cotedazur.com/que-faire/detente-et-loisirs/toutes-les-activites-detente-et-loisirs/plage-du-pin-de-galle-le-pradet-fr-3679979/"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "type": "arrete",
+      "url": "https://www.le-pradet.fr/wp-content/uploads/2025/06/2025-ARR-PM-PERM-090-presence_animaux_plages_AR.pdf",
+      "titre": "Arrêté permanent 25-ARR-PM-PERM-090, animaux sur les plages",
+      "date": "2025-04-04",
+      "extrait": "Caniplouf autorisé ; ailleurs, chiens en laisse tolérés du 1er novembre au 31 mars."
+    },
+    {
+      "type": "mairie",
+      "url": "https://www.le-pradet.fr/decouvrir-le-pradet/le-littoral/les-plages/",
+      "titre": "Les plages (Ville du Pradet)",
+      "extrait": "Plage de la Garonne : accès de tout animal interdit, même tenu en laisse."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://provence-alpes-cotedazur.com/en/things-to-do/leisure-relaxation/all-relaxation-and-leisure-activities/cani-plouf-beach-for-dogs-le-pradet-en-5596863",
+      "titre": "Cani Plouf - Beach for dogs (Provence-Alpes-Côte d'Azur Tourisme)",
+      "extrait": "Hors Cani Plouf, chiens en laisse tolérés sur les autres plages du 1er novembre au 31 mars.",
+      "date": "2026-08-02"
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://provence-alpes-cotedazur.com/que-faire/detente-et-loisirs/toutes-les-activites-detente-et-loisirs/plage-de-la-garonne-le-pradet-fr-3680132/",
+      "titre": "Plage de la Garonne (Provence-Alpes-Côte d'Azur Tourisme)",
+      "date": "2026-08-01",
+      "extrait": "Animaux non acceptés."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://provence-alpes-cotedazur.com/que-faire/detente-et-loisirs/toutes-les-activites-detente-et-loisirs/plage-des-bonnettes-le-pradet-fr-3679872/",
+      "titre": "Plage des Bonnettes (Provence-Alpes-Côte d'Azur Tourisme)",
+      "date": "2026-08-01",
+      "extrait": "Animaux non acceptés."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://provence-alpes-cotedazur.com/que-faire/detente-et-loisirs/toutes-les-activites-detente-et-loisirs/plage-des-oursinieres-le-pradet-fr-4076329/",
+      "titre": "Plage des Oursinières (Provence-Alpes-Côte d'Azur Tourisme)",
+      "date": "2026-08-02",
+      "extrait": "Animaux non acceptés."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://provence-alpes-cotedazur.com/que-faire/detente-et-loisirs/toutes-les-activites-detente-et-loisirs/plage-du-monaco-le-pradet-fr-3680042/",
+      "titre": "Plage du Monaco (Provence-Alpes-Côte d'Azur Tourisme)",
+      "date": "2026-08-02",
+      "extrait": "Animaux non acceptés."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://provence-alpes-cotedazur.com/que-faire/detente-et-loisirs/toutes-les-activites-detente-et-loisirs/plage-du-pin-de-galle-le-pradet-fr-3679979/",
+      "titre": "Plage du Pin de Galle (Provence-Alpes-Côte d'Azur Tourisme)",
+      "date": "2026-08-02",
+      "extrait": "Animaux non acceptés."
+    }
+  ],
+  "note": "L'arrêté de 2025 tolère les chiens en laisse du 1er novembre au 31 mars mais n'écrit plus l'interdiction du reste de l'année (celui de 2022 l'écrivait, du 1er mai au 31 octobre), et son article 5 parle de laisse hors période. L'interdiction d'avril à octobre n'est donc codée que là où la mairie (Garonne) ou une fiche touristique de 2026 l'écrit. Doute non levé sur la période d'avril à octobre : les fiches touristiques citent encore l'arrêté de 2022, et la page de la mairie un arrêté de 2014."
+}

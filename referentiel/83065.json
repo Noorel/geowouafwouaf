@@ -1,0 +1,59 @@
+{
+ "insee": "83065",
+ "nom": "Gassin",
+ "fiabilite": "indicatif",
+ "verifieLe": "2026-12-24",
+ "reluLe": "2026-12-24",
+ "regles": [],
+ "zones": [
+  {
+   "nom": "Plage de la Moune",
+   "plages": [
+    "w431528441",
+    "w479304760"
+   ],
+   "regles": [
+    {
+     "statut": "autorise",
+     "source": "https://www.ramatuelle-tourisme.com/wp-content/uploads/2025/04/Dog-friendly-2025.pdf"
+    }
+   ]
+  },
+  {
+   "nom": "Plage du Treizain",
+   "plages": [
+    "w431528440"
+   ],
+   "regles": [
+    {
+     "statut": "laisse",
+     "source": "https://cotedazurfrance.fr/offres/plage-du-treizain-gassin-fr-3008552/"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "type": "office-tourisme",
+   "url": "https://www.ramatuelle-tourisme.com/wp-content/uploads/2025/04/Dog-friendly-2025.pdf",
+   "titre": "Ramatuelle, destination dog friendly (office de tourisme)",
+   "date": "2025",
+   "extrait": "Chiens autorisés sur certaines plages (La Moune et Treizain), baignade autorisée."
+  },
+  {
+   "type": "office-tourisme",
+   "url": "https://cotedazurfrance.fr/offres/plage-de-la-moune-gassin-fr-3008912/",
+   "titre": "Plage de la Moune (Côte d'Azur France)",
+   "date": "2025-09-03",
+   "extrait": "Animaux acceptés."
+  },
+  {
+   "type": "office-tourisme",
+   "url": "https://cotedazurfrance.fr/offres/plage-du-treizain-gassin-fr-3008552/",
+   "titre": "Plage du Treizain (Côte d'Azur France)",
+   "date": "2025-09-03",
+   "extrait": "Chiens autorisés, tenus en laisse."
+  }
+ ],
+ "note": "Aucune date indiquée. Treizain rattaché à la carte par la position de sa fiche (moins de 10 m). Bouillabaisse : fiche de 2024 « animaux non acceptés », sans précision, non codée. Arrêté non trouvé."
+}

@@ -1,0 +1,126 @@
+{
+  "insee": "22379",
+  "nom": "Trévou-Tréguignec",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [],
+  "zones": [
+    {
+      "nom": "Plage de Trestel",
+      "plages": [
+        "r5479047"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "05-01",
+          "au": "09-30",
+          "de": "08:00",
+          "a": "20:00",
+          "source": "https://trevou-treguignec.bzh/wp-content/uploads/2021/07/2021-07-le-21-ARRETE-reglementation-des-zones-de-baignade-modification.pdf"
+        },
+        {
+          "statut": "laisse",
+          "du": "05-01",
+          "au": "09-30",
+          "condition": "tolérance hors des zones de sable sec",
+          "source": "https://trevou-treguignec.bzh/wp-content/uploads/2021/07/2021-07-le-21-ARRETE-reglementation-des-zones-de-baignade-modification.pdf"
+        },
+        {
+          "statut": "laisse",
+          "source": "https://trevou-treguignec.bzh/animaux-sur-les-plages-preserver-ensemble-la-qualite-de-notre-littoral-2/"
+        }
+      ]
+    },
+    {
+      "nom": "Plage aux Choux",
+      "plages": [
+        "r5479044"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "05-01",
+          "au": "09-30",
+          "de": "08:00",
+          "a": "20:00",
+          "source": "https://trevou-treguignec.bzh/animaux-sur-les-plages-preserver-ensemble-la-qualite-de-notre-littoral-2/"
+        },
+        {
+          "statut": "laisse",
+          "source": "https://trevou-treguignec.bzh/animaux-sur-les-plages-preserver-ensemble-la-qualite-de-notre-littoral-2/"
+        }
+      ]
+    },
+    {
+      "nom": "Plage du Royau",
+      "plages": [
+        "FRH0122379M022400"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "06-15",
+          "au": "09-15",
+          "de": "08:00",
+          "a": "20:00",
+          "source": "https://trevou-treguignec.bzh/animaux-sur-les-plages-preserver-ensemble-la-qualite-de-notre-littoral-2/"
+        },
+        {
+          "statut": "laisse",
+          "source": "https://trevou-treguignec.bzh/animaux-sur-les-plages-preserver-ensemble-la-qualite-de-notre-littoral-2/"
+        }
+      ]
+    },
+    {
+      "nom": "Plage du Poulpry",
+      "plages": [],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "06-15",
+          "au": "09-15",
+          "de": "08:00",
+          "a": "20:00",
+          "source": "https://trevou-treguignec.bzh/animaux-sur-les-plages-preserver-ensemble-la-qualite-de-notre-littoral-2/"
+        },
+        {
+          "statut": "laisse",
+          "source": "https://trevou-treguignec.bzh/animaux-sur-les-plages-preserver-ensemble-la-qualite-de-notre-littoral-2/"
+        }
+      ]
+    },
+    {
+      "nom": "Abords de Port Le Goff",
+      "plages": [
+        "r5479045"
+      ],
+      "regles": [
+        {
+          "statut": "laisse",
+          "source": "https://trevou-treguignec.bzh/animaux-sur-les-plages-preserver-ensemble-la-qualite-de-notre-littoral-2/"
+        }
+      ],
+      "note": "Le texte dit « les abords », accessibles toute l'année : il ne dit pas si la plage entière est comprise.",
+      "partielle": true
+    }
+  ],
+  "sources": [
+    {
+      "type": "mairie",
+      "url": "https://trevou-treguignec.bzh/animaux-sur-les-plages-preserver-ensemble-la-qualite-de-notre-littoral-2/",
+      "titre": "Animaux sur les plages : préserver ensemble la qualité de notre littoral",
+      "extrait": "Trestel et plage aux Choux : 1er mai-30 septembre, 8h-20h ; Royau, Poulpry : 15 juin-15 septembre.",
+      "date": "2026-06-25"
+    },
+    {
+      "type": "arrete",
+      "url": "https://trevou-treguignec.bzh/wp-content/uploads/2021/07/2021-07-le-21-ARRETE-reglementation-des-zones-de-baignade-modification.pdf",
+      "titre": "Arrêté municipal permanent n° 2021-07-03-01, plage de Trestel (art. 13)",
+      "date": "2021-07-21",
+      "extrait": "Interdits du 1er mai au 30 septembre, 8h-20h ; ensuite tolérés en laisse hors sable sec."
+    }
+  ],
+  "note": "Les fiches touristiques donnent d'autres dates pour le Royau et Port Le Goff ; la mairie est retenue. À Trestel, l'arrêté permanent de 2021 limite la tolérance du soir au sable mouillé, ce que la page de 2026 ne répète pas. Une ancienne page de la mairie (locations saisonnières) donne 8h30-20h30 : écartée."
+}

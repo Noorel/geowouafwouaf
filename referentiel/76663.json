@@ -1,0 +1,32 @@
+{
+  "insee": "76663",
+  "nom": "Sassetot-le-Mauconduit",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [],
+  "zones": [
+    {
+      "nom": "Plage des Grandes Dalles",
+      "plages": [
+        "FRD2276663M076273"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "source": "https://www.saint-pierre-en-port.fr/wp-content/uploads/2024/06/Arrete-N°2015-04-015-plage-des-Grandes-Dalles.pdf"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "type": "arrete",
+      "url": "https://www.saint-pierre-en-port.fr/wp-content/uploads/2024/06/Arrete-N°2015-04-015-plage-des-Grandes-Dalles.pdf",
+      "titre": "Arrêté conjoint Saint-Pierre-en-Port / Sassetot n° 2015-04-015",
+      "date": "2015-04-02",
+      "extrait": "Présence d'animaux strictement interdite, même tenus en laisse"
+    }
+  ],
+  "note": "Petites Dalles : aucun texte retrouvé."
+}

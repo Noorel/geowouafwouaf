@@ -1,0 +1,42 @@
+{
+  "insee": "17094",
+  "nom": "Châtelaillon-Plage",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "interdit",
+      "du": "05-01",
+      "au": "10-30",
+      "source": "https://www.chatelaillonplage.fr/sur-la-plage-adoptons-les-bons-gestes"
+    },
+    {
+      "statut": "laisse",
+      "source": "https://www.chatelaillonplage.fr/sur-la-plage-adoptons-les-bons-gestes"
+    }
+  ],
+  "zones": [],
+  "sources": [
+    {
+      "type": "mairie",
+      "url": "https://www.chatelaillonplage.fr/sur-la-plage-adoptons-les-bons-gestes",
+      "titre": "Mairie de Châtelaillon-Plage, en bord de mer : les bons gestes",
+      "extrait": "Du 1er mai au 30 octobre, chiens non autorisés, même en laisse ; en laisse sinon."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://en.chatelaillon-plage-tourisme.com/your-stay/practical-information/",
+      "titre": "Office de tourisme de Châtelaillon-Plage, informations pratiques",
+      "extrait": "Animaux interdits sur les plages du 1er mai au 31 octobre"
+    },
+    {
+      "type": "autre",
+      "url": "https://www.lhebdo17.fr/actualite-9033-societe-a-chatelaillon-les-chiens-interdits-de-plage-jusqu-a-fin-octobre",
+      "titre": "L'Hebdo 17 : à Châtelaillon, les chiens interdits de plage jusqu'à fin octobre",
+      "date": "2026-06-24",
+      "extrait": "Interdits du 1er mai au 31 octobre ; en basse saison, « baladés en laisse »."
+    }
+  ],
+  "note": "La mairie donne le 30 octobre comme fin d'interdiction ; l'office de tourisme et la presse locale (juin 2026) disent le 31. Page de la mairie sans date, mais postérieure à juillet 2025 (elle cite l'interdiction de fumer). Arrêté non trouvé."
+}

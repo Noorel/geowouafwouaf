@@ -1,0 +1,72 @@
+{
+  "insee": "50003",
+  "nom": "Agon-Coutainville",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "interdit",
+      "du": "07-01",
+      "au": "08-31",
+      "condition": "Selon l'office de tourisme ; l'arrêté n'interdit que le secteur école de voile - la Poulette",
+      "source": "https://tourisme-coutances.fr/app/uploads/coutances/2024/12/GUIDE-TOUTOURISME-20P-2024-BD.pdf"
+    },
+    {
+      "statut": "laisse",
+      "source": "https://tourisme-coutances.fr/app/uploads/coutances/2024/12/GUIDE-TOUTOURISME-20P-2024-BD.pdf"
+    }
+  ],
+  "zones": [
+    {
+      "nom": "Plages entre l'école de voile et la Poulette (dont plage du Centre)",
+      "plages": [
+        "w195421511"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "07-01",
+          "au": "08-31",
+          "source": "https://www.agoncoutainville.fr/wp-content/uploads/2018/07/Arrete-permanent-pour-la-circulation-des-chiens-sur-les-plages-de-la-commune-dAgon-Coutainville.pdf"
+        },
+        {
+          "statut": "laisse",
+          "source": "https://tourisme-coutances.fr/app/uploads/coutances/2024/12/GUIDE-TOUTOURISME-20P-2024-BD.pdf"
+        }
+      ],
+      "note": "Le tracé de la carte s'étend bien au-delà de ce secteur. Hors été l'arrêté est muet ; l'office de tourisme demande la laisse.",
+      "partielle": true
+    },
+    {
+      "nom": "Pointe d'Agon",
+      "plages": [
+        "w945711373"
+      ],
+      "regles": [
+        {
+          "statut": "laisse",
+          "source": "https://tourisme-coutances.fr/app/uploads/coutances/2024/12/GUIDE-TOUTOURISME-20P-2024-BD.pdf"
+        }
+      ],
+      "note": "Source secondaire (office de tourisme) ; laisse, hors zone de pâturage."
+    }
+  ],
+  "sources": [
+    {
+      "type": "arrete",
+      "url": "https://www.agoncoutainville.fr/wp-content/uploads/2018/07/Arrete-permanent-pour-la-circulation-des-chiens-sur-les-plages-de-la-commune-dAgon-Coutainville.pdf",
+      "titre": "Arrêté 180/2023, circulation des chiens sur les plages",
+      "date": "2023-06-09",
+      "extrait": "Interdits entre l'école de voile et la Poulette du 1er juillet au 31 août."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://tourisme-coutances.fr/app/uploads/coutances/2024/12/GUIDE-TOUTOURISME-20P-2024-BD.pdf",
+      "titre": "Coutances Tourisme, guide Toutourisme 2024",
+      "date": "2024",
+      "extrait": "Plages : en laisse, sauf du 1er juillet au 31 août. Pointe d'Agon : en laisse, hors pâturage."
+    }
+  ],
+  "note": "Seconde lecture : l'interdiction de l'arrêté est limitée à une portion ; ailleurs, seule la règle de l'office de tourisme est connue."
+}

@@ -1,0 +1,105 @@
+{
+  "insee": "98832",
+  "nom": "Yaté",
+  "fiabilite": "indicatif",
+  "verifieLe": "2026-12-24",
+  "regles": [],
+  "zones": [
+    {
+      "nom": "Plage du Gîte Iya",
+      "plages": [
+        "w165190686"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "source": "https://www.nouvellecaledonie.travel/offres/plage-du-gite-iya-yate-fr-5851904/"
+        }
+      ],
+      "note": "Plage rattachée par position : elle commence à une trentaine de mètres du gîte (coordonnées de la fiche et OpenStreetMap)."
+    },
+    {
+      "nom": "Plage du Gîte St Gabriel",
+      "plages": [],
+      "regles": [
+        {
+          "statut": "interdit",
+          "source": "https://www.nouvellecaledonie.travel/offres/plage-du-gite-st-gabriel-yate-fr-5900021/"
+        }
+      ]
+    },
+    {
+      "nom": "Baie de Port-Boisé",
+      "plages": [],
+      "regles": [
+        {
+          "statut": "interdit",
+          "source": "https://www.nouvellecaledonie.travel/offres/baie-de-port-boise-yate-fr-5899925/"
+        }
+      ]
+    },
+    {
+      "nom": "Îlot Nouaré",
+      "plages": [],
+      "regles": [
+        {
+          "statut": "interdit",
+          "source": "https://www.nouvellecaledonie.travel/offres/ilot-nouare-yate-fr-5900026/"
+        }
+      ]
+    },
+    {
+      "nom": "Parc naturel de la Côte Oubliée",
+      "plages": [],
+      "regles": [
+        {
+          "statut": "interdit",
+          "condition": "En période de ponte et d'éclosion des tortues (dates non précisées)",
+          "source": "https://www.nouvellecaledonie.travel/offres/parc-naturel-de-la-cote-oubliee-yate-fr-5899825/"
+        }
+      ],
+      "note": "La même fiche porte aussi la mention générale « Animaux non acceptés », sans période."
+    }
+  ],
+  "sources": [
+    {
+      "type": "autre",
+      "url": "https://www.province-sud.nc/codenvweb/codenv/CodenvArticle/static/pdf",
+      "titre": "Code de l'environnement de la province Sud (version en ligne de la province, modifiée jusqu'en mars 2026)",
+      "date": "2026-03",
+      "extrait": "Art. 240-3 : perturbation intentionnelle, « l'introduction de chiens sur les sites et en période de ponte et d'émergences »."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://www.nouvellecaledonie.travel/offres/plage-du-gite-iya-yate-fr-5851904/",
+      "titre": "Nouvelle-Calédonie Tourisme : Plage du Gîte Iya (Yaté)",
+      "extrait": "Prestations : « Animaux non acceptés »."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://www.nouvellecaledonie.travel/offres/plage-du-gite-st-gabriel-yate-fr-5900021/",
+      "titre": "Nouvelle-Calédonie Tourisme : Plage du Gîte St Gabriel (Yaté)",
+      "extrait": "Prestations : « Animaux non acceptés »."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://www.nouvellecaledonie.travel/offres/baie-de-port-boise-yate-fr-5899925/",
+      "titre": "Nouvelle-Calédonie Tourisme : Baie de Port-Boisé (Yaté)",
+      "extrait": "Prestations : « Animaux non acceptés »."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://www.nouvellecaledonie.travel/offres/ilot-nouare-yate-fr-5900026/",
+      "titre": "Nouvelle-Calédonie Tourisme : Îlot Nouaré (Yaté)",
+      "extrait": "Prestations : « Animaux non acceptés »."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://www.nouvellecaledonie.travel/offres/parc-naturel-de-la-cote-oubliee-yate-fr-5899825/",
+      "titre": "Nouvelle-Calédonie Tourisme : Parc naturel de la Côte Oubliée (Yaté)",
+      "extrait": "« En période de ponte des tortues et d'éclosion, les chiens sont strictement interdits. »"
+    }
+  ],
+  "note": "Aucun arrêté municipal trouvé, aucun site de mairie à l'adresse usuelle. Les règles viennent des fiches de l'office de tourisme : simple mention « Animaux non acceptés », sans texte ni période, sauf pour la Côte Oubliée. Plage du camping Pierre Atti non retenue : sa fiche dit « Animaux non acceptés », celle du camping qui y donne accès les admet en laisse. Parc provincial de la Rivière Bleue : animaux interdits selon l'office, mais aucune plage n'y est citée. Le code provincial (art. 240-3) interdit d'introduire des chiens sur les sites et en période de ponte des tortues ou de reproduction des oiseaux marins, sites non listés. Recherche du site de la mairie (24/12/2026) : aucun site officiel trouvé, seulement des annuaires privés.",
+  "reluLe": "2026-12-24"
+}

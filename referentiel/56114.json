@@ -1,0 +1,39 @@
+{
+  "insee": "56114",
+  "nom": "Locmaria",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "interdit",
+      "du": "05-01",
+      "au": "09-30",
+      "de": "13:00",
+      "a": "19:00",
+      "source": "https://www.locmaria-belle-ile.fr/images/vie_locale/Arrt_rglementant_les_activits_sur_les_plages_de_la_commune.pdf"
+    },
+    {
+      "statut": "autorise",
+      "implicite": true,
+      "source": "https://www.locmaria-belle-ile.fr/images/vie_locale/Arrt_rglementant_les_activits_sur_les_plages_de_la_commune.pdf"
+    }
+  ],
+  "zones": [],
+  "sources": [
+    {
+      "type": "arrete",
+      "url": "https://www.locmaria-belle-ile.fr/images/vie_locale/Arrt_rglementant_les_activits_sur_les_plages_de_la_commune.pdf",
+      "titre": "Arrêté municipal n° 2022-027 réglementant les activités sur les plages de Locmaria",
+      "date": "2022-06-20",
+      "extrait": "Art. 3 : « Les chiens mêmes tenus en laisse sont interdits sur toutes les plages […] entre 13h et 19h », du 1er mai au 30 septembre."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://www.belle-ile.com/decouvrir/une-escale-au-top/une-ile-qui-a-du-chien/",
+      "titre": "Office de tourisme de Belle-Île : une île qui a du chien",
+      "extrait": "Du 1er mai au 30 septembre : avant 11h (Palais), 13h (Locmaria, Sauzon), après 19h."
+    }
+  ],
+  "note": "L'office de tourisme confirme : chiens bienvenus avant 13 h et après 19 h en saison. L'arrêté ne dit rien des autres moments. Déjections à ramasser (art. 6).",
+  "reluLe": "2026-12-24"
+}

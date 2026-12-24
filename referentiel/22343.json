@@ -1,0 +1,66 @@
+{
+  "insee": "22343",
+  "nom": "Trébeurden",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "interdit",
+      "du": "05-01",
+      "au": "09-30",
+      "source": "https://www.trebeurden.fr/wp-content/uploads/2026/07/20260804-arreteplages.pdf"
+    },
+    {
+      "statut": "laisse",
+      "du": "10-01",
+      "au": "04-30",
+      "condition": "uniquement à marée basse",
+      "source": "https://www.trebeurden.fr/wp-content/uploads/2026/07/20260804-arreteplages.pdf"
+    }
+  ],
+  "zones": [
+    {
+      "nom": "Plage de Notenno",
+      "plages": [],
+      "regles": [
+        {
+          "statut": "autorise",
+          "source": "https://www.trebeurden.fr/wp-content/uploads/2026/07/20260804-arreteplages.pdf"
+        }
+      ],
+      "note": "Sous la surveillance du maître, à distance maîtrisable. Pas d'identifiant certain : l'arrêté la cite entre Toéno et Mouton, où la carte a deux plages sans nom."
+    },
+    {
+      "nom": "Île Molène",
+      "plages": ["w228475819", "w228475963"],
+      "regles": [
+        {
+          "statut": "interdit",
+          "source": "https://www.trebeurden.fr/wp-content/uploads/2026/07/20260804-arreteplages.pdf"
+        }
+      ],
+      "note": "Art. 21.1 : chiens interdits sur l'île."
+    },
+    {
+      "nom": "Île Milliau",
+      "plages": [],
+      "regles": [
+        {
+          "statut": "laisse",
+          "source": "https://www.trebeurden.fr/wp-content/uploads/2026/07/20260804-arreteplages.pdf"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "type": "arrete",
+      "url": "https://www.trebeurden.fr/wp-content/uploads/2026/07/20260804-arreteplages.pdf",
+      "titre": "Arrêté municipal, baignade, plages et espaces naturels (art. 14 et 21)",
+      "date": "2026-07-29",
+      "extrait": "Interdits du 1er mai au 30 septembre sauf Notenno ; sinon laisse à marée basse."
+    }
+  ],
+  "note": "Arrêté signé le 29 juillet 2026, transmis en préfecture le 4 août 2026 ; il abroge les arrêtés antérieurs sur les plages."
+}

@@ -1,0 +1,104 @@
+{
+ "insee": "64122",
+ "nom": "Biarritz",
+ "fiabilite": "verifie",
+ "verifieLe": "2026-12-24",
+ "reluLe": "2026-12-24",
+ "regles": [
+  {
+   "statut": "interdit",
+   "du": "05-01",
+   "au": "09-30",
+   "source": "https://www.biarritz.fr/fileadmin/mediatheque/Actes_administratifs/ACCES_CHIENS_SUR_LES_PLAGES.pdf"
+  },
+  {
+   "statut": "interdit",
+   "de": "11:00",
+   "a": "18:00",
+   "source": "https://www.biarritz.fr/fileadmin/mediatheque/Actes_administratifs/ACCES_CHIENS_SUR_LES_PLAGES.pdf"
+  },
+  {
+   "statut": "laisse",
+   "de": "09:00",
+   "a": "11:00",
+   "source": "https://www.biarritz.fr/fileadmin/mediatheque/Actes_administratifs/ACCES_CHIENS_SUR_LES_PLAGES.pdf"
+  },
+  {
+   "statut": "autorise",
+   "source": "https://www.biarritz.fr/fileadmin/mediatheque/Actes_administratifs/ACCES_CHIENS_SUR_LES_PLAGES.pdf"
+  }
+ ],
+ "zones": [
+  {
+   "nom": "Grande Plage",
+   "plages": [
+    "w156866423"
+   ],
+   "regles": [
+    {
+     "statut": "interdit",
+     "du": "04-01",
+     "au": "10-31",
+     "source": "https://www.biarritz.fr/fileadmin/mediatheque/Actes_administratifs/ACCES_CHIENS_SUR_LES_PLAGES.pdf"
+    },
+    {
+     "statut": "interdit",
+     "de": "11:00",
+     "a": "18:00",
+     "source": "https://www.biarritz.fr/fileadmin/mediatheque/Actes_administratifs/ACCES_CHIENS_SUR_LES_PLAGES.pdf"
+    },
+    {
+     "statut": "laisse",
+     "de": "09:00",
+     "a": "11:00",
+     "source": "https://www.biarritz.fr/fileadmin/mediatheque/Actes_administratifs/ACCES_CHIENS_SUR_LES_PLAGES.pdf"
+    },
+    {
+     "statut": "autorise",
+     "source": "https://www.biarritz.fr/fileadmin/mediatheque/Actes_administratifs/ACCES_CHIENS_SUR_LES_PLAGES.pdf"
+    }
+   ]
+  },
+  {
+   "nom": "Plage du Miramar",
+   "plages": [
+    "w121230997",
+    "w156866495"
+   ],
+   "regles": [
+    {
+     "statut": "interdit",
+     "du": "04-01",
+     "au": "10-31",
+     "source": "https://www.biarritz.fr/fileadmin/mediatheque/Actes_administratifs/ACCES_CHIENS_SUR_LES_PLAGES.pdf"
+    },
+    {
+     "statut": "interdit",
+     "de": "11:00",
+     "a": "18:00",
+     "source": "https://www.biarritz.fr/fileadmin/mediatheque/Actes_administratifs/ACCES_CHIENS_SUR_LES_PLAGES.pdf"
+    },
+    {
+     "statut": "laisse",
+     "de": "09:00",
+     "a": "11:00",
+     "source": "https://www.biarritz.fr/fileadmin/mediatheque/Actes_administratifs/ACCES_CHIENS_SUR_LES_PLAGES.pdf"
+    },
+    {
+     "statut": "autorise",
+     "source": "https://www.biarritz.fr/fileadmin/mediatheque/Actes_administratifs/ACCES_CHIENS_SUR_LES_PLAGES.pdf"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "type": "arrete",
+   "url": "https://www.biarritz.fr/fileadmin/mediatheque/Actes_administratifs/ACCES_CHIENS_SUR_LES_PLAGES.pdf",
+   "titre": "Arrêté municipal n° 014666, accès des chiens sur les plages",
+   "date": "2023-12-01",
+   "extrait": "Interdits 24h/24 pendant la surveillance ; sinon libres 18h-9h, laisse 9h-11h, interdits 11h-18h."
+  }
+ ],
+ "note": "Arrêté permanent. Grande Plage et Miramar : interdits du 1er avril au 31 octobre ; autres plages : du 1er mai au 30 septembre. Un article de Destination Biarritz donne à tort le 30 septembre pour la Grande Plage. Les fiches tourisme64.com du Miramar et du Port Vieux écrivent « interdits toute l'année » : l'arrêté prime."
+}

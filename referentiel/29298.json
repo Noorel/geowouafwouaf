@@ -1,0 +1,68 @@
+{
+  "insee": "29298",
+  "nom": "Tréogat",
+  "fiabilite": "indicatif",
+  "verifieLe": "2026-12-24",
+  "regles": [],
+  "zones": [
+    {
+      "nom": "Plage de Kerbinigou",
+      "plages": [
+        "FRH0229298M029757"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "06-01",
+          "au": "09-30",
+          "source": "https://www.destination-paysbigouden.com/en/offers/plage-de-kerbinigou-treogat-en-6159373"
+        },
+        {
+          "statut": "laisse",
+          "source": "https://www.destination-paysbigouden.com/en/offers/plage-de-kerbinigou-treogat-en-6159373"
+        }
+      ]
+    },
+    {
+      "nom": "Zone de protection de biotope du gravelot, au droit des étangs de Kergalan et de Trunvel",
+      "plages": [],
+      "partielle": true,
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "06-01",
+          "au": "09-30",
+          "source": "https://www.treogat.fr/vivre-a-treogat/environnement/zone-de-protection-de-biotope-pour-le-gravelot-a-collier-interrompu/"
+        },
+        {
+          "statut": "laisse",
+          "du": "03-01",
+          "au": "05-31",
+          "source": "https://www.treogat.fr/vivre-a-treogat/environnement/zone-de-protection-de-biotope-pour-le-gravelot-a-collier-interrompu/"
+        },
+        {
+          "statut": "autorise",
+          "implicite": true,
+          "source": "https://www.treogat.fr/vivre-a-treogat/environnement/zone-de-protection-de-biotope-pour-le-gravelot-a-collier-interrompu/"
+        }
+      ],
+      "note": "Quarante hectares sur Plovan et Tréogat ; accès interdit à tous dans les enclos de nidification. Limites exactes non lues."
+    }
+  ],
+  "sources": [
+    {
+      "type": "office-tourisme",
+      "url": "https://www.destination-paysbigouden.com/en/offers/plage-de-kerbinigou-treogat-en-6159373",
+      "titre": "Office de tourisme du Pays Bigouden, plage de Kerbinigou",
+      "extrait": "Interdits du 1er juin au 30 septembre ; en laisse le reste de l'année."
+    },
+    {
+      "type": "mairie",
+      "url": "https://www.treogat.fr/vivre-a-treogat/environnement/zone-de-protection-de-biotope-pour-le-gravelot-a-collier-interrompu/",
+      "titre": "Mairie de Tréogat, protection du gravelot à collier interrompu",
+      "extrait": "Chiens en laisse du 1er mars au 31 mai, interdits du 1er juin au 30 septembre."
+    }
+  ],
+  "note": "Aucun arrêté municipal retrouvé, y compris dans la compilation du Pays bigouden (septembre 2026). La page de l'office de tourisme ne vise que Kerbinigou et renvoie, pour l'été, à la règle départementale (arrêté préfectoral de 2018, fiche du 29), qui s'applique aussi au reste de la commune. À la relecture, la laisse a été limitée à Kerbinigou et l'interdiction d'été inscrite. La mairie décrit une zone de protection de biotope créée par arrêté préfectoral, dont le texte n'a pas été lu. Mêmes périodes que l'arrêté municipal de Plovan (2022) sur la plage voisine.",
+  "reluLe": "2026-12-24"
+}

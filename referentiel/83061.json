@@ -1,0 +1,140 @@
+{
+  "insee": "83061",
+  "nom": "Fréjus",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "interdit",
+      "du": "06-01",
+      "au": "09-20",
+      "source": "https://www.ville-frejus.fr/wp-content/uploads/2026/06/2026-1797-1.pdf"
+    },
+    {
+      "statut": "interdit",
+      "condition": "Arrêté pris pour la saison estivale 2026 ; son article 10 ne donne pas de dates et rien n'est dit hors saison.",
+      "source": "https://www.ville-frejus.fr/wp-content/uploads/2026/06/2026-1797-1.pdf"
+    }
+  ],
+  "zones": [
+    {
+      "nom": "Zone des Esclamandes à l'ouest du chenal K",
+      "plages": [
+        "w339192637"
+      ],
+      "partielle": true,
+      "regles": [
+        {
+          "statut": "laisse",
+          "du": "06-01",
+          "au": "09-20",
+          "source": "https://www.ville-frejus.fr/wp-content/uploads/2026/06/2026-1797-1.pdf"
+        },
+        {
+          "statut": "laisse",
+          "condition": "Arrêté pris pour la saison estivale 2026 ; son article 10 ne donne pas de dates et rien n'est dit hors saison.",
+          "source": "https://www.ville-frejus.fr/wp-content/uploads/2026/06/2026-1797-1.pdf"
+        }
+      ],
+      "note": "Portion délimitée par panneaux.",
+      "entre": [
+        [
+          6.73174,
+          43.40309
+        ],
+        [
+          6.731,
+          43.40212
+        ]
+      ],
+      "repere": "espace « animaux tenus en laisse » du plan de balisage 2026, juste à l'ouest du chenal K"
+    },
+    {
+      "nom": "Zone naturiste des Esclamandes, à 110 m à l'est du chenal K",
+      "plages": [
+        "w49781780"
+      ],
+      "partielle": true,
+      "regles": [
+        {
+          "statut": "laisse",
+          "du": "06-01",
+          "au": "09-20",
+          "source": "https://www.ville-frejus.fr/wp-content/uploads/2026/06/2026-1797-1.pdf"
+        },
+        {
+          "statut": "laisse",
+          "condition": "Arrêté pris pour la saison estivale 2026 ; son article 10 ne donne pas de dates et rien n'est dit hors saison.",
+          "source": "https://www.ville-frejus.fr/wp-content/uploads/2026/06/2026-1797-1.pdf"
+        }
+      ],
+      "note": "Portion délimitée par panneaux.",
+      "entre": [
+        [
+          6.73254,
+          43.40431
+        ],
+        [
+          6.73322,
+          43.40556
+        ]
+      ],
+      "repere": "à 110 m à l'est du chenal K, sur les 150 m de la zone naturiste (arrêté 2026-1797, art. 10 et 13)"
+    },
+    {
+      "nom": "Base Nature, entre le chenal I (planches tractées) et le poste de secours n° 6 « Pacha »",
+      "plages": [
+        "w135326900"
+      ],
+      "partielle": true,
+      "regles": [
+        {
+          "statut": "laisse",
+          "du": "06-01",
+          "au": "09-20",
+          "source": "https://www.ville-frejus.fr/wp-content/uploads/2026/06/2026-1797-1.pdf"
+        },
+        {
+          "statut": "laisse",
+          "condition": "Arrêté pris pour la saison estivale 2026 ; son article 10 ne donne pas de dates et rien n'est dit hors saison.",
+          "source": "https://www.ville-frejus.fr/wp-content/uploads/2026/06/2026-1797-1.pdf"
+        }
+      ],
+      "entre": [
+        [
+          6.73926,
+          43.41239
+        ],
+        [
+          6.73817,
+          43.41115
+        ]
+      ],
+      "repere": "espace « animaux tenus en laisse » du plan de balisage 2026, entre le chenal I et le chenal H"
+    }
+  ],
+  "sources": [
+    {
+      "type": "arrete",
+      "url": "https://www.ville-frejus.fr/wp-content/uploads/2026/06/2026-1797-1.pdf",
+      "titre": "Arrêté municipal n° 2026-1797, sécurité des plages, saison estivale 2026 (art. 10)",
+      "date": "2026-06",
+      "extrait": "Plages et calanques interdites aux chiens, sauf trois portions, en laisse."
+    },
+    {
+      "type": "mairie",
+      "url": "https://www.ville-frejus.fr/decouvrir/environnement/les-plages/",
+      "titre": "Les plages (Ville de Fréjus)",
+      "extrait": "Sur la plage sauvage, une zone autorisée aux chiens en laisse près du poste de l'Argens."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://cotedazurfrance.fr/offres/plage-du-pacha-frejus-fr-4758314/",
+      "titre": "Plage du Pacha (Côte d'Azur France)",
+      "date": "2025-09-04",
+      "extrait": "Plage réservée aux chiens, au bout de la Base Nature."
+    }
+  ],
+  "note": "Période du 1er juin au 20 septembre : celle de la surveillance 2026 fixée par l'article 1, l'article 10 sur les chiens étant sans dates. La page de la mairie situe la zone canine près du poste de l'Argens et l'office de tourisme à la plage du Pacha, ce qui rejoint la zone de la Base Nature."
+}

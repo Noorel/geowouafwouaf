@@ -1,0 +1,36 @@
+{
+  "insee": "56062",
+  "nom": "Gâvres",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "interdit",
+      "du": "06-01",
+      "au": "09-30",
+      "source": "https://www.gavres.fr/wp-content/uploads/2026/03/arrete-interdiction-chiens.pdf"
+    },
+    {
+      "statut": "laisse",
+      "source": "https://www.lorientbretagnesudtourisme.fr/fr/experiences/que-faire-avec-mon-chien-a-lorient-bretagne-sud/"
+    }
+  ],
+  "zones": [],
+  "sources": [
+    {
+      "type": "arrete",
+      "url": "https://www.gavres.fr/wp-content/uploads/2026/03/arrete-interdiction-chiens.pdf",
+      "titre": "Arrêté du 27 février 2026 : circulation des chiens sur les plages",
+      "date": "2026-02-27",
+      "extrait": "Interdits, tenus en laisse ou non, de début juin à fin septembre."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://www.lorientbretagnesudtourisme.fr/fr/experiences/que-faire-avec-mon-chien-a-lorient-bretagne-sud/",
+      "titre": "Lorient Bretagne Sud : que faire avec mon chien",
+      "extrait": "Gâvres : du 1er juin au 30 septembre ; en règle générale, en laisse hors saison."
+    }
+  ],
+  "note": "Seconde lecture : arrêté de 2026 trouvé, il abroge celui du 7 septembre 2012. Il ne dit rien hors période ; la laisse vient de l'office de tourisme."
+}

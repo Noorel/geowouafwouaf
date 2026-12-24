@@ -1,0 +1,154 @@
+{
+  "insee": "33193",
+  "nom": "Grayan-et-l'Hôpital",
+  "fiabilite": "indicatif",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [],
+  "zones": [
+    {
+      "nom": "Plage du Gurp, hors zone réglementée",
+      "plages": [
+        "w1318771679"
+      ],
+      "regles": [
+        {
+          "statut": "laisse",
+          "source": "https://www.medocpleinsud.com/plages-ou-les-chiens-sont-acceptes-medoc/"
+        }
+      ]
+    },
+    {
+      "nom": "Plage centrale et plage Sud (Euronat), hors zones réglementées",
+      "plages": [
+        "w160781413"
+      ],
+      "regles": [
+        {
+          "statut": "laisse",
+          "source": "https://www.medocpleinsud.com/plages-ou-les-chiens-sont-acceptes-medoc/"
+        }
+      ]
+    },
+    {
+      "nom": "Zone réglementée du Gurp (250 m de part et d'autre du poste de secours)",
+      "plages": [
+        "w1318771679"
+      ],
+      "partielle": true,
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "06-15",
+          "au": "09-14",
+          "source": "https://www.grayan.fr/ad_attachment/arr%C3%AAt%C3%A9%20plage%20gurp%20202543D%20(1).pdf"
+        },
+        {
+          "statut": "laisse",
+          "source": "https://www.medocpleinsud.com/plages-ou-les-chiens-sont-acceptes-medoc/"
+        }
+      ],
+      "entre": [
+        [
+          -1.15279,
+          45.43651
+        ],
+        [
+          -1.15446,
+          45.43217
+        ]
+      ],
+      "repere": "Poste de secours du Gurp (OpenStreetMap) ; 250 m de chaque côté selon l'arrêté 2025-43D"
+    },
+    {
+      "nom": "Zone réglementée d'Euronat centre (250 m de part et d'autre du poste de secours)",
+      "plages": [
+        "w160781413"
+      ],
+      "partielle": true,
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "06-15",
+          "au": "09-14",
+          "source": "https://www.grayan.fr/ad_attachment/arr%C3%AAt%C3%A9%20plage%20Euronat%20centre%20202541D.pdf"
+        },
+        {
+          "statut": "laisse",
+          "source": "https://www.medocpleinsud.com/plages-ou-les-chiens-sont-acceptes-medoc/"
+        }
+      ],
+      "entre": [
+        [
+          -1.15931,
+          45.4187
+        ],
+        [
+          -1.16029,
+          45.41425
+        ]
+      ],
+      "repere": "Poste MNS de la plage Centrale (plan Euronat, photo IGN) ; 250 m de chaque côté selon l'arrêté 2025-41D"
+    },
+    {
+      "nom": "Zone réglementée d'Euronat sud (250 m de part et d'autre du poste de secours)",
+      "plages": [
+        "w160781413"
+      ],
+      "partielle": true,
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "07-01",
+          "au": "08-31",
+          "source": "https://www.grayan.fr/ad_attachment/arr%C3%AAt%C3%A9%20plage%20Euronat%20sud%20202542D%20(1).pdf"
+        },
+        {
+          "statut": "laisse",
+          "source": "https://www.medocpleinsud.com/plages-ou-les-chiens-sont-acceptes-medoc/"
+        }
+      ],
+      "entre": [
+        [
+          -1.16058,
+          45.41176
+        ],
+        [
+          -1.16077,
+          45.40726
+        ]
+      ],
+      "repere": "Poste MNS de la plage Sud (plan Euronat, photo IGN) ; 250 m de chaque côté selon l'arrêté 2025-42D"
+    }
+  ],
+  "sources": [
+    {
+      "type": "office-tourisme",
+      "url": "https://www.medocpleinsud.com/plages-ou-les-chiens-sont-acceptes-medoc/",
+      "titre": "OT Médoc Plein Sud : plages autorisées aux chiens (informations recueillies auprès des mairies)",
+      "extrait": "Gurp, plage centrale et plage Sud : tolérés en laisse hors zones réglementées."
+    },
+    {
+      "type": "arrete",
+      "url": "https://www.grayan.fr/ad_attachment/arr%C3%AAt%C3%A9%20plage%20gurp%20202543D%20(1).pdf",
+      "titre": "Arrêté 2025-43D : baignades, plage du Gurp",
+      "date": "2025",
+      "extrait": "Zone réglementée : interdit de faire circuler les chiens, même tenus en laisse."
+    },
+    {
+      "type": "arrete",
+      "url": "https://www.grayan.fr/ad_attachment/arr%C3%AAt%C3%A9%20plage%20Euronat%20centre%20202541D.pdf",
+      "titre": "Arrêté 2025-41D : baignades, plage d'Euronat centre",
+      "date": "2025",
+      "extrait": "Zone réglementée : interdit de faire circuler les chiens, même tenus en laisse."
+    },
+    {
+      "type": "arrete",
+      "url": "https://www.grayan.fr/ad_attachment/arr%C3%AAt%C3%A9%20plage%20Euronat%20sud%20202542D%20(1).pdf",
+      "titre": "Arrêté 2025-42D : baignades, plage d'Euronat sud",
+      "date": "2025",
+      "extrait": "Zone réglementée : interdit de faire circuler les chiens, même tenus en laisse."
+    }
+  ],
+  "note": "Zones réglementées : dates de la saison 2025, aucun arrêté 2026 trouvé en ligne. Hors de ces zones, la laisse vient de l'office de tourisme. Les arrêtés nomment Euronat centre et Euronat sud, que l'office appelle plage centrale et plage Sud."
+}

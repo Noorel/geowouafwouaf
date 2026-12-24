@@ -1,0 +1,23 @@
+{
+  "insee": "97108",
+  "nom": "Capesterre-de-Marie-Galante",
+  "fiabilite": "indicatif",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "interdit",
+      "source": "https://www.ot-mariegalante.com/les-plages"
+    }
+  ],
+  "zones": [],
+  "sources": [
+    {
+      "type": "office-tourisme",
+      "url": "https://www.ot-mariegalante.com/les-plages",
+      "titre": "Office de tourisme de Marie-Galante : les plages",
+      "extrait": "L'accès aux plages est interdit aux animaux."
+    }
+  ],
+  "note": "Phrase valable pour toute l'île, sans période ni texte cité ; la page nomme Petite Anse, La Feuillère, Anse Feuillard et Les Galets. Arrêté non lu. Le site de la mairie liste un arrêté n° 46-24 « chiens dangereux », intitulé seul lu."
+}

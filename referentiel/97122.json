@@ -1,0 +1,69 @@
+{
+ "insee": "97122",
+ "nom": "Port-Louis",
+ "fiabilite": "indicatif",
+ "verifieLe": "2026-12-24",
+ "regles": [],
+ "zones": [
+  {
+   "nom": "Littoral urbain, de la plage au nord du port à la plage du Souffleur devant le cimetière",
+   "plages": [
+    "w58758708"
+   ],
+   "regles": [
+    {
+     "statut": "interdit",
+     "du": "10-01",
+     "au": "08-31",
+     "source": "https://www.karibinfo.com/news/guadeloupe-pas-de-chien-sur-les-plages-de-port-louis-sauf-la-nuit/"
+    },
+    {
+     "statut": "autorise",
+     "implicite": true,
+     "source": "https://www.karibinfo.com/news/guadeloupe-pas-de-chien-sur-les-plages-de-port-louis-sauf-la-nuit/"
+    }
+   ],
+   "note": "Vaut aussi pour les chiens en laisse, sur le sable et en mer. L'article ne dit rien de septembre. Plage située au sud du cimetière (position OpenStreetMap)."
+  },
+  {
+   "nom": "Après le cimetière jusqu'à la pointe d'Antigues",
+   "plages": [
+    "w383291870",
+    "w645333835"
+   ],
+   "regles": [
+    {
+     "statut": "autorise",
+     "du": "10-01",
+     "au": "08-31",
+     "de": "17:30",
+     "a": "07:00",
+     "condition": "Tolérance : promenade et baignade seulement en l'absence de baigneurs",
+     "source": "https://www.karibinfo.com/news/guadeloupe-pas-de-chien-sur-les-plages-de-port-louis-sauf-la-nuit/"
+    },
+    {
+     "statut": "interdit",
+     "du": "10-01",
+     "au": "08-31",
+     "source": "https://www.karibinfo.com/news/guadeloupe-pas-de-chien-sur-les-plages-de-port-louis-sauf-la-nuit/"
+    },
+    {
+     "statut": "autorise",
+     "implicite": true,
+     "source": "https://www.karibinfo.com/news/guadeloupe-pas-de-chien-sur-les-plages-de-port-louis-sauf-la-nuit/"
+    }
+   ],
+   "note": "Plages situées au nord du cimetière (position OpenStreetMap)."
+  }
+ ],
+ "sources": [
+  {
+   "type": "autre",
+   "url": "https://www.karibinfo.com/news/guadeloupe-pas-de-chien-sur-les-plages-de-port-louis-sauf-la-nuit/",
+   "titre": "KaribInfo, « Pas de chien sur les plages de Port-Louis… sauf la nuit ! »",
+   "date": "2025-03-20",
+   "extrait": "Chiens interdits du 1er octobre au 31 août sur le littoral urbain ; tolérance de 17 h 30 à 7 h au-delà du cimetière."
+  }
+ ],
+ "note": "Arrêté municipal rapporté par la presse, non retrouvé. Seconde lecture : l'article ne répète pas la période pour les plages situées après le cimetière ; celle du littoral urbain y est appliquée, à confirmer."
+}

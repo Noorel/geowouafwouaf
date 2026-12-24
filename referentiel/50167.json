@@ -1,0 +1,38 @@
+{
+  "insee": "50167",
+  "nom": "Dragey-Ronthon",
+  "fiabilite": "indicatif",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "interdit",
+      "du": "06-15",
+      "au": "09-15",
+      "source": "https://www.tendanceouest.com/actualite-438054-sud-manche-les-chiens-interdits-sur-certaines-plages-cet-ete"
+    },
+    {
+      "statut": "autorise",
+      "implicite": true,
+      "source": "https://www.tendanceouest.com/actualite-438054-sud-manche-les-chiens-interdits-sur-certaines-plages-cet-ete"
+    }
+  ],
+  "zones": [],
+  "sources": [
+    {
+      "type": "autre",
+      "url": "https://www.saintjeanlethomas.com/Une-plage-propre-pour-tous-preservons-la-qualite-de-nos-eaux-de-baignade_a1419.html",
+      "titre": "Information de la mairie voisine de Saint-Jean-le-Thomas",
+      "date": "2026-06-04",
+      "extrait": "Chiens interdits sur les plages de Dragey-Ronthon du 15 juin au 15 septembre"
+    },
+    {
+      "type": "autre",
+      "url": "https://www.tendanceouest.com/actualite-438054-sud-manche-les-chiens-interdits-sur-certaines-plages-cet-ete",
+      "titre": "Tendance Ouest : les chiens interdits sur certaines plages cet été",
+      "date": "2026-04-09",
+      "extrait": "Arrêté municipal : interdiction entre le 15 juin et le 15 septembre"
+    }
+  ],
+  "note": "Arrêté et site de la mairie de Dragey-Ronthon non trouvés."
+}

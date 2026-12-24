@@ -1,0 +1,78 @@
+{
+ "insee": "83137",
+ "nom": "Toulon",
+ "fiabilite": "verifie",
+ "verifieLe": "2026-12-24",
+ "reluLe": "2026-12-24",
+ "regles": [],
+ "zones": [
+  {
+   "nom": "Plages du Mourillon : pelouses et sable",
+   "plages": [
+    "w27334761",
+    "w832247315"
+   ],
+   "regles": [
+    {
+     "statut": "interdit",
+     "source": "https://toulon.fr/sites/default/files/2025-06/Info-Presse-Nouveaux-Usages-Mourillon.pdf"
+    }
+   ]
+  },
+  {
+   "nom": "Presqu'île au droit de l'anse Tabarly (circulation libre des chiens)",
+   "plages": [],
+   "partielle": true,
+   "regles": [
+    {
+     "statut": "autorise",
+     "source": "https://toulon.fr/sites/default/files/2025-06/Info-Presse-Nouveaux-Usages-Mourillon.pdf"
+    }
+   ],
+   "note": "Circulation libre autorisée toute l'année ; zone de baignade pour chiens sur la presqu'île."
+  },
+  {
+   "nom": "Caniplage de Pipady (bras de mer au pied du monument historique, clôturée)",
+   "plages": [],
+   "partielle": true,
+   "regles": [
+    {
+     "statut": "autorise",
+     "source": "https://toulon.fr/sites/default/files/2026-07/Communiqu%C3%A9-Presse-Inauguration-Caniplage-28072026.pdf"
+    }
+   ],
+   "note": "Ouverte en juillet 2026 ; chiens en liberté. Correspondance avec les points Pipady Est / Ouest non certaine."
+  }
+ ],
+ "sources": [
+  {
+   "type": "mairie",
+   "url": "https://toulon.fr/sites/default/files/2025-06/Info-Presse-Nouveaux-Usages-Mourillon.pdf",
+   "titre": "Nouveaux usages au Mourillon (Ville de Toulon)",
+   "date": "2025-06",
+   "extrait": "Chiens interdits, même en laisse, sur pelouses et sable des plages du Mourillon."
+  },
+  {
+   "type": "mairie",
+   "url": "https://toulon.fr/sites/default/files/2026-06/Communiqu%C3%A9-Presse-Lancement-Saison-Estivale.pdf",
+   "titre": "Lancement de la saison estivale (Ville de Toulon)",
+   "date": "2026-06",
+   "extrait": "Règlement 2025 maintenu ; chiens en laisse admis toute l'année sur la promenade Henri-Fabre."
+  },
+  {
+   "type": "mairie",
+   "url": "https://toulon.fr/sites/default/files/2026-07/Communiqu%C3%A9-Presse-Inauguration-Caniplage-28072026.pdf",
+   "titre": "Inauguration de la caniplage de Pipady (Ville de Toulon)",
+   "date": "2026-07-30",
+   "extrait": "Caniplage de Pipady clôturée, réservée à la baignade des chiens."
+  },
+  {
+   "type": "mairie",
+   "url": "https://toulon.fr/sites/default/files/2025-11/Lieux%20d%C3%A9di%C3%A9s%20aux%20chiens.pdf",
+   "titre": "Toulon, ville amie des chiens (dépliant de la Ville)",
+   "date": "2025-11",
+   "extrait": "Laisse obligatoire sur l'ensemble de la commune."
+  }
+ ],
+ "note": "Aucun texte lu ne dit si les chiens sont admis sur les autres plages (Mitre, Méjean, Pipady hors caniplage). La laisse est obligatoire sur toute la commune hors espaces canins. La promenade Henri-Fabre (en laisse) n'est pas une plage."
+}

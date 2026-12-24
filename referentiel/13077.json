@@ -1,0 +1,38 @@
+{
+ "insee": "13077",
+ "nom": "Port-de-Bouc",
+ "fiabilite": "indicatif",
+ "verifieLe": "2026-12-24",
+ "regles": [],
+ "zones": [
+  {
+   "nom": "Plage de Bottaï",
+   "plages": [
+    "FRL0413077M013080"
+   ],
+   "regles": [
+    {
+     "statut": "interdit",
+     "condition": "période non précisée par la source : vérifier l'affichage sur place",
+     "source": "https://www.myprovence.fr/les-guides/loisirs/paysages-de-provence/port-de-bouc/plage-de-bottai"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "type": "office-tourisme",
+   "url": "https://www.myprovence.fr/les-guides/loisirs/paysages-de-provence/port-de-bouc/plage-de-bottai",
+   "titre": "MyProvence (Provence Tourisme) : plage de Bottaï",
+   "extrait": "« Chien interdit. »"
+  },
+  {
+   "type": "office-tourisme",
+   "url": "https://provence-alpes-cotedazur.com/en/things-to-do/leisure-relaxation/all-relaxation-and-leisure-activities/plage-de-bottai-port-de-bouc-en-3310800/",
+   "titre": "Provence-Alpes-Côte d'Azur Tourisme : plage de Bottaï",
+   "extrait": "« Animals not accepted » (animaux non acceptés)."
+  }
+ ],
+ "note": "Bottaï : aucune période n'est donnée. Aigues Douces non codée : seule une fiche Frequence-Sud de 2013 dit « chiens interdits ». Bottaï : des guides tiers disent l'inverse ; la base touristique est retenue. Les fiches de Provence Tourisme et de la région reprennent la même base : une seule source. Arrêté municipal non trouvé.",
+ "reluLe": "2026-12-24"
+}

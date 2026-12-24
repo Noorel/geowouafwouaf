@@ -1,0 +1,36 @@
+{
+ "insee": "13021",
+ "nom": "Carry-le-Rouet",
+ "fiabilite": "verifie",
+ "verifieLe": "2026-12-24",
+ "reluLe": "2026-12-24",
+ "regles": [
+  {
+   "statut": "interdit",
+   "source": "https://mairie-carrylerouet.fr/wp-content/uploads/2026/06/am-plage-2026.pdf"
+  }
+ ],
+ "zones": [
+  {
+   "nom": "Plage « Blanche Calvet » : 140 m entre la digue de mise à l'eau de l'AVCR et le môle épi de la baie du Rouet (art. 15)",
+   "plages": [],
+   "regles": [
+    {
+     "statut": "laisse",
+     "source": "https://mairie-carrylerouet.fr/wp-content/uploads/2026/06/am-plage-2026.pdf"
+    }
+   ],
+   "note": "Seule plage où les chiens (et leur baignade) sont admis. Correspondance avec les plages de la carte non certaine : voir sur place le panneau bleu."
+  }
+ ],
+ "sources": [
+  {
+   "type": "arrete",
+   "url": "https://mairie-carrylerouet.fr/wp-content/uploads/2026/06/am-plage-2026.pdf",
+   "titre": "Arrêté n° 2026-191, police des plages et calanques, art. 15",
+   "date": "2026-06-04",
+   "extrait": "Chiens interdits sur toutes les plages et calanques, sauf Blanche Calvet en laisse."
+  }
+ ],
+ "note": "Chiens en laisse aussi admis sur le chemin côtier du Lézard ; interdits sur celui entre Cap Rousset et Eaux Salées. Aucune période fixée."
+}

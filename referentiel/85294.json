@@ -1,0 +1,291 @@
+{
+  "insee": "85294",
+  "nom": "La Tranche-sur-Mer",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "laisse",
+      "source": "https://www.latranchesurmer.fr/medias/2025/12/188-P-DG-Reglementation-des-activites-de-plages-de-surveillance-de-canotage-et-dusages-nautiques-et-commerciaux.pdf"
+    }
+  ],
+  "zones": [
+    {
+      "nom": "Zone de baignade surveillée, Plage de la Terrière (secteur mobile, entre les drapeaux)",
+      "plages": [
+        "n1723311736",
+        "w499904646"
+      ],
+      "partielle": true,
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "07-01",
+          "au": "08-31",
+          "source": "https://www.latranchesurmer.fr/medias/2025/12/188-P-DG-Reglementation-des-activites-de-plages-de-surveillance-de-canotage-et-dusages-nautiques-et-commerciaux.pdf",
+          "condition": "pendant l'ouverture des postes de secours, « de début juillet à fin août » selon la mairie"
+        },
+        {
+          "statut": "laisse",
+          "source": "https://www.latranchesurmer.fr/medias/2025/12/188-P-DG-Reglementation-des-activites-de-plages-de-surveillance-de-canotage-et-dusages-nautiques-et-commerciaux.pdf"
+        }
+      ],
+      "note": "L'arrêté ne donne pas de dates ; la mairie annonce des postes ouverts de début juillet à fin août."
+    },
+    {
+      "nom": "Zone de baignade surveillée, Plage du Corps de Garde (secteur mobile, entre les drapeaux)",
+      "plages": [],
+      "partielle": true,
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "07-01",
+          "au": "08-31",
+          "source": "https://www.latranchesurmer.fr/medias/2025/12/188-P-DG-Reglementation-des-activites-de-plages-de-surveillance-de-canotage-et-dusages-nautiques-et-commerciaux.pdf",
+          "condition": "pendant l'ouverture des postes de secours, « de début juillet à fin août » selon la mairie"
+        },
+        {
+          "statut": "laisse",
+          "source": "https://www.latranchesurmer.fr/medias/2025/12/188-P-DG-Reglementation-des-activites-de-plages-de-surveillance-de-canotage-et-dusages-nautiques-et-commerciaux.pdf"
+        }
+      ],
+      "note": "L'arrêté ne donne pas de dates ; la mairie annonce des postes ouverts de début juillet à fin août."
+    },
+    {
+      "nom": "Zone de baignade surveillée, Plage de la Marine (160 m)",
+      "plages": [],
+      "partielle": true,
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "07-01",
+          "au": "08-31",
+          "source": "https://www.latranchesurmer.fr/medias/2025/12/188-P-DG-Reglementation-des-activites-de-plages-de-surveillance-de-canotage-et-dusages-nautiques-et-commerciaux.pdf",
+          "condition": "pendant l'ouverture des postes de secours, « de début juillet à fin août » selon la mairie"
+        },
+        {
+          "statut": "laisse",
+          "source": "https://www.latranchesurmer.fr/medias/2025/12/188-P-DG-Reglementation-des-activites-de-plages-de-surveillance-de-canotage-et-dusages-nautiques-et-commerciaux.pdf"
+        }
+      ],
+      "note": "L'arrêté ne donne pas de dates ; la mairie annonce des postes ouverts de début juillet à fin août."
+    },
+    {
+      "nom": "Zone de baignade surveillée, Plage des Générelles (240 m)",
+      "plages": [
+        "w107576524"
+      ],
+      "partielle": true,
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "07-01",
+          "au": "08-31",
+          "source": "https://www.latranchesurmer.fr/medias/2025/12/188-P-DG-Reglementation-des-activites-de-plages-de-surveillance-de-canotage-et-dusages-nautiques-et-commerciaux.pdf",
+          "condition": "pendant l'ouverture des postes de secours, « de début juillet à fin août » selon la mairie"
+        },
+        {
+          "statut": "laisse",
+          "source": "https://www.latranchesurmer.fr/medias/2025/12/188-P-DG-Reglementation-des-activites-de-plages-de-surveillance-de-canotage-et-dusages-nautiques-et-commerciaux.pdf"
+        }
+      ],
+      "note": "L'arrêté ne donne pas de dates ; la mairie annonce des postes ouverts de début juillet à fin août."
+    },
+    {
+      "nom": "Zone de baignade surveillée, Plage Centrale (300 m)",
+      "plages": [
+        "w40297783"
+      ],
+      "partielle": true,
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "07-01",
+          "au": "08-31",
+          "source": "https://www.latranchesurmer.fr/medias/2025/12/188-P-DG-Reglementation-des-activites-de-plages-de-surveillance-de-canotage-et-dusages-nautiques-et-commerciaux.pdf",
+          "condition": "pendant l'ouverture des postes de secours, « de début juillet à fin août » selon la mairie"
+        },
+        {
+          "statut": "laisse",
+          "source": "https://www.latranchesurmer.fr/medias/2025/12/188-P-DG-Reglementation-des-activites-de-plages-de-surveillance-de-canotage-et-dusages-nautiques-et-commerciaux.pdf"
+        }
+      ],
+      "note": "L'arrêté ne donne pas de dates ; la mairie annonce des postes ouverts de début juillet à fin août.",
+      "entre": [
+        [
+          -1.43617,
+          46.34101
+        ],
+        [
+          -1.43315,
+          46.34271
+        ]
+      ],
+      "repere": "300 m de côte selon l'arrêté, centrés par hypothèse sur le poste de secours (BD TOPO IGN)"
+    },
+    {
+      "nom": "Zone de baignade surveillée, Plage Flandre-Dunkerque (120 m)",
+      "plages": [
+        "n8963734357",
+        "w111550691"
+      ],
+      "partielle": true,
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "07-01",
+          "au": "08-31",
+          "source": "https://www.latranchesurmer.fr/medias/2025/12/188-P-DG-Reglementation-des-activites-de-plages-de-surveillance-de-canotage-et-dusages-nautiques-et-commerciaux.pdf",
+          "condition": "pendant l'ouverture des postes de secours, « de début juillet à fin août » selon la mairie"
+        },
+        {
+          "statut": "laisse",
+          "source": "https://www.latranchesurmer.fr/medias/2025/12/188-P-DG-Reglementation-des-activites-de-plages-de-surveillance-de-canotage-et-dusages-nautiques-et-commerciaux.pdf"
+        }
+      ],
+      "note": "L'arrêté ne donne pas de dates ; la mairie annonce des postes ouverts de début juillet à fin août.",
+      "entre": [
+        [
+          -1.42232,
+          46.34734
+        ],
+        [
+          -1.42076,
+          46.34714
+        ]
+      ],
+      "repere": "120 m de côte selon l'arrêté, centrés par hypothèse sur le poste de secours (BD TOPO IGN)"
+    },
+    {
+      "nom": "Zone de baignade surveillée, Plage Clémenceau (240 m)",
+      "plages": [
+        "n8983316130",
+        "w293201983",
+        "w111550691"
+      ],
+      "partielle": true,
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "07-01",
+          "au": "08-31",
+          "source": "https://www.latranchesurmer.fr/medias/2025/12/188-P-DG-Reglementation-des-activites-de-plages-de-surveillance-de-canotage-et-dusages-nautiques-et-commerciaux.pdf",
+          "condition": "pendant l'ouverture des postes de secours, « de début juillet à fin août » selon la mairie"
+        },
+        {
+          "statut": "laisse",
+          "source": "https://www.latranchesurmer.fr/medias/2025/12/188-P-DG-Reglementation-des-activites-de-plages-de-surveillance-de-canotage-et-dusages-nautiques-et-commerciaux.pdf"
+        }
+      ],
+      "note": "L'arrêté ne donne pas de dates ; la mairie annonce des postes ouverts de début juillet à fin août.",
+      "entre": [
+        [
+          -1.41415,
+          46.34548
+        ],
+        [
+          -1.41135,
+          46.34451
+        ]
+      ],
+      "repere": "240 m de côte selon l'arrêté, centrés par hypothèse sur le poste de secours (BD TOPO IGN)"
+    },
+    {
+      "nom": "Zone de baignade surveillée, Plage Sainte-Anne (180 m)",
+      "plages": [
+        "w293201990"
+      ],
+      "partielle": true,
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "07-01",
+          "au": "08-31",
+          "source": "https://www.latranchesurmer.fr/medias/2025/12/188-P-DG-Reglementation-des-activites-de-plages-de-surveillance-de-canotage-et-dusages-nautiques-et-commerciaux.pdf",
+          "condition": "pendant l'ouverture des postes de secours, « de début juillet à fin août » selon la mairie"
+        },
+        {
+          "statut": "laisse",
+          "source": "https://www.latranchesurmer.fr/medias/2025/12/188-P-DG-Reglementation-des-activites-de-plages-de-surveillance-de-canotage-et-dusages-nautiques-et-commerciaux.pdf"
+        }
+      ],
+      "note": "L'arrêté ne donne pas de dates ; la mairie annonce des postes ouverts de début juillet à fin août."
+    },
+    {
+      "nom": "Zone de baignade surveillée, Plage de la Porte des Îles (200 m)",
+      "plages": [
+        "w293201993"
+      ],
+      "partielle": true,
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "07-01",
+          "au": "08-31",
+          "source": "https://www.latranchesurmer.fr/medias/2025/12/188-P-DG-Reglementation-des-activites-de-plages-de-surveillance-de-canotage-et-dusages-nautiques-et-commerciaux.pdf",
+          "condition": "pendant l'ouverture des postes de secours, « de début juillet à fin août » selon la mairie"
+        },
+        {
+          "statut": "laisse",
+          "source": "https://www.latranchesurmer.fr/medias/2025/12/188-P-DG-Reglementation-des-activites-de-plages-de-surveillance-de-canotage-et-dusages-nautiques-et-commerciaux.pdf"
+        }
+      ],
+      "note": "Une partie relève de la réserve naturelle de la Belle Henriette. En 2025, le préfet y interdisait les chiens sur la zone de baignade du 29 juin au 1er septembre, de 13 h à 19 h : vérifier l'arrêté de l'année.",
+      "entre": [
+        [
+          -1.38531,
+          46.34079
+        ],
+        [
+          -1.38284,
+          46.34138
+        ]
+      ],
+      "repere": "200 m de côte selon l'arrêté, centrés par hypothèse sur le poste de secours (BD TOPO IGN)"
+    },
+    {
+      "nom": "Plage de la Grière",
+      "plages": [
+        "w111550691"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "07-01",
+          "au": "08-31",
+          "condition": "pendant l'ouverture des postes de secours, « de début juillet à fin août » selon la mairie",
+          "source": "https://www.latranchesurmer.fr/label-pavillon-bleu-deurope/"
+        },
+        {
+          "statut": "laisse",
+          "source": "https://www.latranchesurmer.fr/medias/2025/12/188-P-DG-Reglementation-des-activites-de-plages-de-surveillance-de-canotage-et-dusages-nautiques-et-commerciaux.pdf"
+        }
+      ],
+      "note": "Labellisée Pavillon Bleu, mais sans zone de baignade surveillée dans l'arrêté."
+    }
+  ],
+  "sources": [
+    {
+      "type": "arrete",
+      "url": "https://www.latranchesurmer.fr/medias/2025/12/188-P-DG-Reglementation-des-activites-de-plages-de-surveillance-de-canotage-et-dusages-nautiques-et-commerciaux.pdf",
+      "titre": "Arrêté municipal 188-P-DG-2025, réglementation des activités de plage (article 8)",
+      "date": "2025-12-10",
+      "extrait": "chiens « interdits dans les zones de plages surveillées », « tolérés en dehors de ces zones », en laisse"
+    },
+    {
+      "type": "mairie",
+      "url": "https://www.latranchesurmer.fr/surveillance-des-plages/",
+      "titre": "Mairie de La Tranche-sur-Mer, surveillance des plages",
+      "extrait": "Postes ouverts de début juillet à fin août ; liste des neuf plages surveillées."
+    },
+    {
+      "type": "mairie",
+      "url": "https://www.latranchesurmer.fr/label-pavillon-bleu-deurope/",
+      "titre": "Mairie de La Tranche-sur-Mer, label Pavillon Bleu",
+      "date": "2026-08-05",
+      "extrait": "« les chiens sont interdits sur ces plages » (plages labellisées), sans dates"
+    }
+  ],
+  "note": "La mairie se contredit. L'arrêté de décembre 2025 admet les chiens en laisse hors des zones surveillées ; sa page Pavillon Bleu (modifiée en août 2026) les dit interdits sur les plages labellisées : Terrière, Corps de Garde, Générelles, Grande Plage, Flandre-Dunkerque, Grière, Sainte-Anne, Porte des Îles. L'arrêté est retenu ; l'été, suivre le panneau à l'entrée. Date de l'arrêté : celle du fichier publié par la mairie. L'arrêté ne dit pas si l'interdiction tombe hors des heures de surveillance. Des guides indiquent une surveillance plus longue à la Terrière (de la Pentecôte à mi-septembre)."
+}

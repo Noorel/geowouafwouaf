@@ -1,0 +1,25 @@
+{
+  "insee": "76515",
+  "nom": "Quiberville-sur-Mer",
+  "fiabilite": "indicatif",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "laisse",
+      "condition": "L'été, hors zone de baignade",
+      "source": "https://www.tendanceouest.com/actualite-441591-pratique-quelles-sont-les-plages-de-seine-maritime-accessibles-avec-votre-chien"
+    }
+  ],
+  "zones": [],
+  "sources": [
+    {
+      "type": "autre",
+      "url": "https://www.tendanceouest.com/actualite-441591-pratique-quelles-sont-les-plages-de-seine-maritime-accessibles-avec-votre-chien",
+      "titre": "Tendance Ouest : plages de Seine-Maritime accessibles avec votre chien",
+      "date": "2026-08-07",
+      "extrait": "Quiberville : autorisé en laisse toute l'année (hors zone de baignade l'été)"
+    }
+  ],
+  "note": "Aucun arrêté retrouvé ; des annuaires se contredisent."
+}

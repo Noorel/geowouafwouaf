@@ -1,0 +1,30 @@
+{
+  "insee": "2A004",
+  "nom": "Ajaccio",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "interdit",
+      "source": "https://ajaccio.corsica/wp-content/uploads/2024/06/Arrete-municipal-plages.pdf"
+    }
+  ],
+  "zones": [],
+  "sources": [
+    {
+      "type": "arrete",
+      "url": "https://ajaccio.corsica/wp-content/uploads/2024/06/Arrete-municipal-plages.pdf",
+      "titre": "Arrêté n° 2017/3420, police des plages d'Ajaccio",
+      "date": "2017-08-01",
+      "extrait": "Art. 6 : accès « formellement interdit aux chiens […] même tenus en laisse ». Aucune période."
+    },
+    {
+      "type": "mairie",
+      "url": "https://ajaccio.corsica/dejections-canines-plages-une-question-civisme/",
+      "titre": "Ville d'Ajaccio : déjections canines sur les plages",
+      "extrait": "Rappelle que l'accès des plages est strictement interdit aux chiens."
+    }
+  ],
+  "note": "Interdiction toute l'année. Les périodes « 15 avril - 15 octobre » citées par des sites privés ne figurent pas dans l'arrêté. L'art. 6 vise les « plages réglementées » par l'arrêté 2017/2838 modifié (non lu) ; la page de la Ville confirme l'interdiction sur les plages.",
+  "reluLe": "2026-12-24"
+}

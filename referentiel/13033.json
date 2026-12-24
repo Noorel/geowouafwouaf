@@ -1,0 +1,54 @@
+{
+ "insee": "13033",
+ "nom": "Ensuès-la-Redonne",
+ "fiabilite": "indicatif",
+ "verifieLe": "2026-12-24",
+ "reluLe": "2026-12-24",
+ "regles": [],
+ "zones": [
+  {
+   "nom": "Plage des Figuières",
+   "plages": [
+    "w495174506"
+   ],
+   "regles": [
+    {
+     "statut": "autorise",
+     "source": "https://provence-alpes-cotedazur.com/que-faire/detente-et-loisirs/toutes-les-activites-detente-et-loisirs/plage-figuieres-ensues-la-redonne-fr-3310583/"
+    }
+   ]
+  },
+  {
+   "nom": "Plage du Petit Méjean",
+   "plages": [],
+   "regles": [
+    {
+     "statut": "autorise",
+     "source": "https://provence-alpes-cotedazur.com/que-faire/detente-et-loisirs/toutes-les-activites-detente-et-loisirs/plage-le-petit-mejean-ensues-la-redonne-fr-3310755/"
+    }
+   ],
+   "note": "Aucune plage de la carte à la position publiée : non rattachée."
+  }
+ ],
+ "sources": [
+  {
+   "type": "office-tourisme",
+   "url": "https://provence-alpes-cotedazur.com/que-faire/detente-et-loisirs/toutes-les-activites-detente-et-loisirs/plage-figuieres-ensues-la-redonne-fr-3310583/",
+   "titre": "Provence-Alpes-Côte d'Azur Tourisme : plage Figuières",
+   "extrait": "Chiens acceptés."
+  },
+  {
+   "type": "office-tourisme",
+   "url": "https://provence-alpes-cotedazur.com/que-faire/detente-et-loisirs/toutes-les-activites-detente-et-loisirs/plage-le-petit-mejean-ensues-la-redonne-fr-3310755/",
+   "titre": "Provence-Alpes-Côte d'Azur Tourisme : plage le Petit Méjean",
+   "extrait": "Chiens acceptés."
+  },
+  {
+   "type": "office-tourisme",
+   "url": "https://www.myprovence.fr/les-guides/loisirs/paysages-de-provence/ensues-la-redonne/plage-le-petit-mejean",
+   "titre": "MyProvence (Provence Tourisme) : plage le Petit Méjean",
+   "extrait": "Chiens acceptés."
+  }
+ ],
+ "note": "Rien de fiable pour la Dugue. Arrêté de baignade 2025.12 lu : rien sur les animaux. Les fiches de Provence Tourisme et de la région reprennent la même base : une seule source. Arrêté municipal non trouvé."
+}

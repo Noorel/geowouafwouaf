@@ -1,0 +1,31 @@
+{
+  "insee": "50421",
+  "nom": "Quinéville",
+  "fiabilite": "indicatif",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "laisse",
+      "du": "07-01",
+      "au": "08-31",
+      "source": "https://www.encotentin.fr/loisirs/plage-de-quineville/"
+    },
+    {
+      "statut": "autorise",
+      "implicite": true,
+      "source": "https://www.encotentin.fr/loisirs/plage-de-quineville/"
+    }
+  ],
+  "zones": [],
+  "sources": [
+    {
+      "type": "office-tourisme",
+      "url": "https://www.encotentin.fr/loisirs/plage-de-quineville/",
+      "titre": "Plage de Quinéville",
+      "extrait": "Un panneau impose la laisse sur la plage en juillet et août",
+      "date": "2026-09-10"
+    }
+  ],
+  "note": "Aucun arrêté municipal lu. Recherche du site de la mairie le 24/12/2026 (web, Wikidata, essais d'adresses) : aucun site officiel trouvé."
+}

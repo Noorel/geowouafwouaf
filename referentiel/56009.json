@@ -1,0 +1,38 @@
+{
+  "insee": "56009",
+  "nom": "Bangor",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "interdit",
+      "du": "04-01",
+      "au": "09-30",
+      "de": "14:00",
+      "a": "19:00",
+      "source": "http://www.bangor.fr/la-commune/info-pratiques.html"
+    },
+    {
+      "statut": "autorise",
+      "implicite": true,
+      "source": "http://www.bangor.fr/la-commune/info-pratiques.html"
+    }
+  ],
+  "zones": [],
+  "sources": [
+    {
+      "type": "mairie",
+      "url": "http://www.bangor.fr/la-commune/info-pratiques.html",
+      "titre": "Mairie de Bangor : réglementation des plages",
+      "extrait": "Interdits entre le 1er avril et le 30 septembre, de 14h à 19h."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://www.belle-ile.com/decouvrir/une-escale-au-top/une-ile-qui-a-du-chien/",
+      "titre": "Office de tourisme de Belle-Île : une île qui a du chien",
+      "extrait": "Bangor : bienvenus avant 14h et après 19h, du 1er mai au 30 septembre."
+    }
+  ],
+  "note": "L'office de tourisme fait débuter la saison au 1er mai : mairie retenue. La mairie écrit « la plage » au singulier ; l'office de tourisme applique les mêmes heures aux plages de Bangor."
+}

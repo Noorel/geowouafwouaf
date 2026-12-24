@@ -1,0 +1,31 @@
+{
+  "insee": "14022",
+  "nom": "Asnelles",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "interdit",
+      "du": "06-01",
+      "au": "09-30",
+      "source": "https://www.asnelles.fr/wp-content/uploads/2016/01/Arrete-reglementant-la-police-et-la-securite-de-la-plage-dAsnelles.pdf"
+    },
+    {
+      "statut": "autorise",
+      "implicite": true,
+      "source": "https://www.asnelles.fr/wp-content/uploads/2016/01/Arrete-reglementant-la-police-et-la-securite-de-la-plage-dAsnelles.pdf"
+    }
+  ],
+  "zones": [],
+  "sources": [
+    {
+      "type": "arrete",
+      "url": "https://www.asnelles.fr/wp-content/uploads/2016/01/Arrete-reglementant-la-police-et-la-securite-de-la-plage-dAsnelles.pdf",
+      "titre": "Arrêté de police et sécurité de la plage (art. 20)",
+      "date": "2022-07-05",
+      "extrait": "1er juin-30 septembre : animaux interdits du blockhaus de Saint-Côme à la cale de Meuvaines."
+    }
+  ],
+  "note": "Article 20 de l'arrêté 2022-46, qui abroge celui de 2018 ; seuls les chiens-guides sont admis pendant la période. Il ne dit rien du reste de l'année. Gold Beach Tourisme donnait d'autres dates (1er juillet-15 septembre) : aucun arrêté plus récent n'a été trouvé, l'arrêté est retenu."
+}

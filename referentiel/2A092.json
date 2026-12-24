@@ -1,0 +1,38 @@
+{
+  "insee": "2A092",
+  "nom": "Conca",
+  "fiabilite": "indicatif",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [],
+  "zones": [
+    {
+      "nom": "Plage de Figa",
+      "plages": [
+        "w782982572"
+      ],
+      "regles": [
+        {
+          "statut": "autorise",
+          "source": "https://emmenetonchien.com/fiches/plage-chien-autorise/chiens-autorises-plage-de-figa-conca-corse/"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "type": "autre",
+      "url": "https://emmenetonchien.com/fiches/plage-chien-autorise/chiens-autorises-plage-de-figa-conca-corse/",
+      "titre": "Emmène ton chien : plage de Figa",
+      "date": "2025-05-20",
+      "extrait": "la Plage de Figa est autorisée aux chiens"
+    },
+    {
+      "type": "autre",
+      "url": "https://www.plages.tv/detail/plage-de-figa-conca-20135",
+      "titre": "plages.tv : plage de Figa",
+      "extrait": "Chiens autorisés"
+    }
+  ],
+  "note": "Deux sites participatifs concordants, sans texte officiel ; aucun ne parle de laisse ni de période. conca.fr : rien sur les chiens. À confirmer en mairie."
+}

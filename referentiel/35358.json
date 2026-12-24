@@ -1,0 +1,33 @@
+{
+  "insee": "35358",
+  "nom": "La Ville-ès-Nonais",
+  "fiabilite": "indicatif",
+  "verifieLe": "2026-12-24",
+  "regles": [],
+  "zones": [
+    {
+      "nom": "Plage de Vigneux",
+      "plages": [
+        "w1376422504"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "condition": "période non précisée par la source (interdiction citée par le maire en août 2025)",
+          "source": "https://www.ici.fr/bretagne/ille-et-vilaine-35/la-ville-es-nonais/la-personne-au-bout-de-la-laisse-ne-ramasse-pas-toujours-les-dejections-la-plage-fermee-le-maire-breton-en-colere-3719383"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "type": "autre",
+      "url": "https://www.ici.fr/bretagne/ille-et-vilaine-35/la-ville-es-nonais/la-personne-au-bout-de-la-laisse-ne-ramasse-pas-toujours-les-dejections-la-plage-fermee-le-maire-breton-en-colere-3719383",
+      "titre": "ICI : plage de Vigneux fermée, propos du maire",
+      "date": "2025-08",
+      "extrait": "Selon le maire, les chiens sont interdits sur la plage de Vigneux."
+    }
+  ],
+  "note": "Arrêtés publiés par la mairie consultés : aucun sur les chiens.",
+  "reluLe": "2026-12-24"
+}

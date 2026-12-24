@@ -1,0 +1,44 @@
+{
+  "insee": "14701",
+  "nom": "Tourgéville",
+  "fiabilite": "indicatif",
+  "verifieLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "interdit",
+      "du": "05-01",
+      "au": "09-30",
+      "de": "10:00",
+      "a": "19:00",
+      "source": "https://www.indeauville.fr/loisirs/plage-de-tourgeville"
+    },
+    {
+      "statut": "laisse",
+      "du": "05-01",
+      "au": "09-30",
+      "condition": "à marée basse uniquement, selon l'office de tourisme de Trouville",
+      "source": "https://www.trouvillesurmer.org/plage-chien-trouville-sur-mer-cote-fleurie/"
+    },
+    {
+      "statut": "laisse",
+      "source": "https://www.indeauville.fr/loisirs/plage-de-tourgeville"
+    }
+  ],
+  "zones": [],
+  "sources": [
+    {
+      "type": "office-tourisme",
+      "url": "https://www.indeauville.fr/loisirs/plage-de-tourgeville",
+      "titre": "inDeauville (office de tourisme) : plage de Tourgéville",
+      "extrait": "Admis du 1er mai au 30 septembre avant 10h et après 19h ; sinon sans horaires ; chiens en laisse."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://www.trouvillesurmer.org/plage-chien-trouville-sur-mer-cote-fleurie/",
+      "titre": "Office de tourisme de Trouville-sur-Mer : où promener son chien sur la Côte Fleurie",
+      "date": "2026-09-03",
+      "extrait": "Tourgéville : mêmes dates et heures, en laisse, à marée basse ; à toute heure du 1er octobre au 30 avril."
+    }
+  ],
+  "note": "Deux offices concordent sur les dates, les heures et la laisse ; seul celui de Trouville (et le blog Canitourisme) ajoute la marée basse. Emmenetonchien donne le 1er avril comme début : non retenu. Arrêté municipal non trouvé sur tourgeville.fr (plan du site, huit journaux municipaux de 2018 à 2026). Seconde lecture : dates, heures et laisse confirmées (inDeauville, et même texte chez Normandie Tourisme). Doute restant : ces deux offices ne parlent pas de marée. Le blog Canitourisme donne « à marée basse uniquement » et 100 m de distance des parasols et promenades, dans une formulation qui peut valoir toute l'année."
+}

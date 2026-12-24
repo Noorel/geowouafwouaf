@@ -1,0 +1,113 @@
+{
+  "insee": "22162",
+  "nom": "Paimpol",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "interdit",
+      "du": "05-01",
+      "au": "10-31",
+      "condition": "Là où la baignade est autorisée seulement",
+      "source": "https://www.ville-paimpol.fr/medias/2022/07/DG-2022-128-police-des-plages-et-greves.pdf"
+    },
+    {
+      "statut": "laisse",
+      "source": "https://www.ville-paimpol.fr/divagation-canine/"
+    }
+  ],
+  "zones": [
+    {
+      "nom": "Plage de La Tossen",
+      "plages": [
+        "w26367768"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "05-01",
+          "au": "10-31",
+          "source": "https://www.ville-paimpol.fr/medias/2022/07/DG-2022-128-police-des-plages-et-greves.pdf"
+        },
+        {
+          "statut": "laisse",
+          "source": "https://www.ville-paimpol.fr/divagation-canine/"
+        }
+      ]
+    },
+    {
+      "nom": "Plage du Four à Chaux (baignade interdite : art. 7 inapplicable)",
+      "plages": [
+        "w26488362"
+      ],
+      "regles": [
+        {
+          "statut": "laisse",
+          "source": "https://www.ville-paimpol.fr/divagation-canine/"
+        }
+      ]
+    },
+    {
+      "nom": "Plage du Lédano (baignade autorisée côté Pont Erwan seulement)",
+      "plages": [
+        "r3613349"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "05-01",
+          "au": "10-31",
+          "condition": "Interdiction là où la baignade est autorisée (côté Pont Erwan)",
+          "source": "https://www.ville-paimpol.fr/medias/2022/07/DG-2022-128-police-des-plages-et-greves.pdf"
+        },
+        {
+          "statut": "laisse",
+          "source": "https://www.ville-paimpol.fr/divagation-canine/"
+        }
+      ]
+    },
+    {
+      "nom": "Littoral de la crique sud de Guilben à la plage de Boulgueff incluse",
+      "plages": [
+        "w1196098598",
+        "w547602852"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "05-01",
+          "au": "10-31",
+          "source": "https://www.ville-paimpol.fr/medias/2022/07/DG-2022-128-police-des-plages-et-greves.pdf"
+        },
+        {
+          "statut": "laisse",
+          "source": "https://www.ville-paimpol.fr/divagation-canine/"
+        }
+      ],
+      "note": "Le Cruckin n'est pas nommé par l'arrêté : rattaché par sa position, entre Guilben et Boulgueff."
+    }
+  ],
+  "sources": [
+    {
+      "type": "arrete",
+      "url": "https://www.ville-paimpol.fr/medias/2022/07/DG-2022-128-police-des-plages-et-greves.pdf",
+      "titre": "Arrêté DG/2022-128, police des plages et grèves",
+      "date": "2022-07-05",
+      "extrait": "Art. 7 : chiens interdits du 1er mai au 31 octobre sur les plages et grèves où la baignade est autorisée."
+    },
+    {
+      "type": "mairie",
+      "url": "https://www.ville-paimpol.fr/divagation-canine/",
+      "titre": "Ville de Paimpol, divagation canine",
+      "extrait": "Sur les sites touristiques, les chiens doivent être tenus en laisse."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://www.guingamp-paimpol.com/explorer/le-plein-dactivites/cote-mer/les-plages-et-greves/",
+      "titre": "Office de tourisme Guingamp - Baie de Paimpol : les plages et grèves",
+      "extrait": "À Paimpol, accès des chiens aux plages indiqué du 1er novembre au 30 avril."
+    }
+  ],
+  "note": "L'art. 7 vise les plages et grèves où la baignade est autorisée : Tossen, littoral de la crique sud de Guilben à Boulgueff (dont le Cruckin), plan d'eau de Poulafret, Lédano côté Pont Erwan. Baignade interdite au Four à Chaux, au reste du littoral du Trieux et au nord de Guilben. Arrêté de 2022, aucun texte plus récent trouvé. Kerdreiz n'est pas nommée : interdiction notée sous condition de baignade autorisée. La laisse vient de la page de la mairie (sites touristiques et agglomération), pas de l'arrêté. L'office de tourisme donne les mêmes dates : chiens admis du 1er novembre au 30 avril.",
+  "reluLe": "2026-12-24"
+}

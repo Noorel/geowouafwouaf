@@ -1,0 +1,44 @@
+{
+  "insee": "13117",
+  "nom": "Vitrolles",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "regles": [],
+  "zones": [
+    {
+      "nom": "Plage des Marettes (art. 5)",
+      "plages": [
+        "w676802969"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "05-01",
+          "au": "09-30",
+          "source": "https://www.vitrolles13.fr/app/uploads/2026/04/PA2026-0291-Reglementation-de-la-plage-des-Marettes.pdf"
+        },
+        {
+          "statut": "laisse",
+          "source": "https://www.vitrolles13.fr/app/uploads/2026/04/PA2026-0291-Reglementation-de-la-plage-des-Marettes.pdf"
+        }
+      ],
+      "note": "Chiens de catégories 1 et 2 interdits toute l'année."
+    }
+  ],
+  "sources": [
+    {
+      "type": "arrete",
+      "url": "https://www.vitrolles13.fr/app/uploads/2026/04/PA2026-0291-Reglementation-de-la-plage-des-Marettes.pdf",
+      "titre": "Arrêté municipal PA 2026-0291, réglementation permanente de la plage des Marettes",
+      "date": "2026-04-14",
+      "extrait": "Du 1er mai au 30 septembre tout animal interdit ; hors période en laisse."
+    },
+    {
+      "type": "mairie",
+      "url": "https://www.vitrolles13.fr/ma-ville/environnement/la-baignade/",
+      "titre": "La baignade - Ville de Vitrolles"
+    }
+  ],
+  "note": "Aucune règle chien trouvée pour la plage du Marina (l'arrêté de baignade PA 2026-0372 n'en parle pas). La page de la mairie dit les animaux interdits sans donner de période ; l'arrêté, plus précis, l'emporte.",
+  "reluLe": "2026-12-24"
+}

@@ -1,0 +1,257 @@
+{
+ "insee": "83119",
+ "nom": "Saint-Tropez",
+ "fiabilite": "verifie",
+ "verifieLe": "2026-12-24",
+ "reluLe": "2026-12-24",
+ "regles": [
+  {
+   "statut": "autorise",
+   "du": "07-16",
+   "au": "09-15",
+   "de": "06:00",
+   "a": "09:30",
+   "source": "https://www.saint-tropez.fr/wp-content/uploads/2026/07/A1828-CHIENS-PLAGES.pdf"
+  },
+  {
+   "statut": "autorise",
+   "du": "07-16",
+   "au": "09-15",
+   "de": "18:30",
+   "a": "22:00",
+   "source": "https://www.saint-tropez.fr/wp-content/uploads/2026/07/A1828-CHIENS-PLAGES.pdf"
+  },
+  {
+   "statut": "interdit",
+   "du": "07-16",
+   "au": "09-15",
+   "source": "https://www.saint-tropez.fr/wp-content/uploads/2026/07/A1828-CHIENS-PLAGES.pdf"
+  }
+ ],
+ "zones": [
+  {
+   "nom": "Plage de la Bouillabaisse",
+   "plages": [
+    "w62032722"
+   ],
+   "regles": [
+    {
+     "statut": "autorise",
+     "du": "07-16",
+     "au": "09-15",
+     "de": "06:00",
+     "a": "09:30",
+     "source": "https://www.saint-tropez.fr/wp-content/uploads/2026/07/A1828-CHIENS-PLAGES.pdf"
+    },
+    {
+     "statut": "autorise",
+     "du": "07-16",
+     "au": "09-15",
+     "de": "18:30",
+     "a": "22:00",
+     "source": "https://www.saint-tropez.fr/wp-content/uploads/2026/07/A1828-CHIENS-PLAGES.pdf"
+    },
+    {
+     "statut": "interdit",
+     "du": "07-16",
+     "au": "09-15",
+     "source": "https://www.saint-tropez.fr/wp-content/uploads/2026/07/A1828-CHIENS-PLAGES.pdf"
+    },
+    {
+     "statut": "interdit",
+     "source": "https://cotedazurfrance.fr/offres/plage-de-la-bouillabaisse-saint-tropez-fr-3009176/"
+    }
+   ]
+  },
+  {
+   "nom": "Plage des Canoubiers",
+   "plages": [
+    "w338102623",
+    "w338102624"
+   ],
+   "regles": [
+    {
+     "statut": "autorise",
+     "du": "07-16",
+     "au": "09-15",
+     "de": "06:00",
+     "a": "09:30",
+     "source": "https://www.saint-tropez.fr/wp-content/uploads/2026/07/A1828-CHIENS-PLAGES.pdf"
+    },
+    {
+     "statut": "autorise",
+     "du": "07-16",
+     "au": "09-15",
+     "de": "18:30",
+     "a": "22:00",
+     "source": "https://www.saint-tropez.fr/wp-content/uploads/2026/07/A1828-CHIENS-PLAGES.pdf"
+    },
+    {
+     "statut": "interdit",
+     "du": "07-16",
+     "au": "09-15",
+     "source": "https://www.saint-tropez.fr/wp-content/uploads/2026/07/A1828-CHIENS-PLAGES.pdf"
+    },
+    {
+     "statut": "interdit",
+     "source": "https://cotedazurfrance.fr/offres/plage-des-canoubiers-saint-tropez-fr-3008557/"
+    }
+   ]
+  },
+  {
+   "nom": "Plage des Graniers",
+   "plages": [
+    "w119673752"
+   ],
+   "regles": [
+    {
+     "statut": "autorise",
+     "du": "07-16",
+     "au": "09-15",
+     "de": "06:00",
+     "a": "09:30",
+     "source": "https://www.saint-tropez.fr/wp-content/uploads/2026/07/A1828-CHIENS-PLAGES.pdf"
+    },
+    {
+     "statut": "autorise",
+     "du": "07-16",
+     "au": "09-15",
+     "de": "18:30",
+     "a": "22:00",
+     "source": "https://www.saint-tropez.fr/wp-content/uploads/2026/07/A1828-CHIENS-PLAGES.pdf"
+    },
+    {
+     "statut": "interdit",
+     "du": "07-16",
+     "au": "09-15",
+     "source": "https://www.saint-tropez.fr/wp-content/uploads/2026/07/A1828-CHIENS-PLAGES.pdf"
+    },
+    {
+     "statut": "interdit",
+     "source": "https://cotedazurfrance.fr/offres/plage-des-graniers-saint-tropez-fr-3008398/"
+    }
+   ]
+  },
+  {
+   "nom": "Plage des Salins",
+   "plages": [
+    "w30514273"
+   ],
+   "regles": [
+    {
+     "statut": "autorise",
+     "du": "07-16",
+     "au": "09-15",
+     "de": "06:00",
+     "a": "09:30",
+     "source": "https://www.saint-tropez.fr/wp-content/uploads/2026/07/A1828-CHIENS-PLAGES.pdf"
+    },
+    {
+     "statut": "autorise",
+     "du": "07-16",
+     "au": "09-15",
+     "de": "18:30",
+     "a": "22:00",
+     "source": "https://www.saint-tropez.fr/wp-content/uploads/2026/07/A1828-CHIENS-PLAGES.pdf"
+    },
+    {
+     "statut": "interdit",
+     "du": "07-16",
+     "au": "09-15",
+     "source": "https://www.saint-tropez.fr/wp-content/uploads/2026/07/A1828-CHIENS-PLAGES.pdf"
+    },
+    {
+     "statut": "interdit",
+     "source": "https://cotedazurfrance.fr/offres/plage-des-salins-saint-tropez-fr-3010004/"
+    }
+   ]
+  },
+  {
+   "nom": "Plages de la Ponche et de la Fontanette",
+   "plages": [
+    "w172531620",
+    "w338488283"
+   ],
+   "regles": [
+    {
+     "statut": "autorise",
+     "du": "07-16",
+     "au": "09-15",
+     "de": "06:00",
+     "a": "09:30",
+     "source": "https://www.saint-tropez.fr/wp-content/uploads/2026/07/A1828-CHIENS-PLAGES.pdf"
+    },
+    {
+     "statut": "autorise",
+     "du": "07-16",
+     "au": "09-15",
+     "de": "18:30",
+     "a": "22:00",
+     "source": "https://www.saint-tropez.fr/wp-content/uploads/2026/07/A1828-CHIENS-PLAGES.pdf"
+    },
+    {
+     "statut": "interdit",
+     "du": "07-16",
+     "au": "09-15",
+     "source": "https://www.saint-tropez.fr/wp-content/uploads/2026/07/A1828-CHIENS-PLAGES.pdf"
+    },
+    {
+     "statut": "interdit",
+     "source": "https://cotedazurfrance.fr/offres/plages-de-la-ponche-et-de-la-fontanette-saint-tropez-fr-3009381/"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "type": "arrete",
+   "url": "https://www.saint-tropez.fr/wp-content/uploads/2026/07/A1828-CHIENS-PLAGES.pdf",
+   "titre": "Arrêté municipal n° 1828/2026, présence des chiens sur les plages",
+   "date": "2026-07-06",
+   "extrait": "Autorisés du 16 juillet au 15 septembre 2026, de 6 h à 9 h 30 et de 18 h 30 à 22 h."
+  },
+  {
+   "type": "mairie",
+   "url": "https://www.saint-tropez.fr/les-chiens-desormais-autorises-sur-les-plages-tropeziennes-a-certains-horaires/",
+   "titre": "Les chiens désormais autorisés sur les plages tropéziennes à certains horaires",
+   "date": "2026-07-29",
+   "extrait": "Arrêté autorisant les chiens du 16 juillet au 15 septembre 2026, à certaines heures."
+  },
+  {
+   "type": "office-tourisme",
+   "url": "https://cotedazurfrance.fr/offres/plage-de-la-bouillabaisse-saint-tropez-fr-3009176/",
+   "titre": "Plage de la Bouillabaisse (Côte d'Azur France)",
+   "date": "2026-01-19",
+   "extrait": "Les chiens sont interdits."
+  },
+  {
+   "type": "office-tourisme",
+   "url": "https://cotedazurfrance.fr/offres/plage-des-canoubiers-saint-tropez-fr-3008557/",
+   "titre": "Plage des Canoubiers (Côte d'Azur France)",
+   "date": "2026-01-16",
+   "extrait": "Les chiens sont interdits."
+  },
+  {
+   "type": "office-tourisme",
+   "url": "https://cotedazurfrance.fr/offres/plage-des-graniers-saint-tropez-fr-3008398/",
+   "titre": "Plage des Graniers (Côte d'Azur France)",
+   "date": "2026-01-16",
+   "extrait": "Les chiens sont interdits."
+  },
+  {
+   "type": "office-tourisme",
+   "url": "https://cotedazurfrance.fr/offres/plage-des-salins-saint-tropez-fr-3010004/",
+   "titre": "Plage des Salins (Côte d'Azur France)",
+   "date": "2025-09-17",
+   "extrait": "Les chiens sont interdits."
+  },
+  {
+   "type": "office-tourisme",
+   "url": "https://cotedazurfrance.fr/offres/plages-de-la-ponche-et-de-la-fontanette-saint-tropez-fr-3009381/",
+   "titre": "Plages de la Ponche et de la Fontanette (Côte d'Azur France)",
+   "date": "2026-10-05",
+   "extrait": "Chiens non autorisés."
+  }
+ ],
+ "note": "Arrêté valable seulement du 16/07 au 15/09/2026 ; laisse exigée à l'approche des autres usagers. Hors de ces dates, l'interdiction vient des fiches de l'office de tourisme, pour les seules plages citées. Sentier du littoral : en laisse."
+}

@@ -1,0 +1,33 @@
+{
+ "insee": "76735",
+ "nom": "Veules-les-Roses",
+ "fiabilite": "verifie",
+ "verifieLe": "2026-12-24",
+ "regles": [],
+ "zones": [
+  {
+   "nom": "Plage de Veules-les-Roses",
+   "plages": [
+    "r16935855"
+   ],
+   "regles": [
+    {
+     "statut": "interdit",
+     "source": "https://mairie.veules-les-roses.fr/wp-content/uploads/2023/02/arrete_2022-06-27-01.pdf"
+    }
+   ],
+   "note": "Promenades du front de mer : chiens en laisse ; aire de jeux interdite."
+  }
+ ],
+ "sources": [
+  {
+   "type": "arrete",
+   "url": "https://mairie.veules-les-roses.fr/wp-content/uploads/2023/02/arrete_2022-06-27-01.pdf",
+   "titre": "Arrêté n° 2022-06-27-01, police et sécurité de la plage",
+   "date": "2022-06-27",
+   "extrait": "Les chiens et les chevaux sont strictement interdits sur la plage."
+  }
+ ],
+ "note": "Les autres polygones (dont L'Escamet), à l'ouest, ne sont pas rattachés avec certitude.",
+ "reluLe": "2026-12-24"
+}

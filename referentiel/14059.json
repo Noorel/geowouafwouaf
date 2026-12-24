@@ -1,0 +1,45 @@
+{
+ "insee": "14059",
+ "nom": "Benerville-sur-Mer",
+ "fiabilite": "indicatif",
+ "verifieLe": "2026-12-24",
+ "reluLe": "2026-12-24",
+ "regles": [
+  {
+   "statut": "interdit",
+   "du": "05-01",
+   "au": "09-30",
+   "de": "10:00",
+   "a": "19:00",
+   "source": "https://www.normandie-tourisme.fr/activite/plage-de-benerville-sur-mer/"
+  },
+  {
+   "statut": "laisse",
+   "du": "05-01",
+   "au": "09-30",
+   "condition": "à marée basse uniquement ; interdit sinon",
+   "source": "https://www.normandie-tourisme.fr/activite/plage-de-benerville-sur-mer/"
+  },
+  {
+   "statut": "laisse",
+   "source": "https://www.normandie-tourisme.fr/activite/plage-de-benerville-sur-mer/"
+  }
+ ],
+ "zones": [],
+ "sources": [
+  {
+   "type": "office-tourisme",
+   "url": "https://www.normandie-tourisme.fr/activite/plage-de-benerville-sur-mer/",
+   "titre": "Normandie Tourisme : plage de Bénerville-sur-Mer",
+   "extrait": "Du 1er mai au 30 septembre avant 10h et après 19h, à marée basse ; sinon sans horaires ; en laisse."
+  },
+  {
+   "type": "office-tourisme",
+   "url": "https://www.trouvillesurmer.org/plage-chien-trouville-sur-mer-cote-fleurie/",
+   "titre": "Office de tourisme de Trouville-sur-Mer : où promener son chien sur la Côte Fleurie",
+   "date": "2026-09-03",
+   "extrait": "Bénerville : mêmes dates et heures, à marée basse, en laisse ; à toute heure du 1er octobre au 30 avril."
+  }
+ ],
+ "note": "Deux offices concordants. Un blog ajoute de rester à plus de 100 m des parasols et des promenades. Des listes tierces divergent (30 millions d'amis, emmenetonchien) : non retenues. Arrêté municipal non trouvé. La réserve naturelle nationale des falaises jurassiques (décret n° 2026-848, en vigueur depuis le 10 septembre 2026) couvre la plus grande partie de la plage ouest de la commune (Mont Canisy) : la laisse y est obligatoire toute l'année, sans changer la règle ci-dessus, et les interdictions restent."
+}

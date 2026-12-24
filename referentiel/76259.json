@@ -1,0 +1,64 @@
+{
+  "insee": "76259",
+  "nom": "Fécamp",
+  "fiabilite": "indicatif",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "interdit",
+      "source": "https://lehavre-etretat-tourisme.com/uploads/2024/07/Plages-autorisees-aux-chiens-saison-2024.pdf"
+    }
+  ],
+  "zones": [
+    {
+      "nom": "Accès chiens sur les galets, côté phare sud",
+      "plages": [
+        "FRD2276259M076313"
+      ],
+      "partielle": true,
+      "regles": [
+        {
+          "statut": "autorise",
+          "source": "https://www.ville-fecamp.fr/app/uploads/2024/11/FECAMPMAG-154_VF.pdf"
+        }
+      ],
+      "note": "Accès réservé aux chiens, encadré par arrêté municipal (non retrouvé) ; limites exactes à lire sur le panneau. La presse le situe entre la place de l'Éclipse et la jetée sud.",
+      "entre": [
+        [
+          0.36287,
+          49.76229
+        ],
+        [
+          0.36441,
+          49.7642
+        ]
+      ],
+      "repere": "de la place de l'Éclipse à la jetée sud (Tendance Ouest) ; repères OpenStreetMap"
+    }
+  ],
+  "sources": [
+    {
+      "type": "mairie",
+      "url": "https://www.ville-fecamp.fr/app/uploads/2024/11/FECAMPMAG-154_VF.pdf",
+      "titre": "Fécamp Mag n° 154, « Une plage qui a du chien »",
+      "date": "2024",
+      "extrait": "La plage leur est autorisée, côté phare sud"
+    },
+    {
+      "type": "autre",
+      "url": "https://www.tendanceouest.com/actualite-441591-pratique-quelles-sont-les-plages-de-seine-maritime-accessibles-avec-votre-chien",
+      "titre": "Tendance Ouest : plages de Seine-Maritime accessibles avec votre chien",
+      "date": "2026-08-07",
+      "extrait": "Fécamp : en laisse sur la promenade, plage canine près de la jetée sud"
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://lehavre-etretat-tourisme.com/uploads/2024/07/Plages-autorisees-aux-chiens-saison-2024.pdf",
+      "titre": "Le Havre Étretat Tourisme : plages autorisées aux chiens, saison 2024",
+      "date": "2024",
+      "extrait": "Fécamp : interdit"
+    }
+  ],
+  "note": "L'accès chiens est attesté par la mairie ; l'interdiction sur le reste de la plage ne repose que sur des sources secondaires. Seconde lecture : la portion était rattachée à une petite grève au nord du chenal du port, côté phare nord ; elle l'est maintenant à la plage principale, que borde la jetée sud. Le texte de la mairie ne dit rien de la laisse."
+}

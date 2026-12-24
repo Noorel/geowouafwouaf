@@ -1,0 +1,61 @@
+{
+  "insee": "97404",
+  "nom": "L'Étang-Salé",
+  "fiabilite": "indicatif",
+  "verifieLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "autorise",
+      "condition": "Tolérés hors de la zone interdite, s'ils ne gênent pas les autres usagers.",
+      "source": "https://www.linfo.re/la-reunion/societe/animaux-sur-la-plage-de-l-etang-sale-la-ville-rappelle-leur-interdiction"
+    }
+  ],
+  "zones": [
+    {
+      "nom": "Plage entre la vieille pompe et le rond-point de l'ancienne route du « tournant »",
+      "plages": [
+        "w478030895"
+      ],
+      "partielle": true,
+      "regles": [
+        {
+          "statut": "interdit",
+          "source": "https://www.linfo.re/la-reunion/societe/animaux-sur-la-plage-de-l-etang-sale-la-ville-rappelle-leur-interdiction"
+        }
+      ],
+      "note": "Toute l'année. Limites données par la Ville, non situées sur la carte."
+    },
+    {
+      "nom": "Réserve naturelle marine : lagon et mer jusqu'au rivage",
+      "plages": [
+        "w478030895"
+      ],
+      "partielle": true,
+      "regles": [
+        {
+          "statut": "interdit",
+          "condition": "Dans l'eau et sur le sable que la mer recouvre. Le haut de la plage, au-dessus du rivage, suit la règle de la Ville.",
+          "source": "https://aida.ineris.fr/reglementation/decret-ndeg-2007-236-210207-portant-creation-reserve-naturelle-nationale-marine"
+        }
+      ],
+      "note": "Toute l'année. Exceptions réservées aux chiens en mission de police, recherche ou sauvetage."
+    }
+  ],
+  "sources": [
+    {
+      "type": "arrete",
+      "url": "https://aida.ineris.fr/reglementation/decret-ndeg-2007-236-210207-portant-creation-reserve-naturelle-nationale-marine",
+      "titre": "Décret n° 2007-236 du 21 février 2007 créant la réserve naturelle nationale marine de La Réunion, art. 1 et 4 (copie AIDA)",
+      "date": "2007-02-21",
+      "extrait": "Il est interdit de laisser pénétrer des animaux domestiques dans la réserve."
+    },
+    {
+      "type": "autre",
+      "url": "https://www.linfo.re/la-reunion/societe/animaux-sur-la-plage-de-l-etang-sale-la-ville-rappelle-leur-interdiction",
+      "titre": "Linfo.re : la Ville de L'Étang-Salé rappelle l'interdiction des animaux (message de la Ville)",
+      "date": "2025-01-15",
+      "extrait": "Animaux interdits entre la vieille pompe et le rond-point de l'ancienne route du tournant ; tolérés ailleurs."
+    }
+  ],
+  "note": "Règle de la plage : message de la Ville rapporté par la presse en janvier 2025 ; hors de la zone interdite, c'est une simple tolérance, pas une autorisation écrite dans un arrêté lu. D'où une fiche indicative. La réserve marine (décret n° 2007-236) s'arrête côté terre au rivage de la mer, et au sud vers L'Étang-Salé-les-Bains (points BG1/PG1, 21°17' S) : les animaux sont interdits dans l'eau et sur le sable mouillé, y compris devant les endroits où la Ville les tolère sur le sable sec. Décret lu lors d'une première recherche, non relu le 24/12/2026 (AIDA et Légifrance refusent la lecture automatique). Recherche d'un arrêté plus récent (24/12/2026) : rien sur les animaux dans les titres et résumés des arrêtés de 2020 à 2023 publiés par la Ville ; les actes depuis mars 2023 sont sur un portail (publiact.fr) qui refuse la lecture automatique. L'arrêté du 24/12/2026 au 1/01/2027 pour les fêtes, résumé par Imaz Press, ne cite pas les animaux."
+}

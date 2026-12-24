@@ -1,0 +1,89 @@
+{
+ "insee": "83107",
+ "nom": "Roquebrune-sur-Argens",
+ "fiabilite": "indicatif",
+ "verifieLe": "2026-12-24",
+ "reluLe": "2026-12-24",
+ "regles": [],
+ "zones": [
+  {
+   "nom": "Plage des Éclaireurs",
+   "plages": [],
+   "regles": [
+    {
+     "statut": "laisse",
+     "source": "https://provence-alpes-cotedazur.com/decouvrir/espaces-naturels/patrimoine-naturel/plage-des-eclaireurs-roquebrune-sur-argens-fr-3260792/"
+    }
+   ],
+   "note": "Voisine de la Gaillarde Ouest : point de la carte incertain."
+  },
+  {
+   "nom": "Plage des Actinies, aux Issambres",
+   "plages": [
+    "w177291526"
+   ],
+   "regles": [
+    {
+     "statut": "laisse",
+     "source": "https://provence-alpes-cotedazur.com/decouvrir/espaces-naturels/patrimoine-naturel/plage-des-actinies-roquebrune-sur-argens-fr-3485287/"
+    }
+   ]
+  },
+  {
+   "nom": "Autres plages du littoral (Les Issambres)",
+   "plages": [
+    "w30102376",
+    "w177291527",
+    "w177405452",
+    "w177408108",
+    "w177408112",
+    "w177408113",
+    "w177408163",
+    "w295790835",
+    "w328602415",
+    "w328602416",
+    "w1183002242",
+    "w1183002244",
+    "FRL0583107M083635"
+   ],
+   "regles": [
+    {
+     "statut": "interdit",
+     "source": "https://provence-alpes-cotedazur.com/decouvrir/espaces-naturels/patrimoine-naturel/plage-de-larpillon-roquebrune-sur-argens-fr-3485410/"
+    }
+   ],
+   "note": "Chiens admis uniquement aux Éclaireurs et aux Actinies ; aucune période indiquée."
+  }
+ ],
+ "sources": [
+  {
+   "type": "office-tourisme",
+   "url": "https://www.roquebrunesurargens-tourisme.fr/wp-content/uploads/2026/07/Livret-daccueil-hebergeurs-2026.pdf",
+   "titre": "Livret d'accueil hébergeurs 2026",
+   "date": "2026",
+   "extrait": "Avec son animal : plage des Éclaireurs et plage des Actinies aux Issambres."
+  },
+  {
+   "type": "office-tourisme",
+   "url": "https://provence-alpes-cotedazur.com/decouvrir/espaces-naturels/patrimoine-naturel/plage-des-eclaireurs-roquebrune-sur-argens-fr-3260792/",
+   "titre": "Plage des Éclaireurs (Provence-Alpes-Côte d'Azur Tourisme)",
+   "date": "2026-03-21",
+   "extrait": "Accès autorisé aux chiens, à maintenir en laisse."
+  },
+  {
+   "type": "office-tourisme",
+   "url": "https://provence-alpes-cotedazur.com/decouvrir/espaces-naturels/patrimoine-naturel/plage-des-actinies-roquebrune-sur-argens-fr-3485287/",
+   "titre": "Plage des Actinies (Provence-Alpes-Côte d'Azur Tourisme)",
+   "date": "2026-06-12",
+   "extrait": "Plage autorisée aux chiens, à maintenir en laisse."
+  },
+  {
+   "type": "office-tourisme",
+   "url": "https://provence-alpes-cotedazur.com/decouvrir/espaces-naturels/patrimoine-naturel/plage-de-larpillon-roquebrune-sur-argens-fr-3485410/",
+   "titre": "Plage de l'Arpillon (Provence-Alpes-Côte d'Azur Tourisme)",
+   "date": "2026-03-21",
+   "extrait": "Chiens non autorisés ; uniquement admis aux Éclaireurs et aux Actinies."
+  }
+ ],
+ "note": "Fiches de l'office de tourisme ; arrêté non trouvé. Actinies rattachée par la position de sa fiche (moins de 10 m). Rien de lu pour le lac de l'Arena."
+}

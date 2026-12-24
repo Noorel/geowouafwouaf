@@ -1,0 +1,35 @@
+{
+  "insee": "56252",
+  "nom": "Le Tour-du-Parc",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "interdit",
+      "du": "06-15",
+      "au": "09-30",
+      "source": "https://www.letourduparc.fr/wp-content/uploads/2026/07/Arrete-animaux-plage-2026.pdf"
+    },
+    {
+      "statut": "laisse",
+      "du": "04-15",
+      "au": "06-14",
+      "source": "https://www.letourduparc.fr/wp-content/uploads/2026/07/Arrete-animaux-plage-2026.pdf"
+    },
+    {
+      "statut": "autorise",
+      "source": "https://www.letourduparc.fr/wp-content/uploads/2026/07/Arrete-animaux-plage-2026.pdf"
+    }
+  ],
+  "zones": [],
+  "sources": [
+    {
+      "type": "arrete",
+      "url": "https://www.letourduparc.fr/wp-content/uploads/2026/07/Arrete-animaux-plage-2026.pdf",
+      "titre": "Arrêté chiens et chevaux sur les plages communales",
+      "date": "2026-06-01",
+      "extrait": "Autorisés 1/10-14/4 ; laisse 15/4-14/6 ; interdits 15/6-30/9."
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "insee": "50077",
+  "nom": "Bretteville",
+  "fiabilite": "indicatif",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "interdit",
+      "du": "06-15",
+      "au": "09-15",
+      "source": "https://www.encotentin.fr/activites/plages-chiens/"
+    },
+    {
+      "statut": "autorise",
+      "implicite": true,
+      "source": "https://www.encotentin.fr/activites/plages-chiens/"
+    }
+  ],
+  "zones": [],
+  "sources": [
+    {
+      "type": "office-tourisme",
+      "url": "https://www.encotentin.fr/activites/plages-chiens/",
+      "titre": "Office de tourisme du Cotentin : Accessibilité aux chiens des plages du Cotentin",
+      "extrait": "La plage, la zone de bain et la cale interdites du 15 juin au 15 septembre",
+      "date": "2026-07-02"
+    },
+    {
+      "type": "autre",
+      "url": "https://www.ici.fr/emissions/l-info-d-ici-ici-cotentin/a-partir-de-ce-lundi-15-juin-plusieurs-communes-manchoises-interdisent-les-chiens-sur-les-plages-2898709",
+      "titre": "ICI : des communes interdisent les chiens sur les plages",
+      "extrait": "Interdiction estivale confirmée à Bretteville",
+      "date": "2026-06-15"
+    }
+  ],
+  "note": "Un blog donne 9 h à 20 h seulement ; l'interdiction toute la journée est retenue. Aucun arrêté municipal lu."
+}

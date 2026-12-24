@@ -1,0 +1,189 @@
+{
+  "insee": "83115",
+  "nom": "Sainte-Maxime",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "interdit",
+      "source": "https://www.sainte-maxime.fr/wp-content/uploads/2024/07/recueil-du-23-au-30-juillet-2024.pdf"
+    }
+  ],
+  "zones": [
+    {
+      "nom": "Plage pour chiens du centre-ville, au droit du pont du Préconil",
+      "plages": [
+        "w49778591"
+      ],
+      "partielle": true,
+      "regles": [
+        {
+          "statut": "laisse",
+          "source": "https://www.sainte-maxime.fr/ma-ville/cadre-de-vie/developpement-durable/bien-etre-animal/nos-projets-pour-les-animaux/"
+        }
+      ]
+    },
+    {
+      "nom": "Plage du Centre-Ville (hors zone du Préconil)",
+      "plages": [
+        "w49778591"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "source": "https://www.sainte-maxime.fr/ma-ville/cadre-de-vie/developpement-durable/bien-etre-animal/nos-projets-pour-les-animaux/"
+        }
+      ]
+    },
+    {
+      "nom": "Plage de la Nartelle",
+      "plages": [
+        "w69354196"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "source": "https://www.sainte-maxime.fr/ma-ville/cadre-de-vie/developpement-durable/bien-etre-animal/nos-projets-pour-les-animaux/"
+        }
+      ]
+    },
+    {
+      "nom": "Plage de la Garonnette",
+      "plages": [
+        "w102850808"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "source": "https://www.sainte-maxime.fr/ma-ville/cadre-de-vie/developpement-durable/bien-etre-animal/nos-projets-pour-les-animaux/"
+        }
+      ]
+    },
+    {
+      "nom": "Plage de la Croisette",
+      "plages": [
+        "w332270517"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "source": "https://www.sainte-maxime.fr/wp-content/uploads/2024/07/recueil-du-23-au-30-juillet-2024.pdf"
+        }
+      ],
+      "note": "Le dépliant 2025 de Ramatuelle citait une tolérance du 1er octobre au 31 mai : ni l'arrêté, ni les fiches 2026 de l'office de Sainte-Maxime ne la reprennent."
+    },
+    {
+      "nom": "Plage des Éléphants",
+      "plages": [
+        "w948469748",
+        "w948469749"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "source": "https://www.sainte-maxime.fr/wp-content/uploads/2024/07/recueil-du-23-au-30-juillet-2024.pdf"
+        }
+      ],
+      "note": "Le dépliant 2025 de Ramatuelle citait une tolérance du 1er octobre au 31 mai : ni l'arrêté, ni les fiches 2026 de l'office de Sainte-Maxime ne la reprennent."
+    },
+    {
+      "nom": "Plage de la Madrague",
+      "plages": [
+        "FRL0583115M083595"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "source": "https://www.sainte-maxime.fr/wp-content/uploads/2024/07/recueil-du-23-au-30-juillet-2024.pdf"
+        }
+      ],
+      "note": "Le dépliant 2025 de Ramatuelle citait une tolérance du 1er octobre au 31 mai : ni l'arrêté, ni les fiches 2026 de l'office de Sainte-Maxime ne la reprennent."
+    },
+    {
+      "nom": "Plage des Oursins",
+      "plages": [],
+      "regles": [
+        {
+          "statut": "interdit",
+          "source": "https://www.sainte-maxime.fr/ma-ville/cadre-de-vie/developpement-durable/bien-etre-animal/nos-projets-pour-les-animaux/"
+        }
+      ]
+    },
+    {
+      "nom": "Extrémité sud de la Pointe des Sardinaux",
+      "plages": [],
+      "partielle": true,
+      "regles": [
+        {
+          "statut": "interdit",
+          "source": "https://www.sainte-maxime.fr/ma-ville/cadre-de-vie/developpement-durable/bien-etre-animal/nos-projets-pour-les-animaux/"
+        }
+      ]
+    },
+    {
+      "nom": "Partie terrestre de la Pointe des Sardinaux",
+      "plages": [],
+      "partielle": true,
+      "regles": [
+        {
+          "statut": "laisse",
+          "source": "https://www.sainte-maxime.fr/ma-ville/cadre-de-vie/developpement-durable/bien-etre-animal/nos-projets-pour-les-animaux/"
+        }
+      ],
+      "note": "Autorisée toute l'année selon la mairie (juin 2026) ; l'office de tourisme (novembre 2026) excepte juillet et août. Site naturel, pas une plage de la carte."
+    }
+  ],
+  "sources": [
+    {
+      "type": "mairie",
+      "url": "https://www.sainte-maxime.fr/ma-ville/cadre-de-vie/developpement-durable/bien-etre-animal/nos-projets-pour-les-animaux/",
+      "titre": "Nos projets pour les animaux (Ville de Sainte-Maxime)",
+      "date": "2026-06-03",
+      "extrait": "Préconil et Sardinaux en laisse toute l'année ; Centre-Ville, Oursins, Nartelle, Garonnette interdits."
+    },
+    {
+      "type": "arrete",
+      "url": "https://www.sainte-maxime.fr/wp-content/uploads/2024/07/recueil-du-23-au-30-juillet-2024.pdf",
+      "titre": "Arrêté n° 241676, police et sécurité des plages, saison 2024 (art. 10)",
+      "date": "2024-07-29",
+      "extrait": "Animaux interdits toute l'année sur toutes les plages, sauf périmètre réservé du centre-ville, en laisse."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://provence-alpes-cotedazur.com/que-faire/detente-et-loisirs/toutes-les-activites-detente-et-loisirs/plage-luc-provensal-du-centre-ville-sainte-maxime-fr-3310392/",
+      "titre": "Plage Luc Provensal du centre-ville (Provence-Alpes-Côte d'Azur Tourisme)",
+      "date": "2026-11-20",
+      "extrait": "Centre-Ville, Oursins, Nartelle, Garonnette : interdits toute l'année, sauf zone du Préconil."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://www.ramatuelle-tourisme.com/wp-content/uploads/2025/04/Dog-friendly-2025.pdf",
+      "titre": "Ramatuelle, destination dog friendly (office de tourisme)",
+      "date": "2025",
+      "extrait": "Du 1er octobre au 31 mai, chiens tolérés à la Croisette, aux Éléphants et à la Madrague."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://provence-alpes-cotedazur.com/que-faire/detente-et-loisirs/toutes-les-activites-detente-et-loisirs/plage-de-la-croisette-sainte-maxime-fr-3310409/",
+      "titre": "Plage de la Croisette (Provence-Alpes-Côte d'Azur Tourisme)",
+      "date": "2026-11-20",
+      "extrait": "Chiens non autorisés sur la plage de la Croisette."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://cotedazurfrance.fr/offres/plage-des-elephants-sainte-maxime-fr-3009614/",
+      "titre": "Plage des Éléphants (Côte d'Azur France)",
+      "date": "2026-06-15",
+      "extrait": "Animaux non acceptés ; deux espaces de la commune autorisés toute l'année."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://cotedazurfrance.fr/offres/plage-de-la-madrague-sainte-maxime-fr-3010098/",
+      "titre": "Plage de la Madrague (Côte d'Azur France)",
+      "date": "2026-08-20",
+      "extrait": "Animaux non acceptés ; deux espaces de la commune autorisés toute l'année."
+    }
+  ],
+  "note": "L'arrêté de 2024 interdit les animaux toute l'année sur toutes les plages, sauf le périmètre réservé du centre-ville ; éditions 2025 et 2026 non trouvées. La page de la mairie (juin 2026) et les fiches 2026 de l'office de tourisme concordent. Correction : la tolérance hivernale aux Éléphants et à la Madrague (dépliant 2025 de Ramatuelle) est retirée."
+}

@@ -1,0 +1,38 @@
+{
+ "insee": "83152",
+ "nom": "Rayol-Canadel-sur-Mer",
+ "fiabilite": "indicatif",
+ "verifieLe": "2026-12-24",
+ "reluLe": "2026-12-24",
+ "regles": [
+  {
+   "statut": "interdit",
+   "du": "06-01",
+   "au": "09-30",
+   "de": "08:00",
+   "a": "19:00",
+   "source": "https://cotedazurfrance.fr/offres/plage-du-canadel-rayol-canadel-sur-mer-fr-3009988/"
+  },
+  {
+   "statut": "autorise",
+   "implicite": true,
+   "source": "https://cotedazurfrance.fr/offres/plage-du-canadel-rayol-canadel-sur-mer-fr-3009988/"
+  }
+ ],
+ "zones": [],
+ "sources": [
+  {
+   "type": "office-tourisme",
+   "url": "https://cotedazurfrance.fr/offres/plage-du-canadel-rayol-canadel-sur-mer-fr-3009988/",
+   "titre": "Plage du Canadel (Côte d'Azur France)",
+   "extrait": "Été : chiens non admis sur les plages de 8 h à 19 h, du 1er juin au 30 septembre."
+  },
+  {
+   "type": "office-tourisme",
+   "url": "https://cotedazurfrance.fr/offres/plage-du-rayol-rayol-canadel-sur-mer-fr-3009412/",
+   "titre": "Plage du Rayol (Côte d'Azur France)",
+   "extrait": "Été : chiens non admis sur les plages de 8 h à 19 h, du 1er juin au 30 septembre."
+  }
+ ],
+ "note": "Arrêté municipal non trouvé. Un guide privé (Guide du Golfe) annonce d'autres dates, du 1er juin au 31 octobre, sauf à l'Anse du Petit Port : non retenu."
+}

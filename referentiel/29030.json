@@ -1,0 +1,164 @@
+{
+  "insee": "29030",
+  "nom": "Cléder",
+  "fiabilite": "indicatif",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [],
+  "zones": [
+    {
+      "nom": "Plage de Grac'h Zu",
+      "plages": [
+        "w162327882"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "06-01",
+          "au": "09-30",
+          "source": "https://www.saint-pabu.bzh/wp-content/uploads/arrete-prefectoral.pdf"
+        },
+        {
+          "statut": "autorise",
+          "source": "https://www.roscoff-tourisme.com/fr/fiche/equipements-de-loisirs/plage-de-grac-h-zu-cleder_TFOLOIBRE029V527U55/"
+        }
+      ]
+    },
+    {
+      "nom": "Plage de Ker Porz Striz",
+      "plages": [
+        "w189051130"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "06-01",
+          "au": "09-30",
+          "source": "https://www.saint-pabu.bzh/wp-content/uploads/arrete-prefectoral.pdf"
+        },
+        {
+          "statut": "autorise",
+          "source": "https://www.roscoff-tourisme.com/fr/fiche/equipements-de-loisirs/plage-de-ker-porz-striz-cleder_TFOLOIBRE029V527TZX/"
+        }
+      ]
+    },
+    {
+      "nom": "Plage de Kerfissien",
+      "plages": [
+        "w435129038"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "06-01",
+          "au": "09-30",
+          "source": "https://www.saint-pabu.bzh/wp-content/uploads/arrete-prefectoral.pdf"
+        },
+        {
+          "statut": "autorise",
+          "source": "https://www.roscoff-tourisme.com/fr/fiche/equipements-de-loisirs/plage-de-kerfissien-cleder_TFOLOIBRE029FS000D2/"
+        }
+      ]
+    },
+    {
+      "nom": "Plage de la Grenouillère",
+      "plages": [
+        "w495477021"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "06-01",
+          "au": "09-30",
+          "source": "https://www.saint-pabu.bzh/wp-content/uploads/arrete-prefectoral.pdf"
+        },
+        {
+          "statut": "autorise",
+          "source": "https://www.roscoff-tourisme.com/fr/fiche/equipements-de-loisirs/plage-de-la-grenouillere-cleder_TFOLOIBRE029V527U29/"
+        }
+      ]
+    },
+    {
+      "nom": "Plage de Poulennou",
+      "plages": [
+        "w495477019"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "06-01",
+          "au": "09-30",
+          "source": "https://www.saint-pabu.bzh/wp-content/uploads/arrete-prefectoral.pdf"
+        },
+        {
+          "statut": "autorise",
+          "source": "https://www.roscoff-tourisme.com/fr/fiche/equipements-de-loisirs/plage-de-poulennou-cleder_TFOLOIBRE029FS0005H/"
+        }
+      ]
+    },
+    {
+      "nom": "Plage des Amiets",
+      "plages": [
+        "w231891489"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "06-01",
+          "au": "09-30",
+          "source": "https://www.saint-pabu.bzh/wp-content/uploads/arrete-prefectoral.pdf"
+        },
+        {
+          "statut": "autorise",
+          "source": "https://www.roscoff-tourisme.com/fr/fiche/equipements-de-loisirs/plage-des-amiets-cleder_TFOLOIBRE029V527U14/"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "type": "office-tourisme",
+      "url": "https://www.roscoff-tourisme.com/fr/fiche/equipements-de-loisirs/plage-de-grac-h-zu-cleder_TFOLOIBRE029V527U55/",
+      "titre": "Office de tourisme Roscoff Côte des Sables : Plage de Grac'h Zu",
+      "extrait": "Les animaux sont acceptés sur la plage du 1er octobre au 31 mai uniquement."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://www.roscoff-tourisme.com/fr/fiche/equipements-de-loisirs/plage-de-ker-porz-striz-cleder_TFOLOIBRE029V527TZX/",
+      "titre": "Office de tourisme Roscoff Côte des Sables : Plage de Ker Porz Striz",
+      "extrait": "Les chiens sont autorisés sur les plages du 1er octobre au 31 mai uniquement"
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://www.roscoff-tourisme.com/fr/fiche/equipements-de-loisirs/plage-de-kerfissien-cleder_TFOLOIBRE029FS000D2/",
+      "titre": "Office de tourisme Roscoff Côte des Sables : Plage de Kerfissien",
+      "extrait": "Les animaux sont admis du 1er octobre au 31 mai uniquement."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://www.roscoff-tourisme.com/fr/fiche/equipements-de-loisirs/plage-de-la-grenouillere-cleder_TFOLOIBRE029V527U29/",
+      "titre": "Office de tourisme Roscoff Côte des Sables : Plage de la Grenouillère",
+      "extrait": "Les animaux sont acceptés sur la plage du 1er octobre au 31 mai uniquement."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://www.roscoff-tourisme.com/fr/fiche/equipements-de-loisirs/plage-de-poulennou-cleder_TFOLOIBRE029FS0005H/",
+      "titre": "Office de tourisme Roscoff Côte des Sables : Plage de Poulennou",
+      "extrait": "Les animaux sont admis du 1er octobre au 31 mai uniquement."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://www.roscoff-tourisme.com/fr/fiche/equipements-de-loisirs/plage-des-amiets-cleder_TFOLOIBRE029V527U14/",
+      "titre": "Office de tourisme Roscoff Côte des Sables : Plage des Amiets",
+      "extrait": "Les animaux sont admis du 1er octobre au 31 mai uniquement."
+    },
+    {
+      "type": "prefecture",
+      "url": "https://www.saint-pabu.bzh/wp-content/uploads/arrete-prefectoral.pdf",
+      "titre": "Arrêté préfectoral n° 2018019-0003, chevaux et chiens sur les plages du Finistère (copie de la mairie de Saint-Pabu)",
+      "date": "2018-01-19",
+      "extrait": "Accès des chiens aux plages du Finistère interdit du 1er juin au 30 septembre inclus."
+    }
+  ],
+  "note": "Interdiction du 1er juin au 30 septembre : arrêté préfectoral de 2018, valable sur toutes les plages du Finistère. Reste de l'année : chiens acceptés selon les fiches de l'office de tourisme, sans date. Autres plages : règle départementale. Aucun arrêté municipal trouvé (cleder.fr et bulletins 2026 en ligne parcourus). Des sites non officiels disent la crique de Théven Braz ouverte toute l'année : non retenu."
+}

@@ -1,0 +1,37 @@
+{
+  "insee": "29037",
+  "nom": "Combrit",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "interdit",
+      "du": "05-01",
+      "au": "09-30",
+      "source": "https://combrit-saintemarine.bzh/chiens-et-chevaux-interdits-sur-les-plages-3/"
+    },
+    {
+      "statut": "laisse",
+      "source": "https://combrit-saintemarine.bzh/wp-content/uploads/2020/05/2018-60-Acc%C3%A8s-des-chiens-et-chevaux-sur-le-DPM.pdf"
+    }
+  ],
+  "zones": [],
+  "sources": [
+    {
+      "type": "mairie",
+      "url": "https://combrit-saintemarine.bzh/chiens-et-chevaux-interdits-sur-les-plages-3/",
+      "titre": "Mairie de Combrit Sainte-Marine, chiens et chevaux interdits sur les plages",
+      "date": "2026-05-22",
+      "extrait": "Interdiction de circuler sur les plages du 1er mai au 30 septembre."
+    },
+    {
+      "type": "arrete",
+      "url": "https://combrit-saintemarine.bzh/wp-content/uploads/2020/05/2018-60-Acc%C3%A8s-des-chiens-et-chevaux-sur-le-DPM.pdf",
+      "titre": "Arrêté municipal n° 2018-60 de Combrit-Sainte-Marine",
+      "date": "2018-04-25",
+      "extrait": "Chiens autorisés sur le domaine public maritime du 1er octobre au 30 avril, en laisse."
+    }
+  ],
+  "note": "L'arrêté autorise les chiens, en laisse, du 1er octobre au 30 avril ; la mairie en déduit et annonce chaque année l'interdiction du 1er mai au 30 septembre."
+}

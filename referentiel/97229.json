@@ -1,0 +1,122 @@
+{
+ "insee": "97229",
+ "nom": "Schœlcher",
+ "fiabilite": "verifie",
+ "verifieLe": "2026-12-24",
+ "reluLe": "2026-12-24",
+ "regles": [],
+ "zones": [
+  {
+   "nom": "Plage de Batelière",
+   "plages": [
+    "w479453541"
+   ],
+   "regles": [
+    {
+     "statut": "interdit",
+     "source": "https://www.mairie-schoelcher.fr/wp-content/uploads/2023/12/Arrete-n%C2%B0-329-RTCS-Interdiction-de-la-presence-de-chiens-sur-les-plages-Bateliere-F-Lahaye-et-F-Bernier.pdf"
+    }
+   ]
+  },
+  {
+   "nom": "Plage de Fond Lahayé",
+   "plages": [],
+   "regles": [
+    {
+     "statut": "interdit",
+     "source": "https://www.mairie-schoelcher.fr/wp-content/uploads/2023/12/Arrete-n%C2%B0-329-RTCS-Interdiction-de-la-presence-de-chiens-sur-les-plages-Bateliere-F-Lahaye-et-F-Bernier.pdf"
+    }
+   ]
+  },
+  {
+   "nom": "Plage de Fond Bernier",
+   "plages": [],
+   "regles": [
+    {
+     "statut": "interdit",
+     "source": "https://www.mairie-schoelcher.fr/wp-content/uploads/2023/12/Arrete-n%C2%B0-329-RTCS-Interdiction-de-la-presence-de-chiens-sur-les-plages-Bateliere-F-Lahaye-et-F-Bernier.pdf"
+    }
+   ]
+  },
+  {
+   "nom": "Plage de Madiana",
+   "plages": [
+    "w479459587"
+   ],
+   "regles": [
+    {
+     "statut": "interdit",
+     "source": "https://www.mairie-schoelcher.fr/wp-content/uploads/2025/01/Arrete-n-021-surveillance-plage-de-madiana.pdf"
+    }
+   ],
+   "note": "L'arrêté n° 163 du 10/07/2025 (art. 8) interdit aussi l'accès des animaux domestiques au plan d'eau, même en laisse."
+  },
+  {
+   "nom": "Plage de l'Anse Madame",
+   "plages": [
+    "w479474161"
+   ],
+   "regles": [
+    {
+     "statut": "interdit",
+     "source": "https://www.mairie-schoelcher.fr/wp-content/uploads/2025/01/Arrete-n-022-surveillance-plage-de-lanse-madame.pdf"
+    }
+   ]
+  },
+  {
+   "nom": "Plage du Lido",
+   "plages": [
+    "w479478171"
+   ],
+   "regles": [
+    {
+     "statut": "interdit",
+     "source": "https://www.mairie-schoelcher.fr/wp-content/uploads/2023/12/Arrete-n%C2%B0-329-RTCS-Interdiction-de-la-presence-de-chiens-sur-les-plages-Bateliere-F-Lahaye-et-F-Bernier.pdf"
+    }
+   ],
+   "note": "Cité par le visa de l'arrêté n° 329 (arrêté n° 41 du 16/04/1997) ; texte de 1997 non lu."
+  },
+  {
+   "nom": "Front de Mer (bourg)",
+   "plages": [],
+   "regles": [
+    {
+     "statut": "interdit",
+     "source": "https://www.mairie-schoelcher.fr/wp-content/uploads/2023/12/Arrete-n%C2%B0-329-RTCS-Interdiction-de-la-presence-de-chiens-sur-les-plages-Bateliere-F-Lahaye-et-F-Bernier.pdf"
+    }
+   ],
+   "note": "Cité par le visa de l'arrêté n° 329 (arrêté n° 41 du 16/04/1997) ; texte de 1997 non lu."
+  }
+ ],
+ "sources": [
+  {
+   "type": "arrete",
+   "url": "https://www.mairie-schoelcher.fr/wp-content/uploads/2023/12/Arrete-n%C2%B0-329-RTCS-Interdiction-de-la-presence-de-chiens-sur-les-plages-Bateliere-F-Lahaye-et-F-Bernier.pdf",
+   "titre": "Arrêté n° 329 : chiens sur les plages de Batelière, Fond Lahayé et Fond Bernier",
+   "date": "2022-12",
+   "extrait": "« La présence des chiens même tenus en laisse est interdite sur les plages »"
+  },
+  {
+   "type": "arrete",
+   "url": "https://www.mairie-schoelcher.fr/wp-content/uploads/2025/01/Arrete-n-021-surveillance-plage-de-madiana.pdf",
+   "titre": "Arrêté n° 021 : surveillance de la plage de Madiana et de ses abords",
+   "date": "2025-01-28",
+   "extrait": "« L'accès à la plage est interdit aux animaux domestiques, même tenus en laisse » (art. 9)."
+  },
+  {
+   "type": "arrete",
+   "url": "https://www.mairie-schoelcher.fr/wp-content/uploads/2025/01/Arrete-n-022-surveillance-plage-de-lanse-madame.pdf",
+   "titre": "Arrêté n° 022 : surveillance de la plage de l'Anse Madame et de ses abords",
+   "date": "2025-01-28",
+   "extrait": "« L'accès à la plage est interdit aux animaux domestiques, même tenus en laisse » (art. 9)."
+  },
+  {
+   "type": "arrete",
+   "url": "https://www.mairie-schoelcher.fr/wp-content/uploads/2025/12/Arrete-n%C2%B0-163-Surveillance-du-plan-deau-de-Madiana.pdf",
+   "titre": "Arrêté n° 163 : surveillance du plan d'eau de Madiana",
+   "date": "2025-07-10",
+   "extrait": "« L'accès au plan d'eau est interdit aux animaux domestiques, même tenus en laisse » (art. 8)."
+  }
+ ],
+ "note": "Madiana et Anse Madame : arrêtés n° 021 et 022 de janvier 2025, interdiction sans période ni horaire. L'arrêté n° 163 de juillet 2025, sur le plan d'eau de Madiana, n'abroge pas le n° 021. Arrêté n° 329 (décembre 2022) lu en image : il dit vouloir étendre l'interdiction à toutes les plages, mais son article 1 n'en nomme que trois ; la plage de Case Navaire n'est citée nulle part. L'arrêté n° 330 (décembre 2022) vise les « places publiques du Bourg et de l'Anse Madame », pas les plages."
+}

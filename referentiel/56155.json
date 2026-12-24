@@ -1,0 +1,47 @@
+{
+  "insee": "56155",
+  "nom": "Pénestin",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "interdit",
+      "du": "06-01",
+      "au": "09-30",
+      "source": "https://www.penestin.fr/fileadmin/PENESTIN/Arrete_police_plage_D12_23.pdf"
+    },
+    {
+      "statut": "autorise",
+      "du": "10-01",
+      "au": "05-31",
+      "source": "https://www.penestin.fr/fileadmin/PENESTIN/Arrete_police_plage_D12_23.pdf"
+    }
+  ],
+  "zones": [
+    {
+      "nom": "Plages et cordon dunaire du Branzais à Men Armor",
+      "plages": [
+        "w496473047",
+        "w626875855",
+        "w505817898"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "source": "https://www.penestin.fr/fileadmin/PENESTIN/Arrete_police_plage_D12_23.pdf"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "type": "arrete",
+      "url": "https://www.penestin.fr/fileadmin/PENESTIN/Arrete_police_plage_D12_23.pdf",
+      "titre": "Arrêté municipal D12/23, police des plages et du littoral (Pénestin)",
+      "date": "2023-05-31",
+      "extrait": "art. 14 à 16 : interdits au Branzais et Men Armor ; ailleurs autorisés du 1er octobre au 31 mai."
+    }
+  ],
+  "note": "PDF scanné lu par OCR, lié depuis la page « police générale des plages » de penestin.fr, qui reprend l'interdiction du 1er juin au 30 septembre. Art. 17 : en laisse sur les sentiers côtiers. Art. 14 vise un linéaire « du Branzais à Men Armor » : la plage sans nom située entre les deux (w626875855) y est rattachée."
+}

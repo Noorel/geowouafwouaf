@@ -1,0 +1,31 @@
+{
+  "insee": "2B123",
+  "nom": "Ghisonaccia",
+  "fiabilite": "indicatif",
+  "verifieLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "laisse",
+      "du": "06-30",
+      "au": "08-31",
+      "source": "https://ghisonaccia.fr/wp-content/uploads/2025/06/Arrete-plage.pdf"
+    },
+    {
+      "statut": "autorise",
+      "implicite": true,
+      "source": "https://ghisonaccia.fr/wp-content/uploads/2025/06/Arrete-plage.pdf"
+    }
+  ],
+  "zones": [],
+  "sources": [
+    {
+      "type": "arrete",
+      "url": "https://ghisonaccia.fr/wp-content/uploads/2025/06/Arrete-plage.pdf",
+      "titre": "Arrêté municipal temporaire n° 2025-29 (sécurité des plages et baignades)",
+      "date": "2025-06-12",
+      "extrait": "Art. 15 : du 30 juin au 31 août, chiens tolérés sous réserve d'être tenus en laisse."
+    }
+  ],
+  "note": "Arrêté lu en entier : numéroté 2025-29 en titre et 2025-67 par la préfecture, il remplace celui de 2024. L'article sur les chiens vaut pour les plages sans en nommer ; seule la zone de baignade est située (Vignale). Il ne dit rien des chiens hors du 30 juin au 31 août. Texte temporaire de 2025, aucun texte 2026 trouvé : à vérifier sur place.",
+  "reluLe": "2026-12-24"
+}

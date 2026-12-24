@@ -1,0 +1,17 @@
+{
+  "insee": "34324",
+  "nom": "Valras-Plage",
+  "fiabilite": "introuvable",
+  "verifieLe": "2026-12-24",
+  "regles": [],
+  "zones": [],
+  "sources": [
+    {
+      "type": "mairie",
+      "url": "https://www.ville-valrasplage.fr/R%C3%A9serve-naturelle-des-Orpelli%C3%A8res/154/",
+      "titre": "Site des Orpellières, Ville de Valras-Plage",
+      "extrait": "les chiens ne sont pas autorisés sur la plage"
+    }
+  ],
+  "note": "Cherché le 24/12/2026 : aucun texte sur les plages de Valras. La page de la mairie sur les Orpellières (plage de l'autre côté de l'Orb, accès par bac) y dit les chiens non autorisés. Recherche complémentaire (24/12/2026) : page « La Plage » et « Mer et littoral » de la mairie, plan du site, recherche Béziers Méditerranée : aucune règle."
+}

@@ -1,0 +1,166 @@
+{
+  "insee": "35263",
+  "nom": "Saint-Coulomb",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [],
+  "zones": [
+    {
+      "nom": "Plage du Guesclin",
+      "plages": [
+        "w27825376",
+        "w1455332651"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "06-01",
+          "au": "09-30",
+          "source": "https://www.saintcoulomb.com/sites/default/files/images/arrete%20106-25062026121735-tampon%20%281%29_0.pdf"
+        },
+        {
+          "statut": "laisse",
+          "source": "https://www.saintcoulomb.com/sites/default/files/images/arrete%20106-25062026121735-tampon%20%281%29_0.pdf"
+        }
+      ]
+    },
+    {
+      "nom": "Plage de la Touesse",
+      "plages": [
+        "w290533002"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "06-01",
+          "au": "09-30",
+          "source": "https://www.saintcoulomb.com/sites/default/files/images/arrete%20106-25062026121735-tampon%20%281%29_0.pdf"
+        },
+        {
+          "statut": "laisse",
+          "source": "https://www.saintcoulomb.com/sites/default/files/images/arrete%20106-25062026121735-tampon%20%281%29_0.pdf"
+        }
+      ]
+    },
+    {
+      "nom": "Plage des Dunes du Port (dite la Rafale)",
+      "plages": [
+        "w24020608"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "06-01",
+          "au": "09-30",
+          "source": "https://www.saintcoulomb.com/sites/default/files/images/arrete%20106-25062026121735-tampon%20%281%29_0.pdf"
+        },
+        {
+          "statut": "laisse",
+          "source": "https://www.saintcoulomb.com/sites/default/files/images/arrete%20106-25062026121735-tampon%20%281%29_0.pdf"
+        }
+      ]
+    },
+    {
+      "nom": "Plage des Chevrets",
+      "plages": [
+        "w349766882",
+        "w1278764640"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "06-01",
+          "au": "09-30",
+          "source": "https://www.saintcoulomb.com/sites/default/files/images/arrete%20106-25062026121735-tampon%20%281%29_0.pdf"
+        },
+        {
+          "statut": "laisse",
+          "source": "https://www.saintcoulomb.com/sites/default/files/images/arrete%20106-25062026121735-tampon%20%281%29_0.pdf"
+        }
+      ]
+    },
+    {
+      "nom": "Plage de la Sablière",
+      "plages": [],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "06-01",
+          "au": "09-30",
+          "source": "https://www.saintcoulomb.com/sites/default/files/images/arrete%20106-25062026121735-tampon%20%281%29_0.pdf"
+        },
+        {
+          "statut": "laisse",
+          "source": "https://www.saintcoulomb.com/sites/default/files/images/arrete%20106-25062026121735-tampon%20%281%29_0.pdf"
+        }
+      ],
+      "note": "Pas d'identifiant certain sur la carte."
+    },
+    {
+      "nom": "Plage des Mites (Guimorais)",
+      "plages": [
+        "w142312595"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "06-01",
+          "au": "09-30",
+          "de": "10:00",
+          "a": "18:00",
+          "source": "https://www.saintcoulomb.com/sites/default/files/images/arrete%20106-25062026121735-tampon%20%281%29_0.pdf"
+        },
+        {
+          "statut": "laisse",
+          "du": "06-01",
+          "au": "09-30",
+          "source": "https://www.saintcoulomb.com/sites/default/files/images/arrete%20106-25062026121735-tampon%20%281%29_0.pdf"
+        },
+        {
+          "statut": "laisse",
+          "du": "10-01",
+          "au": "05-31",
+          "source": "https://www.saintcoulomb.com/sites/default/files/images/arrete%20106-25062026121735-tampon%20%281%29_0.pdf"
+        }
+      ],
+      "note": "Rattachée à la « Plage de la Guimorais » de la carte : même nom entre parenthèses dans l'arrêté, et lieu-dit « Grèves des Mites » au même endroit (OpenStreetMap)."
+    },
+    {
+      "nom": "Site de la Cale du Lupin",
+      "plages": [],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "06-01",
+          "au": "09-30",
+          "de": "10:00",
+          "a": "18:00",
+          "source": "https://www.saintcoulomb.com/sites/default/files/images/arrete%20106-25062026121735-tampon%20%281%29_0.pdf"
+        },
+        {
+          "statut": "laisse",
+          "du": "06-01",
+          "au": "09-30",
+          "source": "https://www.saintcoulomb.com/sites/default/files/images/arrete%20106-25062026121735-tampon%20%281%29_0.pdf"
+        },
+        {
+          "statut": "laisse",
+          "du": "10-01",
+          "au": "05-31",
+          "source": "https://www.saintcoulomb.com/sites/default/files/images/arrete%20106-25062026121735-tampon%20%281%29_0.pdf"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "type": "arrete",
+      "url": "https://www.saintcoulomb.com/sites/default/files/images/arrete%20106-25062026121735-tampon%20%281%29_0.pdf",
+      "titre": "Arrêté municipal permanent n° 106, animaux sur les plages",
+      "date": "2026-06-25",
+      "extrait": "Art. 1 : interdits du 1er juin au 30 septembre, même en laisse ; art. 2 : Mites et Lupin, de 10h à 18h."
+    }
+  ],
+  "note": "L'arrêté n° 106 du 25/06/2026 annule et remplace celui du 31/05/2024, qui autorisait les chiens avant 10 h et après 21 h. Il ne vise que les plages nommées : les autres restent sans règle connue. Abords des plages et parkings : laisse. Chiens de catégories 1 et 2 : muselière."
+}

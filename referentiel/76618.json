@@ -1,0 +1,51 @@
+{
+  "insee": "76618",
+  "nom": "Petit-Caux",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "laisse",
+      "source": "https://www.petitcaux.fr/ma-ville/decouvrir-petit-caux/plage-petit-caux/"
+    }
+  ],
+  "zones": [
+    {
+      "nom": "Plage de Saint-Martin-en-Campagne",
+      "plages": [
+        "w1304431151"
+      ],
+      "regles": [
+        {
+          "statut": "laisse",
+          "condition": "Hors zone de baignade, selon l'office de tourisme et la presse (2026) ; la mairie n'en parle pas",
+          "source": "https://www.petitcaux.fr/ma-ville/decouvrir-petit-caux/plage-petit-caux/"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "type": "mairie",
+      "url": "https://www.petitcaux.fr/ma-ville/decouvrir-petit-caux/plage-petit-caux/",
+      "titre": "La plage de Petit-Caux (Ville de Petit-Caux)",
+      "date": "2026-10-28",
+      "extrait": "Animaux domestiques autorisés uniquement tenus en laisse."
+    },
+    {
+      "type": "autre",
+      "url": "https://www.tendanceouest.com/actualite-441591-pratique-quelles-sont-les-plages-de-seine-maritime-accessibles-avec-votre-chien",
+      "titre": "Tendance Ouest : plages de Seine-Maritime accessibles avec votre chien",
+      "date": "2026-08-07",
+      "extrait": "Saint-Martin-en-Campagne : autorisé en laisse (hors zone de baignade)"
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://www.destination-letreport-mers.fr/app/uploads/le-treport/2026/07/2026.-Je-voyage-avec-mon-chien.pdf",
+      "titre": "Destination Le Tréport-Mers : Je voyage avec mon chien",
+      "date": "2026-06-10",
+      "extrait": "Saint-Martin-en-Campagne : autorisés en laisse en dehors de la zone de baignade"
+    }
+  ],
+  "note": "La mairie impose la laisse sans autre limite. La réserve « hors zone de baignade » vient de l'office de tourisme et de la presse (2026). Arrêtés de la plage affichés sur place, non lus. Doute non levé sur la zone de baignade."
+}

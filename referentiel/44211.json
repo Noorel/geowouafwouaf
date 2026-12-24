@@ -1,0 +1,43 @@
+{
+  "insee": "44211",
+  "nom": "La Turballe",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "interdit",
+      "du": "06-15",
+      "au": "09-15",
+      "source": "https://www.laturballe.fr/wp-content/uploads/2025/06/arrete-municipal-2019-008-portant-reglementation-de-la-police-generale-sur-les-plages-de-La-Turballe.pdf"
+    },
+    {
+      "statut": "autorise",
+      "implicite": true,
+      "source": "https://www.laturballe.fr/wp-content/uploads/2025/06/arrete-municipal-2019-008-portant-reglementation-de-la-police-generale-sur-les-plages-de-La-Turballe.pdf"
+    }
+  ],
+  "zones": [],
+  "sources": [
+    {
+      "type": "arrete",
+      "url": "https://www.laturballe.fr/wp-content/uploads/2025/06/arrete-municipal-2019-008-portant-reglementation-de-la-police-generale-sur-les-plages-de-La-Turballe.pdf",
+      "titre": "Arrêté 2019/008, police générale sur les plages",
+      "date": "2019-01-30",
+      "extrait": "Art. 7 : chiens interdits, même en laisse, du 15 juin au 15 septembre."
+    },
+    {
+      "type": "mairie",
+      "url": "https://www.laturballe.fr/decouvrir/a-visiter/cote-plage/",
+      "titre": "La Turballe : côté plage",
+      "extrait": "Rappelle l'interdiction du 15 juin au 15 septembre."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://tourisme-loireatlantique.com/destinations/decouvrez-la-liste-des-plages-autorisees-aux-chiens-en-loire-atlantique/",
+      "titre": "Loire-Atlantique Tourisme : plages autorisées aux chiens",
+      "extrait": "La Turballe : chiens autorisés du 16 septembre au 14 juin."
+    }
+  ],
+  "note": "Hors saison, l'arrêté est muet ; l'office de tourisme dit les chiens autorisés du 16/09 au 14/06. À Pen Bron, un document de Cap Atlantique demande la laisse dans la dune et la forêt."
+}

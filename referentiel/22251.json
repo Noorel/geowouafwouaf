@@ -1,0 +1,61 @@
+{
+  "insee": "22251",
+  "nom": "Pordic",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [],
+  "zones": [
+    {
+      "nom": "Plage du Petit Havre",
+      "plages": [
+        "w1498620107"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "06-15",
+          "au": "09-15",
+          "source": "https://www.pordic.fr/ville/ville-citoyenne/vivre-ensemble/rappels-reglementaires/"
+        },
+        {
+          "statut": "autorise",
+          "implicite": true,
+          "source": "https://www.pordic.fr/ville/ville-citoyenne/vivre-ensemble/rappels-reglementaires/"
+        }
+      ]
+    },
+    {
+      "nom": "Plage de Tournemine (côté Pordic)",
+      "plages": [],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "06-15",
+          "au": "09-15",
+          "source": "https://www.pordic.fr/ville/ville-citoyenne/vivre-ensemble/rappels-reglementaires/"
+        },
+        {
+          "statut": "autorise",
+          "implicite": true,
+          "source": "https://www.pordic.fr/ville/ville-citoyenne/vivre-ensemble/rappels-reglementaires/"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "type": "mairie",
+      "url": "https://www.pordic.fr/ville/ville-citoyenne/vivre-ensemble/rappels-reglementaires/",
+      "titre": "Ville de Pordic, rappels réglementaires",
+      "extrait": "Du 15 juin au 15 septembre, chiens non autorisés au Petit Havre et à Tournemine."
+    },
+    {
+      "type": "mairie",
+      "url": "https://www.pordic.fr/loisirs-decouverte/tourisme/plages/",
+      "titre": "Ville de Pordic, plages",
+      "extrait": "Du 15 juin au 15 septembre, animaux interdits à Tournemine et au Petit Havre."
+    }
+  ],
+  "note": "La plage du Barillet n'est pas citée."
+}

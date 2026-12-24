@@ -1,0 +1,66 @@
+{
+  "insee": "29252",
+  "nom": "Saint-Jean-Trolimon",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "laisse",
+      "du": "10-01",
+      "au": "04-30",
+      "source": "https://www.destination-paysbigouden.com/app/uploads/otpaysbigouden/2026/09/Arrete-prefectoral-et-arretes-municipaux-Reglementation-des-chiens-sur-les-plages-02-09-2026.pdf"
+    },
+    {
+      "statut": "interdit",
+      "du": "06-01",
+      "au": "09-30",
+      "source": "https://www.destination-paysbigouden.com/app/uploads/otpaysbigouden/2026/09/Arrete-prefectoral-et-arretes-municipaux-Reglementation-des-chiens-sur-les-plages-02-09-2026.pdf"
+    }
+  ],
+  "zones": [
+    {
+      "nom": "Plage de Tronoën",
+      "plages": [
+        "w636630602"
+      ],
+      "regles": [
+        {
+          "statut": "laisse",
+          "du": "10-01",
+          "au": "04-30",
+          "source": "https://www.destination-paysbigouden.com/app/uploads/otpaysbigouden/2026/09/Arrete-prefectoral-et-arretes-municipaux-Reglementation-des-chiens-sur-les-plages-02-09-2026.pdf"
+        },
+        {
+          "statut": "interdit",
+          "du": "05-01",
+          "au": "09-30",
+          "source": "https://www.tourismebretagne.com/preparer-mon-sejour/bouger-visiter/toutes-les-activites/plage-de-tronoen-saint-jean-trolimon-fr-1981494/"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "type": "arrete",
+      "url": "https://www.destination-paysbigouden.com/app/uploads/otpaysbigouden/2026/09/Arrete-prefectoral-et-arretes-municipaux-Reglementation-des-chiens-sur-les-plages-02-09-2026.pdf",
+      "titre": "Arrêté du maire, chiens et chevaux sur le domaine public maritime",
+      "date": "2021-05-10",
+      "extrait": "Accès des chiens autorisé du 1er octobre au 30 avril, tenus en laisse."
+    },
+    {
+      "type": "prefecture",
+      "url": "https://www.destination-paysbigouden.com/app/uploads/otpaysbigouden/2026/09/Arrete-prefectoral-et-arretes-municipaux-Reglementation-des-chiens-sur-les-plages-02-09-2026.pdf",
+      "titre": "Arrêté préfectoral n° 2018019-0003, chevaux et chiens sur les plages du Finistère",
+      "date": "2018-01-19",
+      "extrait": "Accès des chiens aux plages interdit du 1er juin au 30 septembre inclus."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://www.tourismebretagne.com/preparer-mon-sejour/bouger-visiter/toutes-les-activites/plage-de-tronoen-saint-jean-trolimon-fr-1981494/",
+      "titre": "Tourisme Bretagne, plage de Tronoën à Saint-Jean-Trolimon",
+      "extrait": "Arrêté municipal : interdits du 1er mai au 30 septembre, en laisse hors période."
+    }
+  ],
+  "note": "L'arrêté municipal (année manuscrite, lue 2021) n'autorise les chiens que du 1er octobre au 30 avril. Juin à septembre : interdiction préfectorale. Mai : interdiction écrite seulement par les offices de tourisme (Bretagne et Pays bigouden, même texte), qui citent un arrêté municipal."
+}

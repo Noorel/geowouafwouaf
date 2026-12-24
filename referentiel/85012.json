@@ -1,0 +1,72 @@
+{
+ "insee": "85012",
+ "nom": "La Barre-de-Monts",
+ "fiabilite": "indicatif",
+ "verifieLe": "2026-12-24",
+ "reluLe": "2026-12-24",
+ "regles": [],
+ "zones": [
+  {
+   "nom": "Petite plage et plage de Fromentine",
+   "plages": [
+    "w687580325"
+   ],
+   "regles": [
+    {
+     "statut": "laisse",
+     "du": "06-15",
+     "au": "09-15",
+     "de": "19:00",
+     "a": "09:00",
+     "condition": "entre l'école de voile et le pont de Noirmoutier, aux heures de basse mer",
+     "source": "https://paysdesaintjeandemonts.fr/app/uploads/2026/03/2026-fr-plages-chiens-autorises-compressed.pdf"
+    },
+    {
+     "statut": "laisse",
+     "condition": "en laisse entre l'estacade et l'école de voile ; entre l'école de voile et le pont de Noirmoutier, seulement aux heures de basse mer",
+     "du": "09-16",
+     "au": "06-14",
+     "source": "https://paysdesaintjeandemonts.fr/app/uploads/2026/03/2026-fr-plages-chiens-autorises-compressed.pdf"
+    }
+   ],
+   "note": "Du 15/06 au 15/09, la brochure n'indique aucun accès autorisé entre 9 h et 19 h, sans écrire d'interdiction. En été, elle ne cite pas la portion entre l'estacade et l'école de voile."
+  },
+  {
+   "nom": "Plages de la Grande Côte, de la Bergère et des Lays",
+   "plages": [
+    "r2982134",
+    "r9539809",
+    "r2982127"
+   ],
+   "regles": [
+    {
+     "statut": "laisse",
+     "du": "06-15",
+     "au": "09-15",
+     "de": "19:00",
+     "a": "09:00",
+     "condition": "aux heures de basse mer",
+     "source": "https://paysdesaintjeandemonts.fr/app/uploads/2026/03/2026-fr-plages-chiens-autorises-compressed.pdf"
+    },
+    {
+     "statut": "laisse",
+     "condition": "aux heures de basse mer",
+     "du": "09-16",
+     "au": "06-14",
+     "source": "https://paysdesaintjeandemonts.fr/app/uploads/2026/03/2026-fr-plages-chiens-autorises-compressed.pdf"
+    }
+   ],
+   "note": "Du 15/06 au 15/09, la brochure n'indique aucun accès autorisé entre 9 h et 19 h, sans écrire d'interdiction."
+  }
+ ],
+ "sources": [
+  {
+   "type": "office-tourisme",
+   "url": "https://paysdesaintjeandemonts.fr/app/uploads/2026/03/2026-fr-plages-chiens-autorises-compressed.pdf",
+   "titre": "Plages accessibles pour les chiens, Pays de Saint Jean de Monts (brochure 2026)",
+   "date": "2025-05",
+   "extrait": "Périodes et conditions d'accès plage par plage."
+  }
+ ],
+ "note": "Arrêté municipal non trouvé en ligne ; brochure de l'office de tourisme. La mairie rappelle que la laisse est obligatoire dans les espaces publics (arrêté 2023-12P, non lu). Seconde lecture : interdiction estivale déduite, retirée."
+}

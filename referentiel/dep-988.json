@@ -1,0 +1,28 @@
+{
+  "dep": "988",
+  "verifieLe": "2026-12-24",
+  "regles": [],
+  "sources": [
+    {
+      "type": "autre",
+      "url": "https://policy.asiapacificenergy.org/sites/default/files/Southern%20Province%20Environmental%20Code%20(2019%20Ed.)(FR).pdf",
+      "titre": "Code de l'environnement de la province Sud (édition 2019, copie tierce)",
+      "date": "2019",
+      "extrait": "Art. 211-9, 211-11, 211-13 et 240 : chiens interdits dans les aires protégées et sur les sites de ponte."
+    },
+    {
+      "type": "autre",
+      "url": "https://ampeid.org/static/4a7e14bee9f156d6b92a866e3f1360ef/Code%20de%20l'environnement%20de%20la%20Province%20Nord..pdf",
+      "titre": "Code de l'environnement de la province Nord (copie du texte juridoc, à jour 01/02/2022)",
+      "date": "2022-02-01",
+      "extrait": "Art. 252-3 et 252-5 : chiens sur les sites de ponte des tortues (déc.-mars) et à moins de 100 m des regroupements d'oiseaux marins."
+    },
+    {
+      "type": "autre",
+      "url": "https://www.revue-rsda.fr/articles-rsda/7553-l-attribution-de-la-qualite-de-sujet-de-droits-aux-especes-des-tortues-et-requins-dans-la-province-des-iles-loyaute",
+      "titre": "Revue de droit animalier, citant le code de l'environnement des îles Loyauté, art. 242-25",
+      "extrait": "Interdit d'introduire des chiens sur les sites de ponte des tortues en période de ponte."
+    }
+  ],
+  "note": "Aucun texte ne vise les plages de toute la Nouvelle-Calédonie. Chaque province a son code : chiens interdits dans certaines aires protégées (voir les communes) et sur les sites de ponte en saison."
+}

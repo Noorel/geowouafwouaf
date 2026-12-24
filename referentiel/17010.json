@@ -1,0 +1,46 @@
+{
+  "insee": "17010",
+  "nom": "Angoulins",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "regles": [],
+  "zones": [
+    {
+      "nom": "Plage de la Platère",
+      "plages": [
+        "w1090874794"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "06-01",
+          "au": "09-30",
+          "source": "https://www.angoulins.fr/wp-content/uploads/2026/05/A30-24_REGLEMENTATION_PLAGE.pdf"
+        },
+        {
+          "statut": "autorise",
+          "source": "https://www.angoulins.fr/wp-content/uploads/2026/05/A30-24_REGLEMENTATION_PLAGE.pdf"
+        }
+      ],
+      "note": "La promenade littorale (tête de digue) reste autorisée en laisse pendant l'interdiction."
+    }
+  ],
+  "sources": [
+    {
+      "type": "arrete",
+      "url": "https://www.angoulins.fr/wp-content/uploads/2026/05/A30-24_REGLEMENTATION_PLAGE.pdf",
+      "titre": "Arrêté A30/2024, plage de la Platère et littoral (art. 23)",
+      "date": "2024-05-24",
+      "extrait": "Aucun animal domestique sur la plage de la Platère, du 1er juin au 30 septembre"
+    },
+    {
+      "type": "arrete",
+      "url": "https://www.angoulins.fr/wp-content/uploads/2025/07/A16_25-PORT_LAISSE_ANIMAUX-PORT_LOIRON-2025.pdf",
+      "titre": "Arrêté A16/2025, animaux domestiques au port du Loiron",
+      "date": "2025-07-17",
+      "extrait": "Tenue en laisse obligatoire en permanence au port du Loiron, rue du Chay."
+    }
+  ],
+  "note": "Les autres plages de la commune ne sont pas visées par cet article. Seconde lecture : hors saison, l'art. 23 parle de « période autorisée » pour les chiens, ce n'est donc pas un silence du texte. Au port du Loiron (hors plage), laisse obligatoire toute l'année.",
+  "reluLe": "2026-12-24"
+}

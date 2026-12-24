@@ -1,0 +1,47 @@
+{
+ "insee": "62548",
+ "nom": "Marck",
+ "fiabilite": "indicatif",
+ "verifieLe": "2026-12-24",
+ "reluLe": "2026-12-24",
+ "regles": [
+  {
+   "statut": "laisse",
+   "source": "https://www.pas-de-calais-tourisme.com/faq/"
+  }
+ ],
+ "zones": [
+  {
+   "nom": "Plages des Hemmes de Marck, de Marck et du Fort-Vert",
+   "plages": [],
+   "regles": [
+    {
+     "statut": "laisse",
+     "source": "https://www.horizonactu.fr/actualite-38122-ces-plages-de-la-cote-d-opale-qui-acceptent-la-presence-des-chiens"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "type": "office-tourisme",
+   "url": "https://www.pas-de-calais-tourisme.com/faq/",
+   "titre": "FAQ Pas-de-Calais Tourisme",
+   "extrait": "Marck : plage autorisée en laisse."
+  },
+  {
+   "type": "office-tourisme",
+   "url": "https://www.visitpasdecalais.com/newsroom/dog-friendly-beaches",
+   "titre": "Dog friendly beaches on the Opal Coast (Pas-de-Calais Tourisme)",
+   "extrait": "Marck: dogs are welcome on a lead."
+  },
+  {
+   "type": "autre",
+   "url": "https://www.horizonactu.fr/actualite-38122-ces-plages-de-la-cote-d-opale-qui-acceptent-la-presence-des-chiens",
+   "titre": "Horizon Actu : ces plages de la Côte d'Opale qui acceptent les chiens",
+   "date": "2024-07-28",
+   "extrait": "En laisse toute l'année sur les plages des Hemmes, de Marck et du Fort-Vert."
+  }
+ ],
+ "note": "Source secondaire seulement, aucun arrêté municipal trouvé."
+}

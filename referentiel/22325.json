@@ -1,0 +1,68 @@
+{
+  "insee": "22325",
+  "nom": "Saint-Quay-Portrieux",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "interdit",
+      "source": "https://www.saintquayportrieux.fr/wp-content/uploads/2026/05/26PSH-234-arrete-reglementation-plages.pdf"
+    }
+  ],
+  "zones": [
+    {
+      "nom": "Grève de l'Isnain",
+      "plages": [
+        "r3615216"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "condition": "Sources en désaccord : l'arrêté de mai 2026 ne tolère les chiens que sur la « Grève Gicquel », sans la situer ; l'office de tourisme les dit admis à l'Isnain toute l'année. À vérifier sur place.",
+          "source": "https://www.saintquayportrieux.fr/wp-content/uploads/2026/05/26PSH-234-arrete-reglementation-plages.pdf"
+        }
+      ]
+    },
+    {
+      "nom": "Grève Gicquel",
+      "plages": [],
+      "regles": [
+        {
+          "statut": "autorise",
+          "condition": "Accès toléré, sans gêne pour le public (hygiène, bruit).",
+          "source": "https://www.saintquayportrieux.fr/wp-content/uploads/2026/05/26PSH-234-arrete-reglementation-plages.pdf"
+        }
+      ],
+      "note": "L'arrêté ne situe pas cette grève. L'allée de la Grève Gicquel est à une centaine de mètres de trois grèves : l'Isnain, la Grève Noire et la Fontaine Saint-Quay. Aucun texte lu ne dit laquelle est visée ; l'arrêté nomme aussi l'Isnain et la Grève Noire à part."
+    }
+  ],
+  "sources": [
+    {
+      "type": "arrete",
+      "url": "https://www.saintquayportrieux.fr/wp-content/uploads/2026/05/26PSH-234-arrete-reglementation-plages.pdf",
+      "titre": "Arrêté municipal permanent n° 26/PSH 234, police et sécurité des plages de Saint-Quay-Portrieux",
+      "date": "2026-05-19",
+      "extrait": "Art. 22 : chiens non admis toute l'année, même en laisse ; « leur accès est toléré sur la Grève Gicquel »."
+    },
+    {
+      "type": "mairie",
+      "url": "https://www.saintquayportrieux.fr/actualites/interdiction-des-chiens-sur-les-marches-de-saint-quay-portrieux-2/",
+      "titre": "Ville de Saint-Quay-Portrieux, actualité sur les marchés",
+      "date": "2025-08-31",
+      "extrait": "« Les chiens sont interdits toute l'année sur les plages de la commune »"
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://www.saintquayportrieux.com/voir-faire/les-plages/",
+      "titre": "Office de tourisme de Saint-Quay-Portrieux : les plages",
+      "extrait": "Grève de l'Isnain : « Animaux admis toute l'année » ; autres plages décrites : interdites aux chiens."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://www.cotesdarmor.com/fr/fiche/equipements-de-loisirs/greve-de-l-isnain-saint-quay-portrieux_TFOLOIBRE022V53F76P/",
+      "titre": "Côtes d'Armor Tourisme : Grève de l'Isnain",
+      "extrait": "Plage dite autorisée aux chiens toute l'année, sans restriction."
+    }
+  ],
+  "note": "Seconde lecture du 24/12/2026 : l'arrêté permanent du 19 mai 2026, qui remplace le n° 25/PSH 319, a été trouvé et fonde désormais la fiche. Il interdit les chiens toute l'année, même en laisse, sauf tolérance sur la « Grève Gicquel ». Les deux sites de tourisme nomment la grève de l'Isnain. Doute non levé : aucun texte lu ne dit si la Grève Gicquel est celle de l'Isnain, à confirmer en mairie."
+}

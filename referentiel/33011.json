@@ -1,0 +1,54 @@
+{
+  "insee": "33011",
+  "nom": "Arès",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [],
+  "zones": [
+    {
+      "nom": "Plan d'eau de Saint-Brice et plage autour (zone réglementée)",
+      "plages": [
+        "w607294260",
+        "w887078967"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "06-20",
+          "au": "08-30",
+          "source": "https://ville-ares.fr/wp-content/uploads/2026/06/2026-44-Arrete-portant-reglementation-de-la-securite-des-baignades-sur.pdf"
+        },
+        {
+          "statut": "interdit",
+          "du": "06-15",
+          "au": "09-15",
+          "condition": "Selon le dépliant du SIBA (2023), « la plage d'Arès » est interdite du 15/06 au 15/09 ; l'arrêté 2026 ne vise que le 20/06 au 30/08.",
+          "source": "https://www.arcachon.com/app/uploads/arcachon/2023/06/Vacances-BA-animaux-domestiques-1.pdf"
+        },
+        {
+          "statut": "autorise",
+          "implicite": true,
+          "source": "https://ville-ares.fr/wp-content/uploads/2026/06/2026-44-Arrete-portant-reglementation-de-la-securite-des-baignades-sur.pdf"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "type": "arrete",
+      "url": "https://ville-ares.fr/wp-content/uploads/2026/06/2026-44-Arrete-portant-reglementation-de-la-securite-des-baignades-sur.pdf",
+      "titre": "Arrêté 2026-44 : baignades au plan d'eau de Saint-Brice",
+      "date": "2026-05-22",
+      "extrait": "Zone du 20/06 au 30/08 : chiens interdits même tenus en laisse."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://www.arcachon.com/app/uploads/arcachon/2023/06/Vacances-BA-animaux-domestiques-1.pdf",
+      "titre": "SIBA / Gironde Tourisme : vacances sur le Bassin avec son animal",
+      "date": "2023",
+      "extrait": "« Plage d'Arès » : chiens autorisés du 16/09 au 14/06 ; plage interdite du 15/06 au 15/09."
+    }
+  ],
+  "note": "Dates de l'arrêté 2026, sans horaire : l'interdiction vaut toute la journée. Le SIBA (2023) donne une période plus longue, signalée comme condition. La Conche Saint-Brice, sur le Bassin, n'est pas rattachée."
+}

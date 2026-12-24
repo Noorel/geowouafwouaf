@@ -1,0 +1,41 @@
+{
+ "insee": "83068",
+ "nom": "Grimaud",
+ "fiabilite": "indicatif",
+ "verifieLe": "2026-12-24",
+ "reluLe": "2026-12-24",
+ "regles": [
+  {
+   "statut": "autorise",
+   "du": "06-01",
+   "au": "09-15",
+   "de": "21:00",
+   "a": "06:00",
+   "source": "https://cotedazurfrance.fr/offres/plage-de-beauvallon-grimaud-fr-3008465/"
+  },
+  {
+   "statut": "autorise",
+   "du": "09-16",
+   "au": "05-31",
+   "source": "https://cotedazurfrance.fr/offres/plage-de-beauvallon-grimaud-fr-3008465/"
+  }
+ ],
+ "zones": [],
+ "sources": [
+  {
+   "type": "office-tourisme",
+   "url": "https://cotedazurfrance.fr/offres/plage-de-beauvallon-grimaud-fr-3008465/",
+   "titre": "Plage de Beauvallon (Côte d'Azur France)",
+   "date": "2026-06-22",
+   "extrait": "Toutes les plages : hors saison sans restriction ; 1er juin-15 septembre, de 21 h à 6 h."
+  },
+  {
+   "type": "office-tourisme",
+   "url": "https://www.ramatuelle-tourisme.com/wp-content/uploads/2025/04/Dog-friendly-2025.pdf",
+   "titre": "Ramatuelle, destination dog friendly (office de tourisme)",
+   "date": "2025",
+   "extrait": "Du 1er juin au 15 septembre : de 21 h à 6 h ; du 16 septembre au 31 mai : 24 h/24."
+  }
+ ],
+ "note": "Même texte sur les fiches 2026 des autres plages de Grimaud. En été, les textes ne donnent que les heures permises (la journée est citée pour les seuls chiens guides), sans écrire d'interdiction : la journée n'est pas codée. Baignade des chiens interdite. Arrêté non trouvé."
+}

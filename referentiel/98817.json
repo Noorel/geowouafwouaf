@@ -1,0 +1,78 @@
+{
+  "insee": "98817",
+  "nom": "Le Mont-Dore",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "laisse",
+      "source": "https://www.mont-dore.nc/sites/default/files/st-article-simple/st-2024/st-animaux_arrete-499-19-du-06-septembre-2019_activites-sur-les-plages-publiques-municipales.pdf"
+    }
+  ],
+  "zones": [
+    {
+      "nom": "Aire de gestion durable de l'île Casy",
+      "plages": [
+        "r3225518",
+        "r3225520",
+        "r3225521",
+        "r3225523",
+        "r3225525",
+        "r3225526"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "source": "https://www.province-sud.nc/codenvweb/codenv/CodenvArticle/static/pdf"
+        }
+      ],
+      "note": "Code provincial, version en ligne lue le 24/12/2026."
+    },
+    {
+      "nom": "Réserve naturelle de l'île Bailly",
+      "plages": [
+        "r16530171",
+        "r16530173",
+        "r16530174"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "source": "https://www.province-sud.nc/codenvweb/codenv/CodenvArticle/static/pdf"
+        }
+      ],
+      "note": "Code provincial, version en ligne lue le 24/12/2026."
+    },
+    {
+      "nom": "Réserve naturelle saisonnière de Grand Port (jusqu’à la laisse des plus hautes eaux)",
+      "plages": [],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "09-01",
+          "au": "12-31",
+          "source": "https://www.province-sud.nc/codenvweb/codenv/CodenvArticle/static/pdf"
+        }
+      ],
+      "note": "Période modifiable par arrêté provincial. Aucune plage de la carte rattachée avec certitude. Hors période, l'arrêté municipal impose la laisse."
+    }
+  ],
+  "sources": [
+    {
+      "type": "arrete",
+      "url": "https://www.mont-dore.nc/sites/default/files/st-article-simple/st-2024/st-animaux_arrete-499-19-du-06-septembre-2019_activites-sur-les-plages-publiques-municipales.pdf",
+      "titre": "Arrêté n° 499/19 réglementant les activités sur les plages publiques municipales",
+      "date": "2019-09-06",
+      "extrait": "Les plages et zones aménagées contiguës sont interdites « aux animaux non tenus en laisse »."
+    },
+    {
+      "type": "autre",
+      "url": "https://www.province-sud.nc/codenvweb/codenv/CodenvArticle/static/pdf",
+      "titre": "Code de l'environnement de la province Sud (version en ligne de la province, modifiée jusqu'en mars 2026)",
+      "date": "2026-03",
+      "extrait": "Art. 211-11 (réserve naturelle) : « Toute introduction d'espèces de la faune – notamment les chiens ». Art. 211-13 (aire de gestion durable) : interdit de faire circuler toute espèce animale domestique."
+    }
+  ],
+  "note": "Aires protégées et interdictions relues dans la version en ligne du code provincial (modifiée jusqu'en mars 2026). Recherche du site de la mairie (24/12/2026) : site officiel mont-dore.nc relu : l'arrêté n° 499/19 y est toujours publié."
+}

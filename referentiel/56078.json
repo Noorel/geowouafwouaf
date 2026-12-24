@@ -1,0 +1,68 @@
+{
+  "insee": "56078",
+  "nom": "Guidel",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "interdit",
+      "du": "07-01",
+      "au": "08-31",
+      "source": "https://www.lorientbretagnesudtourisme.fr/fr/experiences/que-faire-avec-mon-chien-a-lorient-bretagne-sud/"
+    },
+    {
+      "statut": "laisse",
+      "source": "https://www.lorientbretagnesudtourisme.fr/fr/experiences/que-faire-avec-mon-chien-a-lorient-bretagne-sud/"
+    }
+  ],
+  "zones": [
+    {
+      "nom": "Plages de la Falaise, du Loc’h, Pen er Malo, Fort Bloqué-Guidel et anse du Bas Pouldu",
+      "plages": [
+        "w411379387",
+        "w23860684",
+        "r1967792",
+        "FRH0456078M056005"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "07-01",
+          "au": "08-31",
+          "source": "https://www.guidel.bzh/fileadmin/Vivre/littoral/2026_96_Reglementation_de_la_police_et_de_la_securite_des_plages-_mis_en....pdf"
+        },
+        {
+          "statut": "laisse",
+          "source": "https://www.guidel.bzh/fileadmin/Vivre/littoral/2026_96_Reglementation_de_la_police_et_de_la_securite_des_plages-_mis_en....pdf"
+        }
+      ]
+    },
+    {
+      "nom": "Plage du port de plaisance",
+      "plages": [],
+      "regles": [
+        {
+          "statut": "interdit",
+          "source": "https://www.guidel.bzh/fileadmin/Vivre/littoral/2026_96_Reglementation_de_la_police_et_de_la_securite_des_plages-_mis_en....pdf"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "type": "arrete",
+      "url": "https://www.guidel.bzh/fileadmin/Vivre/littoral/2026_96_Reglementation_de_la_police_et_de_la_securite_des_plages-_mis_en....pdf",
+      "titre": "Arrêté 2026_96, police et sécurité des plages (art. 29)",
+      "date": "2026-04-27",
+      "extrait": "Interdits en juillet et août, tolérés en laisse sinon ; port de plaisance : interdits."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://www.lorientbretagnesudtourisme.fr/fr/experiences/que-faire-avec-mon-chien-a-lorient-bretagne-sud/",
+      "titre": "Lorient Bretagne Sud : que faire avec mon chien",
+      "extrait": "Guidel : du 1er juillet au 31 août ; en règle générale, en laisse hors saison."
+    }
+  ],
+  "note": "Seconde lecture : l'arrêté 2026_96 (il abroge le 2025_91) prend la place du texte de 2024 cité auparavant et ajoute la plage du port de plaisance, interdite sans période. La règle générale (plages non nommées par l'arrêté, comme la crique des Amoureux) vient de l'office de tourisme."
+}

@@ -1,0 +1,38 @@
+{
+  "insee": "98807",
+  "nom": "Hienghène",
+  "fiabilite": "indicatif",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [],
+  "zones": [
+    {
+      "nom": "Plage du Billet de 500",
+      "plages": [
+        "w75406452"
+      ],
+      "regles": [
+        {
+          "statut": "laisse",
+          "source": "https://www.nouvellecaledonie.travel/offres/plage-du-billet-500-hienghene-fr-5771582/"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "type": "autre",
+      "url": "https://www.province-nord.nc/sites/default/files/actions/thematiques/codenv-pn-jour-010922.pdf",
+      "titre": "Code de l'environnement de la province Nord (site de la province, à jour au 01/09/2022)",
+      "date": "2022-09-01",
+      "extrait": "Art. 252-3 et 252-5 : chiens sur les sites de ponte des tortues (déc.-mars) et à moins de 100 m des regroupements d'oiseaux marins."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://www.nouvellecaledonie.travel/offres/plage-du-billet-500-hienghene-fr-5771582/",
+      "titre": "Nouvelle-Calédonie Tourisme : Plage du Billet de 500",
+      "extrait": "Prestations : « Animaux acceptés en laisse uniquement »."
+    }
+  ],
+  "note": "Plage du Billet de 500 : chiens en laisse. Fiches de l'office de tourisme, sans période ni arrêté cité ; règles limitées aux lieux nommés. Recherche web groupée nommant la commune (chiens, plage, arrêté) : aucun arrêté trouvé. Code de la province Nord : chiens interdits sur les sites de ponte des tortues (décembre à mars) et à moins de 100 m des regroupements d'oiseaux marins ; sites non localisés. Seconde recherche (24/12/2026) : une recherche web propre à la commune (chiens, plage) : aucun texte la visant repéré ; aucun site municipal trouvé à l'adresse usuelle mairie-*.nc. Recherche du site de la mairie (24/12/2026) : aucun site officiel trouvé, seulement des annuaires privés."
+}

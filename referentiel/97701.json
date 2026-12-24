@@ -1,0 +1,24 @@
+{
+ "insee": "97701",
+ "nom": "Saint-Barthélemy",
+ "fiabilite": "verifie",
+ "verifieLe": "2026-12-24",
+ "regles": [
+  {
+   "statut": "interdit",
+   "source": "https://www.agencedelenvironnement.fr/en/page/on-the-beach"
+  }
+ ],
+ "zones": [],
+ "sources": [
+  {
+   "type": "mairie",
+   "url": "https://www.agencedelenvironnement.fr/en/page/on-the-beach",
+   "titre": "Agence territoriale de l'environnement de Saint-Barthélemy, « On the beach » (arrêté municipal n° 86-27)",
+   "date": "1986-03-19",
+   "extrait": "Chiens bannis de toutes les plages de l'île (arrêté n° 86-27 du 19/03/1986)."
+  }
+ ],
+ "note": "Interdiction toute l'année, même en laisse, affichée à l'entrée des plages. Vaut aussi dans les eaux de la réserve marine (brochure de l'Agence). Texte de 1986 lui-même non consulté.",
+ "reluLe": "2026-12-24"
+}

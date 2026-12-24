@@ -1,0 +1,37 @@
+{
+  "insee": "56005",
+  "nom": "Arzon",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "interdit",
+      "du": "04-15",
+      "au": "09-15",
+      "source": "https://www.arzon.fr/medias/2026/03/Arrete-2026-62-tampon-prefecture.pdf"
+    },
+    {
+      "statut": "laisse",
+      "source": "https://www.arzon.fr/la-reglementation-animale/"
+    }
+  ],
+  "zones": [],
+  "sources": [
+    {
+      "type": "arrete",
+      "url": "https://www.arzon.fr/medias/2026/03/Arrete-2026-62-tampon-prefecture.pdf",
+      "titre": "Arrêté 2026-62, lieux de baignade du littoral (art. 12)",
+      "date": "2026-03-05",
+      "extrait": "Du 15 avril au 15 septembre, accès interdit aux animaux, même en laisse."
+    },
+    {
+      "type": "mairie",
+      "url": "https://www.arzon.fr/la-reglementation-animale/",
+      "titre": "Mairie d’Arzon : réglementation animale (arrêté 2026-62)",
+      "date": "2026",
+      "extrait": "Interdit du 15 avril au 15 septembre ; laisse sur le domaine public."
+    }
+  ],
+  "note": "La laisse hors période vient de la règle générale de la mairie sur le domaine public ; elle ne cite pas les plages."
+}

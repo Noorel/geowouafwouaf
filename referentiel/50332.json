@@ -1,0 +1,24 @@
+{
+  "insee": "50332",
+  "nom": "Les Moitiers-d'Allonne",
+  "fiabilite": "indicatif",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "autorise",
+      "implicite": true,
+      "source": "https://www.encotentin.fr/activites/plages-chiens/"
+    }
+  ],
+  "zones": [],
+  "sources": [
+    {
+      "type": "office-tourisme",
+      "url": "https://www.encotentin.fr/activites/plages-chiens/",
+      "titre": "Office de tourisme du Cotentin : les plages et les chiens",
+      "extrait": "Aucune réglementation ; il est préconisé de garder les chiens en laisse.",
+      "date": "2026-07-02"
+    }
+  ]
+}

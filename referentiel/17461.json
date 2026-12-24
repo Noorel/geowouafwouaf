@@ -1,0 +1,120 @@
+{
+  "insee": "17461",
+  "nom": "Vaux-sur-Mer",
+  "fiabilite": "indicatif",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [],
+  "zones": [
+    {
+      "nom": "Plage de Nauzan",
+      "plages": [
+        "r2953265"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "04-01",
+          "au": "09-30",
+          "source": "https://www.vaux-sur-mer.fr/wp-content/uploads/2026/08/La-secuite-de-la-plage-de-Nauzan.pdf"
+        },
+        {
+          "statut": "autorise",
+          "implicite": true,
+          "source": "https://www.vaux-sur-mer.fr/wp-content/uploads/2026/08/La-secuite-de-la-plage-de-Nauzan.pdf"
+        }
+      ]
+    },
+    {
+      "nom": "Conche du Conseil",
+      "plages": [
+        "w78379670"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "04-01",
+          "au": "09-30",
+          "source": "https://www.royanatlantique.fr/plages-charente-maritime/plage-du-conseil-vaux-sur-mer/"
+        },
+        {
+          "statut": "autorise",
+          "implicite": true,
+          "source": "https://www.royanatlantique.fr/plages-charente-maritime/plage-du-conseil-vaux-sur-mer/"
+        }
+      ]
+    },
+    {
+      "nom": "Plage de Saint-Sordelin",
+      "plages": [
+        "w78380431"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "04-01",
+          "au": "09-30",
+          "source": "https://www.royanatlantique.fr/plages-charente-maritime/plage-de-saint-sordelin-vaux-sur-mer/"
+        },
+        {
+          "statut": "autorise",
+          "implicite": true,
+          "source": "https://www.royanatlantique.fr/plages-charente-maritime/plage-de-saint-sordelin-vaux-sur-mer/"
+        }
+      ]
+    },
+    {
+      "nom": "Conche de Gilet",
+      "plages": [
+        "w78581160"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "04-01",
+          "au": "09-30",
+          "source": "https://www.royanatlantique.fr/plages-charente-maritime/plage-de-gilet-vaux-sur-mer/"
+        },
+        {
+          "statut": "autorise",
+          "implicite": true,
+          "source": "https://www.royanatlantique.fr/plages-charente-maritime/plage-de-gilet-vaux-sur-mer/"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "type": "office-tourisme",
+      "url": "https://www.royanatlantique.fr/plages-charente-maritime/plage-de-nauzan-vaux-sur-mer/",
+      "titre": "Royan Atlantique, Nauzan",
+      "extrait": "Animaux non acceptés du 1er avril au 30 septembre"
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://www.royanatlantique.fr/plages-charente-maritime/plage-du-conseil-vaux-sur-mer/",
+      "titre": "Royan Atlantique, Conseil",
+      "extrait": "Animaux non acceptés du 1er avril au 30 septembre"
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://www.royanatlantique.fr/plages-charente-maritime/plage-de-saint-sordelin-vaux-sur-mer/",
+      "titre": "Royan Atlantique, Saint-Sordelin",
+      "extrait": "Animaux non acceptés du 1er avril au 30 septembre"
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://www.royanatlantique.fr/plages-charente-maritime/plage-de-gilet-vaux-sur-mer/",
+      "titre": "Royan Atlantique, Gilet",
+      "extrait": "Animaux non acceptés du 1er avril au 30 septembre"
+    },
+    {
+      "type": "mairie",
+      "url": "https://www.vaux-sur-mer.fr/wp-content/uploads/2026/08/La-secuite-de-la-plage-de-Nauzan.pdf",
+      "titre": "Sécurité de la plage de Nauzan 2026",
+      "date": "2026",
+      "extrait": "Du 1er avril au 30 septembre, animaux non autorisés sur les plages, même tenus en laisse"
+    }
+  ],
+  "note": "Arrêté de Vaux non lu. Le panneau 2026 publié par la mairie pour Nauzan donne la période du 1er avril au 30 septembre ; les trois autres plages ne reposent que sur l'office de tourisme."
+}

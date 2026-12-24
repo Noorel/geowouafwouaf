@@ -1,0 +1,74 @@
+{
+  "insee": "50412",
+  "nom": "Port-Bail-sur-Mer",
+  "fiabilite": "indicatif",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [],
+  "zones": [
+    {
+      "nom": "Plage de Lindbergh",
+      "plages": ["w185549273"],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "07-01",
+          "au": "08-31",
+          "de": "09:00",
+          "a": "19:00",
+          "source": "https://www.encotentin.fr/activites/plages-chiens/"
+        },
+        {
+          "statut": "laisse",
+          "source": "https://www.encotentin.fr/activites/plages-chiens/"
+        }
+      ]
+    },
+    {
+      "nom": "Plage du Sémaphore",
+      "plages": ["w441358469"],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "07-01",
+          "au": "08-31",
+          "de": "09:00",
+          "a": "19:00",
+          "source": "https://www.encotentin.fr/activites/plages-chiens/"
+        },
+        {
+          "statut": "laisse",
+          "source": "https://www.encotentin.fr/activites/plages-chiens/"
+        }
+      ],
+      "note": "Plage principale de Portbail, celle du poste de secours ; elle s'étend au nord vers Barneville-Plage."
+    },
+    {
+      "nom": "Plage de Denneville",
+      "plages": [],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "07-01",
+          "au": "08-31",
+          "de": "09:00",
+          "a": "19:00",
+          "source": "https://www.encotentin.fr/activites/plages-chiens/"
+        },
+        {
+          "statut": "laisse",
+          "source": "https://www.encotentin.fr/activites/plages-chiens/"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "type": "office-tourisme",
+      "url": "https://www.encotentin.fr/activites/plages-chiens/",
+      "titre": "Office de tourisme du Cotentin : les plages et les chiens",
+      "extrait": "Denneville, sémaphore, Lindbergh, St-Georges, St-Jean, Baubigny : interdits 1/07-31/08, 9h-19h.",
+      "date": "2026-07-02"
+    }
+  ]
+}

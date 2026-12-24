@@ -1,0 +1,322 @@
+{
+  "insee": "44184",
+  "nom": "Saint-Nazaire",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [],
+  "zones": [
+    {
+      "nom": "Ker-Villès",
+      "plages": [
+        "r8634168"
+      ],
+      "regles": [
+        {
+          "statut": "laisse",
+          "source": "https://www.saintnazaire.fr/mon-quotidien/sport-et-nautisme/les-plages/"
+        }
+      ]
+    },
+    {
+      "nom": "Kerlédé",
+      "plages": [
+        "r8634169"
+      ],
+      "regles": [
+        {
+          "statut": "laisse",
+          "source": "https://www.saintnazaire.fr/mon-quotidien/sport-et-nautisme/les-plages/"
+        }
+      ]
+    },
+    {
+      "nom": "Kerloupiots",
+      "plages": [
+        "r8634167"
+      ],
+      "regles": [
+        {
+          "statut": "laisse",
+          "source": "https://www.saintnazaire.fr/mon-quotidien/sport-et-nautisme/les-plages/"
+        }
+      ]
+    },
+    {
+      "nom": "Belle Fontaine",
+      "plages": [
+        "r8631400"
+      ],
+      "regles": [
+        {
+          "statut": "laisse",
+          "source": "https://www.saintnazaire.fr/mon-quotidien/sport-et-nautisme/les-plages/"
+        }
+      ]
+    },
+    {
+      "nom": "Rocher du Lion",
+      "plages": [],
+      "regles": [
+        {
+          "statut": "laisse",
+          "source": "https://www.saintnazaire.fr/mon-quotidien/sport-et-nautisme/les-plages/"
+        }
+      ]
+    },
+    {
+      "nom": "Bonne-Anse",
+      "plages": [
+        "w36867265"
+      ],
+      "regles": [
+        {
+          "statut": "laisse",
+          "source": "https://www.saintnazaire.fr/mon-quotidien/sport-et-nautisme/les-plages/"
+        }
+      ]
+    },
+    {
+      "nom": "Trébézy",
+      "plages": [
+        "w476299087"
+      ],
+      "regles": [
+        {
+          "statut": "laisse",
+          "source": "https://www.saintnazaire.fr/mon-quotidien/sport-et-nautisme/les-plages/"
+        }
+      ]
+    },
+    {
+      "nom": "Virechat",
+      "plages": [
+        "w476299088"
+      ],
+      "regles": [
+        {
+          "statut": "laisse",
+          "source": "https://www.saintnazaire.fr/mon-quotidien/sport-et-nautisme/les-plages/"
+        }
+      ]
+    },
+    {
+      "nom": "Port-Charlotte",
+      "plages": [
+        "w131340571"
+      ],
+      "regles": [
+        {
+          "statut": "laisse",
+          "source": "https://www.saintnazaire.fr/mon-quotidien/sport-et-nautisme/les-plages/"
+        }
+      ]
+    },
+    {
+      "nom": "L'Ève",
+      "plages": [],
+      "regles": [
+        {
+          "statut": "laisse",
+          "source": "https://www.saintnazaire.fr/mon-quotidien/sport-et-nautisme/les-plages/"
+        }
+      ]
+    },
+    {
+      "nom": "Saint-Eugène",
+      "plages": [],
+      "regles": [
+        {
+          "statut": "laisse",
+          "source": "https://www.saintnazaire.fr/mon-quotidien/sport-et-nautisme/les-plages/"
+        }
+      ]
+    },
+    {
+      "nom": "Grand Traict (route Géorama)",
+      "plages": [
+        "w36835254"
+      ],
+      "regles": [
+        {
+          "statut": "laisse",
+          "source": "https://www.saintnazaire.fr/mon-quotidien/sport-et-nautisme/les-plages/"
+        }
+      ]
+    },
+    {
+      "nom": "Géorama",
+      "plages": [],
+      "regles": [
+        {
+          "statut": "laisse",
+          "source": "https://www.saintnazaire.fr/mon-quotidien/sport-et-nautisme/les-plages/"
+        }
+      ]
+    },
+    {
+      "nom": "Petite Vallée",
+      "plages": [
+        "n8000055885",
+        "w131340568"
+      ],
+      "regles": [
+        {
+          "statut": "laisse",
+          "source": "https://www.saintnazaire.fr/mon-quotidien/sport-et-nautisme/les-plages/"
+        }
+      ]
+    },
+    {
+      "nom": "Villès-Martin",
+      "plages": [
+        "w621962235"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "06-15",
+          "au": "09-15",
+          "source": "https://www.saintnazaire.fr/mon-quotidien/sport-et-nautisme/les-plages/"
+        },
+        {
+          "statut": "laisse",
+          "source": "https://www.saintnazaire.fr/mon-quotidien/sport-et-nautisme/les-plages/"
+        }
+      ]
+    },
+    {
+      "nom": "Porcé",
+      "plages": [
+        "r8635479"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "06-15",
+          "au": "09-15",
+          "source": "https://www.saintnazaire.fr/mon-quotidien/sport-et-nautisme/les-plages/"
+        },
+        {
+          "statut": "laisse",
+          "source": "https://www.saintnazaire.fr/mon-quotidien/sport-et-nautisme/les-plages/"
+        }
+      ]
+    },
+    {
+      "nom": "La Courance",
+      "plages": [
+        "w36835277"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "06-15",
+          "au": "09-15",
+          "source": "https://www.saintnazaire.fr/mon-quotidien/sport-et-nautisme/les-plages/"
+        },
+        {
+          "statut": "laisse",
+          "source": "https://www.saintnazaire.fr/mon-quotidien/sport-et-nautisme/les-plages/"
+        }
+      ]
+    },
+    {
+      "nom": "Saint-Marc – Monsieur Hulot",
+      "plages": [
+        "w36835252"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "06-15",
+          "au": "09-15",
+          "source": "https://www.saintnazaire.fr/mon-quotidien/sport-et-nautisme/les-plages/"
+        },
+        {
+          "statut": "laisse",
+          "source": "https://www.saintnazaire.fr/mon-quotidien/sport-et-nautisme/les-plages/"
+        }
+      ]
+    },
+    {
+      "nom": "Les Jaunais",
+      "plages": [
+        "w131344525"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "06-15",
+          "au": "09-15",
+          "source": "https://www.saintnazaire.fr/mon-quotidien/sport-et-nautisme/les-plages/"
+        },
+        {
+          "statut": "laisse",
+          "source": "https://www.saintnazaire.fr/mon-quotidien/sport-et-nautisme/les-plages/"
+        }
+      ]
+    },
+    {
+      "nom": "Grande Plage, de la place du Commando à la statue du Sammy",
+      "plages": [
+        "w621707908"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "06-15",
+          "au": "09-15",
+          "source": "https://www.saintnazaire.fr/mon-quotidien/sport-et-nautisme/les-plages/"
+        },
+        {
+          "statut": "laisse",
+          "source": "https://www.saintnazaire.fr/mon-quotidien/sport-et-nautisme/les-plages/"
+        }
+      ],
+      "note": "La page de la mairie dit aussi, sans date, que les animaux y sont interdits ; sa liste saisonnière (15/06 au 15/09, autorisés en laisse sinon) est retenue."
+    },
+    {
+      "nom": "Grande Plage, de la statue du Sammy à la cale de Port-Désiré",
+      "plages": [
+        "w474377988"
+      ],
+      "regles": [
+        {
+          "statut": "laisse",
+          "source": "https://www.saintnazaire.fr/mon-quotidien/sport-et-nautisme/les-plages/"
+        }
+      ],
+      "note": "Tracé nommé « plage du Grand Traict » sur la carte, qui commence à la statue du Sammy."
+    }
+  ],
+  "sources": [
+    {
+      "type": "mairie",
+      "url": "https://www.saintnazaire.fr/mon-quotidien/sport-et-nautisme/les-plages/",
+      "titre": "Ville de Saint-Nazaire : les plages",
+      "extrait": "15 plages autorisées en laisse toute l'année ; 6 plages surveillées interdites du 15 juin au 15 septembre."
+    },
+    {
+      "type": "arrete",
+      "url": "https://www.saintnazaireagglo.fr/wp-content/uploads/sites/2/2024/02/99_AR-044-214401846-20230628-ARR_202300253-AR-1-1_1.pdf",
+      "titre": "Arrêté 2023.00253, police et sécurité des plages (art. 15)",
+      "date": "2023-06-28",
+      "extrait": "Plages surveillées interdites du 15 juin au 15 septembre ; autres plages acceptées toute l’année."
+    },
+    {
+      "type": "mairie",
+      "url": "https://www.saintnazaire.fr/actualite/presence-des-animaux-sur-les-plages-lete/",
+      "titre": "Ville de Saint-Nazaire : présence des animaux sur les plages l’été",
+      "date": "2024-06-10",
+      "extrait": "Autres plages : autorisés à toute heure, « tenus en laisse »."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://tourisme-loireatlantique.com/destinations/decouvrez-la-liste-des-plages-autorisees-aux-chiens-en-loire-atlantique/",
+      "titre": "Loire-Atlantique Tourisme : plages autorisées aux chiens",
+      "extrait": "Plages non surveillées en laisse ; plages surveillées interdites du 15 juin au 15 septembre."
+    }
+  ],
+  "note": "Seules les plages nommées par la mairie sont renseignées ; les tracés sans nom restent inconnus. Seconde lecture : la Grande Plage est séparée en deux secteurs, qui correspondent à deux tracés distincts. L'arrêté de 2023 confirme plages et dates mais demande seulement que le chien soit « sous la garde de son maître » ; la laisse vient des pages de la mairie, plus récentes (juin 2024 et page actuelle)."
+}

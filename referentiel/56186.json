@@ -1,0 +1,98 @@
+{
+  "insee": "56186",
+  "nom": "Quiberon",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "interdit",
+      "du": "03-30",
+      "au": "11-01",
+      "source": "https://www.ville-quiberon.fr/medias/2026/12/AM-802_2026_ARRETE-REGLEMENTATION-DE-LA-BAIGNADE_-DES-ACTIVITES-NAUTIQUE-ET-1-1.pdf"
+    },
+    {
+      "statut": "laisse",
+      "source": "https://www.ville-quiberon.fr/medias/2026/12/AM-802_2026_ARRETE-REGLEMENTATION-DE-LA-BAIGNADE_-DES-ACTIVITES-NAUTIQUE-ET-1-1.pdf"
+    }
+  ],
+  "zones": [
+    {
+      "nom": "Cani-plage de la Jument",
+      "plages": [
+        "w179415624"
+      ],
+      "regles": [
+        {
+          "statut": "laisse",
+          "source": "https://www.ville-quiberon.fr/cani-plages-a-quiberon/"
+        }
+      ]
+    },
+    {
+      "nom": "Cani-plage du Conguel (côté océan)",
+      "plages": [
+        "w273732979"
+      ],
+      "regles": [
+        {
+          "statut": "laisse",
+          "source": "https://www.ville-quiberon.fr/cani-plages-a-quiberon/"
+        }
+      ],
+      "note": "Les plages côté baie ne sont pas des cani-plages : l'autre « Plage du Conguel » de la carte, côté baie, suit la règle générale."
+    },
+    {
+      "nom": "Cani-plages de Port-Maria et de Port-Puns",
+      "plages": [
+        "w273773505",
+        "w504448769"
+      ],
+      "regles": [
+        {
+          "statut": "laisse",
+          "source": "https://www.ville-quiberon.fr/cani-plages-a-quiberon/"
+        }
+      ],
+      "note": "Rattachées d'après la carte publiée par la mairie."
+    },
+    {
+      "nom": "Criques entre le Kasino et le blockhaus (Beg-er-Vil)",
+      "plages": [],
+      "regles": [
+        {
+          "statut": "laisse",
+          "source": "https://www.ville-quiberon.fr/cani-plages-a-quiberon/"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "type": "arrete",
+      "url": "https://www.ville-quiberon.fr/medias/2026/12/AM-802_2026_ARRETE-REGLEMENTATION-DE-LA-BAIGNADE_-DES-ACTIVITES-NAUTIQUE-ET-1-1.pdf",
+      "titre": "Arrêté PM 802/2026, baignade, activités nautiques et plages (art. 7)",
+      "date": "2026-11-23",
+      "extrait": "Cani-plages libres toute l’année ; autres plages interdites du 30 mars au 1er novembre, sinon en laisse."
+    },
+    {
+      "type": "mairie",
+      "url": "https://www.ville-quiberon.fr/cani-plages-a-quiberon/",
+      "titre": "Mairie de Quiberon : cani-plages",
+      "extrait": "Cinq plages accueillent les chiens toute l'année ; toutes d'octobre à fin mars."
+    },
+    {
+      "type": "mairie",
+      "url": "https://www.ville-quiberon.fr/plages-de-quiberon/",
+      "titre": "Mairie de Quiberon : plages de Quiberon",
+      "extrait": "Cani-plages toute l'année ; « uniquement du 01 novembre au 31 mars » l'ensemble des plages."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://www.baiedequiberon.bzh/les-plages-autorisees-aux-chiens",
+      "titre": "Office de tourisme Baie de Quiberon : plages autorisées aux chiens",
+      "extrait": "Caniplages toute l'année ; toutes les plages du 1er novembre au 30 mars."
+    }
+  ],
+  "note": "L'arrêté du 23 novembre 2026 abroge celui du 23 juin 2023 (PM 374/2023) et en reprend les règles : interdiction du 30 mars au 1er novembre hors cani-plages. La mairie écrit ailleurs « du 1er novembre au 31 mars » et, sur sa page des cani-plages, « d'octobre à fin mars » : l'arrêté l'emporte, octobre est donc interdit. Sur les cani-plages, l'arrêté dit la circulation des chiens « libre » ; la page de la mairie y demande la laisse, retirée seulement pendant la baignade du chien : la laisse est retenue."
+}

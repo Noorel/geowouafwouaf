@@ -1,0 +1,317 @@
+{
+  "insee": "22302",
+  "nom": "Saint-Jacut-de-la-Mer",
+  "fiabilite": "indicatif",
+  "verifieLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "interdit",
+      "du": "05-01",
+      "au": "09-30",
+      "source": "https://www.dinan-capfrehel.com/faq/"
+    },
+    {
+      "statut": "autorise",
+      "implicite": true,
+      "source": "https://www.dinan-capfrehel.com/faq/"
+    }
+  ],
+  "zones": [
+    {
+      "nom": "Plage du Rougeret",
+      "plages": [
+        "w120673305",
+        "w300901171"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "06-15",
+          "au": "09-15",
+          "de": "09:00",
+          "a": "20:00",
+          "source": "https://www.cotesdarmor.com/fr/fiche/equipements-de-loisirs/plage-du-rougeret-saint-jacut-de-la-mer_TFOLOIBRE000FS0004K/"
+        },
+        {
+          "statut": "interdit",
+          "du": "05-01",
+          "au": "09-30",
+          "condition": "Sources divergentes : l'office de Dinan annonce l'interdiction toute la journée du 1/05 au 30/09",
+          "source": "https://www.dinan-capfrehel.com/faq/"
+        },
+        {
+          "statut": "autorise",
+          "implicite": true,
+          "source": "https://www.cotesdarmor.com/fr/fiche/equipements-de-loisirs/plage-du-rougeret-saint-jacut-de-la-mer_TFOLOIBRE000FS0004K/"
+        }
+      ]
+    },
+    {
+      "nom": "Plage du Châtelet",
+      "plages": [
+        "w120676491"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "06-15",
+          "au": "09-15",
+          "de": "09:00",
+          "a": "20:00",
+          "source": "https://www.cotesdarmor.com/fr/fiche/equipements-de-loisirs/plage-du-chatelet-saint-jacut-de-la-mer_TFOLOIBRE022V53LTBF/"
+        },
+        {
+          "statut": "interdit",
+          "du": "05-01",
+          "au": "09-30",
+          "condition": "Sources divergentes : l'office de Dinan annonce l'interdiction toute la journée du 1/05 au 30/09",
+          "source": "https://www.dinan-capfrehel.com/faq/"
+        },
+        {
+          "statut": "autorise",
+          "implicite": true,
+          "source": "https://www.cotesdarmor.com/fr/fiche/equipements-de-loisirs/plage-du-chatelet-saint-jacut-de-la-mer_TFOLOIBRE022V53LTBF/"
+        }
+      ]
+    },
+    {
+      "nom": "Plage du Ruet",
+      "plages": [
+        "w201928459"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "06-15",
+          "au": "09-15",
+          "de": "09:00",
+          "a": "20:00",
+          "source": "https://www.cotesdarmor.com/fr/fiche/equipements-de-loisirs/plage-du-ruet-saint-jacut-de-la-mer_TFOLOIBRE022V5376FQ/"
+        },
+        {
+          "statut": "interdit",
+          "du": "05-01",
+          "au": "09-30",
+          "condition": "Sources divergentes : l'office de Dinan annonce l'interdiction toute la journée du 1/05 au 30/09",
+          "source": "https://www.dinan-capfrehel.com/faq/"
+        },
+        {
+          "statut": "autorise",
+          "implicite": true,
+          "source": "https://www.cotesdarmor.com/fr/fiche/equipements-de-loisirs/plage-du-ruet-saint-jacut-de-la-mer_TFOLOIBRE022V5376FQ/"
+        }
+      ]
+    },
+    {
+      "nom": "Plage de Vauvert",
+      "plages": [
+        "w201811208",
+        "w956388885"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "06-15",
+          "au": "09-15",
+          "de": "09:00",
+          "a": "20:00",
+          "source": "https://www.cotesdarmor.com/fr/fiche/equipements-de-loisirs/plage-de-vauvert-saint-jacut-de-la-mer_TFOLOIBRE022V5376GM/"
+        },
+        {
+          "statut": "interdit",
+          "du": "05-01",
+          "au": "09-30",
+          "condition": "Sources divergentes : l'office de Dinan annonce l'interdiction toute la journée du 1/05 au 30/09",
+          "source": "https://www.dinan-capfrehel.com/faq/"
+        },
+        {
+          "statut": "autorise",
+          "implicite": true,
+          "source": "https://www.cotesdarmor.com/fr/fiche/equipements-de-loisirs/plage-de-vauvert-saint-jacut-de-la-mer_TFOLOIBRE022V5376GM/"
+        }
+      ]
+    },
+    {
+      "nom": "Plage de la Pissotte",
+      "plages": [
+        "w44656086"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "06-15",
+          "au": "09-15",
+          "de": "09:00",
+          "a": "20:00",
+          "source": "https://www.cotesdarmor.com/fr/fiche/equipements-de-loisirs/plage-de-la-pissotte-saint-jacut-de-la-mer_TFOLOIBRE022V53LT93/"
+        },
+        {
+          "statut": "interdit",
+          "du": "05-01",
+          "au": "09-30",
+          "condition": "Sources divergentes : l'office de Dinan annonce l'interdiction toute la journée du 1/05 au 30/09",
+          "source": "https://www.dinan-capfrehel.com/faq/"
+        },
+        {
+          "statut": "autorise",
+          "implicite": true,
+          "source": "https://www.cotesdarmor.com/fr/fiche/equipements-de-loisirs/plage-de-la-pissotte-saint-jacut-de-la-mer_TFOLOIBRE022V53LT93/"
+        }
+      ]
+    },
+    {
+      "nom": "Plage de la Banche",
+      "plages": [
+        "w120677016"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "06-15",
+          "au": "09-15",
+          "de": "09:00",
+          "a": "20:00",
+          "source": "https://www.cotesdarmor.com/fr/fiche/equipements-de-loisirs/plage-de-la-banche-saint-jacut-de-la-mer_TFOLOIBRE022V53LTBX/"
+        },
+        {
+          "statut": "interdit",
+          "du": "05-01",
+          "au": "09-30",
+          "condition": "Sources divergentes : l'office de Dinan annonce l'interdiction toute la journée du 1/05 au 30/09",
+          "source": "https://www.dinan-capfrehel.com/faq/"
+        },
+        {
+          "statut": "autorise",
+          "implicite": true,
+          "source": "https://www.cotesdarmor.com/fr/fiche/equipements-de-loisirs/plage-de-la-banche-saint-jacut-de-la-mer_TFOLOIBRE022V53LTBX/"
+        }
+      ]
+    },
+    {
+      "nom": "Plage de Conin",
+      "plages": [],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "06-15",
+          "au": "09-15",
+          "de": "09:00",
+          "a": "20:00",
+          "source": "https://www.cotesdarmor.com/fr/fiche/equipements-de-loisirs/plage-de-conin-saint-jacut-de-la-mer_TFOLOIBRE022V53LTB7/"
+        },
+        {
+          "statut": "interdit",
+          "du": "05-01",
+          "au": "09-30",
+          "condition": "Sources divergentes : l'office de Dinan annonce l'interdiction toute la journée du 1/05 au 30/09",
+          "source": "https://www.dinan-capfrehel.com/faq/"
+        },
+        {
+          "statut": "autorise",
+          "implicite": true,
+          "source": "https://www.cotesdarmor.com/fr/fiche/equipements-de-loisirs/plage-de-conin-saint-jacut-de-la-mer_TFOLOIBRE022V53LTB7/"
+        }
+      ]
+    },
+    {
+      "nom": "Plage de la Manchette",
+      "plages": [
+        "w32390913",
+        "w956941339"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "06-15",
+          "au": "09-15",
+          "de": "09:00",
+          "a": "20:00",
+          "source": "https://www.tourismebretagne.com/offres/plage-de-la-manchette-saint-jacut-de-la-mer-fr-1994371/"
+        },
+        {
+          "statut": "interdit",
+          "du": "05-01",
+          "au": "09-30",
+          "condition": "Sources divergentes : l'office de Dinan annonce l'interdiction toute la journée du 1/05 au 30/09",
+          "source": "https://www.dinan-capfrehel.com/faq/"
+        },
+        {
+          "statut": "autorise",
+          "implicite": true,
+          "source": "https://www.tourismebretagne.com/offres/plage-de-la-manchette-saint-jacut-de-la-mer-fr-1994371/"
+        }
+      ]
+    },
+    {
+      "nom": "Plages des Ébihens",
+      "plages": [
+        "r9582389",
+        "r9582390"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "source": "https://www.dinan-capfrehel.com/faq/"
+        }
+      ],
+      "note": "Les chiens ne sont pas autorisés sur l'île ; seule la grève entre la pointe du Chevet et l'entrée de l'île est ouverte."
+    }
+  ],
+  "sources": [
+    {
+      "type": "office-tourisme",
+      "url": "https://www.dinan-capfrehel.com/faq/",
+      "titre": "Dinan-Cap Fréhel Tourisme, foire aux questions",
+      "extrait": "Plages interdites aux chiens du 1er mai au 30 septembre ; Ébihens interdits."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://www.cotesdarmor.com/fr/fiche/equipements-de-loisirs/plage-du-rougeret-saint-jacut-de-la-mer_TFOLOIBRE000FS0004K/",
+      "titre": "Côtes d'Armor Tourisme, plage du Rougeret",
+      "extrait": "Chiens interdits de 9h à 20h du 15 juin au 15 septembre."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://www.cotesdarmor.com/fr/fiche/equipements-de-loisirs/plage-du-chatelet-saint-jacut-de-la-mer_TFOLOIBRE022V53LTBF/",
+      "titre": "Côtes d'Armor Tourisme, plage du Châtelet",
+      "extrait": "Chiens interdits de 9h à 20h du 15 juin au 15 septembre."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://www.cotesdarmor.com/fr/fiche/equipements-de-loisirs/plage-du-ruet-saint-jacut-de-la-mer_TFOLOIBRE022V5376FQ/",
+      "titre": "Côtes d'Armor Tourisme, plage du Ruet",
+      "extrait": "Chiens interdits de 9h à 20h du 15 juin au 15 septembre."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://www.cotesdarmor.com/fr/fiche/equipements-de-loisirs/plage-de-vauvert-saint-jacut-de-la-mer_TFOLOIBRE022V5376GM/",
+      "titre": "Côtes d'Armor Tourisme, plage de Vauvert",
+      "extrait": "Chiens interdits de 9h à 20h du 15 juin au 15 septembre."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://www.cotesdarmor.com/fr/fiche/equipements-de-loisirs/plage-de-la-pissotte-saint-jacut-de-la-mer_TFOLOIBRE022V53LT93/",
+      "titre": "Côtes d'Armor Tourisme, plage de la Pissotte",
+      "extrait": "Chiens interdits de 9h à 20h du 15 juin au 15 septembre."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://www.cotesdarmor.com/fr/fiche/equipements-de-loisirs/plage-de-la-banche-saint-jacut-de-la-mer_TFOLOIBRE022V53LTBX/",
+      "titre": "Côtes d'Armor Tourisme, plage de la Banche",
+      "extrait": "Chiens interdits de 9h à 20h du 15 juin au 15 septembre."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://www.cotesdarmor.com/fr/fiche/equipements-de-loisirs/plage-de-conin-saint-jacut-de-la-mer_TFOLOIBRE022V53LTB7/",
+      "titre": "Côtes d'Armor Tourisme, plage de Conin",
+      "extrait": "Chiens interdits de 9h à 20h du 15 juin au 15 septembre."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://www.tourismebretagne.com/offres/plage-de-la-manchette-saint-jacut-de-la-mer-fr-1994371/",
+      "titre": "Tourisme Bretagne, plage de la Manchette",
+      "extrait": "Chiens interdits de 9h à 20h du 15 juin au 15 septembre."
+    }
+  ],
+  "note": "Les offices de tourisme se contredisent : huit fiches de plage disent 9 h-20 h du 15 juin au 15 septembre, l'office de Dinan-Cap Fréhel dit toutes les plages interdites du 1er mai au 30 septembre. Du 15 juin au 15 septembre de 9 h à 20 h, tous disent interdit ; pour le reste, se fier aux panneaux. Un arrêté de 2026 est signalé mais n'a pas pu être lu. Le site de la mairie refuse la lecture par robot : à consulter dans un navigateur."
+}

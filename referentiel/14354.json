@@ -1,0 +1,132 @@
+{
+  "insee": "14354",
+  "nom": "Langrune-sur-Mer",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "interdit",
+      "du": "06-01",
+      "au": "09-15",
+      "de": "08:00",
+      "a": "21:00",
+      "source": "https://www.mairie-langrune-sur-mer.fr/wp-content/uploads/2026/06/LANGRUNE_ESTIVAL_2026-2-1.pdf"
+    },
+    {
+      "statut": "laisse",
+      "du": "06-01",
+      "au": "09-15",
+      "condition": "Seulement sur le sable laissé libre à marée descendante ; interdit sur le sable sec.",
+      "source": "https://www.mairie-langrune-sur-mer.fr/wp-content/uploads/2026/06/LANGRUNE_ESTIVAL_2026-2-1.pdf"
+    },
+    {
+      "statut": "laisse",
+      "condition": "Seulement sur le sable laissé libre à marée basse ; interdit sur le sable sec.",
+      "source": "https://www.mairie-langrune-sur-mer.fr/wp-content/uploads/2024/09/Circulation-des-animaux-sur-la-commune.pdf"
+    }
+  ],
+  "zones": [
+    {
+      "nom": "De la descente du club de voile à la limite de Luc-sur-Mer : bout est de la grande plage",
+      "plages": [
+        "w280958981"
+      ],
+      "partielle": true,
+      "regles": [
+        {
+          "statut": "laisse",
+          "du": "06-01",
+          "au": "09-15",
+          "condition": "Rester sur le sable laissé libre à marée descendante, pas sur le sable sec : le guide l'écrit pour le reste de la plage, sans préciser si cela vaut ici.",
+          "source": "https://www.mairie-langrune-sur-mer.fr/wp-content/uploads/2026/06/LANGRUNE_ESTIVAL_2026-2-1.pdf"
+        },
+        {
+          "statut": "laisse",
+          "condition": "Seulement sur le sable laissé libre à marée basse ; interdit sur le sable sec.",
+          "source": "https://www.mairie-langrune-sur-mer.fr/wp-content/uploads/2024/09/Circulation-des-animaux-sur-la-commune.pdf"
+        }
+      ],
+      "note": "Promenade admise toute la journée, même en été.",
+      "entre": [
+        [
+          -0.3675,
+          49.3253
+        ],
+        [
+          -0.35893,
+          49.32194
+        ]
+      ],
+      "repere": "À l'ouest, bas de la descente voisine du club Voiles de Nacre (IGN, photo aérienne et carte du guide 2026), à une vingtaine de mètres près ; à l'est, limite communale (IGN)."
+    },
+    {
+      "nom": "De la descente du club de voile à la limite de Luc-sur-Mer : plage touchant Luc-sur-Mer",
+      "plages": [
+        "w280956979-14354"
+      ],
+      "regles": [
+        {
+          "statut": "laisse",
+          "du": "06-01",
+          "au": "09-15",
+          "condition": "Rester sur le sable laissé libre à marée descendante, pas sur le sable sec : le guide l'écrit pour le reste de la plage, sans préciser si cela vaut ici.",
+          "source": "https://www.mairie-langrune-sur-mer.fr/wp-content/uploads/2026/06/LANGRUNE_ESTIVAL_2026-2-1.pdf"
+        },
+        {
+          "statut": "laisse",
+          "condition": "Seulement sur le sable laissé libre à marée basse ; interdit sur le sable sec.",
+          "source": "https://www.mairie-langrune-sur-mer.fr/wp-content/uploads/2024/09/Circulation-des-animaux-sur-la-commune.pdf"
+        }
+      ],
+      "note": "Promenade admise toute la journée, même en été. Plage située tout entière entre le club de voile et la limite communale."
+    },
+    {
+      "nom": "Basse-digue",
+      "plages": [],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "06-15",
+          "au": "09-15",
+          "source": "https://www.mairie-langrune-sur-mer.fr/wp-content/uploads/2024/09/Circulation-des-animaux-sur-la-commune.pdf"
+        },
+        {
+          "statut": "laisse",
+          "source": "https://www.mairie-langrune-sur-mer.fr/wp-content/uploads/2024/09/Circulation-des-animaux-sur-la-commune.pdf"
+        }
+      ],
+      "note": "L'arrêté ne vise la basse-digue que du 15 juin au 15 septembre ; hors saison, seule la laisse générale s'applique (art. 1). Le guide 2026 n'en parle pas."
+    }
+  ],
+  "sources": [
+    {
+      "type": "mairie",
+      "url": "https://www.mairie-langrune-sur-mer.fr/wp-content/uploads/2026/06/LANGRUNE_ESTIVAL_2026-2-1.pdf",
+      "titre": "Mairie de Langrune-sur-Mer : guide estival 2026, « Accès aux chiens »",
+      "date": "2026-06",
+      "extrait": "1/06-15/09 : autorisés du club de voile à Luc ; ailleurs avant 8h, après 21h."
+    },
+    {
+      "type": "arrete",
+      "url": "https://www.mairie-langrune-sur-mer.fr/wp-content/uploads/2024/09/Circulation-des-animaux-sur-la-commune.pdf",
+      "titre": "Arrêté sur la circulation des animaux (art. 1 et 3), publié par la mairie",
+      "date": "2006-06-01",
+      "extrait": "15/06-15/09 : interdite sur basse-digue et plage ; sinon « sable laissée libre à marée basse »."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://www.coeurdenacretourisme.com/voyager-avec-son-chien-sur-la-cote-de-nacre/",
+      "titre": "Cœur de Nacre : voyager avec son chien",
+      "date": "2026-07-27",
+      "extrait": "1/06-15/09 : autorisés du club de voile à Luc ; ailleurs avant 8h, après 21h."
+    },
+    {
+      "type": "autre",
+      "url": "https://data.geopf.fr/wfs/ows?SERVICE=WFS&VERSION=2.0.0&REQUEST=GetFeature&OUTPUTFORMAT=application/json&SRSNAME=EPSG:4326&COUNT=1000&TYPENAMES=BDTOPO_V3:zone_d_activite_ou_d_interet&CQL_FILTER=BBOX(geometrie,49.321,-0.38,49.329,-0.355)",
+      "titre": "IGN, BD TOPO : club Voiles de Nacre",
+      "date": "2025-09-01",
+      "extrait": "« Voiles de Nacre », sports nautiques, à l'est de la place du 6 Juin."
+    }
+  ],
+  "note": "Été : guide estival 2026 de la mairie, plus récent que l'arrêté du 1er juin 2006 qu'elle publie encore (celui-ci interdit toute la plage, sable sec et mouillé, du 15 juin au 15 septembre) ; l'office de tourisme donne les mêmes dates, heures et limites que le guide. Aucun arrêté plus récent sur les animaux trouvé sur le site de la mairie. Hors saison : arrêté de 2006. La carte du guide place le pictogramme « Zone accessible aux chiens en laisse » à l'est du club de voile. Demander l'arrêté en vigueur à la mairie en cas de doute."
+}

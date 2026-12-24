@@ -1,0 +1,34 @@
+{
+ "insee": "2B121",
+ "nom": "Galéria",
+ "fiabilite": "indicatif",
+ "verifieLe": "2026-12-24",
+ "reluLe": "2026-12-24",
+ "regles": [],
+ "zones": [
+  {
+   "nom": "Plages de Galéria (village et delta du Fango)",
+   "plages": [
+    "w220745080",
+    "w27392232"
+   ],
+   "regles": [
+    {
+     "statut": "autorise",
+     "condition": "La page décrit deux plages (galets du delta, sable du village), puis dit les animaux acceptés sur « la plage » sans préciser laquelle.",
+     "source": "https://balagne-corsica.com/decouvrir-la-balagne/mer-et-plages/galeria-cote-plage/"
+    }
+   ],
+   "note": "Aucune période ni horaire indiqués par la source ; arrêté municipal non lu."
+  }
+ ],
+ "sources": [
+  {
+   "type": "office-tourisme",
+   "url": "https://balagne-corsica.com/decouvrir-la-balagne/mer-et-plages/galeria-cote-plage/",
+   "titre": "Galeria côté plage (office de tourisme, page non datée)",
+   "extrait": "Les animaux sont acceptés sur la plage."
+  }
+ ],
+ "note": "Recherche du site de la mairie (24/12/2026) : mairiedegaleria.fr, cité par des annuaires, n'existe plus ; aucun site officiel de mairie trouvé."
+}

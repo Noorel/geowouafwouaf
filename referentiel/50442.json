@@ -1,0 +1,60 @@
+{
+  "insee": "50442",
+  "nom": "Le Rozel",
+  "fiabilite": "indicatif",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "interdit",
+      "du": "06-15",
+      "au": "09-15",
+      "de": "10:00",
+      "a": "19:00",
+      "source": "https://www.encotentin.fr/activites/plages-chiens/"
+    },
+    {
+      "statut": "laisse",
+      "source": "https://www.encotentin.fr/activites/plages-chiens/"
+    }
+  ],
+  "zones": [
+    {
+      "nom": "Plage de Sciotot, entre le Fort et la Roquette (commune des Pieux)",
+      "plages": [
+        "w100286484"
+      ],
+      "partielle": true,
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "07-01",
+          "au": "08-31",
+          "de": "09:00",
+          "a": "19:00",
+          "source": "https://www.encotentin.fr/loisirs/plage-de-sciotot/"
+        },
+        {
+          "statut": "autorise",
+          "implicite": true,
+          "source": "https://www.encotentin.fr/loisirs/plage-de-sciotot/"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "type": "office-tourisme",
+      "url": "https://www.encotentin.fr/activites/plages-chiens/",
+      "titre": "Office de tourisme du Cotentin : les plages et les chiens",
+      "extrait": "Interdite du 15 juin au 15 septembre de 10h à 19h, sinon laisse."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://www.encotentin.fr/loisirs/plage-de-sciotot/",
+      "titre": "Plage de Sciotot (Les Pieux)",
+      "extrait": "Animaux interdits 1/07-31/08, 9h-19h, entre le Fort et la Roquette (arrêté A2022-06-13-001)."
+    }
+  ],
+  "note": "L'anse de Sciotot s'étend sur deux communes : le nord, aux Pieux, suit une autre règle, ajoutée à la seconde lecture. Aucun arrêté du Rozel lu. Recherche du site de la mairie le 24/12/2026 (web, Wikidata, essais d'adresses) : aucun site officiel trouvé."
+}

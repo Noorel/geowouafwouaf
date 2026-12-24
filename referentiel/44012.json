@@ -1,0 +1,43 @@
+{
+  "insee": "44012",
+  "nom": "La Bernerie-en-Retz",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "interdit",
+      "du": "06-01",
+      "au": "09-15",
+      "source": "https://mairie-labernerie.fr/telecharger/219/littoral/238976/arrete-reglementant-lacces-des-chiens-dans-lespace-public-et-les-plages.pdf"
+    },
+    {
+      "statut": "laisse",
+      "source": "https://mairie-labernerie.fr/telecharger/219/littoral/238976/arrete-reglementant-lacces-des-chiens-dans-lespace-public-et-les-plages.pdf"
+    }
+  ],
+  "zones": [
+    {
+      "nom": "Plage du plan d'eau Maurice Giros",
+      "plages": [
+        "w300378178"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "source": "https://mairie-labernerie.fr/telecharger/219/littoral/238976/arrete-reglementant-lacces-des-chiens-dans-lespace-public-et-les-plages.pdf"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "type": "arrete",
+      "url": "https://mairie-labernerie.fr/telecharger/219/littoral/238976/arrete-reglementant-lacces-des-chiens-dans-lespace-public-et-les-plages.pdf",
+      "titre": "Arrêté R/08-2021, accès des chiens",
+      "date": "2021-03-15",
+      "extrait": "Plages interdites du 1/06 au 15/09, autorisées sinon, en laisse ; plan d'eau interdit toute l'année."
+    }
+  ],
+  "note": "Plages citées : Grande plage, Patorie, Rinais, Crève-Cœur, Boutinardière, Carrés, Croix Lucas, Quatre Jumelles, Port Royal, Sennetière.",
+  "reluLe": "2026-12-24"
+}

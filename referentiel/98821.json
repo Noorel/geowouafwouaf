@@ -1,0 +1,88 @@
+{
+  "insee": "98821",
+  "nom": "Païta",
+  "fiabilite": "indicatif",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [],
+  "zones": [
+    {
+      "nom": "Île Ronde",
+      "plages": [
+        "w193415341"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "source": "https://www.nouvellecaledonie.travel/offres/ilot-ronde-paita-fr-5899662/"
+        }
+      ]
+    },
+    {
+      "nom": "Îlot Ange",
+      "plages": [
+        "w193415344"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "source": "https://www.nouvellecaledonie.travel/offres/ilot-ange-paita-fr-5899750/"
+        }
+      ]
+    },
+    {
+      "nom": "Îlot M'Bé Kouen",
+      "plages": [],
+      "regles": [
+        {
+          "statut": "interdit",
+          "source": "https://www.nouvellecaledonie.travel/offres/ilot-mbe-kouen-paita-fr-5899620/"
+        }
+      ]
+    },
+    {
+      "nom": "Îlot M'Bo",
+      "plages": [],
+      "regles": [
+        {
+          "statut": "interdit",
+          "source": "https://www.nouvellecaledonie.travel/offres/ilot-mbo-paita-fr-5899948/"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "type": "autre",
+      "url": "https://policy.asiapacificenergy.org/sites/default/files/Southern%20Province%20Environmental%20Code%20(2019%20Ed.)(FR).pdf",
+      "titre": "Code de l'environnement de la province Sud (édition 2019, copie tierce)",
+      "date": "2019",
+      "extrait": "Perturbation intentionnelle : chiens sur les sites de ponte des tortues et de reproduction des oiseaux marins."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://www.nouvellecaledonie.travel/offres/ilot-ronde-paita-fr-5899662/",
+      "titre": "Nouvelle-Calédonie Tourisme : Île Ronde",
+      "extrait": "Prestations : « Animaux non acceptés »."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://www.nouvellecaledonie.travel/offres/ilot-ange-paita-fr-5899750/",
+      "titre": "Nouvelle-Calédonie Tourisme : Îlot Ange",
+      "extrait": "Prestations : « Animaux non acceptés »."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://www.nouvellecaledonie.travel/offres/ilot-mbe-kouen-paita-fr-5899620/",
+      "titre": "Nouvelle-Calédonie Tourisme : Îlot M'Bé Kouen",
+      "extrait": "Prestations : « Animaux non acceptés »."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://www.nouvellecaledonie.travel/offres/ilot-mbo-paita-fr-5899948/",
+      "titre": "Nouvelle-Calédonie Tourisme : Îlot M'Bo",
+      "extrait": "Prestations : « Animaux non acceptés »."
+    }
+  ],
+  "note": "Baie de Toro sans règle : la fiche de l'office se contredit (« non acceptés » et « acceptés en laisse uniquement »). Fiches de l'office de tourisme, sans période ni arrêté cité ; règles limitées aux lieux nommés. Cherché arrêté municipal de Païta : seul l'arrêté 2011-07 sur la divagation trouvé, sans mention des plages. Le code provincial (art. 240) interdit seulement d'introduire des chiens sur les sites et en période de ponte des tortues ou de reproduction des oiseaux marins, sites non listés. Seconde recherche (24/12/2026) : paita.nc, page « Bon voisinage » (https://paita.nc/mes-demarches/securite/bon-voisinage/) : divagation sur la voie publique et collier, rien sur les plages."
+}

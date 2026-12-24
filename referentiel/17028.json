@@ -1,0 +1,42 @@
+{
+  "insee": "17028",
+  "nom": "Aytré",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [],
+  "zones": [
+    {
+      "nom": "Plage de Roux",
+      "plages": [
+        "w358562272"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "source": "https://www.aytre.fr/wp-content/uploads/2023/09/32-2023-reglementant-la-presence-des-chevaux-et-animaux-domestiques-plage-dAytre.pdf"
+        }
+      ]
+    },
+    {
+      "nom": "Plage de Gaudechaud",
+      "plages": [],
+      "regles": [
+        {
+          "statut": "interdit",
+          "source": "https://www.aytre.fr/wp-content/uploads/2023/09/32-2023-reglementant-la-presence-des-chevaux-et-animaux-domestiques-plage-dAytre.pdf"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "type": "arrete",
+      "url": "https://www.aytre.fr/wp-content/uploads/2023/09/32-2023-reglementant-la-presence-des-chevaux-et-animaux-domestiques-plage-dAytre.pdf",
+      "titre": "Arrêté du maire n° 32-2023, chevaux et animaux domestiques sur la plage",
+      "date": "2023-09-20",
+      "extrait": "Animaux domestiques interdits plages « de Gaudechaud » et « de Roux » jusqu'à nouvel ordre."
+    }
+  ],
+  "note": "PDF scanné lu par OCR. Mesure temporaire « jusqu'à nouvel ordre » (modifie l'art. 6 de l'arrêté 43-2007, non lu) ; aucune abrogation trouvée sur aytre.fr ni par recherche web. L'arrêté 11-2022 (toute la plage) a expiré le 15/06/2023. Rien pour le reste du littoral communal."
+}

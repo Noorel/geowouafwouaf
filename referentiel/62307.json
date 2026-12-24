@@ -1,0 +1,43 @@
+{
+ "insee": "62307",
+ "nom": "Escalles",
+ "fiabilite": "verifie",
+ "verifieLe": "2026-12-24",
+ "reluLe": "2026-12-24",
+ "regles": [
+  {
+   "statut": "interdit",
+   "du": "05-15",
+   "au": "09-15",
+   "source": "https://www.escalles.fr/interdiction-de-lacces-des-chiens-sur-la-plage/"
+  },
+  {
+   "statut": "laisse",
+   "source": "https://www.pas-de-calais-tourisme.com/faq/"
+  }
+ ],
+ "zones": [],
+ "sources": [
+  {
+   "type": "arrete",
+   "url": "https://www.escalles.fr/wp-content/uploads/2022/09/arrete.14.22.pdf",
+   "titre": "Arrêté municipal 14/22, chiens et chevaux sur la plage",
+   "date": "2022-04-06",
+   "extrait": "Accès des chiens à la plage interdit du 15 mai au 15 septembre."
+  },
+  {
+   "type": "mairie",
+   "url": "https://www.escalles.fr/interdiction-de-lacces-des-chiens-sur-la-plage/",
+   "titre": "Interdiction de l'accès des chiens et des chevaux sur la plage",
+   "extrait": "La page cite l'arrêté du 6 avril 2022 : 15 mai au 15 septembre."
+  },
+  {
+   "type": "office-tourisme",
+   "url": "https://www.pas-de-calais-tourisme.com/faq/",
+   "titre": "FAQ Pas-de-Calais Tourisme",
+   "date": "2026-11-02",
+   "extrait": "Chiens autorisés sur la plage le reste de l'année, tenus en laisse."
+  }
+ ],
+ "note": "L'article 1 de l'arrêté écrit les dates avec l'année 2022 ; le site de la mairie le présente toujours comme période annuelle. Hors période l'arrêté est muet : la laisse vient de Pas-de-Calais Tourisme."
+}

@@ -1,0 +1,35 @@
+{
+  "insee": "97401",
+  "nom": "Les Avirons",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [],
+  "zones": [
+    {
+      "nom": "Réserve naturelle marine : mer jusqu'au rivage",
+      "plages": [
+        "w478030895-97401"
+      ],
+      "partielle": true,
+      "regles": [
+        {
+          "statut": "interdit",
+          "condition": "Dans l'eau et sur la partie du rivage comprise dans la réserve (limite côté terre : le rivage de la mer). La plage en arrière n'est pas visée par ce texte.",
+          "source": "https://aida.ineris.fr/reglementation/decret-ndeg-2007-236-210207-portant-creation-reserve-naturelle-nationale-marine"
+        }
+      ],
+      "note": "Toute l'année. Exceptions : animaux en mission de police, de recherche ou de sauvetage."
+    }
+  ],
+  "sources": [
+    {
+      "type": "arrete",
+      "url": "https://aida.ineris.fr/reglementation/decret-ndeg-2007-236-210207-portant-creation-reserve-naturelle-nationale-marine",
+      "titre": "Décret n° 2007-236 du 21 février 2007 créant la réserve naturelle nationale marine de La Réunion, art. 1 et 4 (copie AIDA)",
+      "date": "2007-02-21",
+      "extrait": "Il est interdit de laisser pénétrer des animaux domestiques dans la réserve."
+    }
+  ],
+  "note": "Aucun arrêté municipal sur les chiens trouvé : aucune règle lue pour la plage elle-même. mairie-avirons.fr : actualités parcourues, rien sur les chiens ; la liste des arrêtés ne s'affiche que dans un navigateur et n'a pas été lue. Seconde lecture : le périmètre du décret couvre bien ce littoral (jusqu'à L'Étang-Salé). Le tableau de la DEAL (« activités autorisées / interdites », 2009) interdit aussi aux usagers de la plage d'amener des animaux domestiques, sans préciser la limite à terre."
+}

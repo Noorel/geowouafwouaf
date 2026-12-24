@@ -1,0 +1,36 @@
+{
+  "insee": "29135",
+  "nom": "Loctudy",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "interdit",
+      "du": "05-01",
+      "au": "09-30",
+      "source": "https://www.tourismebretagne.com/preparer-mon-sejour/bouger-visiter/toutes-les-activites/plage-de-langoz-loctudy-fr-1999903/"
+    },
+    {
+      "statut": "laisse",
+      "source": "https://www.destination-paysbigouden.com/app/uploads/otpaysbigouden/2026/09/Arrete-prefectoral-et-arretes-municipaux-Reglementation-des-chiens-sur-les-plages-02-09-2026.pdf"
+    }
+  ],
+  "zones": [],
+  "sources": [
+    {
+      "type": "arrete",
+      "url": "https://www.destination-paysbigouden.com/app/uploads/otpaysbigouden/2026/09/Arrete-prefectoral-et-arretes-municipaux-Reglementation-des-chiens-sur-les-plages-02-09-2026.pdf",
+      "titre": "Arrêté municipal n° 2018-107 de Loctudy, article 7 (compilation, p. 5-6)",
+      "date": "2018-04-18",
+      "extrait": "Chiens autorisés sur le domaine public maritime du 1er octobre au 30 avril, en laisse."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://www.tourismebretagne.com/preparer-mon-sejour/bouger-visiter/toutes-les-activites/plage-de-langoz-loctudy-fr-1999903/",
+      "titre": "Plage de Langoz, Loctudy (Tourisme Bretagne)",
+      "extrait": "suite à un arrêté municipal, chiens interdits du 1er mai au 30 septembre ; en laisse le reste de l'année"
+    }
+  ],
+  "note": "L'arrêté autorise les chiens, en laisse, du 1er octobre au 30 avril sur tout le domaine public maritime, sans écrire l'interdiction du reste de l'année. L'interdiction du 1er mai au 30 septembre est énoncée par la fiche touristique, qui se réfère à l'arrêté municipal ; celle du 1er juin au 30 septembre figure aussi dans l'arrêté préfectoral (même compilation, p. 39-40)."
+}

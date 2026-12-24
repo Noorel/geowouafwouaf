@@ -1,0 +1,33 @@
+{
+  "insee": "98734",
+  "nom": "Papara",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [],
+  "zones": [
+    {
+      "nom": "Parc public de Taharuu",
+      "plages": [
+        "w1278908879"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "source": "https://www.service-public.pf/sdt/wp-content/uploads/sites/40/2021/07/Reglement-interieur-Taharuu.pdf"
+        }
+      ],
+      "note": "Site public géré par le Service du tourisme (ouvert de 7 h à 19 h selon sa page générale)."
+    }
+  ],
+  "sources": [
+    {
+      "type": "arrete",
+      "url": "https://www.service-public.pf/sdt/wp-content/uploads/sites/40/2021/07/Reglement-interieur-Taharuu.pdf",
+      "titre": "Arrêté n° 1669 CM du 21/11/2014, règlement intérieur du parc public de Taharuu",
+      "date": "2014-11-21",
+      "extrait": "Art. 8 : « L'entrée et la circulation de tout animal même de compagnie sont interdites. »"
+    }
+  ],
+  "note": "Aucun arrêté communal sur les autres plages trouvé. Troisième recherche (24/12/2026) : site officiel papara.pf : page de la police municipale lue, elle annonce une réglementation des chiens dangereux sans document joint ; rien sur les chiens aux plages."
+}

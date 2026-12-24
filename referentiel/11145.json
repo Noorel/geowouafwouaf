@@ -1,0 +1,34 @@
+{
+ "insee": "11145",
+ "nom": "Fleury",
+ "fiabilite": "indicatif",
+ "verifieLe": "2026-12-24",
+ "reluLe": "2026-12-24",
+ "regles": [],
+ "zones": [
+  {
+   "nom": "Saint-Pierre-la-Mer, grande plage du front de mer",
+   "plages": [
+    "r3158906"
+   ],
+   "regles": [
+    {
+     "statut": "laisse",
+     "du": "10-01",
+     "au": "04-30",
+     "source": "https://www.audetourisme.com/fr/a-voir-a-faire/nos-tops/a-la-mer-avec-son-chien/"
+    }
+   ],
+   "note": "Du 1er mai au 30 septembre, la source ne dit rien : aucune règle écrite, l'accès n'est pas annoncé."
+  }
+ ],
+ "sources": [
+  {
+   "type": "office-tourisme",
+   "url": "https://www.audetourisme.com/fr/a-voir-a-faire/nos-tops/a-la-mer-avec-son-chien/",
+   "titre": "À la mer avec son chien, Aude Tourisme",
+   "extrait": "Grande plage du front de mer : chiens en laisse du 1er octobre au 30 avril."
+  }
+ ],
+ "note": "Arrêté municipal non trouvé. Seconde lecture : l'interdiction de mai à septembre, déduite et qu'aucun texte lu ne dit, a été retirée. Autres plages non citées."
+}

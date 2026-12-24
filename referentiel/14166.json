@@ -1,0 +1,30 @@
+{
+  "insee": "14166",
+  "nom": "Colleville-Montgomery",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "interdit",
+      "du": "07-01",
+      "au": "08-31",
+      "source": "https://www.colleville-montgomery.fr/tourisme/la-plage/"
+    },
+    {
+      "statut": "autorise",
+      "implicite": true,
+      "source": "https://www.colleville-montgomery.fr/tourisme/la-plage/"
+    }
+  ],
+  "zones": [],
+  "sources": [
+    {
+      "type": "mairie",
+      "url": "https://www.colleville-montgomery.fr/tourisme/la-plage/",
+      "titre": "Page « La plage » de la mairie",
+      "extrait": "Chiens interdits sur la plage, même en laisse, du 1er juillet au 31 août."
+    }
+  ],
+  "note": "Caen la mer Tourisme donne 15/06-15/09 : la page de la mairie est retenue. Elle ne dit rien du reste de l'année. Exceptions : chiens indispensables à la mobilité, et chiens d'Aquadog le dimanche matin."
+}

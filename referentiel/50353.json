@@ -1,0 +1,10 @@
+{
+  "insee": "50353",
+  "nom": "Le Mont-Saint-Michel",
+  "fiabilite": "introuvable",
+  "verifieLe": "2026-12-24",
+  "regles": [],
+  "zones": [],
+  "sources": [],
+  "note": "Recherche d'un arrêté sur les chiens dans les grèves : rien d'officiel. Seconde recherche : site mairie-lemontsaintmichel.fr exploré et recherche web (préfectures, baie) : aucun texte sur les chiens. Exploration automatique partielle (220 pages et 30 PDF au plus par site, PDF scannés non lus)."
+}

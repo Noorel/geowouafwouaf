@@ -1,0 +1,44 @@
+{
+  "insee": "56069",
+  "nom": "Groix",
+  "fiabilite": "indicatif",
+  "verifieLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "interdit",
+      "du": "06-15",
+      "au": "09-15",
+      "de": "09:00",
+      "a": "20:00",
+      "source": "https://www.lorientbretagnesudtourisme.fr/fr/experiences/que-faire-avec-mon-chien-a-lorient-bretagne-sud/"
+    },
+    {
+      "statut": "interdit",
+      "condition": "Interdits sans période selon le plan 2026-2027 de l'office de tourisme ; une autre de ses pages les admet avant 9 h, après 20 h et hors 15 juin-15 septembre.",
+      "source": "https://www.lorientbretagnesudtourisme.fr/uploads/2020/07/carte-plain-ile-de-groix-lorient-bretagne-sud-tourisme-izatis-2026-2027.pdf"
+    }
+  ],
+  "zones": [],
+  "sources": [
+    {
+      "type": "office-tourisme",
+      "url": "https://www.lorientbretagnesudtourisme.fr/fr/experiences/que-faire-avec-mon-chien-a-lorient-bretagne-sud/",
+      "titre": "Lorient Bretagne Sud : que faire avec mon chien",
+      "extrait": "Groix : admis avant 9h et après 20h entre le 15 juin et le 15 septembre."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://www.lorientbretagnesudtourisme.fr/uploads/2020/07/carte-plain-ile-de-groix-lorient-bretagne-sud-tourisme-izatis-2026-2027.pdf",
+      "titre": "Lorient Bretagne Sud Tourisme : plan de l'île de Groix 2026-2027",
+      "date": "2026",
+      "extrait": "Les chiens et les chevaux sont interdits sur la plage."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://www.lorientbretagnesudtourisme.fr/fr/immanquables/ile-de-groix/plages/",
+      "titre": "Lorient Bretagne Sud Tourisme : les plages de Groix",
+      "extrait": "Chiens et chevaux interdits sur les plages."
+    }
+  ],
+  "note": "L'office de tourisme se contredit : son plan 2026-2027 et sa page des plages interdisent les chiens sans période, sa page « avec mon chien » ne les interdit que du 15 juin au 15 septembre, de 9 h à 20 h. Un blog local, qui cite Le Télégramme de mai 2023, donne encore d'autres dates (interdits du 1er juillet au 30 septembre, en laisse le reste de l'année). Ouest-France semble citer un arrêté municipal, dans un article qui n'a pas pu être ouvert. Texte de l'arrêté non trouvé : à confirmer en mairie."
+}

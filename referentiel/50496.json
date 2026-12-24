@@ -1,0 +1,37 @@
+{
+  "insee": "50496",
+  "nom": "Saint-Jean-le-Thomas",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "interdit",
+      "du": "06-15",
+      "au": "09-15",
+      "source": "https://www.saintjeanlethomas.com/docs/ArretesMunicipaux/arrete%20interdisant%20chiens%20plag.pdf"
+    },
+    {
+      "statut": "laisse",
+      "source": "https://www.saintjeanlethomas.com/docs/ArretesMunicipaux/arrete%20interdisant%20chiens%20plag.pdf"
+    }
+  ],
+  "zones": [],
+  "sources": [
+    {
+      "type": "mairie",
+      "url": "https://www.saintjeanlethomas.com/Une-plage-propre-pour-tous-preservons-la-qualite-de-nos-eaux-de-baignade_a1419.html",
+      "titre": "Une plage propre pour tous (mairie)",
+      "date": "2026-06-04",
+      "extrait": "Chiens interdits sur les plages du Pignochet et de Saint-Michel du 15 juin au 15 septembre"
+    },
+    {
+      "type": "arrete",
+      "url": "https://www.saintjeanlethomas.com/docs/ArretesMunicipaux/arrete%20interdisant%20chiens%20plag.pdf",
+      "titre": "Arrêté 50496 21 05, accès des chiens sur les plages",
+      "date": "2021-04-08",
+      "extrait": "Animaux domestiques et chiens interdits sur l'ensemble des plages du 15 juin au 15 septembre"
+    }
+  ],
+  "note": "Hors période, l'arrêté de 2021 impose la laisse dans les rues et aux cabines de plage. Hors période, l'arrêté ne dit rien du reste de la plage : laisse retenue par prudence."
+}

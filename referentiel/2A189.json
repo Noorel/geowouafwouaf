@@ -1,0 +1,29 @@
+{
+ "insee": "2A189",
+ "nom": "Olmeto",
+ "fiabilite": "indicatif",
+ "verifieLe": "2026-12-24",
+ "reluLe": "2026-12-24",
+ "regles": [],
+ "zones": [
+  {
+   "nom": "Plage de Campitellu",
+   "plages": [],
+   "regles": [
+    {
+     "statut": "interdit",
+     "source": "https://lacorsedesorigines.com/offres/plage-de-campitellu-olmeto-fr-4224470/"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "type": "office-tourisme",
+   "url": "https://lacorsedesorigines.com/offres/plage-de-campitellu-olmeto-fr-4224470/",
+   "titre": "Office de tourisme Sartenais Valinco Taravo : plage de Campitellu",
+   "extrait": "Services : « Animaux non acceptés »."
+  }
+ ],
+ "note": "Champ de la fiche touristique : ni période ni arrêté cités. Autres plages de la commune : règle inconnue ; aucun texte municipal trouvé. Recherche du site de la mairie (24/12/2026) : olmeto.net, cité par des annuaires, est devenu un blog d'entreprise ; aucun site officiel de mairie trouvé."
+}

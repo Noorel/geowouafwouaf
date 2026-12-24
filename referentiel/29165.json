@@ -1,0 +1,31 @@
+{
+  "insee": "29165",
+  "nom": "Plobannalec-Lesconil",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "interdit",
+      "du": "04-30",
+      "au": "10-30",
+      "source": "https://www.destination-paysbigouden.com/app/uploads/otpaysbigouden/2026/09/Arrete-prefectoral-et-arretes-municipaux-Reglementation-des-chiens-sur-les-plages-02-09-2026.pdf"
+    },
+    {
+      "statut": "autorise",
+      "implicite": true,
+      "source": "https://www.destination-paysbigouden.com/app/uploads/otpaysbigouden/2026/09/Arrete-prefectoral-et-arretes-municipaux-Reglementation-des-chiens-sur-les-plages-02-09-2026.pdf"
+    }
+  ],
+  "zones": [],
+  "sources": [
+    {
+      "type": "arrete",
+      "url": "https://www.destination-paysbigouden.com/app/uploads/otpaysbigouden/2026/09/Arrete-prefectoral-et-arretes-municipaux-Reglementation-des-chiens-sur-les-plages-02-09-2026.pdf",
+      "titre": "Arrêté municipal permanent n° 2022/76, police des plages (compilation, p. 8-11)",
+      "date": "2022-04-26",
+      "extrait": "La présence des chiens est interdite du 30/04 au 30/10 sur les plages."
+    }
+  ],
+  "note": "S'applique à toutes les plages, des Quatre Vents à Kersaux. Le texte ne dit rien du reste de l'année."
+}

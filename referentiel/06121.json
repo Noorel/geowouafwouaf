@@ -1,0 +1,61 @@
+{
+  "insee": "06121",
+  "nom": "Saint-Jean-Cap-Ferrat",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "interdit",
+      "source": "https://www.saint-jean-cap-ferrat.fr/action-municipale/politique-damenagement/"
+    }
+  ],
+  "zones": [
+    {
+      "nom": "Cros deï Pin, coin réservé tout au bout de la plage à gauche",
+      "plages": [
+        "r288008"
+      ],
+      "partielle": true,
+      "regles": [
+        {
+          "statut": "laisse",
+          "source": "https://cotedazurfrance.fr/offres/plage-cros-dei-pin-saint-jean-cap-ferrat-fr-3009876/"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "type": "mairie",
+      "url": "https://www.saint-jean-cap-ferrat.fr/action-municipale/politique-damenagement/",
+      "titre": "Mairie de Saint-Jean-Cap-Ferrat, politique d'aménagement (plages)",
+      "extrait": "Cros deï Pin : chiens « autorisés sur une partie de la plage » ; interdits sur les autres plages.",
+      "date": "2021-02-12"
+    },
+    {
+      "type": "mairie",
+      "url": "https://www.saint-jean-cap-ferrat.fr/action-municipale/environnement/protection-de-lenvironnement/",
+      "titre": "Mairie de Saint-Jean-Cap-Ferrat, protection de l'environnement",
+      "extrait": "Création d'un espace canin sur la plage Cros dei Pin."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://www.saintjeancapferrat-tourisme.fr/decouvrir-saint-jean-cap-ferrat/plages/",
+      "titre": "Les plages (Saint-Jean-Cap-Ferrat Tourisme)",
+      "extrait": "Chiens autorisés sur une partie de la plage ; les autres plages leur sont interdites."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://cotedazurfrance.fr/offres/plage-cros-dei-pin-saint-jean-cap-ferrat-fr-3009876/",
+      "titre": "Côte d'Azur France Tourisme, plage Cros deï Pin",
+      "extrait": "Coin réservé aux chiens « tout au bout de la plage, à gauche », en laisse ; baignade admise."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://www.explorenicecotedazur.com/sejourner/votre-sejour-pet-friendly/plages-autorisees-pour-les-chiens/",
+      "titre": "Plages autorisées pour les chiens (Office de tourisme Nice Côte d'Azur)",
+      "extrait": "En dehors de ces zones, les chiens ne sont pas admis sur les autres plages."
+    }
+  ],
+  "note": "La mairie (page de février 2021, toujours en ligne) autorise les chiens sur une partie de Cros deï Pin et les interdit sur les autres plages, sans période. L'emplacement (au bout à gauche) et la laisse viennent de Côte d'Azur France Tourisme. Arrêté municipal non trouvé."
+}

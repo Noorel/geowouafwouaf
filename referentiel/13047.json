@@ -1,0 +1,34 @@
+{
+  "insee": "13047",
+  "nom": "Istres",
+  "fiabilite": "indicatif",
+  "verifieLe": "2026-12-24",
+  "regles": [],
+  "zones": [
+    {
+      "nom": "Plage du Monteau : bande de 500 m « pet-friendly »",
+      "plages": [
+        "FRL0413047M013835"
+      ],
+      "regles": [
+        {
+          "statut": "autorise",
+          "source": "https://maritima.fr/actualites/societe/istres/15443/istres-parc-et-plage-pet-friendly-des-arretes-pour-le-bien-etre-des-chiens"
+        }
+      ],
+      "partielle": true,
+      "note": "Limites exactes à voir sur place."
+    }
+  ],
+  "sources": [
+    {
+      "type": "autre",
+      "url": "https://maritima.fr/actualites/societe/istres/15443/istres-parc-et-plage-pet-friendly-des-arretes-pour-le-bien-etre-des-chiens",
+      "titre": "Maritima : Istres, parc et plage pet-friendly",
+      "date": "2026-09-10",
+      "extrait": "Sur une bande de 500 mètres, les chiens sont désormais les bienvenus."
+    }
+  ],
+  "note": "Aucune règle fiable trouvée pour la Romaniquette, le Ranquet et Varage (Varage côté Saint-Mitre : interdit du 15/06 au 15/09).",
+  "reluLe": "2026-12-24"
+}

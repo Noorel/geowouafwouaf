@@ -1,0 +1,30 @@
+{
+  "insee": "29023",
+  "nom": "Carantec",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "interdit",
+      "du": "05-01",
+      "au": "09-30",
+      "source": "https://www.ville-carantec.com/mes-loisirs/au-grand-air/littoral"
+    },
+    {
+      "statut": "autorise",
+      "implicite": true,
+      "source": "https://www.ville-carantec.com/mes-loisirs/au-grand-air/littoral"
+    }
+  ],
+  "zones": [],
+  "sources": [
+    {
+      "type": "mairie",
+      "url": "https://www.ville-carantec.com/mes-loisirs/au-grand-air/littoral",
+      "titre": "Ville de Carantec, Littoral",
+      "extrait": "Plages interdites aux chiens du 1er mai au 30 septembre, jour et nuit."
+    }
+  ],
+  "note": "La page baiedemorlaix.bzh ne cite pour le 1er mai que le Clouët, la Grève Blanche et le Kelenn ; la mairie vise les plages sans distinction."
+}

@@ -1,0 +1,36 @@
+{
+  "insee": "29085",
+  "nom": "Île-Tudy",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "interdit",
+      "du": "05-01",
+      "au": "09-30",
+      "source": "https://www.tourismebretagne.com/offres/plage-du-sillon-ile-tudy-fr-1981414/"
+    },
+    {
+      "statut": "laisse",
+      "source": "https://static.neopse.com/medias/p/2973/site/a5/88/69/a588691d1fe55393f1951059221b287b4584bbc3.pdf?v=v1"
+    }
+  ],
+  "zones": [],
+  "sources": [
+    {
+      "type": "arrete",
+      "url": "https://static.neopse.com/medias/p/2973/site/a5/88/69/a588691d1fe55393f1951059221b287b4584bbc3.pdf?v=v1",
+      "titre": "Arrêté du maire de l'Île-Tudy n° 2018-19 (joint à la page Plage du site de la commune)",
+      "date": "2018-06-15",
+      "extrait": "Chiens autorisés sur le domaine public maritime du 1er octobre au 30 avril, en laisse."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://www.tourismebretagne.com/offres/plage-du-sillon-ile-tudy-fr-1981414/",
+      "titre": "Plage du Sillon, Île-Tudy (Tourisme Bretagne)",
+      "extrait": "suite à un arrêté municipal, chiens interdits du 1er mai au 30 septembre ; en laisse le reste de l'année"
+    }
+  ],
+  "note": "L'arrêté autorise les chiens, en laisse, du 1er octobre au 30 avril sur tout le domaine public maritime, sans écrire l'interdiction du reste de l'année. L'interdiction du 1er mai au 30 septembre est énoncée par la fiche touristique, qui se réfère à l'arrêté municipal ; celle du 1er juin au 30 septembre figure aussi dans l'arrêté préfectoral (voir la fiche départementale)."
+}

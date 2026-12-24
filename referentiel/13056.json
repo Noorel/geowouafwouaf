@@ -1,0 +1,307 @@
+{
+  "insee": "13056",
+  "nom": "Martigues",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "interdit",
+      "source": "https://www.ville-martigues.fr/fileadmin/Documents/2_Service-en-ligne/Environnement/Animaux/Chiens/2015_proprete-canine_plaquette.pdf"
+    }
+  ],
+  "zones": [
+    {
+      "nom": "Plage de Sainte-Croix",
+      "plages": [
+        "w77501350"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "06-01",
+          "au": "09-30",
+          "source": "https://www.ville-martigues.fr/fileadmin/Documents/3_Loisirs/Littoral/Plages/419-2021_USAGE-DES-PLAGES_AM.pdf"
+        },
+        {
+          "statut": "interdit",
+          "condition": "hors saison : l'arrêté de 2015 interdit les plages sans limite de période, celui de 2021 seulement de juin à septembre ; vérifier l'affichage sur place",
+          "source": "https://www.ville-martigues.fr/fileadmin/Documents/2_Service-en-ligne/Environnement/Animaux/Chiens/2015_proprete-canine_plaquette.pdf"
+        }
+      ]
+    },
+    {
+      "nom": "Plage du Verdon",
+      "plages": [
+        "w26006541"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "06-01",
+          "au": "09-30",
+          "source": "https://www.ville-martigues.fr/fileadmin/Documents/3_Loisirs/Littoral/Plages/419-2021_USAGE-DES-PLAGES_AM.pdf"
+        },
+        {
+          "statut": "interdit",
+          "condition": "hors saison : l'arrêté de 2015 interdit les plages sans limite de période, celui de 2021 seulement de juin à septembre ; vérifier l'affichage sur place",
+          "source": "https://www.ville-martigues.fr/fileadmin/Documents/2_Service-en-ligne/Environnement/Animaux/Chiens/2015_proprete-canine_plaquette.pdf"
+        }
+      ]
+    },
+    {
+      "nom": "Plage de la Saulce",
+      "plages": [
+        "w25952266"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "06-01",
+          "au": "09-30",
+          "source": "https://www.ville-martigues.fr/fileadmin/Documents/3_Loisirs/Littoral/Plages/419-2021_USAGE-DES-PLAGES_AM.pdf"
+        },
+        {
+          "statut": "interdit",
+          "condition": "hors saison : l'arrêté de 2015 interdit les plages sans limite de période, celui de 2021 seulement de juin à septembre ; vérifier l'affichage sur place",
+          "source": "https://www.ville-martigues.fr/fileadmin/Documents/2_Service-en-ligne/Environnement/Animaux/Chiens/2015_proprete-canine_plaquette.pdf"
+        }
+      ]
+    },
+    {
+      "nom": "Plage des Laurons",
+      "plages": [
+        "w200068719",
+        "w615270383"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "06-01",
+          "au": "09-30",
+          "source": "https://www.ville-martigues.fr/fileadmin/Documents/3_Loisirs/Littoral/Plages/419-2021_USAGE-DES-PLAGES_AM.pdf"
+        },
+        {
+          "statut": "interdit",
+          "condition": "hors saison : l'arrêté de 2015 interdit les plages sans limite de période, celui de 2021 seulement de juin à septembre ; vérifier l'affichage sur place",
+          "source": "https://www.ville-martigues.fr/fileadmin/Documents/2_Service-en-ligne/Environnement/Animaux/Chiens/2015_proprete-canine_plaquette.pdf"
+        }
+      ]
+    },
+    {
+      "nom": "Plage de Carro",
+      "plages": [
+        "w55127549"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "06-01",
+          "au": "09-30",
+          "source": "https://www.ville-martigues.fr/fileadmin/Documents/3_Loisirs/Littoral/Plages/419-2021_USAGE-DES-PLAGES_AM.pdf"
+        },
+        {
+          "statut": "interdit",
+          "condition": "hors saison : l'arrêté de 2015 interdit les plages sans limite de période, celui de 2021 seulement de juin à septembre ; vérifier l'affichage sur place",
+          "source": "https://www.ville-martigues.fr/fileadmin/Documents/2_Service-en-ligne/Environnement/Animaux/Chiens/2015_proprete-canine_plaquette.pdf"
+        }
+      ],
+      "note": "Rattachée d'après la position donnée par la Ville et l'annexe V du plan de balisage 2025 : anse à l'est du port."
+    },
+    {
+      "nom": "Plage de Bonnieu (naturiste)",
+      "plages": [
+        "w265436510"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "06-01",
+          "au": "09-30",
+          "source": "https://www.ville-martigues.fr/fileadmin/Documents/3_Loisirs/Littoral/Plages/419-2021_USAGE-DES-PLAGES_AM.pdf"
+        },
+        {
+          "statut": "interdit",
+          "condition": "hors saison : l'arrêté de 2015 interdit les plages sans limite de période, celui de 2021 seulement de juin à septembre ; vérifier l'affichage sur place",
+          "source": "https://www.ville-martigues.fr/fileadmin/Documents/2_Service-en-ligne/Environnement/Animaux/Chiens/2015_proprete-canine_plaquette.pdf"
+        }
+      ],
+      "note": "L'arrêté réserve la « plage de Bonnieu » au naturisme (art. 15)."
+    },
+    {
+      "nom": "Plage de Couronne-Vieille",
+      "plages": [
+        "w200068718",
+        "FRL0413056M013233"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "06-01",
+          "au": "09-30",
+          "source": "https://www.ville-martigues.fr/fileadmin/Documents/3_Loisirs/Littoral/Plages/419-2021_USAGE-DES-PLAGES_AM.pdf"
+        },
+        {
+          "statut": "interdit",
+          "condition": "hors saison : l'arrêté de 2015 interdit les plages sans limite de période, celui de 2021 seulement de juin à septembre ; vérifier l'affichage sur place",
+          "source": "https://www.ville-martigues.fr/fileadmin/Documents/2_Service-en-ligne/Environnement/Animaux/Chiens/2015_proprete-canine_plaquette.pdf"
+        }
+      ]
+    },
+    {
+      "nom": "Anse de Bonnieu",
+      "plages": [
+        "FRL0413056M013215",
+        "w200068717"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "06-01",
+          "au": "09-30",
+          "source": "https://www.ville-martigues.fr/fileadmin/Documents/3_Loisirs/Littoral/Plages/419-2021_USAGE-DES-PLAGES_AM.pdf"
+        },
+        {
+          "statut": "interdit",
+          "condition": "hors saison : l'arrêté de 2015 interdit les plages sans limite de période, celui de 2021 seulement de juin à septembre ; vérifier l'affichage sur place",
+          "source": "https://www.ville-martigues.fr/fileadmin/Documents/2_Service-en-ligne/Environnement/Animaux/Chiens/2015_proprete-canine_plaquette.pdf"
+        }
+      ],
+      "note": "Comprend la petite plage du fond de l'anse, que la carte nomme « Plage de Bonnieu » (annexe III du plan de balisage 2025)."
+    },
+    {
+      "nom": "Anse des Tamaris",
+      "plages": [
+        "w305838027"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "06-01",
+          "au": "09-30",
+          "source": "https://www.ville-martigues.fr/fileadmin/Documents/3_Loisirs/Littoral/Plages/419-2021_USAGE-DES-PLAGES_AM.pdf"
+        },
+        {
+          "statut": "interdit",
+          "condition": "hors saison : l'arrêté de 2015 interdit les plages sans limite de période, celui de 2021 seulement de juin à septembre ; vérifier l'affichage sur place",
+          "source": "https://www.ville-martigues.fr/fileadmin/Documents/2_Service-en-ligne/Environnement/Animaux/Chiens/2015_proprete-canine_plaquette.pdf"
+        }
+      ]
+    },
+    {
+      "nom": "Plage de Figuerolles (étang de Berre)",
+      "plages": [
+        "FRL0413056M013098"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "06-01",
+          "au": "09-30",
+          "source": "https://www.ville-martigues.fr/fileadmin/Documents/3_Loisirs/Littoral/Plages/419-2021_USAGE-DES-PLAGES_AM.pdf"
+        },
+        {
+          "statut": "interdit",
+          "condition": "hors saison : l'arrêté de 2015 interdit les plages sans limite de période, celui de 2021 seulement de juin à septembre ; vérifier l'affichage sur place",
+          "source": "https://www.ville-martigues.fr/fileadmin/Documents/2_Service-en-ligne/Environnement/Animaux/Chiens/2015_proprete-canine_plaquette.pdf"
+        }
+      ]
+    },
+    {
+      "nom": "Plage de Ferrières (étang de Berre)",
+      "plages": [
+        "w280675069"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "06-01",
+          "au": "09-30",
+          "source": "https://www.ville-martigues.fr/fileadmin/Documents/3_Loisirs/Littoral/Plages/419-2021_USAGE-DES-PLAGES_AM.pdf"
+        },
+        {
+          "statut": "interdit",
+          "source": "https://www.ville-martigues.fr/fileadmin/Documents/2_Service-en-ligne/Environnement/Animaux/Chiens/2015_proprete-canine_plaquette.pdf"
+        }
+      ],
+      "note": "L'arrêté de 2015 vise nommément l'espace libre d'accès au bord de l'étang, dans l'anse de Ferrières, en plus des plages : interdit sans limite de période, donc hors saison aussi."
+    }
+  ],
+  "sources": [
+    {
+      "type": "arrete",
+      "url": "https://www.ville-martigues.fr/fileadmin/Documents/3_Loisirs/Littoral/Plages/419-2021_USAGE-DES-PLAGES_AM.pdf",
+      "titre": "Arrêté municipal n° 419.2021, usage des plages communales (art. 2 et 16)",
+      "date": "2021-05-25",
+      "extrait": "Aucun animal domestique, même en laisse, du 1er juin au 30 septembre."
+    },
+    {
+      "type": "mairie",
+      "url": "https://www.ville-martigues.fr/fileadmin/Documents/2_Service-en-ligne/Environnement/Animaux/Chiens/2015_proprete-canine_plaquette.pdf",
+      "titre": "Guide « Mon chien et moi » de la Ville, extrait de l'arrêté municipal n° 280 du 30 avril 2015 (art. 4)",
+      "date": "2015-04-30",
+      "extrait": "Accès interdit aux chiens, même tenus en laisse, sur les plages et l'anse de Ferrières."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://www.myprovence.fr/les-guides/loisirs/paysages-de-provence/martigues/plage-de-sainte-croix",
+      "titre": "MyProvence (Provence Tourisme) : plage de Sainte-Croix",
+      "extrait": "Animaux : non acceptés."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://provence-alpes-cotedazur.com/en/things-to-do/leisure-relaxation/all-relaxation-and-leisure-activities/sainte-croix-beach-martigues-en-3310688/",
+      "titre": "Provence-Alpes-Côte d'Azur Tourisme : plage de Sainte-Croix",
+      "extrait": "« Animals not accepted » (animaux non acceptés)."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://www.myprovence.fr/les-guides/loisirs/paysages-de-provence/martigues/plage-du-verdon",
+      "titre": "MyProvence (Provence Tourisme) : plage du Verdon",
+      "extrait": "Animaux : non acceptés."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://www.myprovence.fr/les-guides/loisirs/paysages-de-provence/martigues/plage-de-la-saulce",
+      "titre": "MyProvence (Provence Tourisme) : plage de la Saulce",
+      "extrait": "Animaux : non acceptés."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://www.myprovence.fr/les-guides/loisirs/paysages-de-provence/martigues/plage-des-laurons",
+      "titre": "MyProvence (Provence Tourisme) : plage des Laurons",
+      "extrait": "Animaux : non acceptés."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://provence-alpes-cotedazur.com/en/things-to-do/leisure-relaxation/all-relaxation-and-leisure-activities/carros-beach-martigues-en-3310637/",
+      "titre": "Provence-Alpes-Côte d'Azur Tourisme : plage de Carro",
+      "extrait": "Chiens non admis, sauf chiens d'assistance."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://www.myprovence.fr/les-guides/loisirs/paysages-de-provence/martigues/plage-de-carro",
+      "titre": "MyProvence (Provence Tourisme) : plage de Carro",
+      "extrait": "Animaux : non acceptés."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://provence-alpes-cotedazur.com/en/things-to-do/leisure-relaxation/all-relaxation-and-leisure-activities/bonnieu-beach-martigues-en-3310482/",
+      "titre": "Provence-Alpes-Côte d'Azur Tourisme : plage de Bonnieu",
+      "extrait": "« Animals not accepted » (animaux non acceptés)."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://provence-alpes-cotedazur.com/en/things-to-do/leisure-relaxation/all-relaxation-and-leisure-activities/bonnieu-naturist-beach-martigues-en-3266534/",
+      "titre": "Provence-Alpes-Côte d'Azur Tourisme : plage naturiste de Bonnieu",
+      "extrait": "« Animals not accepted » (animaux non acceptés)."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://provence-alpes-cotedazur.com/en/things-to-do/leisure-relaxation/all-relaxation-and-leisure-activities/crown-old-beach-martigues-en-3310594/",
+      "titre": "Provence-Alpes-Côte d'Azur Tourisme : plage de Couronne-Vieille",
+      "extrait": "« Animals not accepted » (animaux non acceptés)."
+    }
+  ],
+  "note": "L'arrêté 419.2021 abroge le n° 730.2018 et vise les plages de son article 2. Hors saison, il ne dit rien ; l'arrêté n° 280 de 2015 interdit les plages sans période et aucune abrogation n'en a été trouvée : statut hors saison marqué variable pour ces plages. Les plages absentes de l'article 2 suivent l'arrêté de 2015, lu dans l'extrait publié par la Ville. Chiens d'aide aux personnes handicapées admis. Seconde lecture : plage de Carro rattachée à la carte, plages de Bonnieu réalignées sur l'arrêté. L'arrêté 419.2021 est toujours visé par celui d'ouverture des plages de 2025 (n° 669.2025), et la Ville publie encore les deux textes.",
+  "reluLe": "2026-12-24"
+}

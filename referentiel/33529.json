@@ -1,0 +1,150 @@
+{
+  "insee": "33529",
+  "nom": "La Teste-de-Buch",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "interdit",
+      "source": "https://www.latestedebuch.fr/app/uploads/2025/02/Arrete-2013-98-Acces-des-Animaux.pdf"
+    }
+  ],
+  "zones": [
+    {
+      "nom": "Zones réglementées océanes du Petit Nice et de La Salie Nord (500 m au droit du poste de secours)",
+      "plages": [
+        "r8541044"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "06-20",
+          "au": "09-06",
+          "source": "https://www.latestedebuch.fr/app/uploads/2026/07/Arrete-Baignade-2026.pdf"
+        },
+        {
+          "statut": "interdit",
+          "source": "https://www.latestedebuch.fr/app/uploads/2025/02/Arrete-2013-98-Acces-des-Animaux.pdf"
+        }
+      ],
+      "partielle": true,
+      "note": "20-26/06, saison 27/06-31/08 puis 01-06/09 (dates 2026)."
+    },
+    {
+      "nom": "Zone réglementée océane de La Lagune (500 m au droit du poste de secours)",
+      "plages": [
+        "n1723311693",
+        "r8541044"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "06-27",
+          "au": "08-31",
+          "source": "https://www.latestedebuch.fr/app/uploads/2026/07/Arrete-Baignade-2026.pdf"
+        },
+        {
+          "statut": "interdit",
+          "source": "https://www.latestedebuch.fr/app/uploads/2025/02/Arrete-2013-98-Acces-des-Animaux.pdf"
+        }
+      ],
+      "partielle": true
+    },
+    {
+      "nom": "Zone réglementée de La Corniche (500 m au droit du poste de secours)",
+      "plages": [
+        "r2244862"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "06-27",
+          "au": "08-31",
+          "source": "https://www.latestedebuch.fr/app/uploads/2026/07/Arrete-Baignade-2026.pdf"
+        },
+        {
+          "statut": "interdit",
+          "source": "https://www.latestedebuch.fr/app/uploads/2025/02/Arrete-2013-98-Acces-des-Animaux.pdf"
+        }
+      ],
+      "partielle": true
+    },
+    {
+      "nom": "Zone réglementée de Cazaux Lac",
+      "plages": [
+        "w570038116"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "06-20",
+          "au": "09-06",
+          "source": "https://www.latestedebuch.fr/app/uploads/2026/07/Arrete-Baignade-2026.pdf"
+        },
+        {
+          "statut": "interdit",
+          "source": "https://www.latestedebuch.fr/app/uploads/2025/02/Arrete-2013-98-Acces-des-Animaux.pdf"
+        }
+      ],
+      "partielle": true
+    },
+    {
+      "nom": "Zone réglementée de Cazaux Laouga",
+      "plages": [
+        "w570038114"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "06-27",
+          "au": "08-31",
+          "source": "https://www.latestedebuch.fr/app/uploads/2026/07/Arrete-Baignade-2026.pdf"
+        },
+        {
+          "statut": "interdit",
+          "source": "https://www.latestedebuch.fr/app/uploads/2025/02/Arrete-2013-98-Acces-des-Animaux.pdf"
+        }
+      ],
+      "partielle": true
+    },
+    {
+      "nom": "La Salie Sud",
+      "plages": [
+        "r8541044"
+      ],
+      "regles": [
+        {
+          "statut": "autorise",
+          "source": "https://www.latestedebuch.fr/app/uploads/2025/02/Arrete-2013-98-Acces-des-Animaux.pdf"
+        }
+      ],
+      "partielle": true,
+      "note": "Exception de l'arrêté 2013-98 : de la limite sud de La Salie Nord au Wharf. Le SIBA la dit aussi autorisée toute l'année."
+    }
+  ],
+  "sources": [
+    {
+      "type": "arrete",
+      "url": "https://www.latestedebuch.fr/app/uploads/2025/02/Arrete-2013-98-Acces-des-Animaux.pdf",
+      "titre": "Arrêté 2013-98 : divagation et accès des animaux",
+      "date": "2013-02-14",
+      "extrait": "Art. 5 : animaux interdits, même en laisse, sur les plages et leurs accès, sauf de la Salie Nord au Wharf."
+    },
+    {
+      "type": "arrete",
+      "url": "https://www.latestedebuch.fr/app/uploads/2026/07/Arrete-Baignade-2026.pdf",
+      "titre": "Arrêté 2026-469 : sécurité des baignades",
+      "date": "2026-05-12",
+      "extrait": "Zones réglementées : animaux interdits même tenus en laisse, sauf chiens guides."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://www.arcachon.com/app/uploads/arcachon/2023/06/Vacances-BA-animaux-domestiques-1.pdf",
+      "titre": "SIBA / Gironde Tourisme : vacances sur le Bassin avec son animal",
+      "date": "2023",
+      "extrait": "Plage océane autorisée toute l'année : La Salie Sud."
+    }
+  ],
+  "note": "L'arrêté 2013-98, toujours visé par l'arrêté baignade 2026-469 et publié par la mairie, interdit les chiens toute l'année sur les plages du bassin, du lac de Cazaux et du littoral, sauf entre la limite sud de La Salie Nord et le Wharf. L'arrêté 2026-469 répète l'interdiction dans les zones réglementées pendant la surveillance (dates 2026). Le repère « Plage de la Salie » de la carte est à la hauteur de La Salie Nord (OpenStreetMap), au nord de l'exception : l'interdiction s'y applique. Sur la carte, Le Petit Nice couvre toute la côte jusqu'à la Salie."
+}

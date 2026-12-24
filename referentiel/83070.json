@@ -1,0 +1,46 @@
+{
+  "insee": "83070",
+  "nom": "Le Lavandou",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "interdit",
+      "du": "04-01",
+      "au": "10-31",
+      "source": "https://le-lavandou.fr/wp-content/uploads/2025/05/AM-2025206-MER-ET-LITTORAL-Securite-des-plages-saison-2025.pdf"
+    },
+    {
+      "statut": "autorise",
+      "du": "11-01",
+      "au": "03-31",
+      "source": "https://cotedazurfrance.fr/offres/grande-plage-du-lavandou-centre-ville-le-lavandou-fr-3009135/"
+    }
+  ],
+  "zones": [],
+  "sources": [
+    {
+      "type": "arrete",
+      "url": "https://le-lavandou.fr/wp-content/uploads/2025/05/AM-2025206-MER-ET-LITTORAL-Securite-des-plages-saison-2025.pdf",
+      "titre": "Arrêté municipal n° 2025206, police et sécurité des plages, saison 2025",
+      "date": "2025-05-12",
+      "extrait": "Plages interdites aux chiens, même en laisse, du 1er avril au 31 octobre."
+    },
+    {
+      "type": "mairie",
+      "url": "https://le-lavandou.fr/les-plages/",
+      "titre": "Les plages (Ville du Lavandou)",
+      "date": "2025-07-08",
+      "extrait": "Plages interdites aux chiens du 1er avril au 30 octobre."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://cotedazurfrance.fr/offres/grande-plage-du-lavandou-centre-ville-le-lavandou-fr-3009135/",
+      "titre": "Grande plage du Lavandou (Côte d'Azur France)",
+      "date": "2025-10-09",
+      "extrait": "Animaux autorisés du 1er novembre au 31 mars."
+    }
+  ],
+  "note": "Arrêté de la saison 2025, édition 2026 non trouvée ; la page de la mairie, toujours en ligne en décembre 2026, donne la même interdiction. La page de la mairie écrit « 30 octobre », l'arrêté « 31 octobre » : l'arrêté est retenu. Hors période, l'arrêté demande seulement de ramasser les déjections ; l'autorisation d'hiver est écrite sur les fiches de l'office de tourisme."
+}

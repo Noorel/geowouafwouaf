@@ -1,0 +1,89 @@
+{
+ "insee": "85222",
+ "nom": "Saint-Gilles-Croix-de-Vie",
+ "fiabilite": "verifie",
+ "verifieLe": "2026-12-24",
+ "reluLe": "2026-12-24",
+ "regles": [],
+ "zones": [
+  {
+   "nom": "Plage de Boisvinet",
+   "plages": [
+    "w229082226"
+   ],
+   "regles": [
+    {
+     "statut": "interdit",
+     "source": "https://www.saintgillescroixdevie.fr/medias/2026/07/2026-0922-PLA-Police-generale-Securite-des-plages-surveillance-reglementation-des-baignades-et-activites-nautiques-dans-la-zone-des-300m.pdf"
+    }
+   ]
+  },
+  {
+   "nom": "Grande Plage",
+   "plages": [
+    "w88861411",
+    "FRG0585222M085205"
+   ],
+   "regles": [
+    {
+     "statut": "interdit",
+     "du": "06-27",
+     "au": "08-30",
+     "de": "10:00",
+     "a": "20:00",
+     "source": "https://www.saintgillescroixdevie.fr/medias/2026/07/2026-0922-PLA-Police-generale-Securite-des-plages-surveillance-reglementation-des-baignades-et-activites-nautiques-dans-la-zone-des-300m.pdf"
+    },
+    {
+     "statut": "interdit",
+     "du": "06-13",
+     "au": "09-13",
+     "de": "10:00",
+     "a": "20:00",
+     "condition": "secteur Rochebonne, les week-ends surveillés (2026 : 13-14 et 20-21 juin, 5-6 et 12-13 septembre)",
+     "source": "https://www.saintgillescroixdevie.fr/medias/2026/07/2026-0922-PLA-Police-generale-Securite-des-plages-surveillance-reglementation-des-baignades-et-activites-nautiques-dans-la-zone-des-300m.pdf"
+    },
+    {
+     "statut": "laisse",
+     "source": "https://www.saintgillescroixdevie.fr/medias/2026/07/2026-0922-PLA-Police-generale-Securite-des-plages-surveillance-reglementation-des-baignades-et-activites-nautiques-dans-la-zone-des-300m.pdf"
+    }
+   ],
+   "note": "Interdiction liée à la période de surveillance, redéfinie chaque année ; dates 2026 fixées par l'arrêté 2026-0923-PLA."
+  },
+  {
+   "nom": "Plage de la Pelle à Porteau et Petite Plage",
+   "plages": [
+    "w889561804",
+    "r5643953"
+   ],
+   "regles": [
+    {
+     "statut": "interdit",
+     "du": "05-15",
+     "au": "09-15",
+     "source": "https://www.saintgillescroixdevie.fr/medias/2026/07/2026-0922-PLA-Police-generale-Securite-des-plages-surveillance-reglementation-des-baignades-et-activites-nautiques-dans-la-zone-des-300m.pdf"
+    },
+    {
+     "statut": "laisse",
+     "source": "https://www.saintgillescroixdevie.fr/medias/2026/07/2026-0922-PLA-Police-generale-Securite-des-plages-surveillance-reglementation-des-baignades-et-activites-nautiques-dans-la-zone-des-300m.pdf"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "type": "arrete",
+   "url": "https://www.saintgillescroixdevie.fr/medias/2026/07/2026-0922-PLA-Police-generale-Securite-des-plages-surveillance-reglementation-des-baignades-et-activites-nautiques-dans-la-zone-des-300m.pdf",
+   "titre": "Arrêté 2026-0922-PLA, police des plages",
+   "date": "2026-07-02",
+   "extrait": "Art. 8 : chiens interdits à Boisvinet ; Grande Plage 10h-20h en surveillance."
+  },
+  {
+   "type": "arrete",
+   "url": "https://www.saintgillescroixdevie.fr/medias/2026/07/2026-0923-PLA-Police-generale-Periodes-et-horaires-de-surveillance-des-plages.pdf",
+   "titre": "Arrêté 2026-0923-PLA, périodes de surveillance",
+   "date": "2026-07-02",
+   "extrait": "Surveillance continue du 27 juin au 30 août 2026, plus des week-ends."
+  }
+ ],
+ "note": "L'office de tourisme annonce la Grande Plage interdite du 1er juin au 30 septembre ; l'arrêté de juillet 2026, plus récent et officiel, est retenu."
+}

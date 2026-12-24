@@ -1,0 +1,68 @@
+{
+  "insee": "56233",
+  "nom": "Saint-Philibert",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "interdit",
+      "du": "04-01",
+      "au": "09-30",
+      "source": "https://www.saintphilibert.fr/wp-content/uploads/2026/07/ARRETE-PLAGES-202632.pdf"
+    },
+    {
+      "statut": "laisse",
+      "source": "https://www.saintphilibert.fr/wp-content/uploads/2026/07/ARRETE-PLAGES-202632.pdf"
+    }
+  ],
+  "zones": [
+    {
+      "nom": "Plage de Keryondre",
+      "plages": [],
+      "regles": [
+        {
+          "statut": "laisse",
+          "du": "04-01",
+          "au": "09-30",
+          "condition": "autorisée en laisse toute l'année selon la page de la mairie et la version de juin 2026 de l'arrêté ; la version mise en ligne ensuite ne reprend plus cette exception",
+          "source": "https://www.saintphilibert.fr/wp-content/uploads/2026/06/ARRETE-PLAGES-2026.pdf"
+        },
+        {
+          "statut": "laisse",
+          "source": "https://www.saintphilibert.fr/wp-content/uploads/2026/07/ARRETE-PLAGES-202632.pdf"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "type": "arrete",
+      "url": "https://www.saintphilibert.fr/wp-content/uploads/2026/07/ARRETE-PLAGES-202632.pdf",
+      "titre": "Arrêté PM/2026/56, plages de Saint-Philibert (art. 23)",
+      "date": "2026-06-04",
+      "extrait": "Interdits du 1er avril au 30 septembre ; hors période, tolérés en laisse."
+    },
+    {
+      "type": "arrete",
+      "url": "https://www.saintphilibert.fr/wp-content/uploads/2026/06/ARRETE-PLAGES-2026.pdf",
+      "titre": "Arrêté PM/2026/56, première version mise en ligne (art. 23)",
+      "date": "2026-06-04",
+      "extrait": "« Crique de Ker yondre » : seule autorisée aux chiens en laisse, toute l’année."
+    },
+    {
+      "type": "arrete",
+      "url": "https://www.saintphilibert.fr/wp-content/uploads/2025/05/DOC006.pdf",
+      "titre": "Arrêté PM/2025/25, site naturel de Keryondre Kercadoret (art. 7)",
+      "date": "2025-05",
+      "extrait": "Chiens en laisse sur les sentiers ; « interdits sur les plages du 1er Avril au 30 Septembre »."
+    },
+    {
+      "type": "mairie",
+      "url": "https://www.saintphilibert.fr/st-philibert/les-plages/",
+      "titre": "Mairie de Saint-Philibert : les plages",
+      "date": "2026-07-03",
+      "extrait": "Chiens « bienvenus sur la plage de Keryondre », en laisse."
+    }
+  ],
+  "note": "Deux versions de l'arrêté PM/2026/56, même numéro et même date, sont en ligne. La première autorise les chiens en laisse toute l'année sur la « crique de Ker yondre » ; la seconde, que la mairie affiche aujourd'hui, ne contient plus cette phrase. La page de la mairie et l'office de tourisme les y disent pourtant bienvenus en laisse. L'arrêté PM/2025/25 sur le site naturel de Keryondre Kercadoret, publié en mai 2025, interdit aussi les chiens sur les plages du 1er avril au 30 septembre, sans exception pour la crique. Doute non levé : à confirmer en mairie."
+}

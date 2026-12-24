@@ -1,0 +1,44 @@
+{
+  "insee": "35287",
+  "nom": "Saint-Lunaire",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "interdit",
+      "du": "06-15",
+      "au": "09-15",
+      "source": "https://www.saint-lunaire.fr/wp-content/uploads/2017/09/AM-118-2014-animaux-sur-DPM.pdf"
+    },
+    {
+      "statut": "autorise",
+      "implicite": true,
+      "source": "https://www.saint-lunaire.fr/wp-content/uploads/2017/09/AM-118-2014-animaux-sur-DPM.pdf"
+    }
+  ],
+  "zones": [],
+  "sources": [
+    {
+      "type": "arrete",
+      "url": "https://www.saint-lunaire.fr/wp-content/uploads/2017/09/AM-118-2014-animaux-sur-DPM.pdf",
+      "titre": "Arrêté n° 118/2014, animaux sur le domaine public maritime",
+      "date": "2014-08-13",
+      "extrait": "Animaux domestiques interdits du 15 juin au 15 septembre sur tout le domaine public maritime."
+    },
+    {
+      "type": "arrete",
+      "url": "https://www.saint-lunaire.fr/wp-content/uploads/2025/06/Arr%C3%AAt%C3%A9-reglementant-la-police-et-la-s%C3%A9curit%C3%A9-des-plages-2025.pdf",
+      "titre": "Arrêté n° 130/2025, police et sécurité des plages",
+      "date": "2025-06-12",
+      "extrait": "Art. 9 : chiens interdits sur les plages citées du 15 juin au 15 septembre."
+    },
+    {
+      "type": "mairie",
+      "url": "https://www.saint-lunaire.fr/decouvrir/les-plages/",
+      "titre": "Les plages, mairie de Saint-Lunaire",
+      "extrait": "Chiens interdits sur les plages du 15 juin au 15 septembre."
+    }
+  ],
+  "note": "Grande Plage, Longchamp, Fourberie, Fosse aux Vaults et bras de mer compris. Silence des textes hors période. L'arrêté de 2025 écrit « pour l'année 2024 » ; celui de 2014 vaut chaque année.",
+  "reluLe": "2026-12-24"
+}

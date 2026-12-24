@@ -1,0 +1,46 @@
+{
+  "insee": "22349",
+  "nom": "Trédrez-Locquémeau",
+  "fiabilite": "indicatif",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [],
+  "zones": [
+    {
+      "nom": "Plage du Notigou",
+      "plages": ["w228736504"],
+      "regles": [
+        {
+          "statut": "interdit",
+          "source": "https://www.cotesdarmor.com/fr/fiche/equipements-de-loisirs/plage-du-notigou-tredrez-locquemeau_TFOLOIBRE022V50D5H9/"
+        }
+      ]
+    },
+    {
+      "nom": "Plage Kirio",
+      "plages": ["w228474171"],
+      "regles": [
+        {
+          "statut": "interdit",
+          "source": "https://www.cotesdarmor.com/fr/fiche/equipements-de-loisirs/plage-kirio-tredrez-locquemeau_TFOLOIBRE022V53FATM/"
+        }
+      ],
+      "note": "La source précise : « également surnommée de Saint-Quiriou »."
+    }
+  ],
+  "sources": [
+    {
+      "type": "office-tourisme",
+      "url": "https://www.cotesdarmor.com/fr/fiche/equipements-de-loisirs/plage-kirio-tredrez-locquemeau_TFOLOIBRE022V53FATM/",
+      "titre": "Côtes d'Armor Tourisme, plage Kirio",
+      "extrait": "Chiens interdits quelle que soit la période de l'année."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://www.cotesdarmor.com/fr/fiche/equipements-de-loisirs/plage-du-notigou-tredrez-locquemeau_TFOLOIBRE022V50D5H9/",
+      "titre": "Côtes d'Armor Tourisme, plage du Notigou",
+      "extrait": "Chiens interdits quelle que soit la période de l'année."
+    }
+  ],
+  "note": "Arrêté municipal non trouvé ; autres plages sans information."
+}

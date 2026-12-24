@@ -1,0 +1,65 @@
+{
+  "insee": "29006",
+  "nom": "Bénodet",
+  "fiabilite": "indicatif",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "interdit",
+      "source": "https://www.benodet.fr/decouvrir-benodet/sur-terre/avec-mon-chien/"
+    }
+  ],
+  "zones": [
+    {
+      "nom": "Plage de Saint-Gilles",
+      "plages": [
+        "w39594632"
+      ],
+      "regles": [
+        {
+          "statut": "autorise",
+          "du": "10-31",
+          "au": "05-01",
+          "source": "https://www.benodet.fr/decouvrir-benodet/sur-terre/avec-mon-chien/"
+        },
+        {
+          "statut": "interdit",
+          "source": "https://www.benodet.fr/decouvrir-benodet/sur-terre/avec-mon-chien/"
+        }
+      ]
+    },
+    {
+      "nom": "Plage du Coq",
+      "plages": [],
+      "regles": [
+        {
+          "statut": "autorise",
+          "du": "10-31",
+          "au": "05-01",
+          "source": "https://www.benodet.fr/decouvrir-benodet/sur-terre/avec-mon-chien/"
+        },
+        {
+          "statut": "interdit",
+          "source": "https://www.benodet.fr/decouvrir-benodet/sur-terre/avec-mon-chien/"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "type": "office-tourisme",
+      "url": "https://www.benodet.fr/decouvrir-benodet/sur-terre/avec-mon-chien/",
+      "titre": "Office municipal de tourisme de Bénodet, Avec mon chien",
+      "extrait": "Interdits toute l'année sur les plages, sauf du 31/10 au 01/05 au Coq et Saint-Gilles."
+    },
+    {
+      "type": "arrete",
+      "url": "https://www.mairie-benodet.fr/wp-content/uploads/2026/09/arrete-reglementant-la-surveillance-et-la-securite-de-la-plage-du-trez-et-de-ses-abords.pdf",
+      "titre": "Arrêté AM 2026-41, surveillance et sécurité de la plage du Trez",
+      "date": "2026-06-22",
+      "extrait": "Vise l'arrêté 11/2018 interdisant chiens et chevaux au Trez ; aucun article sur les chiens."
+    }
+  ],
+  "note": "Arrêté municipal non trouvé : la règle est lue sur benodet.fr, site de l'office municipal de tourisme (et non de la mairie), d'où « indicatif ». La page date l'arrêté préfectoral du 1er mai, alors que son texte dit 1er juin. Plage de la Pointe Saint-Gilles rattachée à « Saint-Gilles » (Tourisme Bretagne y donne les mêmes dates). Baignade des chiens admise aux cales. Un arrêté municipal du 22 juin 2026 sur la plage du Trez cite l'arrêté 11/2018 y interdisant les chiens, dont le texte n'est pas en ligne ; il vise aussi l'arrêté 2022-20 sur la police des plages, absent lui aussi des arrêtés publiés par la mairie."
+}

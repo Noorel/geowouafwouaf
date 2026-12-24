@@ -1,0 +1,10 @@
+{
+  "insee": "2A269",
+  "nom": "Sari-Solenzara",
+  "fiabilite": "introuvable",
+  "verifieLe": "2026-12-24",
+  "regles": [],
+  "zones": [],
+  "sources": [],
+  "note": "Aucune règle fiable trouvée. Recherches web du 2026-12-24 (arrêté, mairie, office de tourisme) : « Sari-Solenzara chiens plage arrêté Canella Favone ». Aucun arrêté ni page officielle lue (recherches du 2026-12-24). Seconde recherche (24/12/2026) : le site officiel sarisolenzara.fr ne répond pas, sari-solenzara.corsica refuse curl, sa page d'accueil et son plan du site lus par lecture web ne montrent aucun lien vers des arrêtés ; recherches web : seuls des annuaires privés."
+}

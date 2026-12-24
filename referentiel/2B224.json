@@ -1,0 +1,37 @@
+{
+  "insee": "2B224",
+  "nom": "Pietracorbara",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "interdit",
+      "du": "06-01",
+      "au": "09-30",
+      "source": "https://pietracorbara.fr/wp-content/uploads/2025/07/ARRETE-2025-08.pdf"
+    },
+    {
+      "statut": "laisse",
+      "source": "https://pietracorbara.fr/wp-content/uploads/2023/08/arrete-chien-en-divagation.pdf"
+    }
+  ],
+  "zones": [],
+  "sources": [
+    {
+      "type": "arrete",
+      "url": "https://pietracorbara.fr/wp-content/uploads/2025/07/ARRETE-2025-08.pdf",
+      "titre": "Arrêté n°2025-08 : circulation des véhicules et des animaux sur la plage de Pietracorbara",
+      "date": "2025-07-08",
+      "extrait": "Les chiens (même tenus en laisse) sont interdits sur la plage du 1er juin au 30 septembre."
+    },
+    {
+      "type": "arrete",
+      "url": "https://pietracorbara.fr/wp-content/uploads/2023/08/arrete-chien-en-divagation.pdf",
+      "titre": "Arrêté du 15 février 1995 : chiens en liberté",
+      "date": "1995-02-15",
+      "extrait": "Interdit de laisser des chiens en liberté sur le territoire communal, sauf troupeaux et chasse."
+    }
+  ],
+  "note": "Interdiction à toute heure sur la plage, le rivage et les dunes. Hors période, l'arrêté de 1995 interdit les chiens en liberté (exceptions : troupeaux, chasse en temps d'ouverture).",
+  "reluLe": "2026-12-24"
+}

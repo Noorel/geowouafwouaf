@@ -1,0 +1,88 @@
+{
+  "insee": "50215",
+  "nom": "Gouville-sur-Mer",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [],
+  "zones": [
+    {
+      "nom": "Plage de Gouville-sur-Mer",
+      "plages": [
+        "w198334177"
+      ],
+      "regles": [
+        {
+          "statut": "laisse",
+          "source": "https://gouville-sur-mer.fr/wp-content/uploads/2022/07/arre%CC%82te%CC%81-permanent-se%CC%81curite%CC%81-plage-Gouville-sur-Mer.pdf"
+        }
+      ]
+    },
+    {
+      "nom": "Zone entre la partie sud de la rampe d'accès et la descente des Sables d'or (autour de la baignade surveillée)",
+      "plages": [
+        "w198334177"
+      ],
+      "partielle": true,
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "07-01",
+          "au": "08-31",
+          "source": "https://gouville-sur-mer.fr/wp-content/uploads/2022/07/arre%CC%82te%CC%81-permanent-se%CC%81curite%CC%81-plage-Gouville-sur-Mer.pdf"
+        },
+        {
+          "statut": "laisse",
+          "source": "https://gouville-sur-mer.fr/wp-content/uploads/2022/07/arre%CC%82te%CC%81-permanent-se%CC%81curite%CC%81-plage-Gouville-sur-Mer.pdf"
+        }
+      ],
+      "entre": [
+        [
+          -1.6099,
+          49.09928
+        ],
+        [
+          -1.61058,
+          49.09608
+        ]
+      ],
+      "repere": "Nord : côté sud de la cale de Gouville ; sud : sentier venant du centre les Sables d'Or (IGN)"
+    },
+    {
+      "nom": "Plage d’Anneville-sur-Mer",
+      "plages": [
+        "w195735803"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "06-15",
+          "au": "09-15",
+          "source": "https://tourisme-coutances.fr/app/uploads/coutances/2024/12/GUIDE-TOUTOURISME-20P-2024-BD.pdf"
+        },
+        {
+          "statut": "laisse",
+          "source": "https://tourisme-coutances.fr/app/uploads/coutances/2024/12/GUIDE-TOUTOURISME-20P-2024-BD.pdf"
+        }
+      ],
+      "note": "Source secondaire (office de tourisme) ; l'arrêté lu ne vise que la plage de Gouville."
+    }
+  ],
+  "sources": [
+    {
+      "type": "arrete",
+      "url": "https://gouville-sur-mer.fr/wp-content/uploads/2022/07/arre%CC%82te%CC%81-permanent-se%CC%81curite%CC%81-plage-Gouville-sur-Mer.pdf",
+      "titre": "Arrêté permanent, police des plages, plage de Gouville-sur-Mer (art. 12)",
+      "date": "2022-07-07",
+      "extrait": "Chiens en laisse ; interdits du 1er juillet au 31 août autour de la baignade."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://tourisme-coutances.fr/app/uploads/coutances/2024/12/GUIDE-TOUTOURISME-20P-2024-BD.pdf",
+      "titre": "Coutances Tourisme, guide Toutourisme 2024",
+      "date": "2024",
+      "extrait": "Anneville : chiens en laisse, sauf du 15 juin au 15 septembre."
+    }
+  ],
+  "note": "Lien de l'arrêté corrigé (l'ancien renvoyait une erreur 404). Le guide 2024 se contredit sur Gouville (p. 10 comme l'arrêté, p. 11 interdiction du 15/06 au 15/09) : l'arrêté l'emporte."
+}

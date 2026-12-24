@@ -1,0 +1,32 @@
+{
+  "insee": "29158",
+  "nom": "Penmarch",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "interdit",
+      "du": "05-01",
+      "au": "09-30",
+      "de": "10:00",
+      "a": "20:00",
+      "source": "https://www.penmarch.bzh/wp-content/uploads/2026/05/arrete-municipal-reglementation-acces-chiens-et-chevaux-domaine-public-maritime.pdf"
+    },
+    {
+      "statut": "laisse",
+      "source": "https://www.penmarch.bzh/wp-content/uploads/2026/05/arrete-municipal-reglementation-acces-chiens-et-chevaux-domaine-public-maritime.pdf"
+    }
+  ],
+  "zones": [],
+  "sources": [
+    {
+      "type": "arrete",
+      "url": "https://www.penmarch.bzh/wp-content/uploads/2026/05/arrete-municipal-reglementation-acces-chiens-et-chevaux-domaine-public-maritime.pdf",
+      "titre": "Arrêté municipal 2025-172 PM, chiens et chevaux sur le domaine public maritime",
+      "date": "2025-04-03",
+      "extrait": "Du 1er mai au 30 septembre, autorisés uniquement de 20h à 10h, en laisse."
+    }
+  ],
+  "note": "L'arrêté 2025-172 PM abroge le 2018-014, que la fiche citait et que la compilation du Pays bigouden reproduit encore. Du 1er octobre au 30 avril : autorisés en laisse."
+}

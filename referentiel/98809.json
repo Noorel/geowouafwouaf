@@ -1,0 +1,244 @@
+{
+  "insee": "98809",
+  "nom": "L'Île-des-Pins",
+  "fiabilite": "indicatif",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [],
+  "zones": [
+    {
+      "nom": "Plage de Kuto",
+      "plages": [
+        "r16497082"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "source": "https://www.nouvellecaledonie.travel/offres/plage-de-kuto-ile-des-pins-fr-5899950/"
+        }
+      ]
+    },
+    {
+      "nom": "Plage de Kanuméra",
+      "plages": [
+        "r16497080"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "source": "https://www.nouvellecaledonie.travel/offres/plage-de-kanumera-ile-des-pins-fr-5899917/"
+        }
+      ]
+    },
+    {
+      "nom": "Plage de Kûûmo",
+      "plages": [
+        "r16497076"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "source": "https://www.nouvellecaledonie.travel/offres/plage-de-kuumo-ile-des-pins-fr-5899912/"
+        }
+      ]
+    },
+    {
+      "nom": "Plage de la baie de la Corbeille",
+      "plages": [],
+      "regles": [
+        {
+          "statut": "interdit",
+          "source": "https://www.nouvellecaledonie.travel/offres/plage-de-la-baie-de-la-corbeille-ile-des-pins-fr-5899775/"
+        }
+      ]
+    },
+    {
+      "nom": "Plage de la baie de Ouaméo",
+      "plages": [
+        "n511976387"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "source": "https://www.nouvellecaledonie.travel/offres/plage-de-la-baie-de-ouameo-ile-des-pins-fr-5899976/"
+        }
+      ]
+    },
+    {
+      "nom": "Plage de la baie de Saint-Joseph",
+      "plages": [
+        "r16497088"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "source": "https://www.nouvellecaledonie.travel/offres/plage-de-la-baie-de-saint-joseph-ile-des-pins-fr-5899914/"
+        }
+      ]
+    },
+    {
+      "nom": "Plage de la baie de Saint-Maurice",
+      "plages": [
+        "r16497087"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "source": "https://www.nouvellecaledonie.travel/offres/plage-de-la-baie-de-saint-maurice-ile-des-pins-fr-5845596/"
+        }
+      ]
+    },
+    {
+      "nom": "Plage de la baie des Crabes",
+      "plages": [],
+      "regles": [
+        {
+          "statut": "interdit",
+          "source": "https://www.nouvellecaledonie.travel/offres/plage-de-la-baie-des-crabes-ile-des-pins-fr-5899681/"
+        }
+      ]
+    },
+    {
+      "nom": "Plage de la baie des Rouleaux",
+      "plages": [],
+      "regles": [
+        {
+          "statut": "interdit",
+          "source": "https://www.nouvellecaledonie.travel/offres/plage-de-la-baie-des-rouleaux-ile-des-pins-fr-5899682/"
+        }
+      ]
+    },
+    {
+      "nom": "Plage de la baie d'Upi",
+      "plages": [],
+      "regles": [
+        {
+          "statut": "interdit",
+          "source": "https://www.nouvellecaledonie.travel/offres/plage-de-la-baie-dupi-ile-des-pins-fr-5900027/"
+        }
+      ]
+    },
+    {
+      "nom": "Îlot Brosse",
+      "plages": [
+        "r16858982",
+        "r16858985"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "source": "https://www.nouvellecaledonie.travel/offres/ilot-brosse-ile-des-pins-fr-5899687/"
+        }
+      ]
+    },
+    {
+      "nom": "Îlot Moro",
+      "plages": [],
+      "regles": [
+        {
+          "statut": "interdit",
+          "source": "https://www.nouvellecaledonie.travel/offres/ilot-moro-ile-des-pins-fr-5899978/"
+        }
+      ]
+    },
+    {
+      "nom": "Piscine naturelle d'Oro",
+      "plages": [],
+      "regles": [
+        {
+          "statut": "interdit",
+          "source": "https://www.nouvellecaledonie.travel/offres/piscine-naturelle-doro-ile-des-pins-fr-5900000/"
+        }
+      ],
+      "note": "Bassin naturel distinct de la plage d'Oro ; non rattaché à une plage de la carte."
+    }
+  ],
+  "sources": [
+    {
+      "type": "autre",
+      "url": "https://www.province-sud.nc/codenvweb/codenv/CodenvArticle/static/pdf",
+      "titre": "Code de l'environnement de la province Sud (version en ligne de la province, modifiée jusqu'en mars 2026)",
+      "date": "2026-03",
+      "extrait": "Art. 240-3 : perturbation intentionnelle, « l'introduction de chiens sur les sites et en période de ponte et d'émergences »."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://www.nouvellecaledonie.travel/offres/plage-de-kuto-ile-des-pins-fr-5899950/",
+      "titre": "Nouvelle-Calédonie Tourisme : Plage de Kuto",
+      "extrait": "Prestations : « Animaux non acceptés »."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://www.nouvellecaledonie.travel/offres/plage-de-kanumera-ile-des-pins-fr-5899917/",
+      "titre": "Nouvelle-Calédonie Tourisme : Plage de Kanuméra",
+      "extrait": "Prestations : « Animaux non acceptés »."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://www.nouvellecaledonie.travel/offres/plage-de-kuumo-ile-des-pins-fr-5899912/",
+      "titre": "Nouvelle-Calédonie Tourisme : Plage de Kûûmo",
+      "extrait": "Prestations : « Animaux non acceptés »."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://www.nouvellecaledonie.travel/offres/plage-de-la-baie-de-la-corbeille-ile-des-pins-fr-5899775/",
+      "titre": "Nouvelle-Calédonie Tourisme : Plage de la baie de la Corbeille",
+      "extrait": "Prestations : « Animaux non acceptés »."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://www.nouvellecaledonie.travel/offres/plage-de-la-baie-de-ouameo-ile-des-pins-fr-5899976/",
+      "titre": "Nouvelle-Calédonie Tourisme : Plage de la baie de Ouaméo",
+      "extrait": "Prestations : « Animaux non acceptés »."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://www.nouvellecaledonie.travel/offres/plage-de-la-baie-de-saint-joseph-ile-des-pins-fr-5899914/",
+      "titre": "Nouvelle-Calédonie Tourisme : Plage de la baie de Saint-Joseph",
+      "extrait": "Prestations : « Animaux non acceptés »."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://www.nouvellecaledonie.travel/offres/plage-de-la-baie-de-saint-maurice-ile-des-pins-fr-5845596/",
+      "titre": "Nouvelle-Calédonie Tourisme : Plage de la baie de Saint-Maurice",
+      "extrait": "Prestations : « Animaux non acceptés »."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://www.nouvellecaledonie.travel/offres/plage-de-la-baie-des-crabes-ile-des-pins-fr-5899681/",
+      "titre": "Nouvelle-Calédonie Tourisme : Plage de la baie des Crabes",
+      "extrait": "Prestations : « Animaux non acceptés »."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://www.nouvellecaledonie.travel/offres/plage-de-la-baie-des-rouleaux-ile-des-pins-fr-5899682/",
+      "titre": "Nouvelle-Calédonie Tourisme : Plage de la baie des Rouleaux",
+      "extrait": "Prestations : « Animaux non acceptés »."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://www.nouvellecaledonie.travel/offres/plage-de-la-baie-dupi-ile-des-pins-fr-5900027/",
+      "titre": "Nouvelle-Calédonie Tourisme : Plage de la baie d'Upi",
+      "extrait": "Prestations : « Animaux non acceptés »."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://www.nouvellecaledonie.travel/offres/ilot-brosse-ile-des-pins-fr-5899687/",
+      "titre": "Nouvelle-Calédonie Tourisme : Îlot Brosse",
+      "extrait": "Prestations : « Animaux non acceptés »."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://www.nouvellecaledonie.travel/offres/ilot-moro-ile-des-pins-fr-5899978/",
+      "titre": "Nouvelle-Calédonie Tourisme : Îlot Moro",
+      "extrait": "Prestations : « Animaux non acceptés »."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://www.nouvellecaledonie.travel/offres/piscine-naturelle-doro-ile-des-pins-fr-5900000/",
+      "titre": "Nouvelle-Calédonie Tourisme : Piscine naturelle d'Oro",
+      "extrait": "Prestations : « Animaux non acceptés »."
+    }
+  ],
+  "note": "Baie de Gadji sans règle : une fiche de l'office accepte les animaux, une autre les refuse. Fiches de l'office de tourisme, sans période ni arrêté cité ; règles limitées aux lieux nommés. Recherche web groupée nommant la commune (chiens, plage, arrêté) : aucun arrêté trouvé ; aucune plage de la carte rattachée à une aire protégée du code provincial. Le code provincial (art. 240-3) interdit seulement d'introduire des chiens sur les sites et en période de ponte des tortues ou de reproduction des oiseaux marins, sites non listés. Seconde recherche (24/12/2026) : une recherche web propre à la commune (chiens, plage) : aucun texte la visant repéré ; aucun site municipal trouvé à l'adresse usuelle mairie-*.nc. Piste non retenue : article de presse (lnc.nc, « les chiens errants dans le viseur ») non lu, texte réservé ou absent de la page. Recherche du site de la mairie (24/12/2026) : aucun site officiel trouvé, seulement des annuaires privés. Relecture (24/12/2026) : fiches de l'office rouvertes et confirmées ; code provincial rouvert en ligne et relu (art. 240-3). Aucune règle de la fiche ne repose sur ce code. Îlot Brosse : les deux plages de la carte et le point de l'office sont dans le même contour d'îlot (contours communaux), et la fiche de l'office vise l'îlot entier."
+}

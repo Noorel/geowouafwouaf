@@ -1,0 +1,30 @@
+{
+  "insee": "50117",
+  "nom": "Champeaux",
+  "fiabilite": "indicatif",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "interdit",
+      "du": "07-01",
+      "au": "08-31",
+      "source": "https://www.tourisme-granville-terre-mer.com/sejourner/a-faire-sur-place/voyagez-malin-avec-votre-chien/"
+    },
+    {
+      "statut": "autorise",
+      "source": "https://www.tourisme-granville-terre-mer.com/sejourner/a-faire-sur-place/voyagez-malin-avec-votre-chien/"
+    }
+  ],
+  "zones": [],
+  "sources": [
+    {
+      "type": "office-tourisme",
+      "url": "https://www.tourisme-granville-terre-mer.com/sejourner/a-faire-sur-place/voyagez-malin-avec-votre-chien/",
+      "titre": "Voyagez malin avec votre chien (Granville Terre et Mer)",
+      "date": "2026-09-17",
+      "extrait": "Champeaux : autorisés du 1er/09 au 30/06"
+    }
+  ],
+  "note": "Un blog (2024) dit qu'il n'y a pas d'arrêté. Aucun arrêté municipal lu. La source donne la période autorisée ; l'interdiction du reste de l'année en est déduite."
+}

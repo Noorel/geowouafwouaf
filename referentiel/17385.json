@@ -1,0 +1,88 @@
+{
+  "insee": "17385",
+  "nom": "Saint-Pierre-d'Oléron",
+  "fiabilite": "indicatif",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "interdit",
+      "du": "06-15",
+      "au": "09-15",
+      "de": "09:00",
+      "a": "20:30",
+      "source": "https://plan-gestion.parc-marin-gironde-pertuis.fr/drupal/sites/default/files/2022-09/Rapport_facteurs_influence_GCI_PNM_EGMP_LPO_2022.pdf"
+    },
+    {
+      "statut": "autorise",
+      "implicite": true,
+      "source": "https://plan-gestion.parc-marin-gironde-pertuis.fr/drupal/sites/default/files/2022-09/Rapport_facteurs_influence_GCI_PNM_EGMP_LPO_2022.pdf"
+    }
+  ],
+  "zones": [
+    {
+      "nom": "Plage de Matha",
+      "plages": [
+        "w143786011"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "06-15",
+          "au": "09-15",
+          "de": "09:00",
+          "a": "20:30",
+          "source": "https://www.ile-oleron-marennes.com/preparer-mes-vacances/quoi-faire/activites-nautiques/plages/plage-de-matha"
+        },
+        {
+          "statut": "autorise",
+          "implicite": true,
+          "source": "https://www.ile-oleron-marennes.com/preparer-mes-vacances/quoi-faire/activites-nautiques/plages/plage-de-matha"
+        }
+      ]
+    },
+    {
+      "nom": "Plage de la Biroire",
+      "plages": [
+        "w522228485"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "06-15",
+          "au": "09-15",
+          "de": "09:00",
+          "a": "20:30",
+          "source": "https://www.ile-oleron-marennes.com/preparer-mes-vacances/quoi-faire/activites-nautiques/plages/plage-de-la-biroire"
+        },
+        {
+          "statut": "autorise",
+          "implicite": true,
+          "source": "https://www.ile-oleron-marennes.com/preparer-mes-vacances/quoi-faire/activites-nautiques/plages/plage-de-la-biroire"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "type": "office-tourisme",
+      "url": "https://www.ile-oleron-marennes.com/preparer-mes-vacances/quoi-faire/activites-nautiques/plages/plage-de-matha",
+      "titre": "Office de tourisme, plage de Matha",
+      "extrait": "Animaux interdits du 15 juin au 15 septembre de 9h à 20h30"
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://www.ile-oleron-marennes.com/preparer-mes-vacances/quoi-faire/activites-nautiques/plages/plage-de-la-biroire",
+      "titre": "Office de tourisme, plage de la Biroire",
+      "extrait": "Animaux interdits du 15 juin au 15 septembre de 9h à 20h30"
+    },
+    {
+      "type": "autre",
+      "url": "https://plan-gestion.parc-marin-gironde-pertuis.fr/drupal/sites/default/files/2022-09/Rapport_facteurs_influence_GCI_PNM_EGMP_LPO_2022.pdf",
+      "titre": "Parc naturel marin / LPO : réglementation communale des chiens (2021)",
+      "date": "2022",
+      "extrait": "Arrêté de 2014 : interdit du 15 juin au 15 septembre, 9h-20h30 ; rien hors période."
+    }
+  ],
+  "note": "Arrêté municipal de 2014 non trouvé en ligne ; l'étude qui le résume vaut pour les plages sans fiche de l'office de tourisme."
+}

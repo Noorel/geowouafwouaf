@@ -1,0 +1,65 @@
+{
+  "insee": "17019",
+  "nom": "Ars-en-Ré",
+  "fiabilite": "indicatif",
+  "verifieLe": "2026-12-24",
+  "regles": [],
+  "zones": [
+    {
+      "nom": "Plage de la Grange",
+      "plages": [
+        "w194914325"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "06-01",
+          "au": "09-30",
+          "source": "https://www.iledere.com/sinformer/informations-utiles-et-pratiques/chiens-sur-les-plages/"
+        },
+        {
+          "statut": "laisse",
+          "source": "https://www.arsenre.fr/medias/2019/09/Arrete-2018-106-reglementation-chiens-et-chats.pdf"
+        }
+      ]
+    },
+    {
+      "nom": "Plages du Martray, de la Marielle, de la Pointe de Grignon et de Radia",
+      "plages": [
+        "w483725750",
+        "w194914417",
+        "w633248945",
+        "w633248944"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "07-01",
+          "au": "08-31",
+          "source": "https://www.iledere.com/sinformer/informations-utiles-et-pratiques/chiens-sur-les-plages/"
+        },
+        {
+          "statut": "laisse",
+          "source": "https://www.arsenre.fr/medias/2019/09/Arrete-2018-106-reglementation-chiens-et-chats.pdf"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "type": "office-tourisme",
+      "url": "https://www.iledere.com/sinformer/informations-utiles-et-pratiques/chiens-sur-les-plages/",
+      "titre": "Chiens sur les plages, Destination Île de Ré",
+      "extrait": "Règles village par village."
+    },
+    {
+      "type": "arrete",
+      "url": "https://www.arsenre.fr/medias/2019/09/Arrete-2018-106-reglementation-chiens-et-chats.pdf",
+      "titre": "Arrêté 2018-106, divagation des chiens et chats",
+      "date": "2018-07-31",
+      "extrait": "Laisse obligatoire sur la voie publique ; rien sur les plages."
+    }
+  ],
+  "note": "Texte officiel non trouvé en ligne ; tableau de l'office de tourisme de l'île de Ré. L'office donne les périodes autorisées ; l'interdiction est la période restante. La laisse vient de l'arrêté de 2018 (voie publique). Rien pour la plage du Boutillon.",
+  "reluLe": "2026-12-24"
+}

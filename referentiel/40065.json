@@ -1,0 +1,55 @@
+{
+  "insee": "40065",
+  "nom": "Capbreton",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "interdit",
+      "du": "06-01",
+      "au": "09-30",
+      "source": "https://www.tourismelandes.com/decouvrir-la-destination/atmospheres-landaises/partir-en-vacances-avec-son-chien-dans-les-landes/les-chiens-autorises-sur-les-plages-landaises/les-plages-qui-tolerent-les-chiens/"
+    },
+    {
+      "statut": "interdit",
+      "du": "05-01",
+      "au": "10-31",
+      "condition": "En mai et en octobre : interdits dans les zones réglementées selon la mairie ; l'office de tourisme les admet sur les plages.",
+      "source": "https://www.capbreton.fr/fileadmin/mediatheque/Environnement/Bien_Vivre_ensemble/Campagne-Civisme-DepliantA5.pdf"
+    },
+    {
+      "statut": "autorise",
+      "source": "https://www.tourismelandes.com/decouvrir-la-destination/atmospheres-landaises/partir-en-vacances-avec-son-chien-dans-les-landes/les-chiens-autorises-sur-les-plages-landaises/les-plages-qui-tolerent-les-chiens/",
+      "condition": "De novembre à avril : admis selon l'office de tourisme ; une page de la mairie interdit les chiens sur la plage sans période."
+    }
+  ],
+  "zones": [],
+  "sources": [
+    {
+      "type": "mairie",
+      "url": "https://www.capbreton.fr/fileadmin/mediatheque/Environnement/Bien_Vivre_ensemble/Campagne-Civisme-DepliantA5.pdf",
+      "titre": "Dépliant civisme, Ville de Capbreton",
+      "date": "2024-06-07",
+      "extrait": "Chien interdit à la plage, même en laisse, du 1er mai au 31 octobre, zones réglementées."
+    },
+    {
+      "type": "mairie",
+      "url": "https://www.capbreton.fr/les-plages-de-capbreton.html",
+      "titre": "Les plages de Capbreton",
+      "extrait": "Océanides : « à l'extrême-sud de la zone réglementée »."
+    },
+    {
+      "type": "mairie",
+      "url": "https://www.capbreton.fr/conseils-des-maitre-nageurs-sauveteurs-mns.html",
+      "titre": "Conseils des nageurs sauveteurs (Ville de Capbreton)",
+      "extrait": "« Sont interdits à Capbreton : […] les chiens sur la plage », sans période."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://www.tourismelandes.com/decouvrir-la-destination/atmospheres-landaises/partir-en-vacances-avec-son-chien-dans-les-landes/les-chiens-autorises-sur-les-plages-landaises/les-plages-qui-tolerent-les-chiens/",
+      "titre": "Tourisme Landes : les plages qui tolèrent les chiens",
+      "extrait": "Interdits sur toutes les plages du 1er juin au 30 septembre."
+    }
+  ],
+  "note": "Du 1er juin au 30 septembre, l'office de tourisme interdit toutes les plages. Le dépliant de la mairie (2024) interdit les chiens, même en laisse, du 1er mai au 31 octobre, mais seulement dans les « zones réglementées », dont elle ne donne pas les limites ; sa page des nageurs sauveteurs les interdit sur la plage sans période. De novembre à avril, l'autorisation ne vient que de l'office de tourisme. Arrêté non trouvé : hors saison, suivre les panneaux ou demander en mairie."
+}

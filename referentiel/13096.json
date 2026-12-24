@@ -1,0 +1,136 @@
+{
+  "insee": "13096",
+  "nom": "Saintes-Maries-de-la-Mer",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "laisse",
+      "source": "https://www.lessaintesmaries.fr/_objects/tao_medias/file/arrete-plage-27-01-24-plages-grand-radeau-1149.pdf"
+    }
+  ],
+  "zones": [
+    {
+      "nom": "Plages du centre-ville à l'est de Port Gardian, jusqu'au Pertuis de la Fourcade (Titre II, art. II-8)",
+      "plages": [
+        "w35269057",
+        "w433543121",
+        "w35269031",
+        "w712447407",
+        "w712447408",
+        "w180660987",
+        "w35269026"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "05-01",
+          "au": "10-01",
+          "source": "https://www.lessaintesmaries.fr/_objects/tao_medias/file/arrete-plage-27-01-24-plages-centre-ville-1147.pdf"
+        },
+        {
+          "statut": "laisse",
+          "source": "https://www.lessaintesmaries.fr/_objects/tao_medias/file/arrete-plage-27-01-24-plages-centre-ville-1147.pdf"
+        }
+      ]
+    },
+    {
+      "nom": "Plages à l'ouest de Port Gardian, jusqu'au Petit-Rhône (art. II-8 et annexe 3)",
+      "plages": [
+        "w35269077",
+        "w613009452",
+        "w433543112",
+        "w433543020"
+      ],
+      "regles": [
+        {
+          "statut": "laisse",
+          "source": "https://www.lessaintesmaries.fr/_objects/tao_medias/file/arrete-plage-27-01-24-plages-centre-ville-1147.pdf"
+        }
+      ]
+    },
+    {
+      "nom": "Plage « Est », du Pertuis de la Fourcade au Pertuis de Rousty (art. III-6)",
+      "plages": [
+        "n11893130578",
+        "n1723311727",
+        "r17579620"
+      ],
+      "regles": [
+        {
+          "statut": "laisse",
+          "source": "https://www.lessaintesmaries.fr/_objects/tao_medias/file/arrete-plage-27-01-24-plage-est-1148.pdf"
+        }
+      ]
+    },
+    {
+      "nom": "Plages du Grand Radeau, jusqu'au Petit-Rhône (art. I-6)",
+      "plages": [
+        "w760912456"
+      ],
+      "regles": [
+        {
+          "statut": "laisse",
+          "source": "https://www.lessaintesmaries.fr/_objects/tao_medias/file/arrete-plage-27-01-24-plages-grand-radeau-1149.pdf"
+        }
+      ]
+    },
+    {
+      "nom": "Plages de la Réserve nationale de Camargue, du Pertuis de Rousty au Pertuis de la Comtesse (art. IV-5)",
+      "plages": [],
+      "regles": [
+        {
+          "statut": "laisse",
+          "source": "https://www.lessaintesmaries.fr/_objects/tao_medias/file/arrete-plage-27-01-24-plages-reserve-1150.pdf"
+        }
+      ],
+      "note": "La réglementation propre à la réserve naturelle nationale n'a pas été vérifiée."
+    },
+    {
+      "nom": "Plage de la Comtesse à Beauduc (Titre V)",
+      "plages": [],
+      "regles": [
+        {
+          "statut": "laisse",
+          "source": "https://www.lessaintesmaries.fr/_objects/tao_medias/file/arrete-plage-27-01-24-plage-beauduc-1151.pdf"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "type": "arrete",
+      "url": "https://www.lessaintesmaries.fr/_objects/tao_medias/file/arrete-plage-27-01-24-plages-centre-ville-1147.pdf",
+      "titre": "Arrêté municipal du 27 janvier 2024, Titre II plages du centre-ville (art. II-8, annexe 3)",
+      "date": "2024-01-27",
+      "extrait": "Chiens interdits en période balnéaire, du 1er mai au 1er octobre, sur les plages du centre-ville."
+    },
+    {
+      "type": "arrete",
+      "url": "https://www.lessaintesmaries.fr/_objects/tao_medias/file/arrete-plage-27-01-24-plage-est-1148.pdf",
+      "titre": "Même arrêté, Titre III plage Est (art. III-6)",
+      "date": "2024-01-27",
+      "extrait": "Tolérés accompagnés de leur maître, tenus en laisse."
+    },
+    {
+      "type": "arrete",
+      "url": "https://www.lessaintesmaries.fr/_objects/tao_medias/file/arrete-plage-27-01-24-plages-grand-radeau-1149.pdf",
+      "titre": "Même arrêté, Titre I Grand Radeau (art. I-6)",
+      "date": "2024-01-27"
+    },
+    {
+      "type": "arrete",
+      "url": "https://www.lessaintesmaries.fr/_objects/tao_medias/file/arrete-plage-27-01-24-plages-reserve-1150.pdf",
+      "titre": "Même arrêté, Titre IV Réserve nationale (art. IV-5)",
+      "date": "2024-01-27"
+    },
+    {
+      "type": "arrete",
+      "url": "https://www.lessaintesmaries.fr/_objects/tao_medias/file/arrete-plage-27-01-24-plage-beauduc-1151.pdf",
+      "titre": "Même arrêté, Titre V plage de la Comtesse",
+      "date": "2024-01-27"
+    }
+  ],
+  "note": "Arrêté scanné lu par OCR. Partout hors plages du centre-ville à l'est du port : chiens tolérés en laisse toute l'année. Les identifiants sont rattachés par position par rapport à Port Gardian ; la limite est le Pertuis de la Fourcade (longitude 4,445, géocodage IGN). L'annexe 3 dessine la zone autorisée à l'ouest depuis Port Gardian jusqu'aux épis voisins du camping.",
+  "reluLe": "2026-12-24"
+}

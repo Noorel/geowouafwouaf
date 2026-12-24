@@ -1,0 +1,42 @@
+{
+  "insee": "66212",
+  "nom": "Torreilles",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "interdit",
+      "source": "https://ville.torreilles.fr/arretes/T78-2025%20POLICE%20DES%20PLAGES%202025.pdf"
+    }
+  ],
+  "zones": [
+    {
+      "nom": "Zone signalée au nord de la zone surveillée, au niveau de l'embouchure de l'Agly",
+      "plages": [],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "05-01",
+          "au": "10-31",
+          "source": "https://ville.torreilles.fr/arretes/T78-2025%20POLICE%20DES%20PLAGES%202025.pdf"
+        },
+        {
+          "statut": "laisse",
+          "source": "https://ville.torreilles.fr/arretes/T78-2025%20POLICE%20DES%20PLAGES%202025.pdf"
+        }
+      ],
+      "partielle": true,
+      "note": "Admis en laisse du 1er novembre au 30 avril."
+    }
+  ],
+  "sources": [
+    {
+      "type": "arrete",
+      "url": "https://ville.torreilles.fr/arretes/T78-2025%20POLICE%20DES%20PLAGES%202025.pdf",
+      "titre": "Arrêté municipal temporaire T78/2025, police des plages",
+      "date": "2025-04-17",
+      "extrait": "Hors 1er mai-31 octobre, admis en laisse seulement à l'embouchure de l'Agly"
+    }
+  ],
+  "note": "Arrêté « temporaire » de 2025, le dernier trouvé : la liste des arrêtés 2026 en ligne, incomplète, n'en montre pas de nouveau sur la police des plages. Vérifier les panneaux. L'article 8.2 n'admet les chiens que du 1er novembre au 30 avril, en laisse, dans la zone signalée : le reste est donc interdit. Catégories 1 et 2 interdites toute l'année ; bain des animaux interdit."
+}

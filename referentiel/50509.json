@@ -1,0 +1,23 @@
+{
+  "insee": "50509",
+  "nom": "Sainte-Marie-du-Mont",
+  "fiabilite": "indicatif",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "laisse",
+      "source": "https://www.ot-baieducotentin.fr/en/jy-suis/au-fil-de-leau/baignade-et-farniente/"
+    }
+  ],
+  "zones": [],
+  "sources": [
+    {
+      "type": "office-tourisme",
+      "url": "https://www.ot-baieducotentin.fr/en/jy-suis/au-fil-de-leau/baignade-et-farniente/",
+      "titre": "Swimming and relaxing (Office de tourisme de la Baie du Cotentin)",
+      "extrait": "Dogs are allowed on our beaches but must be kept on a leash"
+    }
+  ],
+  "note": "Utah Beach et Grande Dune du Champ citées ; règle générale de l'office de tourisme, sans dates. Aucun arrêté municipal lu."
+}

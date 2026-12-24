@@ -1,0 +1,50 @@
+{
+  "insee": "11170",
+  "nom": "Gruissan",
+  "fiabilite": "indicatif",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "interdit",
+      "source": "https://www.gruissan-mediterranee.com/pratique/infos-pratiques/faq/"
+    }
+  ],
+  "zones": [
+    {
+      "nom": "Plage du Grazel : secteur au nord, proche du quartier de Mateille",
+      "plages": [
+        "w49248027"
+      ],
+      "regles": [
+        {
+          "statut": "laisse",
+          "source": "https://www.gruissan-mediterranee.com/equipement-loisir-gruissan/plage-du-grazel-poste-de-secours-n6/"
+        }
+      ],
+      "partielle": true,
+      "note": "Secteur signalé par des panneaux."
+    }
+  ],
+  "sources": [
+    {
+      "type": "office-tourisme",
+      "url": "https://www.gruissan-mediterranee.com/equipement-loisir-gruissan/plage-du-grazel-poste-de-secours-n6/",
+      "titre": "Plage du Grazel, poste de secours n° 6, Gruissan Tourisme",
+      "extrait": "Une portion, au nord de la plage (proche Mateille), accessible aux chiens en laisse."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://www.gruissan-mediterranee.com/pratique/infos-pratiques/faq/",
+      "titre": "FAQ, Office de tourisme de Gruissan",
+      "extrait": "Plages interdites aux chiens toute l'année, sauf un secteur au Grazel."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://www.audetourisme.com/fr/a-voir-a-faire/nos-tops/a-la-mer-avec-son-chien/",
+      "titre": "À la mer avec son chien, Aude Tourisme",
+      "extrait": "Plages interdites toute l'année ; un secteur accessible plage du Grazel."
+    }
+  ],
+  "note": "Arrêté n° 1006 « Règlement de police des plages » (2022) publié par la mairie, non lu : https://ville-gruissan.fr/wp-content/uploads/2022/07/Arrete-1006-Reglement-Police-des-plage_compressed.pdf (le site refuse la lecture automatisée). L'application aux étangs (Mateille, Ayguades) n'est pas précisée par la source."
+}

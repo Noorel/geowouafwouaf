@@ -1,0 +1,36 @@
+{
+  "insee": "29046",
+  "nom": "Douarnenez",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "interdit",
+      "du": "06-01",
+      "au": "09-30",
+      "source": "https://www.douarnenez.bzh/six-plages-a-douarnenez/"
+    },
+    {
+      "statut": "autorise",
+      "implicite": true,
+      "source": "https://www.douarnenez.bzh/six-plages-a-douarnenez/"
+    }
+  ],
+  "zones": [],
+  "sources": [
+    {
+      "type": "mairie",
+      "url": "https://www.douarnenez.bzh/six-plages-a-douarnenez/",
+      "titre": "Ville de Douarnenez, Six plages à Douarnenez",
+      "date": "2026",
+      "extrait": "Chien, même tenu en laisse, interdit sur les plages du 1er juin au 30 septembre."
+    },
+    {
+      "type": "mairie",
+      "url": "https://www.douarnenez.bzh/plage-du-ris-foire-aux-questions/",
+      "titre": "Ville de Douarnenez, plage du Ris, foire aux questions",
+      "extrait": "Chiens et chevaux interdits du 1er juin au 30 septembre."
+    }
+  ]
+}

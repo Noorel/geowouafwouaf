@@ -1,0 +1,56 @@
+{
+  "insee": "44132",
+  "nom": "Pornichet",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "interdit",
+      "du": "06-15",
+      "au": "09-15",
+      "source": "https://www.ville-pornichet.fr/wp-content/uploads/2026/05/ARR2026-211-POLICE-GENERALE-DES-PLAGES.pdf"
+    },
+    {
+      "statut": "laisse",
+      "source": "https://www.ville-pornichet.fr/wp-content/uploads/2026/05/ARR2026-211-POLICE-GENERALE-DES-PLAGES.pdf"
+    }
+  ],
+  "zones": [
+    {
+      "nom": "Plage du port d'échouage",
+      "plages": [],
+      "regles": [
+        {
+          "statut": "laisse",
+          "du": "06-15",
+          "au": "09-15",
+          "condition": "Tolérance annoncée par la mairie depuis le 20/07/2026, sans date de fin ; l'arrêté, lui, interdit du 15/06 au 15/09",
+          "source": "https://ville-pornichet.fr/plage-du-port-dechouage-adaptation-des-conditions-dacces-pour-les-chiens/"
+        },
+        {
+          "statut": "laisse",
+          "source": "https://www.ville-pornichet.fr/wp-content/uploads/2026/05/ARR2026-211-POLICE-GENERALE-DES-PLAGES.pdf"
+        }
+      ],
+      "note": "Tracé non identifié avec certitude sur la carte."
+    }
+  ],
+  "sources": [
+    {
+      "type": "arrete",
+      "url": "https://www.ville-pornichet.fr/wp-content/uploads/2026/05/ARR2026-211-POLICE-GENERALE-DES-PLAGES.pdf",
+      "titre": "Arrêté ARR2026-211, police générale des plages",
+      "date": "2026-04-29",
+      "extrait": "Art. 4 : interdits du 15 juin au 15 septembre, tolérés en laisse sinon."
+    },
+    {
+      "type": "mairie",
+      "url": "https://ville-pornichet.fr/plage-du-port-dechouage-adaptation-des-conditions-dacces-pour-les-chiens/",
+      "titre": "Ville de Pornichet : plage du port d'échouage, accès des chiens",
+      "date": "2026-07-17",
+      "extrait": "Dès le 20 juillet, chiens de nouveau tolérés, tenus en laisse en permanence."
+    }
+  ],
+  "note": "L'arrêté vaut pour toutes les plages, y compris Petite Crique, Pointe du Bec et port d'échouage. Seconde lecture : tolérance de la mairie au port d'échouage ajoutée ; aucun arrêté modificatif trouvé."
+}

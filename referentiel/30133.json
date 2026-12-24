@@ -1,0 +1,87 @@
+{
+  "insee": "30133",
+  "nom": "Le Grau-du-Roi",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "interdit",
+      "source": "https://ville-legrauduroi.fr/app/uploads/sites/10/2026/07/Arrete-REGL-26-07-04-reglementation-des-usages-du-DPM-modificatif-CDCFAST.pdf"
+    }
+  ],
+  "zones": [
+    {
+      "nom": "Boucanet, accès 17 : portion devant l'Aquarama, jusqu'à 20 mètres après l'accès 17 vers La Grande-Motte",
+      "plages": [
+        "w66097905"
+      ],
+      "regles": [
+        {
+          "statut": "laisse",
+          "condition": "Autorisation expérimentale valable 12 mois (arrêté du 2 juillet 2026) : à vérifier à partir de juillet 2027.",
+          "source": "https://ville-legrauduroi.fr/app/uploads/sites/10/2026/07/Arrete-REGL-26-07-04-reglementation-des-usages-du-DPM-modificatif-CDCFAST.pdf"
+        }
+      ],
+      "partielle": true,
+      "note": "Portion délimitée par des panneaux.",
+      "entre": [
+        [
+          4.130476,
+          43.541086
+        ],
+        [
+          4.131586,
+          43.539931
+        ]
+      ],
+      "repere": "De 20 m après l'accès 17, vers La Grande-Motte, au bout sud de l'Aquarama, avant l'accès 18"
+    },
+    {
+      "nom": "Espiguette : accès 66 et 65, à droite du poste de secours",
+      "plages": [
+        "r6435143"
+      ],
+      "regles": [
+        {
+          "statut": "laisse",
+          "condition": "Autorisation expérimentale valable 12 mois (arrêté du 2 juillet 2026) : à vérifier à partir de juillet 2027.",
+          "source": "https://ville-legrauduroi.fr/app/uploads/sites/10/2026/07/Arrete-REGL-26-07-04-reglementation-des-usages-du-DPM-modificatif-CDCFAST.pdf"
+        }
+      ],
+      "partielle": true,
+      "note": "Portion délimitée par des panneaux, près du camping de l'Espiguette ; pas de divagation dans les zones naturelles sensibles."
+    }
+  ],
+  "sources": [
+    {
+      "type": "arrete",
+      "url": "https://ville-legrauduroi.fr/app/uploads/sites/10/2026/07/Arrete-REGL-26-07-04-reglementation-des-usages-du-DPM-modificatif-CDCFAST.pdf",
+      "titre": "Arrêté REGL 26-07-04 réglementant les usages de la plage",
+      "date": "2026-07-02",
+      "extrait": "Art. 18 : chiens, même en laisse, interdits sur les plages, sauf deux portions, en laisse."
+    },
+    {
+      "type": "mairie",
+      "url": "https://letsgrau.com/app/uploads/2026/06/CP-plages-dog-friendly.pdf",
+      "titre": "Communiqué de la Ville : deux zones de plage accessibles aux chiens",
+      "date": "2026-05-29",
+      "extrait": "Deux zones expérimentales, en laisse ; verbalisation hors de ces zones"
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://letsgrau.com/actualites/plages-chiens-grau-du-roi/",
+      "titre": "Plages dog-friendly au Grau du Roi",
+      "date": "2026-07-05",
+      "extrait": "Hors des deux zones, chiens interdits sur toutes les plages"
+    },
+    {
+      "type": "mairie",
+      "url": "https://ville-legrauduroi.fr/app/uploads/sites/10/2026/05/MGDR_JIM204_08_2026_.pdf",
+      "titre": "Journal municipal n° 204 : deux plages Dog Friendly",
+      "date": "2026",
+      "extrait": "Chien en laisse sur ces plages « ouvertes 24 heures sur 24 et toute l'année »."
+    }
+  ],
+  "note": "À la relecture, l'arrêté du 2 juillet 2026, qui remplace celui du 23 avril 2024, a été ajouté : il fixe les limites des deux portions et la durée de l'autorisation."
+}

@@ -1,0 +1,84 @@
+{
+  "insee": "62108",
+  "nom": "Berck",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "laisse",
+      "source": "https://berck.fr/uploads/magazine_publication/mag-58-juin-2026-imprimerie-6a44fc6a40243.pdf"
+    }
+  ],
+  "zones": [
+    {
+      "nom": "Zone de bain surveillée",
+      "plages": [
+        "w132196447"
+      ],
+      "partielle": true,
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "07-01",
+          "au": "08-31",
+          "de": "11:00",
+          "a": "19:00",
+          "source": "https://berck.fr/uploads/magazine_publication/mag-58-juin-2026-imprimerie-6a44fc6a40243.pdf"
+        },
+        {
+          "statut": "laisse",
+          "source": "https://berck.fr/uploads/magazine_publication/mag-58-juin-2026-imprimerie-6a44fc6a40243.pdf"
+        }
+      ],
+      "entre": [
+        [
+          1.55785,
+          50.40561
+        ],
+        [
+          1.56011,
+          50.40946
+        ]
+      ],
+      "repere": "Entre les prolongements de l'avenue Tattegrain et de la rue Lavoisier (Berck le Mag n° 58)"
+    },
+    {
+      "nom": "Plage Sud (accès par la promenade du Professeur Jean Debeyre, vers la baie d'Authie)",
+      "plages": [],
+      "regles": [
+        {
+          "statut": "laisse",
+          "source": "https://berck.fr/uploads/magazine_publication/mag-58-juin-2026-imprimerie-6a44fc6a40243.pdf"
+        }
+      ]
+    },
+    {
+      "nom": "Plage Nord (quartier Terminus, au-delà de la base de char à voile, accès par l'esplanade Parmentier)",
+      "plages": [],
+      "regles": [
+        {
+          "statut": "laisse",
+          "source": "https://berck.fr/uploads/magazine_publication/mag-58-juin-2026-imprimerie-6a44fc6a40243.pdf"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "type": "mairie",
+      "url": "https://berck.fr/uploads/magazine_publication/mag-58-juin-2026-imprimerie-6a44fc6a40243.pdf",
+      "titre": "Berck le Mag n° 58",
+      "date": "2026-06",
+      "extrait": "Interdits en zone surveillée 1er juillet-31 août, 11h-19h ; sinon en laisse."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://www.destinationcotedopale.com/wp-content/uploads/2025/10/guide-du-toutourisme-2025.pdf",
+      "titre": "Guide du Toutourisme, office de tourisme de Berck-sur-Mer",
+      "date": "2025",
+      "extrait": "Plages Sud et Nord accessibles toute l'année ; plage Centre hors juillet-août."
+    }
+  ],
+  "note": "Les plages Sud et Nord, non surveillées, sont nommées par le guide 2025 de l'office de tourisme (accès toute l'année) ; la laisse vient du magazine municipal."
+}

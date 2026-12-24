@@ -1,0 +1,63 @@
+{
+  "insee": "06027",
+  "nom": "Cagnes-sur-Mer",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "interdit",
+      "du": "06-01",
+      "au": "09-30",
+      "source": "https://ev6f7h2awc5.exactdn.com/wp-content/uploads/2024/06/2024-06-05_AM2024-0805_salubrite_plage.pdf"
+    },
+    {
+      "statut": "autorise",
+      "implicite": true,
+      "source": "https://ev6f7h2awc5.exactdn.com/wp-content/uploads/2024/06/2024-06-05_AM2024-0805_salubrite_plage.pdf"
+    }
+  ],
+  "zones": [
+    {
+      "nom": "Zone face à l'hippodrome, entre l'épi n° 1 et l'épi n° 2 (extrémité ouest du littoral)",
+      "plages": [
+        "w232251836"
+      ],
+      "partielle": true,
+      "regles": [
+        {
+          "statut": "autorise",
+          "source": "https://ev6f7h2awc5.exactdn.com/wp-content/uploads/2024/06/2024-06-05_AM2024-0805_salubrite_plage.pdf"
+        }
+      ],
+      "note": "Seule zone ouverte en saison estivale ; la Ville la présente comme réservée aux chiens, sans période.",
+      "entre": [
+        [
+          7.1452,
+          43.64333
+        ],
+        [
+          7.14712,
+          43.64564
+        ]
+      ],
+      "repere": "De la digue de l'embouchure du Loup (épi 1) au premier épi de rochers suivant (épi 2) ; plan officiel de la plage"
+    }
+  ],
+  "sources": [
+    {
+      "type": "arrete",
+      "url": "https://ev6f7h2awc5.exactdn.com/wp-content/uploads/2024/06/2024-06-05_AM2024-0805_salubrite_plage.pdf",
+      "titre": "Arrêté municipal AM 2024-0805 sur la salubrité des plages, art. 11 (publié par la Ville)",
+      "date": "2024-06-05",
+      "extrait": "Du 1er juin au 30 septembre, animaux interdits sauf zone entre l'épi 1 et l'épi 2."
+    },
+    {
+      "type": "mairie",
+      "url": "https://ville.cagnes.fr/actualites-csm/cagnes-sur-mer-amie-des-animaux/",
+      "titre": "Cagnes-sur-Mer, amie des animaux",
+      "extrait": "Zone de baignade canine : plage de l'Hippodrome entre l'épi 1 et l'épi 2."
+    }
+  ],
+  "note": "Hors du 1er juin au 30 septembre, l'arrêté ne dit rien. La page de la Ville rappelle seulement la laisse « en ville », sans viser la plage."
+}

@@ -1,0 +1,44 @@
+{
+ "insee": "76754",
+ "nom": "Yport",
+ "fiabilite": "indicatif",
+ "verifieLe": "2026-12-24",
+ "regles": [],
+ "zones": [
+  {
+   "nom": "Plage d'Yport",
+   "plages": [
+    "r12029871"
+   ],
+   "regles": [
+    {
+     "statut": "interdit",
+     "du": "07-01",
+     "au": "08-31",
+     "source": "https://lehavre-etretat-tourisme.com/uploads/2024/07/Plages-autorisees-aux-chiens-saison-2024.pdf"
+    },
+    {
+     "statut": "laisse",
+     "source": "https://lehavre-etretat-tourisme.com/uploads/2024/07/Plages-autorisees-aux-chiens-saison-2024.pdf"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "type": "autre",
+   "url": "https://www.tendanceouest.com/actualite-441591-pratique-quelles-sont-les-plages-de-seine-maritime-accessibles-avec-votre-chien",
+   "titre": "Tendance Ouest : plages de Seine-Maritime accessibles avec votre chien",
+   "date": "2026-08-07",
+   "extrait": "Yport : interdit sur la plage toute l'année, en laisse sur la promenade"
+  },
+  {
+   "type": "office-tourisme",
+   "url": "https://lehavre-etretat-tourisme.com/uploads/2024/07/Plages-autorisees-aux-chiens-saison-2024.pdf",
+   "titre": "Le Havre Étretat Tourisme : plages autorisées aux chiens, saison 2024",
+   "date": "2024",
+   "extrait": "Accessible en laisse sauf du 1er juillet au 31 août"
+  }
+ ],
+ "note": "Règle de l'office de tourisme (saison 2024). La presse locale (Tendance Ouest, août 2026), plus récente, dit au contraire les chiens interdits sur la plage toute l'année, en laisse sur la promenade : hors été, regarder le panneau sur place. Aucun arrêté retrouvé ; le site de la mairie (yport.fr) n'a pas pu être ouvert (échec de connexion sécurisée). La plage à l'ouest (w692995833) n'est pas rattachée."
+}

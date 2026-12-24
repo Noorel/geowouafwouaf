@@ -1,0 +1,39 @@
+{
+ "insee": "13081",
+ "nom": "Rognac",
+ "fiabilite": "indicatif",
+ "verifieLe": "2026-12-24",
+ "reluLe": "2026-12-24",
+ "regles": [],
+ "zones": [
+  {
+   "nom": "Plage les Robinsons",
+   "plages": [
+    "n14406652287",
+    "w1571897500"
+   ],
+   "regles": [
+    {
+     "statut": "autorise",
+     "source": "https://provence-alpes-cotedazur.com/que-faire/detente-et-loisirs/toutes-les-activites-detente-et-loisirs/plage-les-robinsons-rognac-fr-3310411/"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "type": "office-tourisme",
+   "url": "https://provence-alpes-cotedazur.com/que-faire/detente-et-loisirs/toutes-les-activites-detente-et-loisirs/plage-les-robinsons-rognac-fr-3310411/",
+   "titre": "Provence-Alpes-Côte d'Azur Tourisme : plage les Robinsons",
+   "extrait": "Chiens acceptés."
+  },
+  {
+   "type": "autre",
+   "url": "https://france3-regions.franceinfo.fr/provence-alpes-cote-d-azur/bouches-du-rhone/marseille/carte-ou-se-baigner-avec-son-chien-cet-ete-decouvrez-les-plages-et-plans-d-eau-autorises-dans-les-bouches-du-rhone-et-le-vaucluse-3367435.html",
+   "titre": "France 3 Provence-Alpes-Côte d'Azur : où se baigner avec son chien",
+   "date": "2026-06-20",
+   "extrait": "La plage de Rognac, non surveillée, est « totalement accessible aux chiens »."
+  }
+ ],
+ "note": "Office régional et presse concordants. Arrêté municipal non trouvé."
+}

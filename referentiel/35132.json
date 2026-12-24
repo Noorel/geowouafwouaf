@@ -1,0 +1,52 @@
+{
+  "insee": "35132",
+  "nom": "Hirel",
+  "fiabilite": "indicatif",
+  "verifieLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "laisse",
+      "source": "https://www.saint-malo-tourisme.com/app/uploads/saint-malo-tourisme/2026/04/Fiche-info-sur-les-milieux-fragiles.pdf"
+    }
+  ],
+  "zones": [
+    {
+      "nom": "Cordons coquilliers et hauts de plage (périmètre de protection du gravelot)",
+      "plages": [
+        "w537491237"
+      ],
+      "regles": [
+        {
+          "statut": "laisse",
+          "du": "03-01",
+          "au": "08-31",
+          "source": "https://www.bretagne.developpement-durable.gouv.fr/IMG/pdf/2025_06_24_ddtm_appb-cordons_bmsm_et_annexes.pdf"
+        },
+        {
+          "statut": "laisse",
+          "source": "https://www.saint-malo-tourisme.com/app/uploads/saint-malo-tourisme/2026/04/Fiche-info-sur-les-milieux-fragiles.pdf"
+        }
+      ],
+      "partielle": true,
+      "note": "Hauts de plage seulement. Laisse de 2 m maximum, chien au pied. Dans les enclos de nidification, chiens interdits même en laisse."
+    }
+  ],
+  "sources": [
+    {
+      "type": "office-tourisme",
+      "url": "https://www.saint-malo-tourisme.com/app/uploads/saint-malo-tourisme/2026/04/Fiche-info-sur-les-milieux-fragiles.pdf",
+      "titre": "Protégeons ensemble nos milieux naturels fragiles",
+      "date": "2026-04",
+      "extrait": "Chiens bienvenus toute l'année sur la grève d'Hirel, tenus en laisse."
+    },
+    {
+      "type": "prefecture",
+      "url": "https://www.bretagne.developpement-durable.gouv.fr/IMG/pdf/2025_06_24_ddtm_appb-cordons_bmsm_et_annexes.pdf",
+      "titre": "Arrêté préfectoral du 24/06/2025 protégeant les cordons coquilliers et le gravelot (DREAL Bretagne)",
+      "date": "2025-06-24",
+      "extrait": "Du 1er mars au 31 août, chiens non tenus en laisse interdits dans le périmètre (laisse de 2 m)."
+    }
+  ],
+  "note": "Arrêté municipal non trouvé.",
+  "reluLe": "2026-12-24"
+}

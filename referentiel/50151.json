@@ -1,0 +1,23 @@
+{
+  "insee": "50151",
+  "nom": "Créances",
+  "fiabilite": "indicatif",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "laisse",
+      "source": "https://www.tourisme-cocm.fr/la-destination/nature/les-plages/"
+    }
+  ],
+  "zones": [],
+  "sources": [
+    {
+      "type": "office-tourisme",
+      "url": "https://www.tourisme-cocm.fr/la-destination/nature/les-plages/",
+      "titre": "Office de tourisme Côte Ouest Centre Manche : les plages",
+      "extrait": "Créances : tenus en laisse toute l'année.",
+      "date": "2026-08-03"
+    }
+  ]
+}

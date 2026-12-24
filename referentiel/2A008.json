@@ -1,0 +1,31 @@
+{
+  "insee": "2A008",
+  "nom": "Albitreccia",
+  "fiabilite": "indicatif",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [],
+  "zones": [
+    {
+      "nom": "Plage d'Agosta",
+      "plages": [
+        "w33834615"
+      ],
+      "regles": [
+        {
+          "statut": "autorise",
+          "source": "https://www.visit-corsica.com/fr/Mon-sejour/Patrimoine-naturel/Tout-le-patrimoine-naturel/PLAGE-D-AGOSTA"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "type": "office-tourisme",
+      "url": "https://www.visit-corsica.com/fr/Mon-sejour/Patrimoine-naturel/Tout-le-patrimoine-naturel/PLAGE-D-AGOSTA",
+      "titre": "Agence du tourisme de la Corse (Visit Corsica) : plage d'Agosta",
+      "extrait": "Animaux autorisés : Oui"
+    }
+  ],
+  "note": "Champ de la fiche touristique, sans période, laisse ni arrêté. Aucun texte municipal trouvé (page des arrêtés d'albitreccia.fr en erreur 404). Des annuaires disent la plage de Molini interdite : non retenu."
+}

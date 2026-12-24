@@ -1,0 +1,44 @@
+{
+  "insee": "2A035",
+  "nom": "Belvédère-Campomoro",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "regles": [],
+  "zones": [
+    {
+      "nom": "Plage de Campomoro",
+      "plages": [
+        "w193803334"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "source": "https://www.mairie-belvederecampomoro.fr/uploads/8b755c5930569019c6167426e89349f1.pdf"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "type": "arrete",
+      "url": "https://www.mairie-belvederecampomoro.fr/uploads/8b755c5930569019c6167426e89349f1.pdf",
+      "titre": "Arrêté municipal n° 2026-09, zone de baignade et plage de Campomoro",
+      "date": "2026-02-06",
+      "extrait": "Art. 10 : « L'accès à la plage est interdit aux chiens. »"
+    },
+    {
+      "type": "arrete",
+      "url": "https://www.mairie-belvederecampomoro.fr/uploads/a1456e743e0634b8c8cdf2f528d8b45b.pdf",
+      "titre": "Arrêté municipal n° 2026-12, balisage de la plage de Campomoro",
+      "date": "2026-03-10",
+      "extrait": "Art. 1 : remplace les arrêtés précédents sur la baignade et les activités nautiques ; rien sur les chiens."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://lacorsedesorigines.com/offres/plage-de-campomoro-belvedere-campomoro-fr-4224472/",
+      "titre": "Office de tourisme Sartenais Valinco Taravo : plage de Campomoro",
+      "extrait": "Services : « Animaux non acceptés »."
+    }
+  ],
+  "note": "L'article 10 ne donne ni période ni heure : interdiction notée toute l'année (la surveillance, elle, va du 1er juillet au 31 août). L'arrêté ne vise que la plage de Campomoro ; autres plages de la commune : règle inconnue. PDF scanné, lu par reconnaissance de caractères. Doute non levé : l'arrêté n° 2026-12 du 10 mars 2026 « annule et remplace les arrêtés précédents » sur la baignade et les activités nautiques, sans dire si l'article 10 du n° 2026-09 (chiens) tombe aussi. La mairie publie toujours les deux, et l'office de tourisme dit les animaux non acceptés : interdiction conservée."
+}

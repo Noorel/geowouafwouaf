@@ -1,0 +1,60 @@
+{
+ "insee": "97230",
+ "nom": "La Trinité",
+ "fiabilite": "verifie",
+ "verifieLe": "2026-12-24",
+ "regles": [],
+ "zones": [
+  {
+   "nom": "Réserve naturelle de la Presqu'île de la Caravelle",
+   "plages": [
+    "n7132254252",
+    "w481033669",
+    "r9485518"
+   ],
+   "regles": [
+    {
+     "statut": "interdit",
+     "source": "https://www.martinique.developpement-durable.gouv.fr/IMG/pdf/decret_2025.1203_0283_0018-3.pdf"
+    }
+   ],
+   "note": "Plages situées dans le périmètre de la réserve (contrôle sur la couche IGN apicarto)."
+  },
+  {
+   "nom": "Réserve de la Caravelle : partie de la plage située dans le périmètre",
+   "plages": [
+    "r9485519"
+   ],
+   "partielle": true,
+   "regles": [
+    {
+     "statut": "interdit",
+     "source": "https://www.martinique.developpement-durable.gouv.fr/IMG/pdf/decret_2025.1203_0283_0018-3.pdf"
+    }
+   ],
+   "note": "Une partie seulement de la plage est dans le périmètre.",
+   "entre": [
+    [
+     -60.89003,
+     14.7768
+    ],
+    [
+     -60.88965,
+     14.77743
+    ]
+   ],
+   "repere": "D'un bout à l'autre de la plage, sauf une mince frange à l'ouest ; périmètre de la réserve de 2026 (INPN, IGN)"
+  }
+ ],
+ "sources": [
+  {
+   "type": "prefecture",
+   "url": "https://www.martinique.developpement-durable.gouv.fr/IMG/pdf/decret_2025.1203_0283_0018-3.pdf",
+   "titre": "Décret n° 2025-1153 du 2 décembre 2025, réserve naturelle nationale de la Presqu'île de la Caravelle, art. 5 II",
+   "date": "2025-12-02",
+   "extrait": "Interdit d'amener ou d'introduire dans la réserve des chiens, même tenus en laisse."
+  }
+ ],
+ "note": "Seule la réserve de la Caravelle est couverte. Aucun arrêté municipal trouvé pour les autres plages (Anse Bonneville, Anse l'Étang, Cosmy, etc.). La presse (La 1ère, 25/07/2025) affirme que toutes les plages de Martinique interdisent les chiens, sans citer de texte. Recherche du site de la mairie (24/12/2026) : mairie-latrinite.fr présente un certificat invalide : non lu, à ouvrir dans un navigateur. Aucun arrêté trouvé ailleurs.",
+ "reluLe": "2026-12-24"
+}

@@ -1,0 +1,62 @@
+{
+  "insee": "56234",
+  "nom": "Saint-Pierre-Quiberon",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "interdit",
+      "du": "03-15",
+      "au": "09-30",
+      "source": "https://www.saintpierrequiberon.fr/medias/2026/06/ARRETE-ACTIVITES-NAUTIQUES-187-2026.pdf"
+    },
+    {
+      "statut": "laisse",
+      "source": "https://www.saintpierrequiberon.fr/securite-et-accessibilite-des-plages/"
+    }
+  ],
+  "zones": [
+    {
+      "nom": "Plage du Lizeau",
+      "plages": [],
+      "regles": [
+        {
+          "statut": "autorise",
+          "source": "https://www.saintpierrequiberon.fr/medias/2026/06/ARRETE-ACTIVITES-NAUTIQUES-187-2026.pdf"
+        }
+      ],
+      "note": "Chiens acceptés toute l'année, sous la surveillance de leur maître (arrêté 66/2022) ; la page de la mairie demande la laisse hors saison. Sans doute au nord de Poul Perneau : correspondance non prouvée."
+    }
+  ],
+  "sources": [
+    {
+      "type": "arrete",
+      "url": "https://www.saintpierrequiberon.fr/medias/2026/06/ARRETE-ACTIVITES-NAUTIQUES-187-2026.pdf",
+      "titre": "Arrêté n° 187/2026, activités nautiques et sécurité des baignades (art. 18)",
+      "date": "2026-06-18",
+      "extrait": "Chiens interdits, même en laisse, du 15 mars au 30 septembre, sauf plage du Lizeau."
+    },
+    {
+      "type": "arrete",
+      "url": "http://www.saintpierrequiberon.fr/medias/2025/05/AM-66-REGLEMENTATION-DE-LA-CIRCULATION-ET-DIVAGATION-DES-CHIENS.pdf",
+      "titre": "Arrêté n° 66/2022 (art. 5)",
+      "date": "2022-04-01",
+      "extrait": "Interdite du 1er avril au 30 septembre ; Lizeau seule autorisée toute l'année."
+    },
+    {
+      "type": "mairie",
+      "url": "https://www.saintpierrequiberon.fr/securite-et-accessibilite-des-plages/",
+      "titre": "Mairie de Saint-Pierre-Quiberon : les plages",
+      "date": "2026-09-14",
+      "extrait": "Chiens interdits du 1er juin au 30 septembre, sauf au Lizeau ; en laisse hors période estivale."
+    },
+    {
+      "type": "mairie",
+      "url": "https://www.saintpierrequiberon.fr/actualites/encadrement-de-lacces-des-chiens-aux-plages/",
+      "titre": "Mairie de Saint-Pierre-Quiberon : encadrement de l'accès des chiens aux plages",
+      "date": "2025-06-27",
+      "extrait": "Du 1er avril au 30 septembre, seule la plage du Lizeau est autorisée aux chiens."
+    }
+  ],
+  "note": "Début de l'interdiction contradictoire, à confirmer en mairie. 15 mars selon l'arrêté 187/2026, retenu comme arrêté signé le plus récent ; il cite l'arrêté 129/2026, non trouvé en ligne, et la version 2025 écrivait déjà 15 mars en citant à tort l'arrêté 66/2022. 1er avril selon cet arrêté 66/2022 et l'actualité de 2025. 1er juin selon la page « Les plages » de la mairie (créée en juin 2026, modifiée en septembre). De juin à septembre, tous les textes concordent. Hors saison, la laisse ne vient que de cette page ; les arrêtés ne l'imposent que sur les dunes, toute l'année. Penthièvre Ouest, secteur sud au pied du fort : fermé à tous du 4 mai au 31 août 2026 (arrêté 138/2026, gravelots)."
+}

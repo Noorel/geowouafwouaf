@@ -1,0 +1,56 @@
+{
+  "insee": "44126",
+  "nom": "La Plaine-sur-Mer",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "interdit",
+      "du": "06-01",
+      "au": "09-30",
+      "source": "https://www.pornic.com/medias/images/prestataires/arrete-pour-la-reglementation-des-chiens-et-chevaux-sur-les-plages-10217-13999.pdf"
+    },
+    {
+      "statut": "autorise",
+      "implicite": true,
+      "source": "https://www.pornic.com/medias/images/prestataires/arrete-pour-la-reglementation-des-chiens-et-chevaux-sur-les-plages-10217-13999.pdf"
+    }
+  ],
+  "zones": [
+    {
+      "nom": "Plage de Mouton",
+      "plages": [
+        "w102736254"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "06-01",
+          "au": "09-30",
+          "source": "https://www.pornic.com/medias/images/prestataires/arrete-pour-la-reglementation-des-chiens-et-chevaux-sur-les-plages-10217-13999.pdf"
+        },
+        {
+          "statut": "autorise",
+          "source": "https://www.pornic.com/plage-de-mouton.html"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "type": "arrete",
+      "url": "https://www.pornic.com/medias/images/prestataires/arrete-pour-la-reglementation-des-chiens-et-chevaux-sur-les-plages-10217-13999.pdf",
+      "titre": "Arrêté PM 97/2017 (diffusé par Destination Pornic)",
+      "date": "2017-06-29",
+      "extrait": "Art. 9 b : du 1er juin au 30 septembre, chiens interdits même en laisse, baignade comprise."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://www.pornic.com/plage-de-mouton.html",
+      "titre": "Destination Pornic : plage de Mouton",
+      "extrait": "Animaux admis d'octobre à mai."
+    }
+  ],
+  "note": "Arrêté municipal de 2017, diffusé par l'office de tourisme ; sa page actuelle sur la plage de Mouton confirme les dates. Aucun texte plus récent trouvé, y compris sur le site de la mairie. Ailleurs, l'arrêté est muet hors saison."
+}

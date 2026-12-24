@@ -1,0 +1,45 @@
+{
+  "insee": "34039",
+  "nom": "Bouzigues",
+  "fiabilite": "indicatif",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "interdit",
+      "source": "https://icisete.fr/chiens-sur-les-plages-de-bouzigues-la-tremie-oui-la-pyramide-non/"
+    }
+  ],
+  "zones": [
+    {
+      "nom": "Espace canin délimité sur la plage de la Trémie",
+      "plages": [
+        "w842793251"
+      ],
+      "partielle": true,
+      "regles": [
+        {
+          "statut": "autorise",
+          "source": "https://icisete.fr/chiens-sur-les-plages-de-bouzigues-la-tremie-oui-la-pyramide-non/"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "type": "autre",
+      "url": "https://icisete.fr/chiens-sur-les-plages-de-bouzigues-la-tremie-oui-la-pyramide-non/",
+      "titre": "Ici Sète : chiens sur les plages de Bouzigues, la Trémie oui, la Pyramide non",
+      "date": "2026-08-26",
+      "extrait": "Seul l'espace canin de la Trémie est ouvert aux chiens ; interdits ailleurs."
+    },
+    {
+      "type": "mairie",
+      "url": "https://www.bouzigues.fr/wp/wp-content/uploads/2019/07/petitecho_aout2007.pdf",
+      "titre": "Le Petit Echo Bouzigaud, bulletin municipal",
+      "date": "2007-08",
+      "extrait": "Chiens interdits sur les plages de la Trémie et de la Pyramide"
+    }
+  ],
+  "note": "L'article de 2026 rapporte la campagne de la mairie « Partageons les espaces » : il remplace le bulletin municipal de 2007, qui interdisait toute la Trémie et la Pyramide. Texte municipal récent non trouvé."
+}

@@ -1,0 +1,112 @@
+{
+ "insee": "11266",
+ "nom": "Port-la-Nouvelle",
+ "fiabilite": "verifie",
+ "verifieLe": "2026-12-24",
+ "regles": [],
+ "zones": [
+  {
+   "nom": "Plage du front de mer",
+   "plages": [
+    "r5810590"
+   ],
+   "regles": [
+    {
+     "statut": "interdit",
+     "du": "04-15",
+     "au": "10-15",
+     "source": "https://portlanouvelle.fr/wp-content/uploads/2025/07/A-2025-341-Reglementation-de-lorganisation-securite-des-plages-juillet-2025.pdf"
+    },
+    {
+     "statut": "autorise",
+     "implicite": true,
+     "source": "https://portlanouvelle.fr/wp-content/uploads/2025/07/A-2025-341-Reglementation-de-lorganisation-securite-des-plages-juillet-2025.pdf"
+    }
+   ]
+  },
+  {
+   "nom": "Plage des Montilles",
+   "plages": [
+    "n1723311755",
+    "r3158742"
+   ],
+   "regles": [
+    {
+     "statut": "laisse",
+     "du": "04-15",
+     "au": "10-15",
+     "condition": "interdit dans la bande de 100 m à partir du rivage ; tenu en laisse au-delà",
+     "source": "https://portlanouvelle.fr/wp-content/uploads/2025/07/A-2025-341-Reglementation-de-lorganisation-securite-des-plages-juillet-2025.pdf"
+    },
+    {
+     "statut": "autorise",
+     "source": "https://portlanouvelle.fr/wp-content/uploads/2025/07/A-2025-341-Reglementation-de-lorganisation-securite-des-plages-juillet-2025.pdf"
+    }
+   ]
+  },
+  {
+   "nom": "Plage de la Vieille Nouvelle (Réserve naturelle régionale de Sainte-Lucie)",
+   "plages": [
+    "w81637586",
+    "FRJ1111266M011060"
+   ],
+   "regles": [
+    {
+     "statut": "laisse",
+     "du": "08-01",
+     "au": "03-31",
+     "source": "https://portlanouvelle.fr/wp-content/uploads/2025/05/BAT3_depliant-st-lucie.pdf"
+    },
+    {
+     "statut": "interdit",
+     "source": "https://portlanouvelle.fr/wp-content/uploads/2025/05/BAT3_depliant-st-lucie.pdf"
+    }
+   ],
+   "note": "L'arrêté municipal renvoie au règlement de la réserve : chiens interdits du 1er avril au 31 juillet, en laisse du 1er août au 31 mars. Le règlement de 2009, le dépliant de la mairie (2025) et le Parc naturel régional, gestionnaire, donnent les mêmes dates."
+  }
+ ],
+ "sources": [
+  {
+   "type": "arrete",
+   "url": "https://portlanouvelle.fr/wp-content/uploads/2025/07/A-2025-341-Reglementation-de-lorganisation-securite-des-plages-juillet-2025.pdf",
+   "titre": "Arrêté n° A/2025/341, organisation et police des plages",
+   "date": "2025-07-01",
+   "extrait": "Chiens interdits du 15 avril au 15 octobre : front de mer, bande des 100 m aux Montilles"
+  },
+  {
+   "type": "office-tourisme",
+   "url": "https://www.audetourisme.com/fr/a-voir-a-faire/nos-tops/a-la-mer-avec-son-chien/",
+   "titre": "À la mer avec son chien, Aude Tourisme",
+   "extrait": "Vieille Nouvelle : animaux admis du 1er août au 31 mars, en laisse uniquement."
+  },
+  {
+   "type": "autre",
+   "url": "https://aida.ineris.fr/reglementation/deliberation-conseil-regional-ndeg-cr-0915396-250909-relative-classement-a",
+   "titre": "Région Languedoc-Roussillon, délibération CR-09/15.396, règlement de la réserve de Sainte-Lucie, art. 3.5.1",
+   "date": "2009-09-25",
+   "extrait": "Plage et salins : chiens interdits du 1er avril au 31 juillet, en laisse sinon."
+  },
+  {
+   "type": "mairie",
+   "url": "https://portlanouvelle.fr/wp-content/uploads/2026/05/VIEILLE-NOUVELLE-FICHE-SYNTHESE-ET-PROFIL-DE-LA-PLAGE.pdf",
+   "titre": "Vieille Nouvelle, profil de la plage (Mairie de Port-la-Nouvelle)",
+   "date": "2026",
+   "extrait": "Animaux interdits au printemps et en saison par arrêté de la Région."
+  },
+  {
+   "type": "mairie",
+   "url": "https://portlanouvelle.fr/wp-content/uploads/2025/05/BAT3_depliant-st-lucie.pdf",
+   "titre": "Domaine de Sainte-Lucie, dépliant (Ville de Port-la-Nouvelle)",
+   "date": "2025",
+   "extrait": "Chiens interdits sur la plage du 1er avril au 31 juillet, en laisse du 1er août au 31 mars."
+  },
+  {
+   "type": "autre",
+   "url": "https://www.parc-naturel-narbonnaise.fr/decouvrir/patrimoine-paysager/reserve-naturelle-regionale-de-sainte-lucie/",
+   "titre": "Parc naturel régional de la Narbonnaise : réserve naturelle régionale de Sainte-Lucie",
+   "extrait": "Plage interdite aux chiens de début avril à fin juillet, laisse d'août à fin mars."
+  }
+ ],
+ "note": "Arrêté de 2025 ; aucune édition 2026 trouvée. Aude Tourisme dit les chiens admis seulement à la Vieille Nouvelle : l'arrêté, qui les accepte aux Montilles, est retenu. Le profil de plage 2026 des Montilles parle d'une bande interdite de 30 m ; l'arrêté, retenu, dit 100 m.",
+ "reluLe": "2026-12-24"
+}

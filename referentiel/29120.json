@@ -1,0 +1,33 @@
+{
+  "insee": "29120",
+  "nom": "Lanvéoc",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "interdit",
+      "du": "06-01",
+      "au": "09-30",
+      "source": "https://www.lanveoc.com/images/infos/arretereglementantla-2546.pdf"
+    }
+  ],
+  "zones": [],
+  "sources": [
+    {
+      "type": "prefecture",
+      "url": "https://www.lanveoc.com/images/infos/arretereglementantla-2546.pdf",
+      "titre": "Arrêté préfectoral n° 2018019-0003, copie publiée par la mairie de Lanvéoc",
+      "date": "2018-01-19",
+      "extrait": "Accès des chiens aux plages du Finistère interdit du 1er juin au 30 septembre inclus."
+    },
+    {
+      "type": "mairie",
+      "url": "https://www.lanveoc.com/actus/arrete-reglementant-lacces-aux-chevaux-et-chiens-aux-pl-2546-217.htm",
+      "titre": "Mairie de Lanvéoc, accès des chevaux et chiens aux plages",
+      "date": "2025-03-28",
+      "extrait": "La mairie publie l'arrêté préfectoral."
+    }
+  ],
+  "note": "La commune relaie l'arrêté préfectoral du 19/01/2018, sans règle propre trouvée ; hors été, voir la fiche départementale."
+}

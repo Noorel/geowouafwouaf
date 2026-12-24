@@ -1,0 +1,90 @@
+{
+  "insee": "14318",
+  "nom": "Graye-sur-Mer",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "laisse",
+      "du": "06-15",
+      "au": "09-15",
+      "source": "https://www.graye-sur-mer.org/app/download/14298010227/2023+20+Arrete+police+s%C3%A9curit%C3%A9+plage+et+zone+littorale.pdf"
+    },
+    {
+      "statut": "autorise",
+      "implicite": true,
+      "source": "https://www.graye-sur-mer.org/app/download/14298010227/2023+20+Arrete+police+s%C3%A9curit%C3%A9+plage+et+zone+littorale.pdf"
+    }
+  ],
+  "zones": [
+    {
+      "nom": "Entre la Croix de Lorraine et la brèche de la Maison Pearson",
+      "plages": [
+        "w610822985"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "06-15",
+          "au": "09-15",
+          "source": "https://www.graye-sur-mer.org/app/download/14298010227/2023+20+Arrete+police+s%C3%A9curit%C3%A9+plage+et+zone+littorale.pdf"
+        },
+        {
+          "statut": "autorise",
+          "implicite": true,
+          "source": "https://www.graye-sur-mer.org/app/download/14298010227/2023+20+Arrete+police+s%C3%A9curit%C3%A9+plage+et+zone+littorale.pdf"
+        }
+      ]
+    },
+    {
+      "nom": "Entre la Croix de Lorraine et la brèche de la Maison Pearson (portion de la grande plage)",
+      "plages": [
+        "w281001396"
+      ],
+      "partielle": true,
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "06-15",
+          "au": "09-15",
+          "source": "https://www.graye-sur-mer.org/app/download/14298010227/2023+20+Arrete+police+s%C3%A9curit%C3%A9+plage+et+zone+littorale.pdf"
+        },
+        {
+          "statut": "autorise",
+          "implicite": true,
+          "source": "https://www.graye-sur-mer.org/app/download/14298010227/2023+20+Arrete+police+s%C3%A9curit%C3%A9+plage+et+zone+littorale.pdf"
+        }
+      ],
+      "note": "À l'ouest de la brèche de la Maison Pearson : autorisés en laisse en été.",
+      "entre": [
+        [
+          -0.4674,
+          49.33782
+        ],
+        [
+          -0.48501,
+          49.34067
+        ]
+      ],
+      "repere": "De la Croix de Lorraine, près du poste de secours, à la brèche de la Maison Pearson, à l'ouest"
+    }
+  ],
+  "sources": [
+    {
+      "type": "arrete",
+      "url": "https://www.graye-sur-mer.org/app/download/14298010227/2023+20+Arrete+police+s%C3%A9curit%C3%A9+plage+et+zone+littorale.pdf",
+      "titre": "Arrêté 2023-20, police et sécurité de la plage (art. 12)",
+      "date": "2023-09-14",
+      "extrait": "15/06-15/09 : interdits entre Croix de Lorraine et brèche Pearson ; laisse à l'ouest."
+    },
+    {
+      "type": "mairie",
+      "url": "https://www.graye-sur-mer.org/tourisme/loisirs/la-plage/",
+      "titre": "Page « La plage » de la mairie",
+      "date": "2025",
+      "extrait": "Chiens interdits sur la plage pendant la saison estivale, même en laisse."
+    }
+  ],
+  "note": "La page de la mairie résume par une interdiction en saison, sans distinguer de secteur : l'arrêté, plus précis, est retenu. Il n'autorise les chiens en laisse l'été qu'à l'ouest de la brèche de la Maison Pearson et ne dit rien du court secteur à l'est de la Croix de Lorraine."
+}

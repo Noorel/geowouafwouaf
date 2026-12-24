@@ -1,0 +1,58 @@
+{
+  "insee": "56169",
+  "nom": "Plouhinec",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "laisse",
+      "source": "https://www.plouhinec.com/wp-content/uploads/2025/03/arrete-municipal-circulation-et-divagation-des-chiens.pdf"
+    }
+  ],
+  "zones": [
+    {
+      "nom": "Plages de Kervégan et du Magouëro (surveillées)",
+      "plages": [
+        "w611983856",
+        "w334385065"
+      ],
+      "regles": [
+        {
+          "statut": "laisse",
+          "condition": "interdits pendant les périodes de surveillance, fixées chaque année par arrêté",
+          "source": "https://www.plouhinec.com/wp-content/uploads/2025/03/arrete-municipal-circulation-et-divagation-des-chiens.pdf"
+        }
+      ],
+      "note": "La mairie dit ces plages « surveillées en juillet/août » ; les dates exactes sont fixées par un arrêté annuel non trouvé."
+    },
+    {
+      "nom": "Cani-promenade du Mât Fenoux (zone délimitée, côté océan)",
+      "plages": [],
+      "regles": [
+        {
+          "statut": "autorise",
+          "source": "https://www.plouhinec.com/wp-content/uploads/2025/03/arrete-municipal-circulation-et-divagation-des-chiens.pdf"
+        }
+      ],
+      "partielle": true,
+      "note": "Bande de 600 m près du sémaphore, délimitée par des piquets bleus. En liberté toute l'année ; laisse et muselière pour les catégories 1 et 2."
+    }
+  ],
+  "sources": [
+    {
+      "type": "arrete",
+      "url": "https://www.plouhinec.com/wp-content/uploads/2025/03/arrete-municipal-circulation-et-divagation-des-chiens.pdf",
+      "titre": "Arrêté 2024-PM 04, circulation et divagation des chiens (art. 5)",
+      "date": "2024-03-05",
+      "extrait": "Toute l'année, toutes les plages sont autorisées aux chiens tenus en laisse."
+    },
+    {
+      "type": "mairie",
+      "url": "https://www.plouhinec.com/ma-ville/decouvrir/les-plages/",
+      "titre": "Mairie de Plouhinec : les plages",
+      "extrait": "Cani-promenade : bande de 600 m où les chiens sont sans laisse."
+    }
+  ],
+  "note": "Art. 5 : exception « périodes de surveillance des plages de Kervegant et du Magouëro », lue comme visant ces deux plages."
+}

@@ -1,0 +1,72 @@
+{
+  "insee": "98822",
+  "nom": "Poindimié",
+  "fiabilite": "indicatif",
+  "verifieLe": "2026-12-24",
+  "regles": [],
+  "zones": [
+    {
+      "nom": "Plage de Tiéti",
+      "plages": [
+        "w75636261"
+      ],
+      "regles": [
+        {
+          "statut": "autorise",
+          "source": "https://www.nouvellecaledonie.travel/offres/plage-de-tieti-poindimie-fr-3914584/"
+        }
+      ]
+    },
+    {
+      "nom": "Îlot Tibarama",
+      "plages": [],
+      "regles": [
+        {
+          "statut": "interdit",
+          "source": "https://www.nouvellecaledonie.travel/offres/ilot-tibarama-poindimie-fr-5899785/"
+        }
+      ]
+    },
+    {
+      "nom": "Îlot Bayes",
+      "plages": [],
+      "regles": [
+        {
+          "statut": "interdit",
+          "condition": "Sur les plages de ponte des tortues, en période de ponte et d'éclosion (surtout de décembre à mars)",
+          "source": "https://www.province-nord.nc/sites/default/files/actions/thematiques/codenv-pn-jour-010922.pdf"
+        }
+      ],
+      "note": "Le plan de gestion 2016-2020 y signale des pontes de tortues, suivies chaque année depuis 2008. Îlot non rattaché aux plages de la carte."
+    }
+  ],
+  "sources": [
+    {
+      "type": "office-tourisme",
+      "url": "https://www.nouvellecaledonie.travel/offres/plage-de-tieti-poindimie-fr-3914584/",
+      "titre": "Plage de Tiéti (Poindimié), Nouvelle-Calédonie Tourisme (fiche GIE Tourisme province Nord)",
+      "extrait": "Prestations : « Animaux acceptés »."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://www.nouvellecaledonie.travel/offres/ilot-tibarama-poindimie-fr-5899785/",
+      "titre": "Nouvelle-Calédonie Tourisme : Îlot Tibarama",
+      "extrait": "Prestations : « Animaux non acceptés »."
+    },
+    {
+      "type": "autre",
+      "url": "https://www.province-nord.nc/sites/default/files/actions/thematiques/codenv-pn-jour-010922.pdf",
+      "titre": "Code de l'environnement de la province Nord (site de la province, à jour au 01/09/2022)",
+      "date": "2022-09-01",
+      "extrait": "Art. 252-3 et 252-5 : chiens sur les sites de ponte des tortues (déc.-mars) et à moins de 100 m des regroupements d'oiseaux marins. Art. 241-2 : îlot à mât, débarquement interdit."
+    },
+    {
+      "type": "autre",
+      "url": "https://www.province-nord.nc/sites/default/files/actions/thematiques/plan-gestion-poindimie.pdf",
+      "titre": "Province Nord : plan de gestion environnemental de Poindimié 2016-2020",
+      "date": "2016",
+      "extrait": "Les tortues pondent sur les plages du littoral et les îlots, « Bayes en particulier »."
+    }
+  ],
+  "note": "Plage de Tiéti : la fiche de l'office de tourisme indique « Animaux acceptés » (sans précision sur la laisse ni la période) ; aucun arrêté municipal trouvé (recherche web du 24/12/2026, aucun site de mairie à l'adresse usuelle). Code de la province Nord : chiens interdits sur les sites de ponte des tortues (décembre à mars) et à moins de 100 m des regroupements d'oiseaux marins. Îlot Tibarama : « Animaux non acceptés » selon l'office, îlot absent de la carte. Recherche du site de la mairie (24/12/2026) : aucun site officiel trouvé, seulement des annuaires privés. Relecture (24/12/2026) : les deux fiches de l'office rouvertes et confirmées ; code de la province Nord ouvert et relu (art. 252-3 et 252-5). Îlot Bayes ajouté le 24/12/2026. Le plan de gestion parle aussi de pontes sur des plages du littoral, sans les nommer : à Tiéti, éviter d'y mener un chien si une ponte est signalée. Code lu dans sa version du 01/09/2022, publiée par la province ; version plus récente (juridoc.gouv.nc) fermée à la lecture automatisée. Contrôle du 24/12/2026 : le code dit « en particulier de décembre à mars » : période non bornée dans la règle de l'îlot Bayes."
+}

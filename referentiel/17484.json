@@ -1,0 +1,70 @@
+{
+ "insee": "17484",
+ "nom": "Port-des-Barques",
+ "fiabilite": "indicatif",
+ "verifieLe": "2026-12-24",
+ "regles": [],
+ "zones": [
+  {
+   "nom": "Plage Nord",
+   "plages": [
+    "w207568222"
+   ],
+   "regles": [
+    {
+     "statut": "autorise",
+     "source": "https://www.rochefort-ocean.com/en/plan-your-stay/things-to-do/active-adventures-and-relax/north-beach-718624"
+    }
+   ]
+  },
+  {
+   "nom": "Plage Nord, abords du club nautique",
+   "plages": [
+    "w207568222"
+   ],
+   "partielle": true,
+   "regles": [
+    {
+     "statut": "interdit",
+     "source": "https://www.rochefort-ocean.com/en/plan-your-stay/things-to-do/active-adventures-and-relax/north-beach-718624"
+    }
+   ],
+   "note": "Limites non précisées par la source."
+  },
+  {
+   "nom": "Plage des Anses",
+   "plages": [
+    "w207568223"
+   ],
+   "regles": [
+    {
+     "statut": "interdit",
+     "condition": "période non précisée par la source : vérifier l'affichage sur place",
+     "source": "https://www.rochefort-ocean.com/organiser/activites/bouger/plage-des-anses-111293"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "type": "office-tourisme",
+   "url": "https://www.rochefort-ocean.com/en/plan-your-stay/things-to-do/active-adventures-and-relax/north-beach-718624",
+   "titre": "Office de tourisme Rochefort Océan : plage Nord",
+   "extrait": "Animaux bienvenus ; chiens interdits près du club nautique sur la plage."
+  },
+  {
+   "type": "office-tourisme",
+   "url": "https://www.infiniment-charentes.com/fiche-sit/plage-nord-5761223/",
+   "titre": "Infiniment Charentes : plage Nord",
+   "extrait": "Animaux acceptés."
+  },
+  {
+   "type": "office-tourisme",
+   "url": "https://www.rochefort-ocean.com/organiser/activites/bouger/plage-des-anses-111293",
+   "titre": "Office de tourisme Rochefort Océan : plage des Anses",
+   "extrait": "Animaux non acceptés."
+  }
+ ],
+ "note": "Plage des Anses : l'office de tourisme ne donne aucune période. Rien trouvé pour les autres plages. Arrêté municipal non trouvé.",
+ "reluLe": "2026-12-24"
+}

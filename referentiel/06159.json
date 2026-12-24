@@ -1,0 +1,36 @@
+{
+ "insee": "06159",
+ "nom": "Villefranche-sur-Mer",
+ "fiabilite": "indicatif",
+ "verifieLe": "2026-12-24",
+ "reluLe": "2026-12-24",
+ "regles": [],
+ "zones": [
+  {
+   "nom": "Plage des Deux Rups",
+   "plages": [],
+   "regles": [
+    {
+     "statut": "autorise",
+     "source": "https://www.explorenicecotedazur.com/structure/plage-des-deux-rups/"
+    }
+   ],
+   "note": "Absente de la carte ou nommée autrement. Le point publié par l'office de tourisme tombe près de la plage des Jeunes, mais ses points sont trop imprécis pour rattacher."
+  }
+ ],
+ "sources": [
+  {
+   "type": "office-tourisme",
+   "url": "https://www.explorenicecotedazur.com/sejourner/votre-sejour-pet-friendly/plages-autorisees-pour-les-chiens/",
+   "titre": "Plages autorisées pour les chiens (Office de tourisme Nice Côte d'Azur)",
+   "extrait": "En dehors de ces zones, les chiens ne sont pas admis sur les autres plages."
+  },
+  {
+   "type": "office-tourisme",
+   "url": "https://www.explorenicecotedazur.com/structure/plage-des-deux-rups/",
+   "titre": "Plage des Deux Rups (OT Nice Côte d'Azur)",
+   "extrait": "Les chiens sont autorisés sur cette plage."
+  }
+ ],
+ "note": "L'office de tourisme métropolitain écrit que les chiens ne sont pas admis hors des plages qu'il liste, sans période ni arrêté cité : insuffisant pour une règle (à Cagnes, l'arrêté n'interdit que l'été). La première recherche signalait un procès-verbal municipal évoquant une « plage des chiens » près des Marinières (non relu)."
+}

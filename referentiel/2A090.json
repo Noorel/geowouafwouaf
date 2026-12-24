@@ -1,0 +1,33 @@
+{
+  "insee": "2A090",
+  "nom": "Coggia",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [],
+  "zones": [
+    {
+      "nom": "Plage du Santana à Esigna",
+      "plages": [
+        "w319082239"
+      ],
+      "regles": [
+        {
+          "statut": "laisse",
+          "source": "https://www.mairie-coggia.fr/mod_turbolead/getvue.php?id_vue=4924"
+        }
+      ],
+      "note": "Chiens en laisse et éloignés du rivage ; bain et dressage des animaux interdits pendant les heures de surveillance (11 h - 18 h 20, du 6 juin au 27 septembre 2026)."
+    }
+  ],
+  "sources": [
+    {
+      "type": "arrete",
+      "url": "https://www.mairie-coggia.fr/mod_turbolead/getvue.php?id_vue=4924",
+      "titre": "Arrêté municipal n° 29/2026 réglementant l'utilisation de la plage du Santana",
+      "date": "2026-07-29",
+      "extrait": "Les chiens ou tout autre animal doivent être tenus en laisse et maintenus éloignés du rivage."
+    }
+  ],
+  "note": "Trouvé dans la liste des arrêtés de mairie-coggia.fr (https://www.mairie-coggia.fr/arretes-municipaux.php). L'arrêté annule le n° 18/2026 ; l'article 15 ne porte pas de dates propres. Un arrêté sur la divagation des animaux ne vise que la voie publique : aucune règle pour les autres plages."
+}

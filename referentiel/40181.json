@@ -1,0 +1,37 @@
+{
+  "insee": "40181",
+  "nom": "Messanges",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "laisse",
+      "source": "https://www.messanges40.fr/files/Arrete%20du%20Maire%202026-05%20Arrete%20permanent%20reglementation%20generale%20des%20plages%20publiques.pdf"
+    }
+  ],
+  "zones": [],
+  "sources": [
+    {
+      "type": "arrete",
+      "url": "https://www.messanges40.fr/files/Arrete%20du%20Maire%202026-05%20Arrete%20permanent%20reglementation%20generale%20des%20plages%20publiques.pdf",
+      "titre": "Arrêté permanent n° 2026-05, réglementation générale des plages",
+      "date": "2026-04-20",
+      "extrait": "Art. 6 : chiens admis à la plage à condition d'être tenus en laisse."
+    },
+    {
+      "type": "mairie",
+      "url": "https://www.messanges40.fr/index.php/vie-active/les-plages/reglementation",
+      "titre": "Réglementation des plages, mairie de Messanges",
+      "date": "2026-04-22",
+      "extrait": "« Les chiens tenus en laisse sont acceptés. »"
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://www.landesatlantiquesud.com/top-6-des-plages-autorisees-aux-chiens-dans-les-landes/",
+      "titre": "Office de tourisme Landes Atlantique Sud",
+      "extrait": "Plages Nord et Sud : chiens acceptés tenus en laisse."
+    }
+  ],
+  "note": "Même règle pour les plages Nord et Sud, que la carte réunit en un seul tracé. Seconde lecture : arrêté et page de la mairie ajoutés.",
+  "reluLe": "2026-12-24"
+}

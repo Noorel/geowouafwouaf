@@ -1,0 +1,17 @@
+{
+  "insee": "98815",
+  "nom": "Maré",
+  "fiabilite": "introuvable",
+  "verifieLe": "2026-12-24",
+  "regles": [],
+  "zones": [],
+  "sources": [
+    {
+      "type": "autre",
+      "url": "https://www.revue-rsda.fr/articles-rsda/7553-l-attribution-de-la-qualite-de-sujet-de-droits-aux-especes-des-tortues-et-requins-dans-la-province-des-iles-loyaute",
+      "titre": "Revue de droit animalier, citant le code de l'environnement des îles Loyauté, art. 242-25",
+      "extrait": "Interdit d'introduire des chiens sur les sites de ponte des tortues en période de ponte."
+    }
+  ],
+  "note": "Recherche web groupée nommant la commune (chiens, plage, arrêté) : aucun arrêté trouvé. Code de la province des îles (art. 242-25) : chiens interdits sur les sites de ponte des tortues en période de ponte ; sites et dates non listés, code non lu directement. Seconde recherche (24/12/2026) : une recherche web propre à la commune (chiens, plage) : aucun texte la visant repéré ; aucun site municipal trouvé à l'adresse usuelle mairie-*.nc. Recherche du site de la mairie (24/12/2026) : aucun site officiel trouvé, seulement des annuaires privés. Fiches de plages de l'office de tourisme : aucune mention des animaux. Code provincial en vigueur (15/05/2026, juridoc.gouv.nc) non lu : site fermé à la lecture automatisée."
+}

@@ -1,0 +1,56 @@
+{
+  "insee": "50562",
+  "nom": "Saint-Vaast-la-Hougue",
+  "fiabilite": "indicatif",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "interdit",
+      "du": "04-01",
+      "au": "09-30",
+      "de": "09:00",
+      "a": "20:00",
+      "source": "https://www.encotentin.fr/loisirs/plage-de-la-hougue/"
+    },
+    {
+      "statut": "autorise",
+      "du": "10-01",
+      "au": "03-31",
+      "condition": "au-delà des 300 mètres de la côte, selon l'office de tourisme (formulation obscure)",
+      "source": "https://www.encotentin.fr/loisirs/plage-de-la-hougue/"
+    },
+    {
+      "statut": "autorise",
+      "implicite": true,
+      "source": "https://www.encotentin.fr/loisirs/plage-de-la-hougue/"
+    }
+  ],
+  "zones": [
+    {
+      "nom": "Plage de l'île Tatihou",
+      "plages": [],
+      "regles": [
+        {
+          "statut": "interdit",
+          "source": "https://www.encotentin.fr/activites/plages-chiens/"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "type": "office-tourisme",
+      "url": "https://www.encotentin.fr/loisirs/plage-de-la-hougue/",
+      "titre": "Plage de la Hougue",
+      "extrait": "Chiens interdits sur les plages de la commune du 1er avril au 30 septembre, 9h-20h"
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://www.encotentin.fr/activites/plages-chiens/",
+      "titre": "Accessibilité aux chiens des plages du Cotentin",
+      "extrait": "La plage de Tatihou est interdite toute l'année"
+    }
+  ],
+  "note": "La page ajoute que le reste de l'année les chiens sont autorisés « au-delà des 300 mètres de la côte » (formulation obscure). Aucun arrêté municipal lu. Seconde lecture : cette réserve est portée dans la règle d'octobre à mars."
+}

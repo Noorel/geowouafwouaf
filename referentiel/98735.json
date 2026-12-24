@@ -1,0 +1,31 @@
+{
+  "insee": "98735",
+  "nom": "Papeete",
+  "fiabilite": "indicatif",
+  "verifieLe": "2026-12-24",
+  "regles": [],
+  "zones": [
+    {
+      "nom": "Plage Hokule'a (jardins de Paofai)",
+      "plages": [
+        "w299285188"
+      ],
+      "regles": [
+        {
+          "statut": "laisse",
+          "source": "https://www.service-public.pf/spjp/parcs-et-jardins/les-jardins-de-paofai/"
+        }
+      ],
+      "note": "Pictogramme donné pour tout le parc, sans mention de la plage."
+    }
+  ],
+  "sources": [
+    {
+      "type": "autre",
+      "url": "https://www.service-public.pf/spjp/parcs-et-jardins/les-jardins-de-paofai/",
+      "titre": "Service des parcs et jardins : Les jardins de Paofai",
+      "extrait": "« Site accessible pour » : pictogramme d'un chien tenu en laisse."
+    }
+  ],
+  "note": "Règle fondée sur le seul pictogramme de la page du gestionnaire. Règlement intérieur du parc (arrêté n° 925 CM du 18/07/2012) non trouvé ; l'arrêté n° 9 CM du 02/01/2018 qui le modifie, lu, ne dit rien des chiens."
+}

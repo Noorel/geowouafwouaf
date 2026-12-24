@@ -1,0 +1,84 @@
+{
+  "insee": "14739",
+  "nom": "Ver-sur-Mer",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "laisse",
+      "source": "https://www.versurmer.fr/ver-sur-mer/fichiers/bulletin-40-hiver.pdf"
+    }
+  ],
+  "zones": [
+    {
+      "nom": "Zone de plage surveillée",
+      "plages": [
+        "w610822990"
+      ],
+      "partielle": true,
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "07-01",
+          "au": "08-31",
+          "source": "https://www.versurmer.fr/ver-sur-mer/fichiers/bulletin-40-hiver.pdf"
+        },
+        {
+          "statut": "laisse",
+          "source": "https://www.versurmer.fr/ver-sur-mer/fichiers/bulletin-40-hiver.pdf"
+        }
+      ],
+      "note": "Autour du poste de secours, boulevard de la Plage ; limites exactes non publiées."
+    },
+    {
+      "nom": "Entre le CNV (cercle nautique) et l'embouchure de la Provence, selon l'office de tourisme",
+      "plages": [
+        "w281007654",
+        "w610822990",
+        "w281007644"
+      ],
+      "partielle": true,
+      "regles": [
+        {
+          "statut": "laisse",
+          "du": "06-15",
+          "au": "09-15",
+          "condition": "l'office de tourisme y annonce une interdiction du 15 juin au 15 septembre ; la mairie ne cite que la zone surveillée en juillet-août",
+          "source": "https://www.goldbeach-tourisme.fr/thematique/avec-mon-chien/"
+        },
+        {
+          "statut": "laisse",
+          "source": "https://www.goldbeach-tourisme.fr/thematique/avec-mon-chien/"
+        }
+      ],
+      "entre": [
+        [
+          -0.517855,
+          49.34532
+        ],
+        [
+          -0.505962,
+          49.344073
+        ]
+      ],
+      "repere": "Du Cercle nautique de Ver-sur-Mer à l'embouchure de la Provence, situés par l'IGN"
+    }
+  ],
+  "sources": [
+    {
+      "type": "mairie",
+      "url": "https://www.versurmer.fr/ver-sur-mer/fichiers/bulletin-40-hiver.pdf",
+      "titre": "Bulletin municipal n°40, janvier 2025",
+      "date": "2025-01",
+      "extrait": "« les chiens seront interdits dans la zone de plage surveillée l'été, du 1er juillet au 31 août »"
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://www.goldbeach-tourisme.fr/thematique/avec-mon-chien/",
+      "titre": "Gold Beach Tourisme : avec mon chien",
+      "extrait": "15/06-15/09 : interdits entre le CNV et l'embouchure de la Provence."
+    }
+  ],
+  "note": "Arrêté municipal non trouvé. Le bulletin de la mairie de janvier 2025 est retenu ; les bulletins 41 à 43 (jusqu'à juillet 2026) n'annoncent pas d'autre règle. Les offices de tourisme donnent une période et un secteur plus larges, notés sous condition : vérifier l'affichage sur place.",
+  "reluLe": "2026-12-24"
+}

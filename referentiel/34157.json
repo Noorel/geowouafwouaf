@@ -1,0 +1,44 @@
+{
+  "insee": "34157",
+  "nom": "Mèze",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "interdit",
+      "source": "https://www.ville-meze.fr/cani-plage-une-plage-pour-les-toutous/"
+    }
+  ],
+  "zones": [
+    {
+      "nom": "Baignade des chiens devant le terrain de tambourin, chemin de l'Escouladou",
+      "plages": [],
+      "regles": [
+        {
+          "statut": "laisse",
+          "source": "https://www.ville-meze.fr/cani-plage-une-plage-pour-les-toutous/"
+        }
+      ],
+      "partielle": true,
+      "note": "Sans laisse dans l'eau, en laisse hors de l'eau."
+    }
+  ],
+  "sources": [
+    {
+      "type": "mairie",
+      "url": "https://www.ville-meze.fr/cani-plage-une-plage-pour-les-toutous/",
+      "titre": "Cani-plage : une plage pour les toutous",
+      "date": "2024-06-07",
+      "extrait": "Les autres plages de Mèze sont interdites aux chiens toute l'année."
+    },
+    {
+      "type": "autre",
+      "url": "https://www.herault-tribune.com/articles/herault-7-plages-autorisees-aux-chiens-cet-ete/",
+      "titre": "Hérault : 7 plages autorisées aux chiens cet été, Hérault Tribune",
+      "date": "2025-07-05",
+      "extrait": "Zone de baignade pour chiens, chemin de l'Escouladou"
+    }
+  ],
+  "note": "La page de la mairie complète la presse, qui ne parlait que de la baignade sans laisse."
+}

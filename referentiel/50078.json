@@ -1,0 +1,30 @@
+{
+  "insee": "50078",
+  "nom": "Bretteville-sur-Ay",
+  "fiabilite": "indicatif",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "laisse",
+      "du": "07-01",
+      "au": "08-31",
+      "source": "https://www.tourisme-cocm.fr/la-destination/nature/les-plages/bretteville-sur-ay/"
+    },
+    {
+      "statut": "autorise",
+      "source": "https://www.tourisme-cocm.fr/la-destination/nature/les-plages/bretteville-sur-ay/"
+    }
+  ],
+  "zones": [],
+  "sources": [
+    {
+      "type": "office-tourisme",
+      "url": "https://www.tourisme-cocm.fr/la-destination/nature/les-plages/bretteville-sur-ay/",
+      "titre": "Office de tourisme Côte Ouest Centre Manche : les plages",
+      "extrait": "Plage accessible aux chiens toute l'année, en laisse en juillet et août.",
+      "date": "2026-06-22"
+    }
+  ],
+  "note": "La mention « Bretteville, interdit du 15/06 au 15/09 » de l'office du Cotentin n'a pas été retenue : elle semble viser Bretteville-en-Saire. Seconde lecture : hors juillet et août, l'accès est expressément autorisé. Site de la mairie (brettevillesuray.fr) : accès refusé à la lecture automatique (403), à lire dans un navigateur."
+}

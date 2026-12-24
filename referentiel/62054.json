@@ -1,0 +1,29 @@
+{
+  "insee": "62054",
+  "nom": "Audinghen",
+  "fiabilite": "indicatif",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "laisse",
+      "source": "https://www.pas-de-calais-tourisme.com/faq/"
+    }
+  ],
+  "zones": [],
+  "sources": [
+    {
+      "type": "office-tourisme",
+      "url": "https://www.pas-de-calais-tourisme.com/faq/",
+      "titre": "FAQ Pas-de-Calais Tourisme",
+      "extrait": "Chiens autorisés sur la plage, tenus en laisse."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://www.visitpasdecalais.com/newsroom/dog-friendly-beaches",
+      "titre": "Dog friendly beaches on the Opal Coast (Pas-de-Calais Tourisme)",
+      "extrait": "Audinghen, at the foot of Cap Gris-Nez, accepts dogs on a lead."
+    }
+  ],
+  "note": "Source secondaire seulement, aucun arrêté municipal trouvé. Site de la mairie lu le 24/12/2026, bulletins et arrêtés compris : rien sur les chiens à la plage. L'arrêté 2025-AR1 du 3 juillet 2025 (art. 7) impose la laisse sur les sentiers balisés du site du Cap Gris-Nez (Conservatoire du littoral), sans viser la plage."
+}

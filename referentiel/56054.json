@@ -1,0 +1,63 @@
+{
+  "insee": "56054",
+  "nom": "Erdeven",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "interdit",
+      "du": "03-15",
+      "au": "09-15",
+      "source": "https://www.erdeven.fr/wp-content/uploads/2026/06/2026-151-Portant-reglementation-de-la-securite-des-baignades-sur-les-plages-sur-la-commune.pdf"
+    },
+    {
+      "statut": "autorise",
+      "source": "https://www.erdeven.fr/decouvrir-erdeven/les-incontournables/les-plages-derdeven/securite-et-reglementation-des-plages/"
+    }
+  ],
+  "zones": [
+    {
+      "nom": "Cani-plage : plage de Porh Lineneu (partie sableuse uniquement)",
+      "plages": [
+        "w1504434653"
+      ],
+      "regles": [
+        {
+          "statut": "laisse",
+          "du": "03-15",
+          "au": "09-15",
+          "de": "20:00",
+          "a": "10:00",
+          "source": "https://www.erdeven.fr/decouvrir-erdeven/les-incontournables/les-plages-derdeven/securite-et-reglementation-des-plages/"
+        },
+        {
+          "statut": "interdit",
+          "du": "03-15",
+          "au": "09-15",
+          "source": "https://www.erdeven.fr/decouvrir-erdeven/les-incontournables/les-plages-derdeven/securite-et-reglementation-des-plages/"
+        },
+        {
+          "statut": "autorise",
+          "source": "https://www.erdeven.fr/decouvrir-erdeven/les-incontournables/les-plages-derdeven/securite-et-reglementation-des-plages/"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "type": "arrete",
+      "url": "https://www.erdeven.fr/wp-content/uploads/2026/06/2026-151-Portant-reglementation-de-la-securite-des-baignades-sur-les-plages-sur-la-commune.pdf",
+      "titre": "Arrêté 2026-151, sécurité des baignades (art. 13)",
+      "date": "2026-06-19",
+      "extrait": "Du 15 mars au 15 septembre, accès interdit aux chiens, même tenus en laisse."
+    },
+    {
+      "type": "mairie",
+      "url": "https://www.erdeven.fr/decouvrir-erdeven/les-incontournables/les-plages-derdeven/securite-et-reglementation-des-plages/",
+      "titre": "Mairie d'Erdeven : sécurité et réglementation des plages",
+      "extrait": "Autorisés du 16 septembre au 14 mars ; Porh Lineneu en laisse avant 10h et après 20h."
+    }
+  ],
+  "note": "Seconde lecture : les dates du 1er avril au 30 septembre données par les offices de tourisme sont dépassées. L'arrêté vise aussi la zone entre Toul-hent et la plage de Kérouriec. Il n'écrit pas l'exception de Porh Lineneu, que la mairie publie sur sa page."
+}

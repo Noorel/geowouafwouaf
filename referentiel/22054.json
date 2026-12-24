@@ -1,0 +1,43 @@
+{
+  "insee": "22054",
+  "nom": "Erquy",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "interdit",
+      "du": "05-15",
+      "au": "09-15",
+      "source": "https://www.ville-erquy.com/wp-content/uploads/2026/09/Reginea-juillet-2026-Web.pdf"
+    },
+    {
+      "statut": "laisse",
+      "source": "https://www.ville-erquy.com/wp-content/uploads/2024/03/2024-03-29-reginea-express-n32-web.pdf"
+    }
+  ],
+  "zones": [],
+  "sources": [
+    {
+      "type": "mairie",
+      "url": "https://www.ville-erquy.com/wp-content/uploads/2026/09/Reginea-juillet-2026-Web.pdf",
+      "titre": "RéginéA n° 39, bulletin municipal",
+      "date": "2026-07",
+      "extrait": "Animaux interdits sur l'ensemble des plages du 15 mai au 15 septembre inclus."
+    },
+    {
+      "type": "mairie",
+      "url": "https://www.ville-erquy.com/wp-content/uploads/2024/03/2024-03-29-reginea-express-n32-web.pdf",
+      "titre": "RéginéA Express n° 32",
+      "date": "2024-03-29",
+      "extrait": "Animaux autorisés sur les sept plages du 16/09 au 14/05 ; chiens impérativement en laisse."
+    },
+    {
+      "type": "mairie",
+      "url": "https://www.ville-erquy.com/a-compter-du-15-mai-les-animaux-sont-interdits-sur-les-plages-derquy/",
+      "titre": "Mairie d'Erquy, animaux interdits sur les plages",
+      "date": "2024-05-10",
+      "extrait": "Interdiction du 15 mai au 15 septembre."
+    }
+  ]
+}

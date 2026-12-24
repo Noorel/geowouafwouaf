@@ -1,0 +1,37 @@
+{
+  "insee": "56116",
+  "nom": "Locmariaquer",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "interdit",
+      "du": "04-01",
+      "au": "09-30",
+      "source": "https://www.locmariaquer.bzh/wp-content/uploads/2024/09/actualisation-reglementation-plage.pdf"
+    },
+    {
+      "statut": "autorise",
+      "implicite": true,
+      "source": "https://www.locmariaquer.bzh/wp-content/uploads/2024/09/actualisation-reglementation-plage.pdf"
+    }
+  ],
+  "zones": [],
+  "sources": [
+    {
+      "type": "arrete",
+      "url": "https://www.locmariaquer.bzh/wp-content/uploads/2024/09/actualisation-reglementation-plage.pdf",
+      "titre": "Arrêté 229-39-2024, réglementation générale des plages (art. 7)",
+      "date": "2024-07-01",
+      "extrait": "Accès interdit aux animaux, même en laisse, entre le 1er avril et le 30 septembre."
+    },
+    {
+      "type": "mairie",
+      "url": "https://www.locmariaquer.bzh/decouvrir-la-ville/port-plages/plages/",
+      "titre": "Mairie de Locmariaquer : les plages",
+      "extrait": "Interdits sur toutes les plages du 1er avril au 1er octobre."
+    }
+  ],
+  "note": "La page de la mairie écrit « du 1er avril au 1er octobre » ; l'arrêté fixe la fin au 30 septembre et l'emporte. Il ne dit rien des chiens hors période."
+}

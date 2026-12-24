@@ -1,0 +1,18 @@
+{
+  "insee": "98833",
+  "nom": "Kouaoua",
+  "fiabilite": "introuvable",
+  "verifieLe": "2026-12-24",
+  "regles": [],
+  "zones": [],
+  "sources": [
+    {
+      "type": "autre",
+      "url": "https://www.province-nord.nc/sites/default/files/actions/thematiques/codenv-pn-jour-010922.pdf",
+      "titre": "Code de l'environnement de la province Nord (site de la province, à jour au 01/09/2022)",
+      "date": "2022-09-01",
+      "extrait": "Art. 252-3 et 252-5 : chiens sur les sites de ponte des tortues (déc.-mars) et à moins de 100 m des regroupements d'oiseaux marins. Art. 241-2 : îlot à mât, débarquement interdit."
+    }
+  ],
+  "note": "Recherche web groupée nommant la commune (chiens, plage, arrêté) : aucun arrêté trouvé. Code de la province Nord : chiens interdits sur les sites de ponte des tortues (décembre à mars) et à moins de 100 m des regroupements d'oiseaux marins ; sites non localisés. Seconde recherche (2026-12-24) : site de la mairie (mairie-kouaoua.nc, 71 pages du plan du site) sans mention des chiens ni des plages ; bulletins HAA GUU n°24 à 26 et magazine trimestriel n°22 sans règle sur les chiens ; recherches web (mairie, Juridoc/JONC, tourisme) sans arrêté ni page sur les chiens à la plage. Site de la province Nord : refus (403), non consulté. Nom de plage relevé : « plage de la pointe de l'Îlot » (bulletin HAA GUU n°26, activités de la mairie, rien sur les chiens) : https://www.mairie-kouaoua.nc/sites/default/files/HAA_GUU_n26-V8.pdf Recherche du site de la mairie (24/12/2026) : site officiel mairie-kouaoua.nc parcouru de nouveau (79 pages) : rien sur les chiens. Code relu sur le site de la province (24/12/2026, version du 01/09/2022) : aucune plage de la commune n'y est nommée."
+}

@@ -1,0 +1,116 @@
+{
+  "insee": "22093",
+  "nom": "Lamballe-Armor",
+  "fiabilite": "indicatif",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [],
+  "zones": [
+    {
+      "nom": "Plage de Béliard (Morieux)",
+      "plages": [
+        "FRH0122093M022182"
+      ],
+      "regles": [
+        {
+          "statut": "laisse",
+          "source": "https://www.capderquy-valandre.com/je-prepare-mon-sejour/a-voir-a-faire/je-voyage-avec-mon-chien"
+        }
+      ]
+    },
+    {
+      "nom": "Grève du Vauglin (Planguenoual)",
+      "plages": [
+        "w914453478",
+        "n13266746900"
+      ],
+      "regles": [
+        {
+          "statut": "laisse",
+          "source": "https://www.cotesdarmor.com/fr/fiche/equipements-de-loisirs/greve-du-vauglin-lamballe-armor_TFOLOIBRE022V54GF2X/"
+        }
+      ]
+    },
+    {
+      "nom": "Plage de la Cotentin",
+      "plages": [
+        "FRH0122093M022175"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "06-01",
+          "au": "09-30",
+          "source": "https://www.cotesdarmor.com/fr/fiche/equipements-de-loisirs/plage-de-la-cotentin-lamballe-armor_TFOLOIBRE022V52IH04/"
+        },
+        {
+          "statut": "laisse",
+          "source": "https://www.cotesdarmor.com/fr/fiche/equipements-de-loisirs/plage-de-la-cotentin-lamballe-armor_TFOLOIBRE022V52IH04/"
+        }
+      ]
+    },
+    {
+      "nom": "Plage de Port-Morvan",
+      "plages": [
+        "w478465793"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "06-01",
+          "au": "09-30",
+          "source": "https://www.capderquy-valandre.com/je-prepare-mon-sejour/a-voir-a-faire/je-voyage-avec-mon-chien"
+        },
+        {
+          "statut": "laisse",
+          "source": "https://www.capderquy-valandre.com/je-prepare-mon-sejour/a-voir-a-faire/je-voyage-avec-mon-chien"
+        }
+      ]
+    },
+    {
+      "nom": "Plage Saint-Maurice (Morieux)",
+      "plages": [
+        "w78557869"
+      ],
+      "regles": [
+        {
+          "statut": "laisse",
+          "source": "https://www.capderquy-valandre.com/je-prepare-mon-sejour/a-voir-a-faire/je-voyage-avec-mon-chien"
+        }
+      ]
+    },
+    {
+      "nom": "Plage de Jospinet",
+      "plages": [
+        "w1045534548"
+      ],
+      "regles": [
+        {
+          "statut": "autorise",
+          "source": "https://www.capderquy-valandre.com/je-prepare-mon-sejour/a-voir-a-faire/je-voyage-avec-mon-chien"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "type": "office-tourisme",
+      "url": "https://www.capderquy-valandre.com/je-prepare-mon-sejour/a-voir-a-faire/je-voyage-avec-mon-chien",
+      "titre": "Office de tourisme Cap d'Erquy-Val André, Je voyage avec mon chien",
+      "extrait": "Liste des plages accessibles et périodes par commune."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://www.cotesdarmor.com/fr/fiche/equipements-de-loisirs/plage-de-la-cotentin-lamballe-armor_TFOLOIBRE022V52IH04/",
+      "titre": "Côtes d'Armor Tourisme, plage de la Cotentin",
+      "extrait": "Interdite du 1er juin au 30 septembre, en laisse le reste."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://www.cotesdarmor.com/fr/fiche/equipements-de-loisirs/greve-du-vauglin-lamballe-armor_TFOLOIBRE022V54GF2X/",
+      "titre": "Côtes d'Armor Tourisme, grève du Vauglin",
+      "extrait": "En laisse toute l'année."
+    }
+  ],
+  "note": "Arrêté municipal non trouvé."
+}

@@ -1,0 +1,123 @@
+{
+  "insee": "62893",
+  "nom": "Wimereux",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "laisse",
+      "du": "10-01",
+      "au": "04-14",
+      "source": "https://www.ville-wimereux.fr/wp-content/uploads/2025/06/2025_029-ARRETE-PLAGE_signe.pdf"
+    },
+    {
+      "statut": "laisse",
+      "du": "04-15",
+      "au": "09-30",
+      "condition": "selon le secteur : interdit entre le centre de voile et la digue nord",
+      "source": "https://www.ville-wimereux.fr/wp-content/uploads/2025/06/2025_029-ARRETE-PLAGE_signe.pdf"
+    }
+  ],
+  "zones": [
+    {
+      "nom": "Plage entre le centre de voile et la digue nord",
+      "plages": [
+        "r7726872"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "04-15",
+          "au": "09-30",
+          "source": "https://www.ville-wimereux.fr/wp-content/uploads/2025/06/2025_029-ARRETE-PLAGE_signe.pdf"
+        },
+        {
+          "statut": "laisse",
+          "source": "https://www.ville-wimereux.fr/wp-content/uploads/2025/06/2025_029-ARRETE-PLAGE_signe.pdf"
+        }
+      ],
+      "partielle": true,
+      "entre": [
+        [
+          1.6031,
+          50.7634
+        ],
+        [
+          1.60564,
+          50.77025
+        ]
+      ],
+      "repere": "du centre de voile au bout nord de la digue, à l'embouchure du Wimereux (IGN)"
+    },
+    {
+      "nom": "Plage entre le Centre Régional de Voile et la Crèche",
+      "plages": [
+        "r7726872"
+      ],
+      "regles": [
+        {
+          "statut": "laisse",
+          "source": "https://www.ville-wimereux.fr/wp-content/uploads/2025/06/2025_029-ARRETE-PLAGE_signe.pdf"
+        }
+      ],
+      "partielle": true,
+      "entre": [
+        [
+          1.6031,
+          50.7634
+        ],
+        [
+          1.5948,
+          50.7507
+        ]
+      ],
+      "repere": "du centre de voile à la pointe de la Crèche (IGN)"
+    },
+    {
+      "nom": "Plage entre la Pointe de l'Ailette et la Rochette",
+      "plages": [
+        "r7726872"
+      ],
+      "regles": [
+        {
+          "statut": "laisse",
+          "source": "https://www.ville-wimereux.fr/wp-content/uploads/2025/06/2025_029-ARRETE-PLAGE_signe.pdf"
+        }
+      ],
+      "partielle": true
+    },
+    {
+      "nom": "Digue promenade",
+      "plages": [],
+      "regles": [
+        {
+          "statut": "interdit",
+          "source": "https://www.ville-wimereux.fr/wp-content/uploads/2025/06/2025_029-ARRETE-PLAGE_signe.pdf"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "type": "arrete",
+      "url": "https://www.ville-wimereux.fr/wp-content/uploads/2025/06/2025_029-ARRETE-PLAGE_signe.pdf",
+      "titre": "Arrêté 2025/029, police de la plage (art. 16)",
+      "date": "2025-06-06",
+      "extrait": "Interdits entre centre de voile et digue nord du 15 avril au 30 septembre."
+    },
+    {
+      "type": "mairie",
+      "url": "https://www.ville-wimereux.fr/vie-quotidienne/la-collecte-selective-des-dechets/",
+      "titre": "Ville de Wimereux : la réglementation (chiens)",
+      "extrait": "Interdits toute l'année sur la digue ; en laisse du 1er octobre au 14 avril sur la plage."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://www.pas-de-calais-tourisme.com/faq/",
+      "titre": "FAQ Pas-de-Calais Tourisme",
+      "date": "2026-11-02",
+      "extrait": "Digue et plage principale interdites toute l'année, même en laisse ; plage Nord autorisée en laisse."
+    }
+  ],
+  "note": "Arrêté de la saison 2025 (dates écrites avec l'année), version 2026 non trouvée. Il tolère les chiens en laisse sur toute la plage « du 1er octobre au 16 avril » mais interdit le secteur central dès le 15 avril : la date la plus stricte est retenue, et une page de la ville (non datée) écrit bien 14 avril. Pas-de-Calais Tourisme écrit que la plage principale est interdite toute l'année : l'arrêté est retenu, à confirmer en mairie."
+}

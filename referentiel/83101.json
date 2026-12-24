@@ -1,0 +1,70 @@
+{
+  "insee": "83101",
+  "nom": "Ramatuelle",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "laisse",
+      "source": "https://www.ramatuelle-tourisme.com/wp-content/uploads/2025/04/Dog-friendly-2025.pdf"
+    }
+  ],
+  "zones": [
+    {
+      "nom": "Plage de Pampelonne, zones réservées uniquement aux baigneurs",
+      "plages": [
+        "w30580515"
+      ],
+      "partielle": true,
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "04-01",
+          "au": "10-15",
+          "source": "https://www.ramatuelle.fr/app/uploads/2025/08/REGLEMENT-DE-POLICE-DE-LA-PLAGE-2021.pdf"
+        },
+        {
+          "statut": "laisse",
+          "source": "https://www.ramatuelle.fr/app/uploads/2025/08/REGLEMENT-DE-POLICE-DE-LA-PLAGE-2021.pdf"
+        }
+      ],
+      "note": "Même en laisse. Zones de baignade balisées dans l'eau, limites non tracées sur la carte. Les chiens en laisse restent tolérés dans les zones interdites aux engins motorisés."
+    },
+    {
+      "nom": "Plage de Pampelonne",
+      "plages": [
+        "w30580515"
+      ],
+      "regles": [
+        {
+          "statut": "laisse",
+          "source": "https://www.ramatuelle.fr/app/uploads/2025/08/REGLEMENT-DE-POLICE-DE-LA-PLAGE-2021.pdf"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "type": "mairie",
+      "url": "https://www.ramatuelle.fr/app/uploads/2025/08/REGLEMENT-DE-POLICE-DE-LA-PLAGE-2021.pdf",
+      "titre": "Règlement de police de la plage de Pampelonne (2021), art. 16",
+      "date": "2021",
+      "extrait": "Les chiens ne peuvent circuler sur la plage qu'à condition d'être tenus en laisse. […] Du 1er avril au 15 octobre, les chiens même tenus en laisse sont interdits dans les zones réservées uniquement aux baigneurs."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://cotedazurfrance.fr/offres/plage-de-pampelonne-ramatuelle-fr-3008851/",
+      "titre": "Plage de Pampelonne (Côte d'Azur France)",
+      "date": "2026-02-06",
+      "extrait": "Chiens autorisés, tenus en laisse, tout au long de l'année."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://www.ramatuelle-tourisme.com/wp-content/uploads/2025/04/Dog-friendly-2025.pdf",
+      "titre": "Ramatuelle, destination dog friendly (office de tourisme)",
+      "date": "2025",
+      "extrait": "Toutes les plages (Pampelonne, Bonne Terrasse, Escalet, criques) autorisées en laisse."
+    }
+  ],
+  "note": "Pampelonne : règlement de la mairie (2021, remis en ligne en août 2025). Du 1er avril au 15 octobre, les chiens n'ont pas accès aux zones de baignade balisées. L'Escalet, Bonne Terrasse et les criques : laisse d'après le dépliant 2025 de l'office de tourisme seulement. Seconde lecture (24/12/2026) : règlement et dépliant relus, Pampelonne codée d'après le règlement. L'office écrit que toutes les plages sont autorisées en laisse, sans citer l'interdiction saisonnière."
+}

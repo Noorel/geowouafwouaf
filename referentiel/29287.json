@@ -1,0 +1,10 @@
+{
+ "insee": "29287",
+ "nom": "Tréflez",
+ "fiabilite": "introuvable",
+ "verifieLe": "2026-12-24",
+ "regles": [],
+ "zones": [],
+ "sources": [],
+ "note": "Recherches web (arrêté, mairie, intercommunalité, office de tourisme) sans source officielle lue sur les chiens. Seconde recherche (24/12/2026) : site de la mairie parcouru (pages, recherche interne, PDF et bulletins accessibles, OCR d'une partie des scans) et nouvelle recherche web ; rien sur les plages (mairie-treflez.fr) ; les annuaires tiers ne sont pas retenus."
+}

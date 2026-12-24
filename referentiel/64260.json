@@ -1,0 +1,24 @@
+{
+  "insee": "64260",
+  "nom": "Hendaye",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "interdit",
+      "source": "https://www.hendaye.fr/fr/documents-divers/146-2023-arrete-municipal-permanent-relatif-a-la-securite-publique-et-a-lintegration-de-lanimal-dans-la-ville-reglementant-la-divagation-la-circulation-les-dejections-et-la-deten/"
+    }
+  ],
+  "zones": [],
+  "sources": [
+    {
+      "type": "arrete",
+      "url": "https://www.hendaye.fr/fr/documents-divers/146-2023-arrete-municipal-permanent-relatif-a-la-securite-publique-et-a-lintegration-de-lanimal-dans-la-ville-reglementant-la-divagation-la-circulation-les-dejections-et-la-deten/",
+      "titre": "Arrêté municipal permanent n° 146.2023 (animaux domestiques), article 7",
+      "date": "2023-01-26",
+      "extrait": "L'accès des chiens même tenus en laisse est interdit [...] sur la plage."
+    }
+  ],
+  "note": "Arrêté permanent : interdiction toute l'année, sans horaires. Le texte dit « sur la plage » (au singulier, sans la nommer) ; la règle est appliquée à toutes les plages de la commune. Aucun règlement propre au site d'Abbadia n'a été consulté."
+}

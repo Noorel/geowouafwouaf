@@ -1,0 +1,31 @@
+{
+  "insee": "2A070",
+  "nom": "Casaglione",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "interdit",
+      "du": "06-01",
+      "au": "09-30",
+      "source": "https://casaglione-tiuccia.corsica/wp-content/uploads/2026/06/ARRETE-2026-06-01-INTERDICTION-CHIEN-PLAGE.pdf"
+    },
+    {
+      "statut": "autorise",
+      "implicite": true,
+      "source": "https://casaglione-tiuccia.corsica/wp-content/uploads/2026/06/ARRETE-2026-06-01-INTERDICTION-CHIEN-PLAGE.pdf"
+    }
+  ],
+  "zones": [],
+  "sources": [
+    {
+      "type": "arrete",
+      "url": "https://casaglione-tiuccia.corsica/wp-content/uploads/2026/06/ARRETE-2026-06-01-INTERDICTION-CHIEN-PLAGE.pdf",
+      "titre": "Arrêté municipal n° 2026 06 01 relatif à l'interdiction de la présence de chiens sur les plages (Casaglione)",
+      "date": "2026-06-01",
+      "extrait": "interdite sur l'ensemble des plages de la commune de Casaglione du 1er juin au 30 septembre inclus"
+    }
+  ],
+  "note": "Toutes les plages de la commune, à toute heure, même en laisse, chaque année. La page de la mairie qui publie l'arrêté parle des « 3 plages de Tiuccia » ; l'arrêté, plus large, est retenu. Rien sur la période hors saison."
+}

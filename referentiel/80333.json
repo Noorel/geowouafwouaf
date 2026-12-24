@@ -1,0 +1,83 @@
+{
+  "insee": "80333",
+  "nom": "Fort-Mahon-Plage",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "laisse",
+      "source": "https://www.fort-mahon-plage.com/wp-content/uploads/2023/04/2022.119-arrete-reglementant-la-circulation-des-chiens-sur-le-territoire-fort-mahonnais.pdf"
+    }
+  ],
+  "zones": [
+    {
+      "nom": "950 m de la descente face à la rue de la Rafale à la descente face à la base nautique",
+      "plages": [
+        "w299722813"
+      ],
+      "partielle": true,
+      "regles": [
+        {
+          "statut": "interdit",
+          "source": "https://www.fort-mahon-plage.com/wp-content/uploads/2023/04/2022.119-arrete-reglementant-la-circulation-des-chiens-sur-le-territoire-fort-mahonnais.pdf"
+        }
+      ],
+      "entre": [
+        [
+          1.54824,
+          50.3346
+        ],
+        [
+          1.54977,
+          50.34304
+        ]
+      ],
+      "repere": "descente face à la rue de la Rafale (OpenStreetMap), puis 950 m vers le nord selon l'arrêté"
+    },
+    {
+      "nom": "Au nord de la base nautique jusqu'à la pointe de Routhiauville : zone balisée",
+      "plages": [
+        "w1290439917"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "03-01",
+          "au": "08-31",
+          "source": "https://www.fort-mahon-plage.com/wp-content/uploads/2023/05/2023.52-arrete-reglementant-lacces-au-cote-nord-de-la-plage-chaque-annee-du-1er-mars-au-31-aout.pdf"
+        },
+        {
+          "statut": "laisse",
+          "source": "https://www.fort-mahon-plage.com/wp-content/uploads/2023/04/2022.119-arrete-reglementant-la-circulation-des-chiens-sur-le-territoire-fort-mahonnais.pdf"
+        }
+      ],
+      "note": "Zone matérialisée par des panneaux et des piquets ; le reste de ce secteur est en laisse.",
+      "partielle": true
+    }
+  ],
+  "sources": [
+    {
+      "type": "arrete",
+      "url": "https://www.fort-mahon-plage.com/wp-content/uploads/2023/04/2022.119-arrete-reglementant-la-circulation-des-chiens-sur-le-territoire-fort-mahonnais.pdf",
+      "titre": "Arrêté 2022/119, circulation des chiens (art. 2 et 4)",
+      "date": "2022-06-28",
+      "extrait": "Interdits même en laisse sur 950 m de plage ; laisse sur la commune."
+    },
+    {
+      "type": "arrete",
+      "url": "https://www.fort-mahon-plage.com/wp-content/uploads/2023/05/2023.52-arrete-reglementant-lacces-au-cote-nord-de-la-plage-chaque-annee-du-1er-mars-au-31-aout.pdf",
+      "titre": "Arrêté 2023/52, côté nord de la plage",
+      "date": "2023-04-25",
+      "extrait": "Du 1er mars au 31 août, zone balisée interdite, reste en laisse."
+    },
+    {
+      "type": "arrete",
+      "url": "https://www.fort-mahon-plage.com/wp-content/uploads/2022/08/2022.101-arrete-reglementant-la-police-et-la-securite-de-la-plage.pdf",
+      "titre": "Arrêté 2022/101, police et sécurité de la plage (art. 8 et 9)",
+      "date": "2022-06-01",
+      "extrait": "Animaux interdits devant les boulevards maritimes, des vacances de printemps à fin septembre."
+    }
+  ],
+  "note": "L'arrêté 2022/101 interdit aussi les animaux devant les boulevards maritimes, des vacances de printemps à fin septembre, quand le balisage est en place. Ce front bâti est compris dans les 950 m (positions OpenStreetMap), interdits sans période par l'arrêté 2022/119, postérieur : la règle la plus stricte est affichée.",
+  "reluLe": "2026-12-24"
+}

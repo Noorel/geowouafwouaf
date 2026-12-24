@@ -1,0 +1,29 @@
+{
+  "insee": "50231",
+  "nom": "Hauteville-sur-Mer",
+  "fiabilite": "indicatif",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "interdit",
+      "du": "06-15",
+      "au": "09-15",
+      "source": "https://tourisme-coutances.fr/app/uploads/coutances/2024/12/GUIDE-TOUTOURISME-20P-2024-BD.pdf"
+    },
+    {
+      "statut": "laisse",
+      "source": "https://tourisme-coutances.fr/app/uploads/coutances/2024/12/GUIDE-TOUTOURISME-20P-2024-BD.pdf"
+    }
+  ],
+  "zones": [],
+  "sources": [
+    {
+      "type": "office-tourisme",
+      "url": "https://tourisme-coutances.fr/app/uploads/coutances/2024/12/GUIDE-TOUTOURISME-20P-2024-BD.pdf",
+      "titre": "Coutances Tourisme, guide Toutourisme 2024",
+      "date": "2024",
+      "extrait": "Digue et plage : interdites aux chiens du 15 juin au 15 septembre, sinon laisse."
+    }
+  ]
+}

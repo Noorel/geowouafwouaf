@@ -1,0 +1,31 @@
+{
+ "insee": "29197",
+ "nom": "Plouhinec",
+ "fiabilite": "verifie",
+ "verifieLe": "2026-12-24",
+ "reluLe": "2026-12-24",
+ "regles": [
+  {
+   "statut": "interdit",
+   "du": "06-01",
+   "au": "09-30",
+   "source": "https://www.plouhinec.bzh/wp-content/uploads/2026/06/Bulletin-juin-2026-web.pdf"
+  },
+  {
+   "statut": "autorise",
+   "implicite": true,
+   "source": "https://www.plouhinec.bzh/wp-content/uploads/2026/06/Bulletin-juin-2026-web.pdf"
+  }
+ ],
+ "zones": [],
+ "sources": [
+  {
+   "type": "mairie",
+   "url": "https://www.plouhinec.bzh/wp-content/uploads/2026/06/Bulletin-juin-2026-web.pdf",
+   "titre": "Bulletin municipal de Plouhinec, juin 2026",
+   "date": "2026-06",
+   "extrait": "Du 1er juin au 30 septembre, les chiens ne sont pas autorisés sur les plages de Plouhinec"
+  }
+ ],
+ "note": "Rappel dans le bulletin de la commune (Finistère, plouhinec.bzh). Aucune plage nommée, rien sur la période hors saison."
+}

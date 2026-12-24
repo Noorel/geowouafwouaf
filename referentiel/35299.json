@@ -1,0 +1,60 @@
+{
+  "insee": "35299",
+  "nom": "Saint-Méloir-des-Ondes",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "regles": [],
+  "zones": [
+    {
+      "nom": "Plage de Porcon",
+      "plages": [
+        "w656556479"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "06-01",
+          "au": "09-30",
+          "source": "https://www.saintmeloirdesondes.fr/wp-content/uploads/2023/12/arrete-de-police.pdf"
+        },
+        {
+          "statut": "laisse",
+          "source": "https://www.saintmeloirdesondes.fr/wp-content/uploads/2023/12/arrete-de-police.pdf"
+        }
+      ],
+      "note": "Hors période : laisse, ramassage, et pas d'animal à moins de 3 m des abords de l'eau."
+    },
+    {
+      "nom": "Cordons coquilliers, secteur Château Richeux - Les Nielles et au-delà",
+      "plages": [],
+      "regles": [
+        {
+          "statut": "laisse",
+          "du": "03-01",
+          "au": "08-31",
+          "source": "https://www.bretagne.developpement-durable.gouv.fr/IMG/pdf/2025_06_24_ddtm_appb-cordons_bmsm_et_annexes.pdf"
+        }
+      ],
+      "partielle": true,
+      "note": "Hauts de plage seulement. Laisse de 2 m maximum, chien au pied. Dans les enclos de nidification, chiens interdits même en laisse."
+    }
+  ],
+  "sources": [
+    {
+      "type": "arrete",
+      "url": "https://www.saintmeloirdesondes.fr/wp-content/uploads/2023/12/arrete-de-police.pdf",
+      "titre": "Arrêté n° 23-ST-037, police de la plage de Porcon",
+      "date": "2023-04-27",
+      "extrait": "Art. 3 : animaux interdits du 1er juin au 30 septembre ; en laisse le reste de l'année."
+    },
+    {
+      "type": "prefecture",
+      "url": "https://www.bretagne.developpement-durable.gouv.fr/IMG/pdf/2025_06_24_ddtm_appb-cordons_bmsm_et_annexes.pdf",
+      "titre": "Arrêté préfectoral du 24/06/2025 protégeant les cordons coquilliers et le gravelot (DREAL Bretagne)",
+      "date": "2025-06-24",
+      "extrait": "Du 1er mars au 31 août, chiens non tenus en laisse interdits dans le périmètre (laisse de 2 m)."
+    }
+  ],
+  "note": "Seconde lecture : arrêté municipal sur Porcon ajouté. Cette plage est au nord du périmètre préfectoral.",
+  "reluLe": "2026-12-24"
+}

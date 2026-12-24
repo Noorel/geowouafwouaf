@@ -1,0 +1,49 @@
+{
+  "insee": "06155",
+  "nom": "Vallauris",
+  "fiabilite": "indicatif",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "interdit",
+      "du": "06-01",
+      "au": "09-30",
+      "source": "https://www.vallaurisgolfejuan-tourisme.fr/mon-chien-a-la-plage/"
+    },
+    {
+      "statut": "autorise",
+      "implicite": true,
+      "source": "https://www.vallaurisgolfejuan-tourisme.fr/mon-chien-a-la-plage/"
+    }
+  ],
+  "zones": [
+    {
+      "nom": "Zone canine réglementée, plage du Pont de l'Aube (Golfe-Juan)",
+      "plages": [],
+      "regles": [
+        {
+          "statut": "autorise",
+          "condition": "Zone délimitée réservée aux chiens ; accès par l'escalier de l'avenue de la Liberté, sous la voie ferrée.",
+          "source": "https://www.vallaurisgolfejuan-tourisme.fr/mon-chien-a-la-plage/"
+        }
+      ],
+      "note": "Confirmée par la mairie, sans dire si elle reste ouverte pendant l'interdiction d'été. Laisse « lorsque cela est requis »."
+    }
+  ],
+  "sources": [
+    {
+      "type": "mairie",
+      "url": "https://www.vallauris-golfe-juan.fr/20757-les-plages-et-le-nautisme.htm",
+      "titre": "Les plages et le nautisme (Mairie de Vallauris Golfe-Juan)",
+      "extrait": "Zone canine réglementée sur la plage du Pont de l'Aube."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://www.vallaurisgolfejuan-tourisme.fr/mon-chien-a-la-plage/",
+      "titre": "Mon chien à la plage (OT Vallauris Golfe-Juan)",
+      "extrait": "Accès aux plages publiques interdit entre le 1er juin et le 30 septembre."
+    }
+  ],
+  "note": "Période d'interdiction tirée de l'office de tourisme seul ; arrêté non trouvé. Zone canine non rattachée à une plage de la carte. Les fiches touristiques régionales disent les chiens interdits, même en laisse, plages du Midi et du Soleil, sans période."
+}

@@ -1,0 +1,57 @@
+{
+  "insee": "34003",
+  "nom": "Agde",
+  "fiabilite": "indicatif",
+  "verifieLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "interdit",
+      "du": "05-22",
+      "au": "09-12",
+      "source": "https://www.ville-agde.fr/document/download/4233-arretes-du-maire-police-generale-des-plages-et-de-la-bande-des-300m"
+    },
+    {
+      "statut": "autorise",
+      "implicite": true,
+      "source": "https://www.ville-agde.fr/document/download/4233-arretes-du-maire-police-generale-des-plages-et-de-la-bande-des-300m"
+    }
+  ],
+  "zones": [
+    {
+      "nom": "Clôt de la Tamarissière, entre l'accès 10 et la limite de la commune côté Vias",
+      "plages": [
+        "w114843096"
+      ],
+      "regles": [
+        {
+          "statut": "autorise",
+          "de": "07:00",
+          "a": "09:00",
+          "source": "https://www.ville-agde.fr/document/download/4233-arretes-du-maire-police-generale-des-plages-et-de-la-bande-des-300m"
+        },
+        {
+          "statut": "autorise",
+          "de": "19:00",
+          "a": "21:00",
+          "source": "https://www.ville-agde.fr/document/download/4233-arretes-du-maire-police-generale-des-plages-et-de-la-bande-des-300m"
+        },
+        {
+          "statut": "laisse",
+          "source": "https://www.ville-agde.fr/document/download/4233-arretes-du-maire-police-generale-des-plages-et-de-la-bande-des-300m"
+        }
+      ],
+      "partielle": true,
+      "note": "Chiens libres (« gambadage ») de 7 h à 9 h et de 19 h à 21 h, en laisse le reste du temps. L'arrêté ne limite pas ce régime à l'été."
+    }
+  ],
+  "sources": [
+    {
+      "type": "arrete",
+      "url": "https://www.ville-agde.fr/document/download/4233-arretes-du-maire-police-generale-des-plages-et-de-la-bande-des-300m",
+      "titre": "Arrêté A_AP_2021_0068, police générale des plages",
+      "date": "2021-05-28",
+      "extrait": "Chiens interdits du 22 mai au 12 septembre, sauf au clôt de la Tamarissière"
+    }
+  ],
+  "note": "Règles de l'arrêté de 2021, seul texte lu. Un arrêté A_AP_2026_0188 (interdiction du 14 mai au 20 septembre 2026, selon une source secondaire) serait en vigueur : le site qui le publie refuse les robots. À relire."
+}

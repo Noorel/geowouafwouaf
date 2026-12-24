@@ -1,0 +1,30 @@
+{
+  "insee": "14430",
+  "nom": "Meuvaines",
+  "fiabilite": "indicatif",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "laisse",
+      "source": "https://en.normandie-tourisme.fr/the-d-day-landing-beaches-with-a-dog/"
+    }
+  ],
+  "zones": [],
+  "sources": [
+    {
+      "type": "office-tourisme",
+      "url": "https://en.normandie-tourisme.fr/the-d-day-landing-beaches-with-a-dog/",
+      "titre": "Normandie Tourisme : The D-Day Landing Beaches with a dog",
+      "extrait": "Meuvaines : chiens admis toute la journée, en laisse."
+    },
+    {
+      "type": "autre",
+      "url": "https://france3-regions.franceinfo.fr/normandie/carte-les-10-meilleures-plages-normandes-pour-se-promener-avec-son-chien-3012734.html",
+      "titre": "France 3 Normandie : plages normandes avec son chien (liste de 30 millions d'amis)",
+      "date": "2024-08-02",
+      "extrait": "Meuvaines : plage autorisée aux chiens tenus en laisse."
+    }
+  ],
+  "note": "L'interdiction d'Asnelles (1er juin - 30 septembre) s'arrête à la cale de Meuvaines. Arrêté municipal non trouvé. Recherche du site de la mairie le 24/12/2026 (web, Wikidata, essais d'adresses) : aucun site officiel trouvé."
+}

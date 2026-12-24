@@ -1,0 +1,26 @@
+{
+  "insee": "29133",
+  "nom": "Locquirec",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "interdit",
+      "du": "06-01",
+      "au": "09-30",
+      "source": "https://www.locquirec.bzh/surveillance-des-plages/"
+    }
+  ],
+  "zones": [],
+  "sources": [
+    {
+      "type": "mairie",
+      "url": "https://www.locquirec.bzh/surveillance-des-plages/",
+      "titre": "Mairie de Locquirec, Surveillance des plages",
+      "extrait": "Chiens non admis sur les plages du 1er juin au 30 septembre.",
+      "date": "2026-07-06"
+    }
+  ],
+  "note": "La commune relaie l'arrêté préfectoral du 19/01/2018, sans règle propre ; hors été, voir la fiche départementale. L'arrêté 2026-POL-009 autorise les chiens en laisse sur le terrain des sports du Fond de la Baie (pas sur la plage)."
+}

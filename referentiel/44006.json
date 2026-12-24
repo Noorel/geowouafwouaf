@@ -1,0 +1,37 @@
+{
+  "insee": "44006",
+  "nom": "Assérac",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "interdit",
+      "du": "04-01",
+      "au": "09-30",
+      "source": "https://www.asserac.fr/reglementation-des-chiens-sur-les-plages-dasserac/"
+    },
+    {
+      "statut": "laisse",
+      "source": "https://www.asserac.fr/reglementation-des-chiens-sur-les-plages-dasserac/"
+    }
+  ],
+  "zones": [],
+  "sources": [
+    {
+      "type": "mairie",
+      "url": "https://www.asserac.fr/reglementation-des-chiens-sur-les-plages-dasserac/",
+      "titre": "Réglementation des chiens sur les plages d'Assérac (arrêté d'avril 2024, art. 8)",
+      "date": "2024-04",
+      "extrait": "Interdits du 1er avril au 30 septembre, même en laisse ; en laisse le reste de l'année."
+    },
+    {
+      "type": "mairie",
+      "url": "https://www.asserac.fr/reglementation-des-animaux-sur-la-plage/",
+      "titre": "Extrait de l'arrêté n° 59/2022",
+      "date": "2022",
+      "extrait": "Mêmes dispositions (art. 9)."
+    }
+  ],
+  "note": "Hors saison, les chiens doivent circuler près du flot, entre celui-ci et la dernière laisse de haute mer.",
+  "reluLe": "2026-12-24"
+}

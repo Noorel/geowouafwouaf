@@ -1,0 +1,36 @@
+{
+  "insee": "44097",
+  "nom": "Mesquer",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "interdit",
+      "du": "06-15",
+      "au": "09-15",
+      "source": "https://www.mesquer-quimiac.fr/wp-content/uploads/2021/06/2021-plage.pdf"
+    },
+    {
+      "statut": "laisse",
+      "source": "https://www.mesquer-quimiac.fr/wp-content/uploads/2018/01/Chiens-et-chats-1.pdf"
+    }
+  ],
+  "zones": [],
+  "sources": [
+    {
+      "type": "arrete",
+      "url": "https://www.mesquer-quimiac.fr/wp-content/uploads/2021/06/2021-plage.pdf",
+      "titre": "Arrêté P/60/PM/2021, police des plages",
+      "date": "2021-04-13",
+      "extrait": "Art. 5 : chiens interdits, même en laisse, du 15 juin au 15 septembre."
+    },
+    {
+      "type": "mairie",
+      "url": "https://www.mesquer-quimiac.fr/wp-content/uploads/2018/01/Chiens-et-chats-1.pdf",
+      "titre": "Chiens et chats (arrêté du 25 mars 2005)",
+      "extrait": "Laisse obligatoire sur le territoire de la commune."
+    }
+  ],
+  "note": "L'arrêté de 2021 ne dit rien hors période ; la laisse vient de l'arrêté du 25 mars 2005, cité par le dépliant communal.",
+  "reluLe": "2026-12-24"
+}

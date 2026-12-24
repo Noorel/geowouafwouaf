@@ -1,0 +1,79 @@
+{
+  "insee": "85278",
+  "nom": "Saint-Vincent-sur-Jard",
+  "fiabilite": "indicatif",
+  "verifieLe": "2026-12-24",
+  "regles": [],
+  "zones": [
+    {
+      "nom": "Plages Clemenceau (STVIN03) et du Goulet (STVIN04)",
+      "plages": [
+        "FRG0585278M085343",
+        "r21599701"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "06-15",
+          "au": "09-15",
+          "de": "09:00",
+          "a": "20:00",
+          "source": "https://www.destination-vendeegrandlittoral.com/inspiration/escapades/escapade-avec-mon-chien-en-vendee-grand-littoral/"
+        },
+        {
+          "statut": "laisse",
+          "du": "06-15",
+          "au": "09-15",
+          "source": "https://www.destination-vendeegrandlittoral.com/inspiration/escapades/escapade-avec-mon-chien-en-vendee-grand-littoral/"
+        },
+        {
+          "statut": "autorise",
+          "source": "https://www.vendee-tourisme.com/plages-accessibles-aux-chiens-en-vendee"
+        }
+      ]
+    },
+    {
+      "nom": "Plages de Ragnette (STVIN01) et de Belesbat (STVIN02)",
+      "plages": [
+        "r21599703",
+        "r21599702"
+      ],
+      "regles": [
+        {
+          "statut": "laisse",
+          "du": "06-15",
+          "au": "09-15",
+          "source": "https://www.destination-vendeegrandlittoral.com/inspiration/escapades/escapade-avec-mon-chien-en-vendee-grand-littoral/"
+        },
+        {
+          "statut": "autorise",
+          "source": "https://www.vendee-tourisme.com/plages-accessibles-aux-chiens-en-vendee"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "type": "office-tourisme",
+      "url": "https://www.destination-vendeegrandlittoral.com/inspiration/escapades/escapade-avec-mon-chien-en-vendee-grand-littoral/",
+      "titre": "Destination Vendée Grand Littoral : escapade avec mon chien",
+      "date": "2026-09-30",
+      "extrait": "Interdits « de l'accès STVIN03 à ST VIN04 de 9h00 à 20h00 » ; en laisse de STVIN01 à STVIN02."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://www.destination-vendeegrandlittoral.com/pratique/foire-aux-questions/",
+      "titre": "Destination Vendée Grand Littoral : foire aux questions",
+      "extrait": "Du 15 juin au 15 septembre interdits partout ; sinon tolérés aux accès 1 et 2.",
+      "date": "2026-08-26"
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://www.vendee-tourisme.com/plages-accessibles-aux-chiens-en-vendee",
+      "titre": "Vendée Tourisme : plages accessibles aux chiens",
+      "date": "2026-08-03",
+      "extrait": "« Du 16 septembre au 14 juin : Tolérés sur toutes les plages de la commune »."
+    }
+  ],
+  "note": "Règle de la page « chiens » de l'office de tourisme, la plus récente (30/09/2026). Sa foire aux questions (26/08/2026) dit au contraire toutes les plages interdites du 15/06 au 15/09 : l'été, regarder le panneau sur place. Hors été, Vendée Tourisme (août 2026) dit les chiens tolérés sur toutes les plages, sans parler de laisse ; la foire aux questions ne cite que les accès 1 et 2 (Ragnette et Belesbat). Le site de la mairie décrit les plages sans parler des chiens. Arrêté non trouvé. Le tracé « Clemenceau » de la carte couvre presque tout le front de mer, Belesbat et Ragnette compris."
+}

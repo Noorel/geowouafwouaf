@@ -1,0 +1,49 @@
+{
+  "insee": "17219",
+  "nom": "Marennes-Hiers-Brouage",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [],
+  "zones": [
+    {
+      "nom": "Plage de Marennes (plage et cordon dunaire)",
+      "plages": [
+        "r7388117"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "source": "https://www.marenneshiersbrouage.fr/wp-content/uploads/2023/07/2023-183-Reglementant-la-police-et-lexploitation-de-la-plage-de-Marennes.pdf"
+        }
+      ]
+    },
+    {
+      "nom": "Abords du bassin de baignade (lagune)",
+      "plages": [],
+      "regles": [
+        {
+          "statut": "interdit",
+          "source": "https://www.marenneshiersbrouage.fr/ma-ville/marennes-plage/"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "type": "arrete",
+      "url": "https://www.marenneshiersbrouage.fr/wp-content/uploads/2023/07/2023-183-Reglementant-la-police-et-lexploitation-de-la-plage-de-Marennes.pdf",
+      "titre": "Arrêté 2023/183, police et exploitation de la plage de Marennes (art. 6)",
+      "date": "2023-06-28",
+      "extrait": "Sont interdits sur la plage et le cordon dunaire : les animaux même tenus en laisse"
+    },
+    {
+      "type": "mairie",
+      "url": "https://www.marenneshiersbrouage.fr/ma-ville/marennes-plage/",
+      "titre": "Mairie de Marennes-Hiers-Brouage, Marennes Plage",
+      "date": "2026-11-24",
+      "extrait": "« Les animaux sont interdits toute l'année autour du bassin de baignade. »"
+    }
+  ],
+  "note": "L'article 6 de l'arrêté vise la plage et le cordon dunaire, pas le bassin de baignade (lagune) ; la page de la mairie étend l'interdiction à ses abords."
+}

@@ -1,0 +1,74 @@
+{
+  "insee": "76217",
+  "nom": "Dieppe",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "interdit",
+      "du": "06-15",
+      "au": "09-15",
+      "source": "https://www.dieppe.fr/mes-activites/le-front-de-mer-1/la-baignade"
+    },
+    {
+      "statut": "laisse",
+      "source": "https://www.dieppe.fr/mon-cadre-de-vie/la-proprete/les-animaux-de-compagnie-en-ville"
+    }
+  ],
+  "zones": [
+    {
+      "nom": "Plage de Puys",
+      "plages": [
+        "w762970542"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "06-15",
+          "au": "09-15",
+          "source": "https://www.dieppe.fr/mes-activites/le-front-de-mer-1/la-baignade"
+        },
+        {
+          "statut": "laisse",
+          "source": "https://www.dieppe.fr/mon-cadre-de-vie/la-proprete/les-animaux-de-compagnie-en-ville"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "type": "mairie",
+      "url": "https://www.dieppe.fr/mes-activites/le-front-de-mer-1/la-baignade",
+      "titre": "Ville de Dieppe : la baignade",
+      "date": "2026-07-23",
+      "extrait": "« les chiens sont strictement interdits sur les plages de Dieppe et de Puys du 15 juin au 15 septembre »"
+    },
+    {
+      "type": "mairie",
+      "url": "https://www.dieppe.fr/mon-cadre-de-vie/la-proprete/les-animaux-de-compagnie-en-ville",
+      "titre": "Ville de Dieppe : les animaux de compagnie en ville",
+      "date": "2025-12-16",
+      "extrait": "Sur la plage : autorisés en laisse, déjections ramassées ; interdits du 15 juin au 15 septembre sur les galets et l'avant-plage sableuse."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://uk.dieppetourisme.com/discover/escape-along-the-beaches/dieppe-beach/",
+      "titre": "Dieppe-Maritime Tourisme (version anglaise)",
+      "extrait": "From June 15 to September 15, dogs are not allowed on the beach."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://uk.dieppetourisme.com/discover/escape-along-the-beaches/puys-beach/",
+      "titre": "Dieppe-Maritime Tourisme (version anglaise)",
+      "extrait": "Même règle pour la plage de Puys, laisse le reste de l'année."
+    },
+    {
+      "type": "autre",
+      "url": "https://www.tendanceouest.com/actualite-441591-pratique-quelles-sont-les-plages-de-seine-maritime-accessibles-avec-votre-chien",
+      "titre": "Tendance Ouest : plages de Seine-Maritime accessibles avec votre chien",
+      "date": "2026-08-07",
+      "extrait": "Dieppe et Puys : interdit du 15 juin au 15 septembre"
+    }
+  ],
+  "note": "Front de mer : pelouses de la plage interdites aux chiens toute l'année, sauf la pelouse Est (face aux rues de la Rade et Houard). Pages de la Ville lues dans un navigateur ; l'arrêté n'a pas été trouvé. Seconde lecture impossible sur dieppe.fr, qui ne s'affiche qu'avec JavaScript ; l'office de tourisme donne les mêmes dates et la laisse pour les deux plages."
+}

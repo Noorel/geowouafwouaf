@@ -1,0 +1,116 @@
+{
+  "insee": "22094",
+  "nom": "Lancieux",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "interdit",
+      "du": "06-01",
+      "au": "09-30",
+      "de": "10:00",
+      "a": "18:00",
+      "source": "https://www.dinardemeraudetourisme.com/experiences/en-amoureux/plages-autorisees-aux-chiens-sur-la-cote-demeraude/"
+    },
+    {
+      "statut": "autorise",
+      "source": "https://www.dinardemeraudetourisme.com/experiences/en-amoureux/plages-autorisees-aux-chiens-sur-la-cote-demeraude/"
+    }
+  ],
+  "zones": [
+    {
+      "nom": "Plage Saint-Sieu",
+      "plages": [
+        "w385324966"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "06-01",
+          "au": "09-30",
+          "source": "https://www.mairie-lancieux.fr/fichiers/arrete-municipal-chiens-sur-plages-lanciieux-1-.pdf"
+        },
+        {
+          "statut": "autorise",
+          "source": "https://www.tourismebretagne.com/offres/plage-de-saint-sieu-lancieux-fr-2014723/"
+        }
+      ]
+    },
+    {
+      "nom": "Plage de la Roche Morin",
+      "plages": [
+        "w385638384"
+      ],
+      "regles": [
+        {
+          "statut": "laisse",
+          "source": "https://www.dinardemeraudetourisme.com/experiences/en-amoureux/plages-autorisees-aux-chiens-sur-la-cote-demeraude/"
+        }
+      ]
+    },
+    {
+      "nom": "Plage du Rieul, partie sud (à droite de la rue du Rieul jusqu'à la digue de Rochegoude)",
+      "plages": [
+        "w682537711"
+      ],
+      "regles": [
+        {
+          "statut": "laisse",
+          "source": "https://www.dinardemeraudetourisme.com/experiences/en-amoureux/plages-autorisees-aux-chiens-sur-la-cote-demeraude/"
+        }
+      ],
+      "partielle": true,
+      "entre": [
+        [
+          -2.142645,
+          48.61186
+        ],
+        [
+          -2.13494,
+          48.60868
+        ]
+      ],
+      "repere": "Du bout de la rue du Rieul à la fin du sable, vers le sud ; la digue de Rochegoude est plus loin, 800 m en amont"
+    }
+  ],
+  "sources": [
+    {
+      "type": "arrete",
+      "url": "https://www.mairie-lancieux.fr/fichiers/arrete-municipal-chiens-sur-plages-lanciieux-1-.pdf",
+      "titre": "Arrêté n° 2026/017, chiens sur les plages (affiche)",
+      "date": "2026",
+      "extrait": "Saint-Sieu interdit 1/06-30/09 ; autres plages avant 10h et après 18h, hors Roche Morin et Rieul sud."
+    },
+    {
+      "type": "mairie",
+      "url": "https://www.mairie-lancieux.fr/cadre-de-vie-c128.html",
+      "titre": "Mairie de Lancieux, cadre de vie"
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://www.cotesdarmor.com/fr/fiche/equipements-de-loisirs/plage-de-la-roche-morin-lancieux_TFOLOIBRE035V51WTD1/",
+      "titre": "Côtes d'Armor Tourisme, plage de la Roche Morin",
+      "extrait": "Animaux autorisés toute l'année."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://www.cotesdarmor.com/fr/fiche/equipements-de-loisirs/plage-du-rieul-lancieux_TFOLOIBRE035V51IRD1/",
+      "titre": "Côtes d'Armor Tourisme, plage du Rieul",
+      "extrait": "Seconde partie de la plage autorisée toute l'année."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://www.dinardemeraudetourisme.com/experiences/en-amoureux/plages-autorisees-aux-chiens-sur-la-cote-demeraude/",
+      "titre": "Dinard Émeraude Tourisme, plages autorisées aux chiens (été 2026)",
+      "extrait": "Lancieux : 1/06-30/09 avant 10h et après 18h ; le reste de l'année sans restriction d'horaires"
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://www.tourismebretagne.com/offres/plage-de-saint-sieu-lancieux-fr-2014723/",
+      "titre": "Tourisme Bretagne, plage de Saint-Sieu",
+      "extrait": "Animaux autorisés du 1er octobre au 31 mai"
+    }
+  ],
+  "note": "L'affiche de l'arrêté ne date pas la restriction « avant 10 h et après 18 h » ; Dinard Émeraude Tourisme la situe du 1er juin au 30 septembre (Islet, Cerisaie, Buglais, Rocher). Il dit la plage des Briantais non autorisée en été, alors que l'arrêté l'admet avant 10 h et après 18 h comme les autres. Roche Morin et partie sud du Rieul : admis toute l'année, en laisse selon l'office. Ramassage obligatoire.",
+  "reluLe": "2026-12-24"
+}

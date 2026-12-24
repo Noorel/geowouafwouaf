@@ -1,0 +1,37 @@
+{
+  "insee": "44136",
+  "nom": "Préfailles",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "interdit",
+      "du": "03-15",
+      "au": "11-15",
+      "source": "https://www.prefailles.fr/medias/2026/09/Arrete-215-26-Police-des-plage-et-de-la-baignade-Annee-2026.pdf"
+    },
+    {
+      "statut": "laisse",
+      "source": "https://www.prefailles.fr/medias/2026/09/Arrete-298-26-Reglementation-de-la-circulation-des-chiens-et-autres-animaux-domestiques-sur-lensemble-du-territoire-communal-de-Prefailles.pdf"
+    }
+  ],
+  "zones": [],
+  "sources": [
+    {
+      "type": "arrete",
+      "url": "https://www.prefailles.fr/medias/2026/09/Arrete-215-26-Police-des-plage-et-de-la-baignade-Annee-2026.pdf",
+      "titre": "Arrêté 215/26, police des plages 2026",
+      "date": "2026-06-24",
+      "extrait": "Art. 5 : plages interdites aux chiens du 15 mars au 15 novembre."
+    },
+    {
+      "type": "arrete",
+      "url": "https://www.prefailles.fr/medias/2026/09/Arrete-298-26-Reglementation-de-la-circulation-des-chiens-et-autres-animaux-domestiques-sur-lensemble-du-territoire-communal-de-Prefailles.pdf",
+      "titre": "Arrêté 298/26, circulation des chiens",
+      "date": "2026-09-17",
+      "extrait": "Laisse en tout temps et en tout lieu, y compris les plages."
+    }
+  ],
+  "note": "Remplace l'arrêté 24/15 (les fiches « 1er juin-30 septembre » sont dépassées). L'arrêté 215/26 est intitulé « Année 2026 » : à revérifier en 2027."
+}

@@ -1,0 +1,39 @@
+{
+  "insee": "50081",
+  "nom": "Bréville-sur-Mer",
+  "fiabilite": "indicatif",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "interdit",
+      "du": "07-01",
+      "au": "08-31",
+      "de": "00:00",
+      "a": "18:30",
+      "source": "https://www.tourisme-granville-terre-mer.com/sejourner/a-faire-sur-place/voyagez-malin-avec-votre-chien/"
+    },
+    {
+      "statut": "autorise",
+      "source": "https://www.tourisme-granville-terre-mer.com/sejourner/a-faire-sur-place/voyagez-malin-avec-votre-chien/"
+    }
+  ],
+  "zones": [],
+  "sources": [
+    {
+      "type": "office-tourisme",
+      "url": "https://www.tourisme-granville-terre-mer.com/sejourner/a-faire-sur-place/voyagez-malin-avec-votre-chien/",
+      "titre": "Voyagez malin avec votre chien (Granville Terre et Mer)",
+      "date": "2026-09-17",
+      "extrait": "Autorisés du 1er/09 au 30/06, et à partir de 18h30 du 1er/07 au 31/08"
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://www.tourisme-granville-terre-mer.com/app/uploads/granville/2025/03/destination-guide-2025.pdf",
+      "titre": "Granville Terre et Mer, Destination Guide 2025",
+      "date": "2025",
+      "extrait": "Bréville : autorisés du 16/09 au 14/06 ; dune toute l’année en laisse."
+    }
+  ],
+  "note": "Seconde lecture : dates corrigées selon la page de l'office la plus récente (2026) ; le guide 2025 donnait 16/09 au 14/06. La source n'écrit que les périodes autorisées : l'interdiction du reste du temps en est déduite. Le guide 2025 ajoute que la dune est permise toute l'année en laisse. Le tracé « Plage de Donville » déborde au sud sur Donville-les-Bains, qui a ses propres règles. Aucun arrêté municipal lu."
+}

@@ -1,0 +1,59 @@
+{
+  "insee": "44135",
+  "nom": "Le Pouliguen",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "interdit",
+      "du": "06-30",
+      "au": "09-15",
+      "de": "09:00",
+      "a": "21:00",
+      "source": "https://www.lepouliguen.fr/wp-content/uploads/2026/07/276-arrete-port-et-plage.pdf"
+    },
+    {
+      "statut": "autorise",
+      "implicite": true,
+      "source": "https://www.lepouliguen.fr/wp-content/uploads/2026/07/276-arrete-port-et-plage.pdf"
+    }
+  ],
+  "zones": [
+    {
+      "nom": "Plage du Nau",
+      "plages": [
+        "w230361720"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "06-30",
+          "au": "09-15",
+          "source": "https://www.lepouliguen.fr/wp-content/uploads/2026/07/276-arrete-port-et-plage.pdf"
+        },
+        {
+          "statut": "autorise",
+          "implicite": true,
+          "source": "https://www.lepouliguen.fr/wp-content/uploads/2026/07/276-arrete-port-et-plage.pdf"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "type": "arrete",
+      "url": "https://www.lepouliguen.fr/wp-content/uploads/2026/07/276-arrete-port-et-plage.pdf",
+      "titre": "Arrêté 2026/04/276/PM, police du port, des plages et du sentier côtier",
+      "date": "2026-04-28",
+      "extrait": "Art. 8 : du 30/06 au 15/09, Nau interdite ; autres plages et criques interdites 9h-21h."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://tourisme-loireatlantique.com/destinations/decouvrez-la-liste-des-plages-autorisees-aux-chiens-en-loire-atlantique/",
+      "titre": "Loire-Atlantique Tourisme : plages autorisées aux chiens",
+      "extrait": "Du 15 septembre au 29 juin, toutes les plages autorisées sans restriction horaire.",
+      "date": "2025-06-27"
+    }
+  ],
+  "note": "L'arrêté renvoie à l'arrêté 2026/06/407/PM (animaux sur l'espace public), non trouvé : une obligation de laisse est possible. Hors saison, l'arrêté 276 est muet ; l'office de tourisme (27/06/2025) dit les plages autorisées sans restriction horaire."
+}

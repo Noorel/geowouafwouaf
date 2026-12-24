@@ -1,0 +1,31 @@
+{
+  "insee": "14492",
+  "nom": "Pennedepie",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "laisse",
+      "source": "https://www.mairiepennedepie.fr/wp-content/uploads/2025/08/2025-16-Arrete-Police-et-Securite-Plage.pdf"
+    }
+  ],
+  "zones": [],
+  "sources": [
+    {
+      "type": "arrete",
+      "url": "https://www.mairiepennedepie.fr/wp-content/uploads/2025/08/2025-16-Arrete-Police-et-Securite-Plage.pdf",
+      "titre": "Arrêté municipal 2025/16, police et sécurité de la plage, art. 2",
+      "date": "2025-07-23",
+      "extrait": "Plage classée Natura 2000 : « les animaux devront être tenus en laisse »."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://www.trouvillesurmer.org/plage-chien-trouville-sur-mer-cote-fleurie/",
+      "titre": "Office de tourisme de Trouville-sur-Mer : où promener son chien sur la Côte Fleurie",
+      "date": "2026-09-03",
+      "extrait": "Pennedepie : chiens en laisse admis toute l'année, matin, midi et soir."
+    }
+  ],
+  "note": "L'arrêté 2025/16 abroge les précédents, dont le 2025/13 du 9 juillet 2025 (même obligation de laisse)."
+}

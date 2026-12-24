@@ -1,0 +1,32 @@
+{
+ "insee": "2B020",
+ "nom": "Aregno",
+ "fiabilite": "indicatif",
+ "verifieLe": "2026-12-24",
+ "reluLe": "2026-12-24",
+ "regles": [],
+ "zones": [
+  {
+   "nom": "Plage d'Algajola - Aregno",
+   "plages": [
+    "w159630740"
+   ],
+   "regles": [
+    {
+     "statut": "laisse",
+     "source": "https://balagne-corsica.com/decouvrir-la-balagne/mer-et-plages/algajola-cote-plage/"
+    }
+   ],
+   "note": "Aucune période ni horaire indiqués par la source ; arrêté municipal non lu."
+  }
+ ],
+ "sources": [
+  {
+   "type": "office-tourisme",
+   "url": "https://balagne-corsica.com/decouvrir-la-balagne/mer-et-plages/algajola-cote-plage/",
+   "titre": "Algajola côté plage (office de tourisme, page non datée)",
+   "extrait": "Les animaux en laisse sont tolérés sur la plage."
+  }
+ ],
+ "note": "Recherche du site de la mairie (24/12/2026) : site officiel mairie-aregno.corsica : page des arrêtés sans document, bulletins 2021 à 2026 lus, rien sur les chiens."
+}

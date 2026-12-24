@@ -1,0 +1,34 @@
+{
+ "insee": "17190",
+ "nom": "L'Houmeau",
+ "fiabilite": "indicatif",
+ "verifieLe": "2026-12-24",
+ "regles": [],
+ "zones": [
+  {
+   "nom": "Plage de Pampin",
+   "plages": [
+    "w393821076"
+   ],
+   "regles": [
+    {
+     "statut": "laisse",
+     "du": "11-01",
+     "au": "05-31",
+     "source": "https://www.infiniment-charentes.com/fiche-sit/plage-de-pampin-lhoumeau-5700197"
+    }
+   ],
+   "note": "Rattachée par la position publiée, à environ 150 m de « La Plage »."
+  }
+ ],
+ "sources": [
+  {
+   "type": "office-tourisme",
+   "url": "https://www.infiniment-charentes.com/fiche-sit/plage-de-pampin-lhoumeau-5700197",
+   "titre": "Infiniment Charentes : plage de Pampin",
+   "extrait": "Plage autorisée aux chiens, tenus en laisse, du 1er novembre au 31 mai."
+  }
+ ],
+ "note": "La source ne dit rien du 1er juin au 31 octobre ; une interdiction est probable mais non écrite, donc non codée. Arrêté municipal non trouvé.",
+ "reluLe": "2026-12-24"
+}

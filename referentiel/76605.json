@@ -1,0 +1,52 @@
+{
+  "insee": "76605",
+  "nom": "Sainte-Marguerite-sur-Mer",
+  "fiabilite": "indicatif",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [],
+  "zones": [
+    {
+      "nom": "Plage de Sainte-Marguerite",
+      "plages": [
+        "w224082377"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "06-16",
+          "au": "09-14",
+          "source": "https://uk.dieppetourisme.com/discover/escape-along-the-beaches/sainte-marguerite-sur-mer-beach/"
+        },
+        {
+          "statut": "laisse",
+          "source": "https://uk.dieppetourisme.com/discover/escape-along-the-beaches/sainte-marguerite-sur-mer-beach/"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "type": "arrete",
+      "url": "https://www.ste-marguerite-sur-mer.fr/wp-content/uploads/2023/04/AR11.pdf",
+      "titre": "Mairie de Sainte-Marguerite-sur-Mer : arrêté n° 2023/11, balisage de la plage",
+      "date": "2023-03-29",
+      "extrait": "Art. 10 : « Les animaux sont interdits sur la plage » ; art. 8 : seulement quand le balisage est en place."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://uk.dieppetourisme.com/discover/escape-along-the-beaches/sainte-marguerite-sur-mer-beach/",
+      "titre": "Dieppe-Maritime Tourisme (version anglaise)",
+      "extrait": "On the beach, leashed dogs are permitted only from September 15 to June 15.",
+      "date": "2024-11-26"
+    },
+    {
+      "type": "autre",
+      "url": "https://www.tendanceouest.com/actualite-441591-pratique-quelles-sont-les-plages-de-seine-maritime-accessibles-avec-votre-chien",
+      "titre": "Tendance Ouest : plages de Seine-Maritime accessibles avec votre chien",
+      "date": "2026-08-07",
+      "extrait": "Sainte-Marguerite : autorisé en laisse toute l'année"
+    }
+  ],
+  "note": "L'arrêté n° 2023/11 interdit les animaux sur la plage quand le balisage de baignade est en place, sans donner de dates ; aucun arrêté plus récent trouvé sur le site de la mairie. Les dates viennent de l'office de tourisme (page mise à jour en novembre 2024) : le 15 juin et le 15 septembre sont des jours admis. La presse locale (Tendance Ouest, août 2026) dit les chiens admis en laisse toute l'année, ce que l'arrêté contredit pour l'été. La portion est (w224082603, vers Vasterival) n'est pas rattachée."
+}

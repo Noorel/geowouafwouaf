@@ -1,0 +1,23 @@
+{
+  "insee": "22377",
+  "nom": "Tréveneuc",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "interdit",
+      "source": "https://www.treveneuc.fr/fr/rb/588694/plages-de-treveneuc"
+    }
+  ],
+  "zones": [],
+  "sources": [
+    {
+      "type": "mairie",
+      "url": "https://www.treveneuc.fr/fr/rb/588694/plages-de-treveneuc",
+      "titre": "Plages de Tréveneuc (site de la commune)",
+      "extrait": "« les chiens ne sont pas admis sur les plages »"
+    }
+  ],
+  "note": "Page de la mairie sans date ni période ; elle ajoute que les chiens sont tenus en laisse sur le territoire communal. Arrêté non trouvé."
+}

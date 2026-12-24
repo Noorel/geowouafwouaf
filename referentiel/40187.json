@@ -1,0 +1,124 @@
+{
+  "insee": "40187",
+  "nom": "Moliets-et-Maa",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "laisse",
+      "source": "https://www.mairiedemoliets.fr/vivre/la-divagation-des-animaux/la-divagation-des-chiens"
+    }
+  ],
+  "zones": [
+    {
+      "nom": "Plage des Chênes-Lièges",
+      "plages": [
+        "w112619456"
+      ],
+      "regles": [
+        {
+          "statut": "laisse",
+          "source": "https://www.mairiedemoliets.fr/vivre/la-divagation-des-animaux/la-divagation-des-chiens"
+        }
+      ]
+    },
+    {
+      "nom": "Plage centrale, hors zones surveillées et hors secteur du poste de secours au courant d'Huchet",
+      "plages": [],
+      "partielle": true,
+      "regles": [
+        {
+          "statut": "laisse",
+          "source": "https://www.mairiedemoliets.fr/decouvrir/nature/les-plages"
+        }
+      ]
+    },
+    {
+      "nom": "Plage centrale : zones surveillées",
+      "plages": [
+        "w234222592"
+      ],
+      "partielle": true,
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "05-01",
+          "au": "09-30",
+          "condition": "Dans la zone surveillée, pendant la surveillance (dates et heures fixées chaque année).",
+          "source": "https://www.mairiedemoliets.fr/decouvrir/nature/les-plages"
+        },
+        {
+          "statut": "laisse",
+          "source": "https://www.mairiedemoliets.fr/vivre/la-divagation-des-animaux/la-divagation-des-chiens"
+        }
+      ],
+      "note": "La mairie n'accepte les animaux, en laisse, qu'en dehors des zones surveillées. Limites non publiées."
+    },
+    {
+      "nom": "Plage centrale : entre le poste de secours et l'embouchure du courant d'Huchet",
+      "plages": [
+        "w234222592"
+      ],
+      "partielle": true,
+      "regles": [
+        {
+          "statut": "interdit",
+          "source": "https://www.tourismelandes.com/loisir/plage-centrale-de-moliets-et-maa-loiaqu04001ytaoq/"
+        }
+      ],
+      "entre": [
+        [
+          -1.393364,
+          43.852873
+        ],
+        [
+          -1.391854,
+          43.858387
+        ]
+      ],
+      "repere": "Du poste de secours (OpenStreetMap) à l'embouchure du courant d'Huchet, qui se déplace (OpenStreetMap)"
+    }
+  ],
+  "sources": [
+    {
+      "type": "arrete",
+      "url": "https://www.mairiedemoliets.fr/vivre/la-divagation-des-animaux/la-divagation-des-chiens",
+      "titre": "Arrêté municipal 2023-67, circulation et divagation des chiens (texte publié par la mairie)",
+      "date": "2023-11-15",
+      "extrait": "Art. 2 : tous les chiens circulant sur la plage doivent être tenus en laisse."
+    },
+    {
+      "type": "mairie",
+      "url": "https://www.mairiedemoliets.fr/decouvrir/nature/les-plages",
+      "titre": "Mairie de Moliets-et-Maâ : les plages",
+      "extrait": "Plage centrale : animaux tenus en laisse, en dehors des zones surveillées."
+    },
+    {
+      "type": "mairie",
+      "url": "https://www.mairiedemoliets.fr/vie-municipale2/securite/surveillance-des-plages",
+      "titre": "Mairie de Moliets-et-Maâ : surveillance des plages",
+      "date": "2025-11-19",
+      "extrait": "Horaires 2025 de la plage centrale et des Chênes-Lièges ; rien sur les chiens."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://www.landesatlantiquesud.com/top-6-des-plages-autorisees-aux-chiens-dans-les-landes/",
+      "titre": "Office de tourisme Landes Atlantique Sud",
+      "extrait": "Chênes-Lièges et Centrale : tenus en laisse."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://www.tourismelandes.com/loisir/plage-centrale-de-moliets-et-maa-loiaqu04001ytaoq/",
+      "titre": "Tourisme Landes : plage centrale de Moliets",
+      "extrait": "En laisse, interdits entre le poste de secours et l'embouchure du courant."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://www.tourismelandes.com/idees-de-voyage/selon-vos-envies/avec-son-chien-dans-les-landes/les-plages-autorisees-aux-chiens-dans-les-landes/",
+      "titre": "Tourisme Landes : les plages autorisées aux chiens",
+      "extrait": "Centrale et Chênes-Lièges listées parmi les plages autorisées."
+    }
+  ],
+  "note": "L'arrêté 2023-67 impose la laisse sur la plage, sans période. La page de la mairie limite l'accès de la plage centrale aux secteurs hors zones surveillées (surveillance de mai à septembre), dont les limites ne sont pas données : elle est notée comme condition. Arrêté de baignade non trouvé. L'interdiction vers le courant d'Huchet vient de l'office de tourisme. La réserve naturelle du courant d'Huchet a sa propre réglementation."
+}

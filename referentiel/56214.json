@@ -1,0 +1,43 @@
+{
+  "insee": "56214",
+  "nom": "Saint-Gildas-de-Rhuys",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "interdit",
+      "du": "04-15",
+      "au": "09-15",
+      "source": "https://www.saint-gildas-de-rhuys.fr/wp-content/uploads/2024/07/AM-PM-2026-49.pdf"
+    },
+    {
+      "statut": "laisse",
+      "source": "https://www.saint-gildas-de-rhuys.fr/wp-content/uploads/2024/07/AM-PM-2026-49.pdf"
+    }
+  ],
+  "zones": [],
+  "sources": [
+    {
+      "type": "arrete",
+      "url": "https://www.saint-gildas-de-rhuys.fr/wp-content/uploads/2024/07/AM-PM-2026-49.pdf",
+      "titre": "Arrêté PM/2026/49, zones de baignade et plages de Saint-Gildas-de-Rhuys",
+      "date": "2026-05-12",
+      "extrait": "Chiens interdits, même en laisse, du 15 avril au 15 septembre ; hors période, tolérés en laisse."
+    },
+    {
+      "type": "mairie",
+      "url": "https://www.saint-gildas-de-rhuys.fr/annuaire/plage-du-goh-velin/",
+      "titre": "Mairie de Saint-Gildas-de-Rhuys : plage du Goh Velin",
+      "extrait": "« Animaux non autorisés », sans période."
+    },
+    {
+      "type": "autre",
+      "url": "https://www.parc-golfe-morbihan.bzh/medias/2023/12/PNRGM_Bilan_GCI_2023.pdf",
+      "titre": "Parc naturel régional du Golfe du Morbihan : bilan Gravelot à collier interrompu 2023",
+      "date": "2023",
+      "extrait": "Arrêtés sur les chiens : accès interdit toute l'année, « comme la plage des Govelins »."
+    }
+  ],
+  "note": "L'arrêté de 2026 vise toutes les plages de la commune. Il l'emporte sur l'arrêté du 9 juin 1992, encore en ligne, qui interdisait les animaux sans période, et sur le bilan 2023 du parc naturel régional, qui disait le Goh Velin (Govelins) interdit toute l'année. Les pages de la mairie sur chaque plage indiquent encore « Animaux non autorisés », sans période."
+}

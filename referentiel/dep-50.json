@@ -1,0 +1,15 @@
+{
+  "dep": "50",
+  "verifieLe": "2026-12-24",
+  "regles": [],
+  "sources": [
+    {
+      "type": "prefecture",
+      "url": "https://www.manche.gouv.fr/contenu/telechargement/55358/431954/file/Elements_reglementaires_sanctions.pdf",
+      "titre": "Éléments réglementaires et sanctions relatifs aux animaux errants (Manche)",
+      "date": "2023-02",
+      "extrait": "Document général sur la divagation ; aucune règle visant les plages."
+    }
+  ],
+  "note": "Aucun arrêté préfectoral ni article du règlement sanitaire départemental visant les chiens sur les plages trouvé. Les règles relèvent des maires."
+}

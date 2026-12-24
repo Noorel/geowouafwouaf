@@ -1,0 +1,75 @@
+{
+  "insee": "17329",
+  "nom": "Saint-Froult",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [],
+  "zones": [
+    {
+      "nom": "Plage de Saint-Froult",
+      "plages": [
+        "w1006229739"
+      ],
+      "regles": [
+        {
+          "statut": "laisse",
+          "source": "https://www.stfroult.fr/wp-content/uploads/2025/04/Arrete-municipal-09-2015-_-Reglementation-du-site-naturel-protege-de-Plaisance.pdf"
+        }
+      ]
+    },
+    {
+      "nom": "Sud de la plage de Saint-Froult, en réserve intégrale",
+      "plages": [],
+      "partielle": true,
+      "regles": [
+        {
+          "statut": "interdit",
+          "source": "https://www.stfroult.fr/tourisme/plage-plaisance/"
+        }
+      ],
+      "note": "Accès interdit à tous, par la terre comme par la mer. Limite exacte non précisée par la mairie ; la plage dessinée sur la carte s'arrête juste au nord de la réserve naturelle (périmètre IGN/INPN)."
+    },
+    {
+      "nom": "Domaine continental du site naturel protégé de Plaisance (Conservatoire du littoral)",
+      "plages": [],
+      "partielle": true,
+      "regles": [
+        {
+          "statut": "interdit",
+          "source": "https://www.stfroult.fr/wp-content/uploads/2025/04/Arrete-municipal-09-2015-_-Reglementation-du-site-naturel-protege-de-Plaisance.pdf"
+        }
+      ],
+      "note": "Chiens interdits même en laisse. L'accès aux digues et aux dunes est fermé à tous (art. 3) ; la mairie excepte la digue de Montportail."
+    }
+  ],
+  "sources": [
+    {
+      "type": "arrete",
+      "url": "https://www.stfroult.fr/wp-content/uploads/2025/04/Arrete-municipal-09-2015-_-Reglementation-du-site-naturel-protege-de-Plaisance.pdf",
+      "titre": "Arrêté municipal n° 09/2015, site naturel protégé de Plaisance, art. 6",
+      "date": "2015-06-15",
+      "extrait": "« Les chiens, tenus en laisse, sont autorisés sur le domaine public maritime. »"
+    },
+    {
+      "type": "mairie",
+      "url": "https://www.stfroult.fr/tourisme/plage-plaisance/",
+      "titre": "Mairie de Saint-Froult : plage Plaisance",
+      "extrait": "Chiens acceptés, obligatoirement en laisse toute l'année ; sud de la plage en réserve intégrale, accès interdit."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://www.rochefort-ocean.com/organiser/activites/bouger/plage-de-saint-froult-243038",
+      "titre": "Rochefort Océan, plage de Saint-Froult",
+      "extrait": "Chiens obligatoirement en laisse toute l'année"
+    },
+    {
+      "type": "autre",
+      "url": "https://plan-gestion.parc-marin-gironde-pertuis.fr/drupal/sites/default/files/2022-09/Rapport_facteurs_influence_GCI_PNM_EGMP_LPO_2022.pdf",
+      "titre": "Parc naturel marin / LPO : réglementation communale des chiens (2021)",
+      "date": "2022",
+      "extrait": "Arrêté de 2015 : interdit sur le domaine continental, en laisse sur le domaine public maritime."
+    }
+  ],
+  "note": "Arrêté municipal de 2015 lu en entier, publié sur le site de la mairie, qui confirme la laisse toute l'année ; l'arrêté n° 11/2019 ne le modifie que pour les chevaux. Plage bordant la réserve naturelle de Moëze-Oléron. Seconde lecture : arrêtés de 2015 et 2019 et page de la mairie relus, règles confirmées."
+}

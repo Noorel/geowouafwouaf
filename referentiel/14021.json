@@ -1,0 +1,30 @@
+{
+ "insee": "14021",
+ "nom": "Arromanches-les-Bains",
+ "fiabilite": "indicatif",
+ "verifieLe": "2026-12-24",
+ "regles": [
+  {
+   "statut": "interdit",
+   "condition": "période non précisée ; d'autres guides limitent l'interdiction à la zone de baignade surveillée",
+   "source": "https://www.normandie-tourisme.fr/activite/plage-darromanches/"
+  }
+ ],
+ "zones": [],
+ "sources": [
+  {
+   "type": "office-tourisme",
+   "url": "https://www.normandie-tourisme.fr/activite/plage-darromanches/",
+   "titre": "Normandie Tourisme : plage d'Arromanches",
+   "extrait": "« les animaux sont interdits sur la plage » (page à jour de la saison 2026)."
+  },
+  {
+   "type": "office-tourisme",
+   "url": "https://en.normandie-tourisme.fr/the-d-day-landing-beaches-with-a-dog/",
+   "titre": "Normandie Tourisme : The D-Day Landing Beaches with a dog",
+   "extrait": "« No dogs allowed on the beach » (chiens interdits sur la plage)."
+  }
+ ],
+ "note": "Le comité régional interdit toute la plage, sans période. Gîtes de France Calvados et un blog ne citent que la zone de baignade surveillée (du 4 juillet au 28 août en 2026). Arrêté municipal non trouvé.",
+ "reluLe": "2026-12-24"
+}

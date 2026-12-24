@@ -1,0 +1,36 @@
+{
+ "insee": "80039",
+ "nom": "Ault",
+ "fiabilite": "indicatif",
+ "verifieLe": "2026-12-24",
+ "regles": [
+  {
+   "statut": "interdit",
+   "source": "https://www.destination-letreport-mers.fr/app/uploads/le-treport/2026/07/2026.-Je-voyage-avec-mon-chien.pdf"
+  }
+ ],
+ "zones": [
+  {
+   "nom": "Esplanade d'Ault-Onival",
+   "plages": [],
+   "regles": [
+    {
+     "statut": "laisse",
+     "source": "https://www.destination-letreport-mers.fr/app/uploads/le-treport/2026/07/2026.-Je-voyage-avec-mon-chien.pdf"
+    }
+   ],
+   "note": "Promenade : seul endroit où le guide tolère les chiens."
+  }
+ ],
+ "sources": [
+  {
+   "type": "office-tourisme",
+   "url": "https://www.destination-letreport-mers.fr/app/uploads/le-treport/2026/07/2026.-Je-voyage-avec-mon-chien.pdf",
+   "titre": "Guide Je voyage avec mon chien (Destination Le Tréport-Mers)",
+   "date": "2026",
+   "extrait": "Ault-Onival : interdits sur l'estran, tolérés en laisse sur l'esplanade."
+  }
+ ],
+ "note": "Source secondaire seulement, aucun arrêté municipal trouvé. ",
+ "reluLe": "2026-12-24"
+}

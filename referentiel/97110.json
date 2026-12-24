@@ -1,0 +1,53 @@
+{
+ "insee": "97110",
+ "nom": "La Désirade",
+ "fiabilite": "verifie",
+ "verifieLe": "2026-12-24",
+ "regles": [
+  {
+   "statut": "interdit",
+   "source": "https://www.mairie-ladesirade.fr/tourisme-tourism/les-renseignements-utiles/article/les-animaux-domestiques"
+  }
+ ],
+ "zones": [
+  {
+   "nom": "Îles de la Petite Terre (réserve naturelle)",
+   "plages": [
+    "n5787504731",
+    "r4180066",
+    "r4180067",
+    "r4180068",
+    "r4180229",
+    "r4180230",
+    "r4180231",
+    "r4180232",
+    "r4180233"
+   ],
+   "regles": [
+    {
+     "statut": "interdit",
+     "source": "https://aida.ineris.fr/node/34672/printable/pdf"
+    }
+   ],
+   "note": "Interdiction d'introduire des animaux, sauf autorisation préfectorale (décret n° 98-801, art. 5)."
+  }
+ ],
+ "sources": [
+  {
+   "type": "mairie",
+   "url": "https://www.mairie-ladesirade.fr/tourisme-tourism/les-renseignements-utiles/article/les-animaux-domestiques",
+   "titre": "Mairie de La Désirade, « Les animaux domestiques »",
+   "extrait": "Animaux domestiques : « Ils sont interdits sur les plages communales. »",
+   "date": "2016-06-14"
+  },
+  {
+   "type": "arrete",
+   "url": "https://aida.ineris.fr/node/34672/printable/pdf",
+   "titre": "Décret n° 98-801 du 3 septembre 1998 portant création de la réserve naturelle des îles de la Petite Terre",
+   "date": "1998-09-03",
+   "extrait": "Il est interdit d'introduire à l'intérieur de la réserve des animaux, sauf autorisation préfectorale."
+  }
+ ],
+ "note": "Page de la mairie modifiée en 2016 d'après ses métadonnées ; aucun arrêté cité.",
+ "reluLe": "2026-12-24"
+}

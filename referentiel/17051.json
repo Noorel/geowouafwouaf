@@ -1,0 +1,78 @@
+{
+  "insee": "17051",
+  "nom": "Le Bois-Plage-en-Ré",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "interdit",
+      "du": "06-01",
+      "au": "09-30",
+      "source": "https://www.leboisplage.com/medias/2025/06/Arrete-reglementant-baignade-et-activites-littorales-2025.pdf"
+    },
+    {
+      "statut": "laisse",
+      "source": "https://www.leboisplage.com/medias/2025/06/Arrete-reglementant-baignade-et-activites-littorales-2025.pdf"
+    }
+  ],
+  "zones": [
+    {
+      "nom": "Plage des Gouillauds, entre les Grenettes et Gros Jonc",
+      "plages": [
+        "w194912874"
+      ],
+      "regles": [
+        {
+          "statut": "laisse",
+          "source": "https://www.leboisplage.com/medias/2025/06/Arrete-reglementant-baignade-et-activites-littorales-2025.pdf"
+        }
+      ],
+      "note": "Admis en laisse toute l'année. Selon l'arrêté, cette plage commence 100 m à l'est de l'entrée de la plage de Gros-Jonc (limite donnée à propos des chevaux, art. 30 B) et va vers les Grenettes jusqu'à la limite de Sainte-Marie-de-Ré : toute la plage que la carte nomme « Gros Jonc » en fait partie."
+    },
+    {
+      "nom": "Plage des Gouillauds, début, à partir de 100 m à l'est de l'entrée de la plage de Gros-Jonc",
+      "plages": [
+        "w1497408061"
+      ],
+      "partielle": true,
+      "regles": [
+        {
+          "statut": "laisse",
+          "source": "https://www.leboisplage.com/medias/2025/06/Arrete-reglementant-baignade-et-activites-littorales-2025.pdf"
+        }
+      ],
+      "note": "D'après le plan annexé à l'arrêté, l'entrée de Gros-Jonc se trouve sur la plage que la carte nomme « Petit Sergent » : son extrémité est appartient donc déjà aux Gouillauds. Admis en laisse toute l'année."
+    },
+    {
+      "nom": "Plage du Petit Sergent, à droite en arrivant, derrière l'épi rocheux",
+      "plages": [
+        "w194912873"
+      ],
+      "regles": [
+        {
+          "statut": "laisse",
+          "source": "https://www.leboisplage.com/medias/2025/06/Arrete-reglementant-baignade-et-activites-littorales-2025.pdf"
+        }
+      ],
+      "partielle": true,
+      "note": "C'est la « plage des Batteries » de l'arrêté : à l'ouest de l'épi rocheux du Petit-Sergent (art. 17 et 20), jusqu'à la limite de La Couarde-sur-Mer. Admis en laisse toute l'année. L'épi comme point de départ exact vient de l'office de tourisme et de l'article 20 (pêche)."
+    }
+  ],
+  "sources": [
+    {
+      "type": "arrete",
+      "url": "https://www.leboisplage.com/medias/2025/06/Arrete-reglementant-baignade-et-activites-littorales-2025.pdf",
+      "titre": "Arrêté municipal n°116/2025, baignade et activités littorales (art. 30)",
+      "date": "2025-03-19",
+      "extrait": "1er juin-30 septembre : en laisse uniquement plages des Gouillauds et des Batteries ; sinon laisse partout."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://www.iledere.com/sinformer/informations-utiles-et-pratiques/chiens-sur-les-plages/",
+      "titre": "Chiens sur les plages, Destination Île de Ré",
+      "extrait": "Règles village par village."
+    }
+  ],
+  "note": "PDF scanné lu par OCR. L'arrêté remplace celui de 2024 ; la mairie dit l'éditer chaque année, mais aucun arrêté de 2026 n'a été trouvé en ligne. L'office de tourisme (1er mai-15 septembre) cite un texte de 2010, dépassé. Les noms de la carte sont décalés par rapport au plan de l'arrêté : la baignade surveillée de Gros-Jonc se trouve sur la plage nommée « Petit Sergent », et l'épi du Petit-Sergent sur celle nommée « Gollandières ». Les zones suivent les positions de l'arrêté. Seconde lecture : la plage nommée « Gros Jonc » sur la carte est entièrement aux Gouillauds, et non en partie."
+}

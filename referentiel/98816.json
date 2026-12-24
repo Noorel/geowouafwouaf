@@ -1,0 +1,55 @@
+{
+  "insee": "98816",
+  "nom": "Moindou",
+  "fiabilite": "indicatif",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [],
+  "zones": [
+    {
+      "nom": "Plage de Tanghi",
+      "plages": [
+        "w73211972"
+      ],
+      "regles": [
+        {
+          "statut": "autorise",
+          "source": "https://www.nouvellecaledonie.travel/offres/la-plage-de-tanghi-moindou-fr-5771370/"
+        }
+      ]
+    },
+    {
+      "nom": "Aire de pique-nique de Tanguy",
+      "plages": [],
+      "regles": [
+        {
+          "statut": "laisse",
+          "source": "https://www.nouvellecaledonie.travel/offres/aire-de-pique-nique-de-tanguy-moindou-fr-5771292/"
+        }
+      ],
+      "note": "Espace aménagé en bord de plage, près de la plage de Tanghi."
+    }
+  ],
+  "sources": [
+    {
+      "type": "autre",
+      "url": "https://www.province-sud.nc/codenvweb/codenv/CodenvArticle/static/pdf",
+      "titre": "Code de l'environnement de la province Sud (version en ligne de la province, modifiée jusqu'en mars 2026)",
+      "date": "2026-03",
+      "extrait": "Art. 240-3 : perturbation intentionnelle, « l'introduction de chiens sur les sites et en période de ponte et d'émergences »."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://www.nouvellecaledonie.travel/offres/la-plage-de-tanghi-moindou-fr-5771370/",
+      "titre": "Nouvelle-Calédonie Tourisme : Plage de Tanghi",
+      "extrait": "Prestations : « Animaux acceptés »."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://www.nouvellecaledonie.travel/offres/aire-de-pique-nique-de-tanguy-moindou-fr-5771292/",
+      "titre": "Nouvelle-Calédonie Tourisme : Aire de pique-nique de Tanguy",
+      "extrait": "Prestations : « Animaux acceptés en laisse uniquement »."
+    }
+  ],
+  "note": "Plage de Tanghi : animaux acceptés, sans précision sur la laisse. Fiches de l'office de tourisme, sans période ni arrêté cité ; règles limitées aux lieux nommés. Recherche web groupée nommant la commune (chiens, plage, arrêté) : aucun arrêté trouvé ; aucune plage de la carte rattachée à une aire protégée du code provincial. Le code provincial (art. 240-3) interdit seulement d'introduire des chiens sur les sites et en période de ponte des tortues ou de reproduction des oiseaux marins, sites non listés. Seconde recherche (24/12/2026) : une recherche web propre à la commune (chiens, plage) : aucun texte la visant repéré ; aucun site municipal trouvé à l'adresse usuelle mairie-*.nc. L'aire de pique-nique voisine n'admet les animaux qu'en laisse, selon l'office. Recherche du site de la mairie (24/12/2026) : aucun site officiel trouvé, seulement des annuaires privés. Relecture (24/12/2026) : fiches de l'office rouvertes et confirmées ; code provincial rouvert en ligne et relu (art. 240-3). Aucune règle de la fiche ne repose sur ce code. Les positions de la plage et de l'aire, selon l'office, sont à une vingtaine de mètres : par prudence, tenir le chien en laisse."
+}

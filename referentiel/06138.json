@@ -1,0 +1,24 @@
+{
+ "insee": "06138",
+ "nom": "Théoule-sur-Mer",
+ "fiabilite": "verifie",
+ "verifieLe": "2026-12-24",
+ "reluLe": "2026-12-24",
+ "regles": [
+  {
+   "statut": "interdit",
+   "source": "https://theoule-sur-mer.fr/wp-content/uploads/2025/09/AM-2025-46-REGLEMENT-POLICE-BAIGNADE-ACT-NAUTIQUES-7-3-2025-ctrl.pdf"
+  }
+ ],
+ "zones": [],
+ "sources": [
+  {
+   "type": "arrete",
+   "url": "https://theoule-sur-mer.fr/wp-content/uploads/2025/09/AM-2025-46-REGLEMENT-POLICE-BAIGNADE-ACT-NAUTIQUES-7-3-2025-ctrl.pdf",
+   "titre": "Arrêté municipal n° 2025-46, règlement de police de la baignade",
+   "date": "2025-03-07",
+   "extrait": "Plages interdites aux animaux, en laisse ou non, hors lots concédés organisés pour cela."
+  }
+ ],
+ "note": "Toute l'année, toutes les plages. Seule exception : des lots de plage concédés spécifiquement organisés pour les animaux (aucun identifié)."
+}

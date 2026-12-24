@@ -1,0 +1,55 @@
+{
+  "insee": "29058",
+  "nom": "Fouesnant",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "interdit",
+      "du": "06-01",
+      "au": "09-30",
+      "source": "https://ville-fouesnant.fr/la-plage-a-fouesnant/"
+    }
+  ],
+  "zones": [
+    {
+      "nom": "Zone naturelle de la plage de Kerler jusqu'à la flèche de la Mer Blanche",
+      "plages": [
+        "w140374479",
+        "w230120131"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "06-01",
+          "au": "09-30",
+          "source": "https://ville-fouesnant.fr/wp-content/uploads/2026/03/2026-AT-150-Reglementation-sur-la-zone-naturelle-de-la-plage-de-Kerler-jusqua-la-fleche-de-la-Mer-Blanche.pdf"
+        },
+        {
+          "statut": "laisse",
+          "du": "04-01",
+          "au": "05-31",
+          "source": "https://ville-fouesnant.fr/wp-content/uploads/2026/03/2026-AT-150-Reglementation-sur-la-zone-naturelle-de-la-plage-de-Kerler-jusqua-la-fleche-de-la-Mer-Blanche.pdf"
+        }
+      ],
+      "note": "Arrêté temporaire annuel (2026 : du 1er avril au 31 août), à revérifier chaque printemps."
+    }
+  ],
+  "sources": [
+    {
+      "type": "mairie",
+      "url": "https://ville-fouesnant.fr/la-plage-a-fouesnant/",
+      "titre": "Ville de Fouesnant, La plage",
+      "extrait": "Chiens interdits du 1er juin au 30 septembre, renvoi à l'arrêté préfectoral."
+    },
+    {
+      "type": "arrete",
+      "url": "https://ville-fouesnant.fr/wp-content/uploads/2026/03/2026-AT-150-Reglementation-sur-la-zone-naturelle-de-la-plage-de-Kerler-jusqua-la-fleche-de-la-Mer-Blanche.pdf",
+      "titre": "Arrêté AT-2026/150, zone naturelle de Kerler et flèche de la Mer Blanche",
+      "extrait": "Chiens en laisse sur le secteur, interdits sur la plage du 1er juin au 30 septembre.",
+      "date": "2026-03-19"
+    }
+  ],
+  "note": "Hors Kerler, la commune relaie l'arrêté préfectoral du 19/01/2018, sans règle propre ; hors été, voir la fiche départementale."
+}

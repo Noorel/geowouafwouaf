@@ -1,0 +1,49 @@
+{
+  "insee": "14117",
+  "nom": "Cabourg",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "interdit",
+      "source": "https://www.cabourg.fr/faq/"
+    }
+  ],
+  "zones": [
+    {
+      "nom": "Plage face aux dunes de la Pointe de Cabourg (extrémité est)",
+      "plages": [
+        "r11020189"
+      ],
+      "partielle": true,
+      "regles": [
+        {
+          "statut": "autorise",
+          "source": "https://www.cabourg.fr/faq/"
+        }
+      ],
+      "note": "Sur la promenade Marcel Proust : en laisse toute l'année.",
+      "entre": [
+        [
+          -0.10254,
+          49.29733
+        ],
+        [
+          -0.089,
+          49.2982
+        ]
+      ],
+      "repere": "De la cale de mise à l'eau de Cap Cabourg, où commencent les dunes, à la pointe côté Dives"
+    }
+  ],
+  "sources": [
+    {
+      "type": "mairie",
+      "url": "https://www.cabourg.fr/faq/",
+      "titre": "FAQ de la mairie : « Peut-on balader son chien sur la plage de Cabourg ? »",
+      "extrait": "Admis seulement face aux dunes de la Pointe, interdits ailleurs toute l'année.",
+      "date": "2025-12-30"
+    }
+  ]
+}

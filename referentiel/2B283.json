@@ -1,0 +1,10 @@
+{
+  "insee": "2B283",
+  "nom": "Solaro",
+  "fiabilite": "introuvable",
+  "verifieLe": "2026-12-24",
+  "regles": [],
+  "zones": [],
+  "sources": [],
+  "note": "Recherché le 24/12/2026 (mairie, arrêté baignade, office de tourisme) : aucun texte sur les chiens, seulement des annuaires participatifs. Seconde recherche (24/12/2026) : site de la mairie parcouru (pages, PDF accessibles) et nouvelle recherche web : rien sur les chiens à la plage. (solaro.fr, arrêtés scannés en partie passés à l'OCR) Troisième recherche (24/12/2026) : seul Plages.tv dit les chiens admis ; un annuaire isolé ne suffit pas. Textes de l'État (24/12/2026) : l'arrêté préfectoral n° 98-772 du 30 juin 1998 protège le cordon dunaire de la Marine de Solaro et le marais de Leccia ; il interdit aux piétons les dunes hors des sentiers aménagés et l'introduction d'animaux « d'espèces non présentes sur le site », sans citer les chiens. D'après la couche IGN, son périmètre mord sur une partie de la plage de Marine de Solaro. Aucune règle n'en est tirée. https://www.corse.developpement-durable.gouv.fr/IMG/pdf/appb_cordon_dunaire_de_solaro_et_marais_de_leccia_solaro.pdf"
+}

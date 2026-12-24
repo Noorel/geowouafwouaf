@@ -1,0 +1,44 @@
+{
+  "insee": "29072",
+  "nom": "Guilvinec",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "interdit",
+      "du": "05-01",
+      "au": "09-30",
+      "de": "10:00",
+      "a": "20:00",
+      "source": "https://www.destination-paysbigouden.com/app/uploads/otpaysbigouden/2026/09/Arrete-prefectoral-et-arretes-municipaux-Reglementation-des-chiens-sur-les-plages-02-09-2026.pdf"
+    },
+    {
+      "statut": "laisse",
+      "source": "https://www.destination-paysbigouden.com/app/uploads/otpaysbigouden/2026/09/Arrete-prefectoral-et-arretes-municipaux-Reglementation-des-chiens-sur-les-plages-02-09-2026.pdf"
+    }
+  ],
+  "zones": [],
+  "sources": [
+    {
+      "type": "arrete",
+      "url": "https://www.destination-paysbigouden.com/app/uploads/otpaysbigouden/2026/09/Arrete-prefectoral-et-arretes-municipaux-Reglementation-des-chiens-sur-les-plages-02-09-2026.pdf",
+      "titre": "Arrêté municipal n° 2026-127, chiens et chevaux sur le domaine public maritime (p. 2-3)",
+      "date": "2026-06-09",
+      "extrait": "Du 1er mai au 30 septembre, autorisés seulement de 20h à 10h, en laisse."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://www.destination-paysbigouden.com/a-voir-a-faire/activites/plage-de-la-greve-jaune-guilvinec-fr-6159364/",
+      "titre": "Office de tourisme du Pays Bigouden, plage de la Grève jaune",
+      "extrait": "Arrêté municipal : en laisse, de 20h à 10h du 1er mai au 30 septembre."
+    },
+    {
+      "type": "mairie",
+      "url": "https://www.leguilvinec.com/plages-et-baignade",
+      "titre": "Mairie du Guilvinec, plages et baignade",
+      "extrait": "Cite l'ancien article 95-2 du RSD : chiens non admis sur les plages."
+    }
+  ],
+  "note": "Arrêté 2026-127 retrouvé dans la compilation du Pays bigouden : il confirme l'office de tourisme. La page de la mairie cite encore l'ancien article 95-2 du règlement sanitaire (interdiction totale), abrogé en 2018 pour les plages."
+}

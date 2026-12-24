@@ -1,0 +1,65 @@
+{
+  "insee": "35256",
+  "nom": "Saint-Briac-sur-Mer",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "interdit",
+      "du": "06-15",
+      "au": "09-15",
+      "source": "https://www.saintbriac.fr/medias/sites/3/2026/06/ARRETE.pdf"
+    },
+    {
+      "statut": "autorise",
+      "implicite": true,
+      "source": "https://www.saintbriac.fr/medias/sites/3/2026/06/ARRETE.pdf"
+    }
+  ],
+  "zones": [
+    {
+      "nom": "Plage du Tertre Pelé",
+      "plages": [
+        "w207163851"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "06-15",
+          "au": "09-15",
+          "de": "10:30",
+          "a": "18:00",
+          "source": "https://www.saintbriac.fr/medias/sites/3/2026/06/ARRETE.pdf"
+        },
+        {
+          "statut": "autorise",
+          "du": "06-15",
+          "au": "09-15",
+          "source": "https://www.saintbriac.fr/medias/sites/3/2026/06/ARRETE.pdf"
+        },
+        {
+          "statut": "autorise",
+          "implicite": true,
+          "source": "https://www.saintbriac.fr/medias/sites/3/2026/06/ARRETE.pdf"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "type": "arrete",
+      "url": "https://www.saintbriac.fr/medias/sites/3/2026/06/ARRETE.pdf",
+      "titre": "Arrêté municipal n° 2025-149, chiens sur la commune et les plages",
+      "date": "2025-04-17",
+      "extrait": "Chiens interdits sur les plages du 15 juin au 15 septembre, sauf Tertre Pelé avant 10h30 et après 18h."
+    },
+    {
+      "type": "mairie",
+      "url": "https://www.saintbriac.fr/animaux-domestiques/",
+      "titre": "Animaux sur la commune",
+      "extrait": "Animaux, même en laisse, interdits sur les plages du 15 juin au 15 septembre."
+    }
+  ],
+  "note": "L'office de tourisme ajoute la laisse sur le Tertre Pelé l'été ; l'arrêté ne l'impose que dans les rues et le centre bourg. Plage non surveillée.",
+  "reluLe": "2026-12-24"
+}

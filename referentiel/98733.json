@@ -1,0 +1,45 @@
+{
+  "insee": "98733",
+  "nom": "Paea",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "laisse",
+      "source": "https://www.tntv.pf/tntv/wp-content/uploads/2021/12/Arr-245-21-edictant-des-mesures-de-Police-Administrative-en-matiere-de-detention-et-de-lutte-contre-les-canides-et-felides-domestiques-errants-ou-en-divagation.pdf"
+    }
+  ],
+  "zones": [
+    {
+      "nom": "Site de Rohotu (PK 23)",
+      "plages": [
+        "n5153079958"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "source": "https://www.service-public.pf/sdt/wp-content/uploads/sites/40/2021/07/Reglement-interieur-Rohotu.pdf"
+        }
+      ],
+      "note": "Site public géré par le Service du tourisme (ouvert de 7 h à 19 h selon sa page générale)."
+    }
+  ],
+  "sources": [
+    {
+      "type": "arrete",
+      "url": "https://www.service-public.pf/sdt/wp-content/uploads/sites/40/2021/07/Reglement-interieur-Rohotu.pdf",
+      "titre": "Arrêté n° 981 CM du 27/06/2014, règlements intérieurs des sites de Vaiava, Mahana Park, Rohotu et Atioropaa",
+      "date": "2014-06-27",
+      "extrait": "Art. 8 : « L'entrée et la circulation de tout animal même de compagnie sont interdites. »"
+    },
+    {
+      "type": "arrete",
+      "url": "https://www.tntv.pf/tntv/wp-content/uploads/2021/12/Arr-245-21-edictant-des-mesures-de-Police-Administrative-en-matiere-de-detention-et-de-lutte-contre-les-canides-et-felides-domestiques-errants-ou-en-divagation.pdf",
+      "titre": "Arrêté municipal n° 245-21 du 27/12/2021, animaux errants ou en divagation (copie publiée par TNTV)",
+      "date": "2021-12-27",
+      "extrait": "Art. 3 et 4 : voies et lieux accessibles au public, tout chien « tenu en laisse courte »."
+    }
+  ],
+  "note": "Seconde lecture : arrêté municipal n° 245-21 ajouté. Il impose la laisse courte dans tous les lieux accessibles au public, sans nommer les plages. Troisième recherche (24/12/2026) : aucun site officiel trouvé (commune-paea.pf ne répond pas)."
+}

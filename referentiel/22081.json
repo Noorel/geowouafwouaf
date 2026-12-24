@@ -1,0 +1,81 @@
+{
+  "insee": "22081",
+  "nom": "Hillion",
+  "fiabilite": "indicatif",
+  "verifieLe": "2026-12-24",
+  "regles": [],
+  "zones": [
+    {
+      "nom": "Plage de Bon Abri",
+      "plages": [
+        "w425935259"
+      ],
+      "regles": [
+        {
+          "statut": "laisse",
+          "source": "https://www.tourismebretagne.com/offres/plage-de-bon-abri-hillion-fr-1976429/"
+        }
+      ]
+    },
+    {
+      "nom": "Plage de Lermot",
+      "plages": [
+        "w425935257"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "06-15",
+          "au": "09-15",
+          "de": "10:00",
+          "a": "19:00",
+          "source": "https://www.baiedesaintbrieuc.com/experiences/partir-en-vacances-avec-son-chien/"
+        },
+        {
+          "statut": "laisse",
+          "source": "https://www.baiedesaintbrieuc.com/experiences/partir-en-vacances-avec-son-chien/"
+        }
+      ]
+    },
+    {
+      "nom": "Dunes de Bon-Abri (hors sentier des douaniers)",
+      "plages": [],
+      "regles": [
+        {
+          "statut": "interdit",
+          "source": "https://www.reservebaiedesaintbrieuc.com/proteger/le-territoire-de-la-reserve/les-chiens-sur-les-plages-1"
+        }
+      ],
+      "note": "Dunes seulement, pas la plage."
+    }
+  ],
+  "sources": [
+    {
+      "type": "prefecture",
+      "url": "https://aida.ineris.fr/reglementation/decret-ndeg-98-324-280498-portant-creation-reserve-naturelle-baie-saint-brieuc-cotes",
+      "titre": "Décret 98-324, réserve naturelle de la baie de Saint-Brieuc",
+      "date": "1998-04-28"
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://www.tourismebretagne.com/offres/plage-de-bon-abri-hillion-fr-1976429/",
+      "titre": "Plage de Bon Abri (Tourisme Bretagne)",
+      "extrait": "« Chiens tenus en laisse autorisés sur la plage »"
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://www.baiedesaintbrieuc.com/experiences/partir-en-vacances-avec-son-chien/",
+      "titre": "Office de tourisme Baie de Saint-Brieuc : partir en vacances avec son chien",
+      "extrait": "Lermot : interdits du 15 juin au 15 septembre, 10h-19h, en laisse sinon. Bon Abri : en laisse, sauf dunes."
+    },
+    {
+      "type": "autre",
+      "url": "https://www.reservebaiedesaintbrieuc.com/proteger/le-territoire-de-la-reserve/les-chiens-sur-les-plages-1",
+      "titre": "Réserve naturelle de la baie de Saint-Brieuc : les chiens sur les plages",
+      "date": "2022-06-20",
+      "extrait": "Chiens en laisse dans la réserve, interdits sur les dunes de Bon-Abri hors sentier des douaniers."
+    }
+  ],
+  "note": "Aucun arrêté municipal trouvé. Les plages touchent la réserve naturelle de la baie de Saint-Brieuc : décret 98-324, art. 19, chiens interdits en zone de protection renforcée, tolérés sous contrôle ailleurs selon réglementation préfectorale non lue. Des annuaires indiquent la laisse et l'interdiction des dunes de Bon Abri. 2e passe (24/12/2026) : fiche Tourisme Bretagne lue (indicatif, sans date) ; hillion.fr sans règle trouvée. La zone de protection renforcée du décret (chiens interdits) est au sud et à l'ouest de l'anse d'Yffiniac, au sud de la ligne pointe de la Cage - pointe de l'Hôtellerie : Bon Abri est hors de cette zone, où l'art. 19 tolère les chiens sous contrôle. 3e passe (24/12/2026) : règle de Lermot et dunes de Bon-Abri ajoutées d'après l'office de tourisme et la réserve, qui confirment la laisse à Bon Abri.",
+  "reluLe": "2026-12-24"
+}

@@ -1,0 +1,49 @@
+{
+ "insee": "97423",
+ "nom": "Les Trois-Bassins",
+ "fiabilite": "verifie",
+ "verifieLe": "2026-12-24",
+ "reluLe": "2026-12-24",
+ "regles": [],
+ "zones": [
+  {
+   "nom": "Réserve naturelle marine : lagon et mer jusqu'au rivage",
+   "plages": [
+    "w442018456",
+    "w926106161",
+    "r3109453"
+   ],
+   "partielle": true,
+   "regles": [
+    {
+     "statut": "interdit",
+     "condition": "Dans l'eau et sur la partie du rivage comprise dans la réserve (limite côté terre : le rivage de la mer). La plage en arrière n'est pas visée par ce texte.",
+     "source": "https://aida.ineris.fr/reglementation/decret-ndeg-2007-236-210207-portant-creation-reserve-naturelle-nationale-marine"
+    }
+   ],
+   "note": "Toute l'année. Exceptions : animaux en mission de police, de recherche, de sauvetage ou de gestion de la réserve."
+  }
+ ],
+ "sources": [
+  {
+   "type": "arrete",
+   "url": "https://aida.ineris.fr/reglementation/decret-ndeg-2007-236-210207-portant-creation-reserve-naturelle-nationale-marine",
+   "titre": "Décret n° 2007-236 du 21 février 2007 créant la réserve naturelle nationale marine de La Réunion, art. 1 et 4 (copie AIDA)",
+   "date": "2007-02-21",
+   "extrait": "Il est interdit de laisser pénétrer des animaux domestiques dans la réserve."
+  },
+  {
+   "type": "prefecture",
+   "url": "https://www.reunion.developpement-durable.gouv.fr/IMG/pdf/200901Activites_autorisees___interdites_cle0b4513.pdf",
+   "titre": "DEAL Réunion : réserve naturelle marine, tableau des activités autorisées et interdites (non daté)",
+   "extrait": "Baigneurs et usagers de la plage : interdit d'« amener des animaux domestiques »."
+  },
+  {
+   "type": "autre",
+   "url": "https://www.reservemarinereunion.fr/faq/53/faq/",
+   "titre": "Réserve naturelle marine de La Réunion : foire aux questions",
+   "extrait": "Le pouvoir des agents de la réserve commence où débute la mer ; la plage relève des collectivités."
+  }
+ ],
+ "note": "Aucun arrêté municipal sur les chiens trouvé (arrêté 623/AM/2025 sur le littoral ouvert en première lecture : rien sur les chiens) : aucune règle lue pour la plage elle-même. La réserve (décret n° 2007-236, art. 4) interdit d'y laisser pénétrer des animaux domestiques ; sa limite côté terre est le rivage de la mer, et sa foire aux questions précise que la plage relève des collectivités. La fiche de la DEAL adresse la même interdiction aux « usagers de la plage », sans en fixer la limite."
+}

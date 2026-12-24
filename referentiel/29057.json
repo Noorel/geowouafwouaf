@@ -1,0 +1,24 @@
+{
+  "insee": "29057",
+  "nom": "La Forêt-Fouesnant",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "interdit",
+      "source": "https://www.foret-fouesnant.bzh/wp-content/uploads/2026/02/art-2025-002-pa-reglementation-de-la-securite-des-plages-et-rivages-de-la-commune-modificatif-2025.pdf"
+    }
+  ],
+  "zones": [],
+  "sources": [
+    {
+      "type": "arrete",
+      "url": "https://www.foret-fouesnant.bzh/wp-content/uploads/2026/02/art-2025-002-pa-reglementation-de-la-securite-des-plages-et-rivages-de-la-commune-modificatif-2025.pdf",
+      "titre": "Arrêté municipal ART 2025-002/PA, police des plages, article 15",
+      "extrait": "Sont interdits sur les plages de la Commune les chiens et autres animaux domestiques.",
+      "date": "2025-02-11"
+    }
+  ],
+  "note": "Interdiction toute l'année, par dérogation à l'arrêté préfectoral."
+}

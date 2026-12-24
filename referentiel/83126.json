@@ -1,0 +1,90 @@
+{
+  "insee": "83126",
+  "nom": "La Seyne-sur-Mer",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "interdit",
+      "source": "https://www.la-seyne.fr/decouvrir-la-ville/littoral/plages/"
+    }
+  ],
+  "zones": [
+    {
+      "nom": "Toutou Beach, Saint-Elme, au sud de la base nautique",
+      "plages": [
+        "n9981230298"
+      ],
+      "regles": [
+        {
+          "statut": "laisse",
+          "du": "10-01",
+          "au": "05-31",
+          "de": "09:00",
+          "a": "12:30",
+          "source": "https://www.la-seyne.fr/decouvrir-la-ville/littoral/plages/toutou-beach/"
+        },
+        {
+          "statut": "laisse",
+          "du": "10-01",
+          "au": "05-31",
+          "de": "14:30",
+          "a": "19:00",
+          "source": "https://www.la-seyne.fr/decouvrir-la-ville/littoral/plages/toutou-beach/"
+        },
+        {
+          "statut": "laisse",
+          "du": "06-01",
+          "au": "09-30",
+          "de": "09:00",
+          "a": "12:30",
+          "condition": "Fermée les mercredis de la saison estivale, jours de feux d'artifice",
+          "source": "https://www.la-seyne.fr/decouvrir-la-ville/littoral/plages/toutou-beach/"
+        },
+        {
+          "statut": "laisse",
+          "du": "06-01",
+          "au": "09-30",
+          "de": "15:00",
+          "a": "20:00",
+          "condition": "Fermée les mercredis de la saison estivale, jours de feux d'artifice",
+          "source": "https://www.la-seyne.fr/decouvrir-la-ville/littoral/plages/toutou-beach/"
+        },
+        {
+          "statut": "interdit",
+          "source": "https://www.la-seyne.fr/decouvrir-la-ville/littoral/plages/"
+        }
+      ],
+      "note": "Chiens de 1re catégorie interdits, 2e catégorie muselés ; jeux et course interdits. Hors des horaires, l'interdiction générale des plages s'applique."
+    }
+  ],
+  "sources": [
+    {
+      "type": "mairie",
+      "url": "https://www.la-seyne.fr/decouvrir-la-ville/littoral/plages/",
+      "titre": "Plages (Ville de La Seyne-sur-Mer)",
+      "extrait": "Les animaux sont interdits sur les plages."
+    },
+    {
+      "type": "mairie",
+      "url": "https://www.la-seyne.fr/decouvrir-la-ville/littoral/plages/toutou-beach/",
+      "titre": "Toutou Beach (Ville de La Seyne-sur-Mer)",
+      "extrait": "En laisse : 9 h-12 h 30 et 14 h 30-19 h l'hiver, 15 h-20 h l'été."
+    },
+    {
+      "type": "mairie",
+      "url": "https://www.la-seyne.fr/interdiction-des-animaux-sur-les-plages/",
+      "titre": "Interdiction des animaux sur les plages (Ville de La Seyne-sur-Mer)",
+      "date": "2023-05-17",
+      "extrait": "Saint-Elme, Sablettes, Mar-Vivo et Fabrégas interdits aux chiens, même en laisse (arrêté ARR/12/0704)."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://provence-alpes-cotedazur.com/en/things-to-do/leisure-relaxation/all-relaxation-and-leisure-activities/dog-beach-toutou-beach-la-seyne-sur-mer-en-3973251",
+      "titre": "Dog beach - Toutou beach (Provence-Alpes-Côte d'Azur Tourisme)",
+      "extrait": "Plage canine à Saint-Elme, chiens tenus en laisse uniquement."
+    }
+  ],
+  "note": "Interdiction sans période, fondée sur l'arrêté ARR/12/0704 de 2012, cité par la mairie mais non lu. Horaires d'été de Toutou Beach : la page de la mairie répète par erreur les dates d'hiver ; les dates du 1er juin au 30 septembre viennent de l'office de tourisme, dont l'horaire d'hiver (fin à 12 h) est corrigé en 12 h 30 d'après la mairie."
+}

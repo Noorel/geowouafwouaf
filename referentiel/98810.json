@@ -1,0 +1,39 @@
+{
+  "insee": "98810",
+  "nom": "Kaala-Gomen",
+  "fiabilite": "indicatif",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [],
+  "zones": [
+    {
+      "nom": "Îlots du lagon suivis pour les oiseaux marins : Cayao, Deverd",
+      "plages": [],
+      "regles": [
+        {
+          "statut": "interdit",
+          "condition": "À moins de 100 m d'un regroupement d'oiseaux marins",
+          "source": "https://www.province-nord.nc/sites/default/files/actions/thematiques/codenv-pn-jour-010922.pdf"
+        }
+      ],
+      "note": "Reproduction de mai à septembre (sterne néréis) et d'octobre à mars (la plupart des autres espèces). Débarquement interdit, avec ou sans chien, si un mât à drapeau rouge est dressé. Îlots non rattachés aux plages de la carte."
+    }
+  ],
+  "sources": [
+    {
+      "type": "autre",
+      "url": "https://www.province-nord.nc/sites/default/files/actions/thematiques/codenv-pn-jour-010922.pdf",
+      "titre": "Code de l'environnement de la province Nord (site de la province, à jour au 01/09/2022)",
+      "date": "2022-09-01",
+      "extrait": "Art. 252-3 et 252-5 : chiens sur les sites de ponte des tortues (déc.-mars) et à moins de 100 m des regroupements d'oiseaux marins. Art. 241-2 : îlot à mât, débarquement interdit."
+    },
+    {
+      "type": "autre",
+      "url": "https://www.province-nord.nc/environnement/ilots-lagon",
+      "titre": "Province Nord : Îlots du lagon",
+      "date": "2026-07-03",
+      "extrait": "Îlots suivis pour la reproduction des oiseaux marins, par commune ; débarquement interdit là où un mât à drapeau rouge est dressé."
+    }
+  ],
+  "note": "Recherche web groupée nommant la commune (chiens, plage, arrêté) : aucun arrêté trouvé. Code de la province Nord : chiens interdits sur les sites de ponte des tortues (décembre à mars) et à moins de 100 m des regroupements d'oiseaux marins. Seconde recherche (24/12/2026) : une recherche web propre à la commune (chiens, plage) : aucun texte la visant repéré ; aucun site municipal trouvé à l'adresse usuelle mairie-*.nc. Recherche du site de la mairie (24/12/2026) : aucun site officiel trouvé, seulement des annuaires privés. Textes de la province relus (24/12/2026) : seuls les îlots nommés par la province ont une règle ; aucune règle trouvée pour les plages de la Grande Terre. Code lu dans sa version du 01/09/2022, publiée par la province ; version plus récente (juridoc.gouv.nc) fermée à la lecture automatisée."
+}

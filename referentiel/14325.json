@@ -1,0 +1,32 @@
+{
+  "insee": "14325",
+  "nom": "Hermanville-sur-Mer",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "interdit",
+      "du": "06-15",
+      "au": "09-15",
+      "de": "09:00",
+      "a": "19:00",
+      "source": "https://www.hermanvillesurmer.fr/La-Plage-Les-Villas_a172.html"
+    },
+    {
+      "statut": "autorise",
+      "implicite": true,
+      "source": "https://www.hermanvillesurmer.fr/La-Plage-Les-Villas_a172.html"
+    }
+  ],
+  "zones": [],
+  "sources": [
+    {
+      "type": "mairie",
+      "url": "https://www.hermanvillesurmer.fr/La-Plage-Les-Villas_a172.html",
+      "titre": "La plage, les villas",
+      "extrait": "Chiens interdits sur la plage du 15 juin au 15 septembre entre 9h et 19h."
+    }
+  ],
+  "note": "Caen la mer Tourisme donne les mêmes dates et heures. La page ne dit rien des chiens hors de cette période."
+}

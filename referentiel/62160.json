@@ -1,0 +1,29 @@
+{
+ "insee": "62160",
+ "nom": "Boulogne-sur-Mer",
+ "fiabilite": "indicatif",
+ "verifieLe": "2026-12-24",
+ "reluLe": "2026-12-24",
+ "regles": [
+  {
+   "statut": "interdit",
+   "du": "05-01",
+   "au": "09-30",
+   "source": "https://www.pas-de-calais-tourisme.com/faq/"
+  },
+  {
+   "statut": "laisse",
+   "source": "https://www.pas-de-calais-tourisme.com/faq/"
+  }
+ ],
+ "zones": [],
+ "sources": [
+  {
+   "type": "office-tourisme",
+   "url": "https://www.pas-de-calais-tourisme.com/faq/",
+   "titre": "FAQ Pas-de-Calais Tourisme",
+   "extrait": "Interdite aux animaux du 1er mai au 30 septembre ; en laisse sinon."
+  }
+ ],
+ "note": "Source secondaire seulement, aucun arrêté municipal trouvé."
+}

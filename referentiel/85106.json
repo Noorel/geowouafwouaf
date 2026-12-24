@@ -1,0 +1,38 @@
+{
+ "insee": "85106",
+ "nom": "La Guérinière",
+ "fiabilite": "indicatif",
+ "verifieLe": "2026-12-24",
+ "regles": [
+  {
+   "statut": "interdit",
+   "du": "06-15",
+   "au": "09-15",
+   "de": "09:00",
+   "a": "20:00",
+   "source": "https://www.ile-noirmoutier.com/sites/default/files/uplodaed_files/L%C3%A9gislation%20plages%202023%20chiens%20et%20chevaux.pdf"
+  },
+  {
+   "statut": "laisse",
+   "source": "https://www.ile-noirmoutier.com/sites/default/files/uplodaed_files/Guide%202026%20-%20s%C3%A9jour%20chien%20%C3%AEle%20de%20Noirmoutier.pdf"
+  }
+ ],
+ "zones": [],
+ "sources": [
+  {
+   "type": "office-tourisme",
+   "url": "https://www.ile-noirmoutier.com/sites/default/files/uplodaed_files/Guide%202026%20-%20s%C3%A9jour%20chien%20%C3%AEle%20de%20Noirmoutier.pdf",
+   "titre": "L'île de Noirmoutier avec mon chien, guide 2026",
+   "date": "2026",
+   "extrait": "Les plages : périodes et horaires par commune, chiens tenus en laisse."
+  },
+  {
+   "type": "office-tourisme",
+   "url": "https://www.ile-noirmoutier.com/sites/default/files/uplodaed_files/L%C3%A9gislation%20plages%202023%20chiens%20et%20chevaux.pdf",
+   "titre": "Les chiens et chevaux sur les plages de l'île de Noirmoutier : législation 2023",
+   "date": "2023",
+   "extrait": "Détail des plages par commune."
+  }
+ ],
+ "note": "Pour les plages des Sables d'Or et des Éloux, regarder le panneau : l'office de tourisme (2023) les range avec Barbâtre (interdit de 9 h à 19 h du 01/04 au 30/09) et avec L'Épine, dont l'arrêté 2023/070 cite aussi les Éloux (interdit de 10 h à 20 h du 01/04 au 30/09). Elles sont ici sur la commune de La Guérinière : règle du guide 2026 retenue. La page en anglais de l'office dit 8 h au lieu de 9 h. La synthèse 2023 cite les plages de la Court et de la Cantine. Arrêté municipal non trouvé en ligne."
+}

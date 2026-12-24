@@ -1,0 +1,55 @@
+{
+  "insee": "29021",
+  "nom": "Plounéour-Brignogan-plages",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "interdit",
+      "du": "06-01",
+      "au": "09-30",
+      "source": "https://web.archive.org/web/20260808033219/https://plouneour-brignogan-plages.fr/2022/07/08/rappel-reglementation-des-plages/"
+    },
+    {
+      "statut": "autorise",
+      "implicite": true,
+      "source": "https://web.archive.org/web/20260808033219/https://plouneour-brignogan-plages.fr/2022/07/08/rappel-reglementation-des-plages/"
+    }
+  ],
+  "zones": [
+    {
+      "nom": "Plage du Lividic",
+      "plages": ["n1377153485"],
+      "regles": [
+        {
+          "statut": "autorise",
+          "source": "https://web.archive.org/web/20260808033219/https://plouneour-brignogan-plages.fr/2022/07/08/rappel-reglementation-des-plages/"
+        }
+      ],
+      "note": "La source ne précise pas s'il faut tenir le chien en laisse."
+    },
+    {
+      "nom": "Plage du Lividic, portion de la plage de Kervillo",
+      "plages": ["w260899647"],
+      "partielle": true,
+      "regles": [
+        {
+          "statut": "autorise",
+          "source": "https://web.archive.org/web/20260808033219/https://plouneour-brignogan-plages.fr/2022/07/08/rappel-reglementation-des-plages/"
+        }
+      ],
+      "note": "Le point « Plage du Lividic » tombe dans le contour de la plage de Kervillo ; limites non précisées par la commune."
+    }
+  ],
+  "sources": [
+    {
+      "type": "mairie",
+      "url": "https://web.archive.org/web/20260808033219/https://plouneour-brignogan-plages.fr/2022/07/08/rappel-reglementation-des-plages/",
+      "titre": "Commune, Rappel Réglementation des plages (copie archivée du 8 août 2026)",
+      "date": "2022-07-08",
+      "extrait": "Interdits du 1er juin au 30 septembre, seule exception la plage du Lividig."
+    }
+  ],
+  "note": "Site de la commune injoignable le 24/12/2026 : page relue dans sa copie archivée. La plage dite « Lividig » est rattachée à la Plage du Lividic de la carte ; le Petit Lividig porte un autre nom et n'est pas visé."
+}

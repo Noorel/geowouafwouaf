@@ -1,0 +1,31 @@
+{
+ "insee": "29080",
+ "nom": "Hôpital-Camfrout",
+ "fiabilite": "verifie",
+ "verifieLe": "2026-12-24",
+ "reluLe": "2026-12-24",
+ "regles": [
+  {
+   "statut": "interdit",
+   "du": "06-01",
+   "au": "09-30",
+   "source": "http://www.lhopital-camfrout.fr/download/22/echos-du-camfrout/3601/echo-du-camfrout-juillet-aout-2026.pdf"
+  },
+  {
+   "statut": "autorise",
+   "implicite": true,
+   "source": "http://www.lhopital-camfrout.fr/download/22/echos-du-camfrout/3601/echo-du-camfrout-juillet-aout-2026.pdf"
+  }
+ ],
+ "zones": [],
+ "sources": [
+  {
+   "type": "mairie",
+   "url": "http://www.lhopital-camfrout.fr/download/22/echos-du-camfrout/3601/echo-du-camfrout-juillet-aout-2026.pdf",
+   "titre": "L'Écho du Camfrout, juillet-août 2026",
+   "date": "2026-07",
+   "extrait": "interdit l'accès des chiens (et des chevaux) aux plages du Finistère du 1er juin au 30 septembre"
+  }
+ ],
+ "note": "Rappel par la commune de l'arrêté préfectoral n° 2018019-0003. Aucune plage nommée, rien sur la période hors saison. Aucun arrêté municipal trouvé."
+}

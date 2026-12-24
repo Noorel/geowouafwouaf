@@ -1,0 +1,29 @@
+{
+  "insee": "56008",
+  "nom": "Baden",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "interdit",
+      "du": "06-01",
+      "au": "09-30",
+      "source": "https://www.baden.fr/decouvrir-baden/les-incontournables/les-plages/"
+    },
+    {
+      "statut": "autorise",
+      "implicite": true,
+      "source": "https://www.baden.fr/decouvrir-baden/les-incontournables/les-plages/"
+    }
+  ],
+  "zones": [],
+  "sources": [
+    {
+      "type": "mairie",
+      "url": "https://www.baden.fr/decouvrir-baden/les-incontournables/les-plages/",
+      "titre": "Mairie de Baden : les plages",
+      "extrait": "Animaux, même en laisse, interdits du 1er juin au 30 septembre."
+    }
+  ]
+}

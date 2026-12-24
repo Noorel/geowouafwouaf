@@ -1,0 +1,35 @@
+{
+  "insee": "17230",
+  "nom": "Meschers-sur-Gironde",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "interdit",
+      "du": "04-01",
+      "au": "09-30",
+      "source": "https://www.royanatlantique.fr/plages-charente-maritime/plage-les-nonnes-meschers-sur-gironde/"
+    },
+    {
+      "statut": "autorise",
+      "source": "https://www.meschers.com/les-plages/"
+    }
+  ],
+  "zones": [],
+  "sources": [
+    {
+      "type": "mairie",
+      "url": "https://www.meschers.com/les-plages/",
+      "titre": "Mairie de Meschers, les plages",
+      "extrait": "Du 1er octobre au 31 mars chiens possibles sur les plages ; interdits en été"
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://www.royanatlantique.fr/plages-charente-maritime/plage-les-nonnes-meschers-sur-gironde/",
+      "titre": "Royan Atlantique, Plage des Nonnes",
+      "extrait": "Interdit aux animaux, même en laisse, du 1er avril au 30 septembre"
+    }
+  ],
+  "note": "Bornes du 1er avril au 30 septembre confirmées par l'office de tourisme ; la mairie écrit « en été ». L'arrêté du 15/11/2010 impose la laisse sur la voie publique en agglomération, sans viser les plages."
+}

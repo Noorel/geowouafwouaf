@@ -1,0 +1,231 @@
+<script setup lang="ts">
+import { computed } from 'vue'
+import { FIABILITE, heure, jour, resumer, STATUTS } from '../affichage'
+import { bornes, tranches } from '../horaires'
+import { endroits, statutPlage, type Commune, type Departement, type Instant } from '../regles'
+import { SOLS, sourceSol, type Sol } from '../sol'
+import CalendrierRegles from './CalendrierRegles.vue'
+import FriseJour from './FriseJour.vue'
+import HorairesRegles from './HorairesRegles.vue'
+
+const props = defineProps<{
+  id: string
+  nom: string
+  nomCommune: string
+  commune?: Commune
+  departement?: Departement
+  approchee: boolean
+  sol?: Sol
+  solDe?: string
+  instant: Instant
+}>()
+const rang = defineModel<number>('rang', { required: true })
+const minutes = defineModel<number>('minutes', { required: true })
+defineEmits<{ fermer: [] }>()
+
+const statutA = computed(() => {
+  const { commune, id, departement } = props
+  return (t: Instant) => statutPlage(commune, id, t, departement)
+})
+const resultat = computed(() => statutA.value(props.instant))
+const statut = computed(() => STATUTS[resultat.value])
+const lieux = computed(() => endroits(props.commune, props.id, props.instant, props.departement))
+const documentee = computed(
+  () =>
+    !!(props.commune && props.commune.fiabilite !== 'introuvable') ||
+    !!props.departement?.regles.length,
+)
+/** Journée choisie, toutes règles confondues, et moment du prochain changement. */
+const journee = computed(() => {
+  const regles = [
+    ...(props.commune?.regles ?? []),
+    ...zones.value.flatMap((z) => z.regles),
+    ...(props.departement?.regles ?? []),
+  ]
+  return tranches(statutA.value, bornes(regles), props.instant.jour)
+})
+const suite = computed(() => {
+  const i = journee.value.findIndex((t) => props.instant.heure < t.a)
+  const t = journee.value[i]
+  if (!t || journee.value.length === 1)
+    return resultat.value === 'variable' ? '' : 'toute la journée'
+  if (t.a === '24:00') return 'jusqu’à minuit'
+  const apres = STATUTS[journee.value[i + 1]!.resultat].libelle.toLowerCase()
+  return `jusqu’à ${heure(t.a)}, puis ${apres}`
+})
+const zones = computed(() => props.commune?.zones.filter((z) => z.plages.includes(props.id)) ?? [])
+const autres = computed(
+  () => props.commune?.zones.filter((z) => !z.plages.includes(props.id)) ?? [],
+)
+const couverte = computed(() => zones.value.some((z) => !z.partielle))
+</script>
+
+<template>
+  <article>
+    <button class="fermer" type="button" aria-label="Fermer la fiche" @click="$emit('fermer')">
+      ×
+    </button>
+    <h2>{{ nom }}</h2>
+    <p class="discret">{{ nomCommune }}</p>
+    <p v-if="sol && solDe" class="discret">
+      {{ SOLS[sol] }}, d’après
+      <a :href="sourceSol(solDe).url" target="_blank" rel="noopener noreferrer">{{
+        sourceSol(solDe).nom
+      }}</a>
+    </p>
+    <p class="statut" role="status" :class="resultat" :style="{ background: statut.couleur }">
+      {{ resumer(lieux) }}
+      <span v-if="documentee && suite">{{ suite }}</span>
+    </p>
+    <ul v-if="resultat === 'variable'" class="lieux" aria-label="Selon l’endroit">
+      <li
+        v-for="l in lieux"
+        :key="l.zone?.nom ?? ''"
+        :style="{ '--teinte': STATUTS[l.resultat].couleur }"
+      >
+        <strong>{{ STATUTS[l.resultat].libelle }}</strong>
+        <span>{{
+          l.zone?.nom ?? (lieux.length > 1 ? 'Reste de la plage' : 'Toute la plage')
+        }}</span>
+        <span v-if="l.condition" class="discret">Condition : {{ l.condition }}</span>
+        <span v-if="l.zone" class="discret">
+          {{
+            l.zone.entre
+              ? `Tracé sur la carte d’après : ${l.zone.repere}`
+              : 'Limites non situées sur la carte, suivre les panneaux'
+          }}
+        </span>
+      </li>
+    </ul>
+    <template v-if="documentee">
+      <h3>Le {{ jour(instant.jour) }}</h3>
+      <FriseJour :tranches="journee" :repere="instant.heure" />
+    </template>
+    <p v-if="approchee" class="discret">Emprise approximative sur la carte.</p>
+
+    <p v-if="!commune" class="discret">
+      Cette commune n’a pas encore été vérifiée. Consultez la mairie ou le panneau à l’entrée.
+    </p>
+    <template v-else>
+      <p class="fiabilite" :class="commune.fiabilite">
+        <strong>{{ FIABILITE[commune.fiabilite] }}</strong>, vérifié le
+        {{ new Date(commune.verifieLe).toLocaleDateString('fr-FR')
+        }}{{ commune.reluLe ? ', confirmé par une seconde lecture' : '' }}
+      </p>
+      <section v-for="z in zones" :key="z.nom">
+        <h3>{{ z.nom }}<template v-if="z.partielle"> (portion)</template></h3>
+        <HorairesRegles :instant :regles="z.regles" :sources="commune.sources" />
+        <p v-if="z.note" class="discret">{{ z.note }}</p>
+      </section>
+      <section v-if="!couverte && commune.regles.length">
+        <h3>Règle générale de la commune</h3>
+        <HorairesRegles :instant :regles="commune.regles" :sources="commune.sources" />
+      </section>
+      <section v-if="commune.note">
+        <h3>Remarques</h3>
+        <p class="discret">{{ commune.note }}</p>
+      </section>
+      <details v-if="autres.length">
+        <summary>Autres secteurs de la commune ({{ autres.length }})</summary>
+        <section v-for="z in autres" :key="z.nom">
+          <h3>{{ z.nom }}</h3>
+          <HorairesRegles :instant :regles="z.regles" :sources="commune.sources" />
+          <p v-if="z.note" class="discret">{{ z.note }}</p>
+        </section>
+      </details>
+    </template>
+
+    <section v-if="departement?.regles.length">
+      <h3>Règle du département</h3>
+      <HorairesRegles :instant :regles="departement.regles" :sources="departement.sources" />
+      <p v-if="departement.note" class="discret">{{ departement.note }}</p>
+    </section>
+
+    <section v-if="documentee">
+      <h3>L’année d’un coup d’œil</h3>
+      <p class="discret">Touchez le calendrier pour choisir un jour et une heure.</p>
+      <CalendrierRegles v-model:rang="rang" v-model:minutes="minutes" :statut="statutA" />
+    </section>
+  </article>
+</template>
+
+<style scoped>
+article {
+  position: relative;
+}
+h2 {
+  font-size: 1.5rem;
+  font-weight: 750;
+  line-height: 1.15;
+}
+h3 {
+  margin: 1.1rem 0 0.2rem;
+  font-size: 1rem;
+}
+p + p {
+  margin-top: 0.4rem;
+}
+.fermer {
+  position: sticky;
+  z-index: 1;
+  top: 0;
+  float: right;
+  margin-left: 0.75rem;
+  width: 2.25rem;
+  height: 2.25rem;
+  border: 0;
+  border-radius: 50%;
+  background: var(--creux);
+  font-size: 1.3rem;
+  line-height: 1;
+}
+.statut {
+  margin: 0.9rem 0;
+  border-radius: 12px;
+  padding: 0.7rem 1rem;
+  color: #fff;
+  font-size: 1.25rem;
+  font-weight: 700;
+}
+.statut span {
+  display: block;
+  font-size: 1rem;
+  font-weight: 500;
+}
+.statut.variable,
+.statut.implicite {
+  color: var(--encre);
+}
+.statut.inconnu {
+  color: #fff;
+  background: #566b75 !important;
+}
+.lieux {
+  display: grid;
+  gap: 0.6rem;
+}
+.lieux li {
+  border-left: 5px solid var(--teinte);
+  padding-left: 0.7rem;
+}
+.lieux span {
+  display: block;
+}
+.fiabilite {
+  margin-top: 0.8rem;
+  border-left: 4px solid var(--bord);
+  padding-left: 0.7rem;
+  font-size: 0.875rem;
+}
+.fiabilite.verifie {
+  border-color: #0b9e78;
+}
+.fiabilite.indicatif {
+  border-color: #f0a202;
+}
+summary {
+  margin-top: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+</style>

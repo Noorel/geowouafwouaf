@@ -1,0 +1,44 @@
+{
+  "insee": "14312",
+  "nom": "Grandcamp-Maisy",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "laisse",
+      "source": "https://www.grandcampmaisy.fr/wp-content/uploads/2023/09/2014-71-reglement-Plage-Plage-Artificielle-Square.pdf"
+    }
+  ],
+  "zones": [
+    {
+      "nom": "Plage artificielle",
+      "plages": [],
+      "partielle": true,
+      "regles": [
+        {
+          "statut": "interdit",
+          "source": "https://www.grandcampmaisy.fr/wp-content/uploads/2026/05/Arrete-25-2025.pdf"
+        }
+      ],
+      "note": "Interdite aux chiens toute l'année, même en laisse. D'après la photo aérienne, il s'agit du sable aménagé à côté du square d'Ornano, en retrait de la plage naturelle : aucune plage de la carte ne lui correspond."
+    }
+  ],
+  "sources": [
+    {
+      "type": "arrete",
+      "url": "https://www.grandcampmaisy.fr/wp-content/uploads/2026/05/Arrete-25-2025.pdf",
+      "titre": "Arrêté permanent n°25/2025 sur les animaux (art. 6 à 8)",
+      "date": "2025-04-25",
+      "extrait": "Interdits sur la plage artificielle, même en laisse ; tolérés sur les plages et le front de mer."
+    },
+    {
+      "type": "arrete",
+      "url": "https://www.grandcampmaisy.fr/wp-content/uploads/2023/09/2014-71-reglement-Plage-Plage-Artificielle-Square.pdf",
+      "titre": "Arrêté permanent n°71/2014, règlement de la plage artificielle et du square d'Ornano",
+      "date": "2014-07-15",
+      "extrait": "Tolérés sur les autres plages et le front de mer uniquement tenus en laisse."
+    }
+  ],
+  "note": "L'arrêté 25/2025 annule et remplace le 65/2021, cité auparavant. Il tolère les chiens sur les plages sans y parler de laisse, mais l'impose dans les lieux ouverts au public ; l'arrêté 71/2014, dont aucune abrogation n'a été trouvée, l'exige sur les plages."
+}

@@ -1,0 +1,74 @@
+{
+  "insee": "2A041",
+  "nom": "Bonifacio",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "regles": [],
+  "zones": [
+    {
+      "nom": "Archipel des Lavezzi : île Lavezzu",
+      "plages": [
+        "w67301161",
+        "w67301170",
+        "w130111466",
+        "w130111467",
+        "w260083886",
+        "w363821604",
+        "w363821605",
+        "w363821606",
+        "w390886343",
+        "r3579410",
+        "r3579412",
+        "r3579413",
+        "r3579414"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "source": "https://aida.ineris.fr/reglementation/decret-230999-portant-creation-reserve-naturelle-bouches-bonifacio-departement-corse"
+        }
+      ],
+      "note": "Périmètre de protection renforcée (décret art. 27) ; le plan 2026 indique « CHIENS INTERDITS ». Cavallo (domaine terrestre exclu de la réserve) n'est pas rattachée."
+    },
+    {
+      "nom": "Autres périmètres de protection renforcée : îles Piana, Ratino, Poraggia et Perduto, îles de Fazzio et de la Tonnara, étangs de Ventilègne, Testarella et Pisciu Cane et leurs abords",
+      "plages": [],
+      "regles": [
+        {
+          "statut": "interdit",
+          "source": "https://aida.ineris.fr/reglementation/decret-230999-portant-creation-reserve-naturelle-bouches-bonifacio-departement-corse"
+        }
+      ],
+      "note": "Décret art. 27. Limites cadastrales : aucune plage de la carte n'est rattachée avec certitude."
+    },
+    {
+      "nom": "Autres plages de la Réserve naturelle des Bouches de Bonifacio",
+      "plages": [],
+      "regles": [
+        {
+          "statut": "laisse",
+          "source": "https://bonifacio.fr/app/uploads/bonifacio/2026/05/plan-bonifacio-2026-francais.pdf"
+        }
+      ],
+      "note": "Source office de tourisme seulement : chiens « tolérés » en laisse. Ne vaut pas dans les périmètres de protection renforcée."
+    }
+  ],
+  "sources": [
+    {
+      "type": "arrete",
+      "url": "https://aida.ineris.fr/reglementation/decret-230999-portant-creation-reserve-naturelle-bouches-bonifacio-departement-corse",
+      "titre": "Décret du 23 septembre 1999, réserve naturelle des Bouches de Bonifacio",
+      "date": "1999-09-23",
+      "extrait": "Art. 27 : interdit d'introduire des animaux domestiques dans les périmètres de protection renforcée."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://bonifacio.fr/app/uploads/bonifacio/2026/05/plan-bonifacio-2026-francais.pdf",
+      "titre": "Plan touristique de Bonifacio 2026",
+      "date": "2026-05",
+      "extrait": "Chiens « tolérés » en laisse sur les plages de la Réserve ; « CHIENS INTERDITS » aux Lavezzi."
+    }
+  ],
+  "note": "Aucun arrêté municipal trouvé. Plages non rattachées : règle inconnue. Seconde lecture : îles Piana, Ratino, Poraggia et Perduto ajoutées (décret, art. 1.2).",
+  "reluLe": "2026-12-24"
+}

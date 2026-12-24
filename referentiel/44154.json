@@ -1,0 +1,90 @@
+{
+  "insee": "44154",
+  "nom": "Saint-Brevin-les-Pins",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "interdit",
+      "du": "06-15",
+      "au": "09-15",
+      "source": "https://www.saint-brevin.fr/medias/2025/08/ST2024-0177-Reglementation-de-la-baignade-des-activites-nautiques-et-des-plages-2024.pdf"
+    },
+    {
+      "statut": "interdit",
+      "du": "05-01",
+      "au": "09-30",
+      "condition": "Week-ends et jours fériés : interdit. En semaine : en laisse, à marée basse, sur sable mouillé",
+      "source": "https://www.saint-brevin.fr/medias/2025/08/ST2024-0177-Reglementation-de-la-baignade-des-activites-nautiques-et-des-plages-2024.pdf"
+    },
+    {
+      "statut": "laisse",
+      "condition": "À marée basse, sur sable mouillé, en respectant les accès",
+      "source": "https://www.saint-brevin.fr/medias/2025/08/ST2024-0177-Reglementation-de-la-baignade-des-activites-nautiques-et-des-plages-2024.pdf"
+    }
+  ],
+  "zones": [
+    {
+      "nom": "Plages du bord de Loire entre le pont et la pointe de l'Imperlay",
+      "plages": [],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "06-15",
+          "au": "09-15",
+          "de": "08:00",
+          "a": "20:00",
+          "source": "https://www.saint-brevin.fr/medias/2025/08/ST2024-0177-Reglementation-de-la-baignade-des-activites-nautiques-et-des-plages-2024.pdf"
+        },
+        {
+          "statut": "autorise",
+          "du": "06-15",
+          "au": "09-15",
+          "source": "https://www.saint-brevin.fr/medias/2025/08/ST2024-0177-Reglementation-de-la-baignade-des-activites-nautiques-et-des-plages-2024.pdf"
+        },
+        {
+          "statut": "autorise",
+          "du": "05-01",
+          "au": "09-30",
+          "de": "20:00",
+          "a": "08:00",
+          "condition": "Week-ends et jours fériés (en semaine : règle de basse saison)",
+          "source": "https://www.saint-brevin.fr/medias/2025/08/ST2024-0177-Reglementation-de-la-baignade-des-activites-nautiques-et-des-plages-2024.pdf"
+        },
+        {
+          "statut": "laisse",
+          "condition": "Hors week-ends et jours fériés de mai à septembre : à marée basse, sur sable mouillé ; ces jours-là, de 20 h à 8 h seulement",
+          "source": "https://www.saint-brevin.fr/medias/2025/08/ST2024-0177-Reglementation-de-la-baignade-des-activites-nautiques-et-des-plages-2024.pdf"
+        }
+      ],
+      "note": "Haute saison (15/06-15/09 et week-ends/fériés du 1/05 au 30/09) : autorisés de 20 h à 8 h."
+    },
+    {
+      "nom": "Tracés sans nom à l'est du Nez de Chien",
+      "plages": [
+        "w257102127",
+        "w555545127",
+        "w1468010546"
+      ],
+      "regles": [],
+      "note": "Hors du périmètre de l'arrêté, qui débute au Nez de Chien, et non rattachables avec certitude au bord de Loire entre le pont et l'Imperlay : statut laissé inconnu."
+    }
+  ],
+  "sources": [
+    {
+      "type": "arrete",
+      "url": "https://www.saint-brevin.fr/medias/2025/08/ST2024-0177-Reglementation-de-la-baignade-des-activites-nautiques-et-des-plages-2024.pdf",
+      "titre": "Arrêté ST 2024-0177, baignade et plages",
+      "date": "2024-05-21",
+      "extrait": "Art. 2 et 6-1 : haute saison interdite ; basse saison en laisse, marée basse, sable mouillé."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://tourisme-loireatlantique.com/destinations/decouvrez-la-liste-des-plages-autorisees-aux-chiens-en-loire-atlantique/",
+      "titre": "Loire-Atlantique Tourisme : plages autorisées aux chiens",
+      "extrait": "Interdits du 15 juin au 15 septembre ; sinon à marée basse sur sable mouillé."
+    }
+  ],
+  "note": "Haute saison : interdiction de la forêt de la Pierre Attelée à la pointe du Nez de Chien. Seconde lecture : le tracé situé entre le Nez de Chien et le pont est retiré de la règle générale."
+}

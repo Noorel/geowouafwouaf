@@ -1,0 +1,58 @@
+{
+  "insee": "22113",
+  "nom": "Lannion",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "interdit",
+      "du": "05-01",
+      "au": "09-30",
+      "source": "https://www.lannion.bzh/2025/06/27/veiller-a-la-qualite-des-eaux-de-baignade/"
+    },
+    {
+      "statut": "autorise",
+      "implicite": true,
+      "source": "https://www.lannion.bzh/2025/06/27/veiller-a-la-qualite-des-eaux-de-baignade/"
+    }
+  ],
+  "zones": [
+    {
+      "nom": "Plage de Goas Lagorn",
+      "plages": [
+        "w344152262"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "05-01",
+          "au": "09-30",
+          "source": "https://www.lannion.bzh/2025/06/27/veiller-a-la-qualite-des-eaux-de-baignade/"
+        },
+        {
+          "statut": "laisse",
+          "du": "10-01",
+          "au": "04-30",
+          "source": "https://www.tourismebretagne.com/preparer-mon-sejour/bouger-visiter/toutes-les-activites/plage-de-goas-lagorn-lannion-fr-1994533/"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "type": "mairie",
+      "url": "https://www.lannion.bzh/2025/06/27/veiller-a-la-qualite-des-eaux-de-baignade/",
+      "titre": "Veiller à la qualité des eaux de baignade",
+      "date": "2025-06-27",
+      "extrait": "Les plages de Lannion sont interdites aux chiens du 1er mai au 30 septembre."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://www.tourismebretagne.com/preparer-mon-sejour/bouger-visiter/toutes-les-activites/plage-de-goas-lagorn-lannion-fr-1994533/",
+      "titre": "Tourisme Bretagne, plage de Goas Lagorn",
+      "extrait": "Chiens en laisse du 1er octobre au 30 avril, interdits du 1er mai au 30 septembre."
+    }
+  ],
+  "note": "Arrêté non trouvé. La mairie ne dit rien hors période ; à Goas Lagorn, l'office de tourisme impose la laisse (règle ajoutée en seconde lecture)."
+}

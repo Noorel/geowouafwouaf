@@ -1,0 +1,38 @@
+{
+ "insee": "97128",
+ "nom": "Sainte-Anne",
+ "fiabilite": "verifie",
+ "verifieLe": "2026-12-24",
+ "regles": [
+  {
+   "statut": "interdit",
+   "source": "https://www.ville-sainteanne.fr/IMG/pdf/166-_reglementant_la_circulation_et_la_divagation_ainsi_que_la_defecation_des_animaux_sur_le_territoire_communal.pdf"
+  }
+ ],
+ "zones": [],
+ "sources": [
+  {
+   "type": "arrete",
+   "url": "https://www.ville-sainteanne.fr/IMG/pdf/166-_reglementant_la_circulation_et_la_divagation_ainsi_que_la_defecation_des_animaux_sur_le_territoire_communal.pdf",
+   "titre": "Arrêté n° 2021/166 du 3 juin 2021, circulation, divagation et défécation des animaux, art. 2",
+   "date": "2021-06-03",
+   "extrait": "« La présence des chiens est formellement interdite sur toutes les plages de la commune »"
+  },
+  {
+   "type": "mairie",
+   "url": "https://www.ville-sainteanne.fr/vivre-a-sainte-anne/cadre-de-vie/proprete-et-environnement/article/dispositions-prises-face-a-la-presence-de-parasites-sur-la-plage-du-bourg",
+   "titre": "Ville de Sainte-Anne : parasites sur la plage du Bourg",
+   "date": "2024-12",
+   "extrait": "Chiens interdits sur toutes les plages, arrêté 2021/166/DAG du 3 juin 2021."
+  },
+  {
+   "type": "autre",
+   "url": "https://rci.fm/guadeloupe/infos/Informations-pratiques/Sainte-Anne-des-parasites-detectes-sur-le-sable-des-plages-la-Ville",
+   "titre": "RCI, « Sainte-Anne : des parasites détectés sur le sable des plages » (rappel de la Ville)",
+   "date": "2026-10-13",
+   "extrait": "La Ville rappelle que les chiens sont strictement interdits sur toutes les plages (arrêté de 2021)."
+  }
+ ],
+ "note": "Seconde lecture : arrêté retrouvé et lu sur le site de la Ville, qui rappelait encore l'interdiction en 2024 et 2026.",
+ "reluLe": "2026-12-24"
+}

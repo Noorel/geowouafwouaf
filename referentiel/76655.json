@@ -1,0 +1,34 @@
+{
+  "insee": "76655",
+  "nom": "Saint-Valery-en-Caux",
+  "fiabilite": "indicatif",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [],
+  "zones": [
+    {
+      "nom": "Plage côté parking des camping-cars",
+      "plages": [
+        "r17501833"
+      ],
+      "partielle": true,
+      "regles": [
+        {
+          "statut": "autorise",
+          "source": "https://www.tendanceouest.com/actualite-441591-pratique-quelles-sont-les-plages-de-seine-maritime-accessibles-avec-votre-chien"
+        }
+      ],
+      "note": "Rattachée à la plage ouest, que borde l'aire de camping-cars (position OpenStreetMap) ; limites exactes non précisées."
+    }
+  ],
+  "sources": [
+    {
+      "type": "autre",
+      "url": "https://www.tendanceouest.com/actualite-441591-pratique-quelles-sont-les-plages-de-seine-maritime-accessibles-avec-votre-chien",
+      "titre": "Tendance Ouest : plages de Seine-Maritime accessibles avec votre chien",
+      "date": "2026-08-07",
+      "extrait": "Autorisé sur la plage du côté du parking des camping-cars"
+    }
+  ],
+  "note": "Aucun arrêté retrouvé ; rien sur le reste de la plage ni sur la laisse."
+}

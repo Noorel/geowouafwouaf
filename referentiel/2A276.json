@@ -1,0 +1,24 @@
+{
+  "insee": "2A276",
+  "nom": "Serra-di-Ferro",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "laisse",
+      "source": "https://www.sarradifarru.corsica/Plage-surveillee-a-Porto-Pollo_a1598.html"
+    }
+  ],
+  "zones": [],
+  "sources": [
+    {
+      "type": "mairie",
+      "url": "https://www.sarradifarru.corsica/Plage-surveillee-a-Porto-Pollo_a1598.html",
+      "titre": "Mairie de Serra-di-Ferro : plage surveillée à Porto-Pollo",
+      "date": "2025",
+      "extrait": "Les chiens sont autorisés sur l'ensemble des plages, à condition d'être tenus en laisse."
+    }
+  ],
+  "note": "Page de la mairie rappelant les règles sur toutes les plages de la commune. Année déduite du texte (« à compter du 1er juillet 2025 »). Arrêté lui-même non lu."
+}

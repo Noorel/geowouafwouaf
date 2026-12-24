@@ -1,0 +1,52 @@
+{
+  "insee": "83129",
+  "nom": "Six-Fours-les-Plages",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [],
+  "zones": [
+    {
+      "nom": "Caniplage de Bonnegrâce, extrémité sud de la plage, côté esplanade du Rayon de Soleil (50 mètres)",
+      "plages": [
+        "w186316065"
+      ],
+      "partielle": true,
+      "regles": [
+        {
+          "statut": "laisse",
+          "source": "https://www.ville-six-fours.fr/plage-amie-des-animaux/"
+        }
+      ],
+      "note": "Accessible toute l'année selon le magazine municipal de juin 2026. Chiens de 1re et 2e catégories exclus.",
+      "entre": [
+        [
+          5.8135,
+          43.1075
+        ],
+        [
+          5.81356,
+          43.10795
+        ]
+      ],
+      "repere": "De la digue au bout sud de la plage, 50 m vers le nord ; plan et longueur donnés par la Ville de Six-Fours"
+    }
+  ],
+  "sources": [
+    {
+      "type": "mairie",
+      "url": "https://www.ville-six-fours.fr/plage-amie-des-animaux/",
+      "titre": "Plage Amie des Animaux (Ville de Six-Fours)",
+      "extrait": "Plage de Bonnegrâce : espace autorisé sur 50 mètres, chiens tenus en laisse obligatoire.",
+      "date": "2026-06-01"
+    },
+    {
+      "type": "mairie",
+      "url": "https://www.ville-six-fours.fr/wp-content/uploads/2026/06/mag-juin-2026-Site-2-1.pdf",
+      "titre": "Magazine municipal de Six-Fours, juin 2026",
+      "date": "2026-06",
+      "extrait": "Caniplage accessible toute l'année, à l'extrémité sud de la plage de Bonnegrâce."
+    }
+  ],
+  "note": "La page de la mairie dit « cet été », le magazine municipal du même mois « toute l'année » : ce dernier est retenu. Aucun arrêté sur les chiens trouvé pour les autres plages (l'arrêté de 2024 sur la laisse ne vise que parcs et bois)."
+}

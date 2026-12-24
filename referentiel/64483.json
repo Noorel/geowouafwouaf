@@ -1,0 +1,30 @@
+{
+  "insee": "64483",
+  "nom": "Saint-Jean-de-Luz",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "interdit",
+      "source": "https://www.saintjeandeluz.fr/wp-content/uploads/2026/07/2026-ag-0857-rcglementation-des-baignades-et-activites-nautiques-2026.pdf"
+    }
+  ],
+  "zones": [],
+  "sources": [
+    {
+      "type": "arrete",
+      "url": "https://www.saintjeandeluz.fr/wp-content/uploads/2026/07/2026-ag-0857-rcglementation-des-baignades-et-activites-nautiques-2026.pdf",
+      "titre": "Arrêté n° 2026-AG-0857, police des plages, baignades et activités nautiques 2026, article 7",
+      "date": "2026-05-05",
+      "extrait": "Les animaux et notamment les chiens sont interdits sur l'ensemble des plages de la commune toute l'année."
+    },
+    {
+      "type": "mairie",
+      "url": "https://www.saintjeandeluz.fr/interdiction-des-chiens-sur-les-plages-luziennes/",
+      "titre": "Interdiction des chiens sur les plages luziennes",
+      "date": "2021-04-10",
+      "extrait": "Chiens, même tenus en laisse, interdits sur toutes ses plages toute l'année."
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+ "insee": "85164",
+ "nom": "Notre-Dame-de-Monts",
+ "fiabilite": "indicatif",
+ "verifieLe": "2026-12-24",
+ "reluLe": "2026-12-24",
+ "regles": [],
+ "zones": [
+  {
+   "nom": "Plages de la Parée Grollier, du Bois Soret, de la Renaudière, Centrale et du Mûrier",
+   "plages": [
+    "r2982136",
+    "r9544957",
+    "r9544955",
+    "r9544953",
+    "r9544519"
+   ],
+   "regles": [
+    {
+     "statut": "autorise",
+     "du": "10-01",
+     "au": "03-31",
+     "source": "https://paysdesaintjeandemonts.fr/app/uploads/2026/03/2026-fr-plages-chiens-autorises-compressed.pdf"
+    }
+   ],
+   "note": "La brochure n'indique les chiens admis que du 01/10 au 31/03 ; elle n'écrit pas d'interdiction le reste de l'année."
+  },
+  {
+   "nom": "Plage du Pont d'Yeu, partie nord",
+   "plages": [],
+   "regles": [
+    {
+     "statut": "autorise",
+     "du": "10-01",
+     "au": "03-31",
+     "source": "https://paysdesaintjeandemonts.fr/app/uploads/2026/03/2026-fr-plages-chiens-autorises-compressed.pdf"
+    }
+   ],
+   "note": "La brochure n'indique les chiens admis que du 01/10 au 31/03 ; elle n'écrit pas d'interdiction le reste de l'année."
+  },
+  {
+   "nom": "Plages de la Braie et des Régates",
+   "plages": [
+    "r9544956",
+    "r9544954"
+   ],
+   "regles": [
+    {
+     "statut": "autorise",
+     "du": "10-01",
+     "au": "03-31",
+     "source": "https://paysdesaintjeandemonts.fr/app/uploads/2026/03/2026-fr-plages-chiens-autorises-compressed.pdf"
+    },
+    {
+     "statut": "laisse",
+     "source": "https://paysdesaintjeandemonts.fr/app/uploads/2026/03/2026-fr-plages-chiens-autorises-compressed.pdf"
+    }
+   ],
+   "note": "Du 01/04 au 30/09 : en laisse, baignade du chien interdite de 11 h à 19 h."
+  }
+ ],
+ "sources": [
+  {
+   "type": "office-tourisme",
+   "url": "https://paysdesaintjeandemonts.fr/app/uploads/2026/03/2026-fr-plages-chiens-autorises-compressed.pdf",
+   "titre": "Plages accessibles pour les chiens, Pays de Saint Jean de Monts (brochure 2026)",
+   "date": "2025-05",
+   "extrait": "Périodes et conditions d'accès plage par plage."
+  }
+ ],
+ "note": "Arrêté municipal non trouvé en ligne ; brochure de l'office de tourisme. Seconde lecture : interdiction déduite, retirée."
+}

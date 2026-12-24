@@ -1,0 +1,39 @@
+{
+  "insee": "17318",
+  "nom": "Saint-Clément-des-Baleines",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "interdit",
+      "du": "06-15",
+      "au": "09-15",
+      "de": "10:00",
+      "a": "19:00",
+      "source": "https://saintclementdesbaleines.fr/wp-content/uploads/2026/02/2025-60-Portant-reglementation-de-la-baignade-et-des-activites-nautiques-dans-les-eaux-maritimes-des-plages-de-Saint-Clement-des-Baleines.pdf"
+    },
+    {
+      "statut": "autorise",
+      "implicite": true,
+      "source": "https://saintclementdesbaleines.fr/wp-content/uploads/2026/02/2025-60-Portant-reglementation-de-la-baignade-et-des-activites-nautiques-dans-les-eaux-maritimes-des-plages-de-Saint-Clement-des-Baleines.pdf"
+    }
+  ],
+  "zones": [],
+  "sources": [
+    {
+      "type": "arrete",
+      "url": "https://saintclementdesbaleines.fr/wp-content/uploads/2026/02/2025-60-Portant-reglementation-de-la-baignade-et-des-activites-nautiques-dans-les-eaux-maritimes-des-plages-de-Saint-Clement-des-Baleines.pdf",
+      "titre": "Arrêté 2025-60, baignade et activités nautiques",
+      "date": "2025-12-30",
+      "extrait": "Art. 17 : animaux interdits sur toutes les plages du 15 juin au 15 septembre, 10h-19h."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://www.iledere.com/sinformer/informations-utiles-et-pratiques/chiens-sur-les-plages/",
+      "titre": "Chiens sur les plages, Destination Île de Ré",
+      "extrait": "Règles village par village."
+    }
+  ],
+  "note": "L'office de tourisme (9h-19h) reprend l'arrêté de 2023, remplacé."
+}

@@ -1,0 +1,24 @@
+{
+  "insee": "35181",
+  "nom": "Le Minihic-sur-Rance",
+  "fiabilite": "indicatif",
+  "verifieLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "interdit",
+      "source": "https://www.dinardemeraudetourisme.com/experiences/en-amoureux/plages-autorisees-aux-chiens-sur-la-cote-demeraude/"
+    }
+  ],
+  "zones": [],
+  "sources": [
+    {
+      "type": "office-tourisme",
+      "url": "https://www.dinardemeraudetourisme.com/experiences/en-amoureux/plages-autorisees-aux-chiens-sur-la-cote-demeraude/",
+      "titre": "Plages autorisées aux chiens sur la Côte d'Émeraude",
+      "date": "2026",
+      "extrait": "Animaux, même en laisse, interdits sur les plages de Le Minihic-sur-Rance."
+    }
+  ],
+  "note": "Aucune période indiquée par la source ; arrêté municipal non trouvé.",
+  "reluLe": "2026-12-24"
+}

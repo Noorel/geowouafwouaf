@@ -1,0 +1,103 @@
+{
+  "insee": "29189",
+  "nom": "Plougastel-Daoulas",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "autorise",
+      "source": "https://ville-plougastel.bzh/wp-content/uploads/2026/09/ADMGEN2026_092_AccesChiens_Plages.pdf"
+    }
+  ],
+  "zones": [
+    {
+      "nom": "Lauberlac'h",
+      "plages": ["FRH0229189M029536"],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "06-01",
+          "au": "09-30",
+          "de": "07:00",
+          "a": "20:00",
+          "source": "https://ville-plougastel.bzh/wp-content/uploads/2026/09/ADMGEN2026_092_AccesChiens_Plages.pdf"
+        },
+        {
+          "statut": "autorise",
+          "implicite": true,
+          "source": "https://ville-plougastel.bzh/wp-content/uploads/2026/09/ADMGEN2026_092_AccesChiens_Plages.pdf"
+        }
+      ]
+    },
+    {
+      "nom": "Porzh Meur",
+      "plages": ["FRH0229189M029534"],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "06-01",
+          "au": "09-30",
+          "de": "07:00",
+          "a": "20:00",
+          "source": "https://ville-plougastel.bzh/wp-content/uploads/2026/09/ADMGEN2026_092_AccesChiens_Plages.pdf"
+        },
+        {
+          "statut": "autorise",
+          "implicite": true,
+          "source": "https://ville-plougastel.bzh/wp-content/uploads/2026/09/ADMGEN2026_092_AccesChiens_Plages.pdf"
+        }
+      ]
+    },
+    {
+      "nom": "Larmor",
+      "plages": ["w1212713821", "w1212713949", "w1212451393", "w1209442608", "w1212432134"],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "06-01",
+          "au": "09-30",
+          "de": "07:00",
+          "a": "20:00",
+          "source": "https://ville-plougastel.bzh/wp-content/uploads/2026/09/ADMGEN2026_092_AccesChiens_Plages.pdf"
+        },
+        {
+          "statut": "autorise",
+          "implicite": true,
+          "source": "https://ville-plougastel.bzh/wp-content/uploads/2026/09/ADMGEN2026_092_AccesChiens_Plages.pdf"
+        }
+      ],
+      "note": "Polygones contigus (moins de 100 m) rattachés à Larmor."
+    },
+    {
+      "nom": "Porz Gwenn",
+      "plages": ["w132103162"],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "06-01",
+          "au": "09-30",
+          "de": "07:00",
+          "a": "20:00",
+          "source": "https://ville-plougastel.bzh/wp-content/uploads/2026/09/ADMGEN2026_092_AccesChiens_Plages.pdf"
+        },
+        {
+          "statut": "autorise",
+          "implicite": true,
+          "source": "https://ville-plougastel.bzh/wp-content/uploads/2026/09/ADMGEN2026_092_AccesChiens_Plages.pdf"
+        }
+      ],
+      "note": "Grève de Porsguen sur la carte : position confirmée par les lieux-dits Porz Gwenn voisins."
+    }
+  ],
+  "sources": [
+    {
+      "type": "arrete",
+      "url": "https://ville-plougastel.bzh/wp-content/uploads/2026/09/ADMGEN2026_092_AccesChiens_Plages.pdf",
+      "titre": "Arrêté du maire ADMGEN/2026/092, accès des chiens aux plages et grèves",
+      "date": "2026-07-01",
+      "extrait": "Quatre plages interdites de 7h à 20h du 1er juin au 30 septembre ; autres autorisées."
+    }
+  ],
+  "note": "Toutes les autres plages et grèves : chiens autorisés sans restriction."
+}

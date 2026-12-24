@@ -1,0 +1,69 @@
+{
+  "insee": "66148",
+  "nom": "Port-Vendres",
+  "fiabilite": "indicatif",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [],
+  "zones": [
+    {
+      "nom": "Crique de l'Oli",
+      "plages": [
+        "w71085140"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "source": "https://www.tourisme-pyrenees-mediterranee.com/vacances-avec-son-chien/"
+        }
+      ]
+    },
+    {
+      "nom": "Baie de Paulilles (plages Bernardi, de l'Usine et del Forat)",
+      "plages": [
+        "w67881770",
+        "w67881787",
+        "w71177873",
+        "r18986752"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "source": "https://www.tourisme-pyrenees-mediterranee.com/vacances-avec-son-chien/"
+        }
+      ]
+    },
+    {
+      "nom": "Crique d'en Bœuf",
+      "plages": [],
+      "regles": [
+        {
+          "statut": "interdit",
+          "source": "https://www.tourisme-pyrenees-mediterranee.com/vacances-avec-son-chien/"
+        }
+      ],
+      "note": "Sans doute « En Baus » sur la carte, correspondance non prouvée."
+    },
+    {
+      "nom": "Petites criques dans l'enceinte portuaire, notamment celle de la jetée (tolérance)",
+      "plages": [
+        "w539500139"
+      ],
+      "regles": [
+        {
+          "statut": "autorise",
+          "source": "https://www.tourisme-pyrenees-mediterranee.com/vacances-avec-son-chien/"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "type": "office-tourisme",
+      "url": "https://www.tourisme-pyrenees-mediterranee.com/vacances-avec-son-chien/",
+      "titre": "Vacances avec son chien, Office de tourisme Pyrénées Méditerranée",
+      "extrait": "Chiens non autorisés : crique d'en Bœuf, crique de l'Oli, baie de Paulilles ; tolérés près de la jetée."
+    }
+  ],
+  "note": "Source secondaire sans période. Les autres plages ne sont pas citées."
+}

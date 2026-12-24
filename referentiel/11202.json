@@ -1,0 +1,62 @@
+{
+ "insee": "11202",
+ "nom": "Leucate",
+ "fiabilite": "indicatif",
+ "verifieLe": "2026-12-24",
+ "regles": [
+  {
+   "statut": "interdit",
+   "source": "https://en.tourisme-leucate.com/practice/beaches-practical-guide/"
+  }
+ ],
+ "zones": [
+  {
+   "nom": "Plage en face d'Aqualand (Port-Leucate)",
+   "plages": [
+    "w41291981"
+   ],
+   "regles": [
+    {
+     "statut": "autorise",
+     "source": "https://en.tourisme-leucate.com/practice/beaches-practical-guide/"
+    }
+   ],
+   "partielle": true,
+   "note": "Chiens « tolérés ». Portion de la longue plage de Port-Leucate située devant le parc ; limites non publiées."
+  },
+  {
+   "nom": "Zone naturiste (plage surveillée)",
+   "plages": [
+    "w41328855"
+   ],
+   "regles": [
+    {
+     "statut": "interdit",
+     "source": "https://www.tourisme-leucate.com/app/uploads/leucate/2025/06/A2025-012-Surveillance_et_police_des_plages_2025.pdf"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "type": "office-tourisme",
+   "url": "https://en.tourisme-leucate.com/practice/beaches-practical-guide/",
+   "titre": "Beaches practical guide, Office de tourisme de Leucate",
+   "extrait": "Chiens tolérés face à Aqualand, interdits sur les autres plages."
+  },
+  {
+   "type": "office-tourisme",
+   "url": "https://www.audetourisme.com/fr/a-voir-a-faire/nos-tops/a-la-mer-avec-son-chien/",
+   "titre": "À la mer avec son chien, Aude Tourisme",
+   "extrait": "Chiens tolérés uniquement face à Aqualand ; interdits à La Franqui et à Leucate Plage."
+  },
+  {
+   "type": "arrete",
+   "url": "https://www.tourisme-leucate.com/app/uploads/leucate/2025/06/A2025-012-Surveillance_et_police_des_plages_2025.pdf",
+   "titre": "Arrêté A2025-012, surveillance et police des plages 2025, art. 12",
+   "date": "2025-05-28",
+   "extrait": "Chiens interdits, même en laisse, sur les plages surveillées, dont Briganti et la zone naturiste."
+  }
+ ],
+ "note": "L'arrêté 2025 ne vise que les plages surveillées ; l'interdiction sur les autres vient de l'office de tourisme et d'Aude Tourisme, sans période. Une carte de l'office affiche pourtant Leucate Plage, La Franqui et Port Leucate comme « chiens tolérés », contre son propre texte : se fier aux panneaux. Édition 2026 de l'arrêté non trouvée."
+}

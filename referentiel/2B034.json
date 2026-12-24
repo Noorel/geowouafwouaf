@@ -1,0 +1,47 @@
+{
+  "insee": "2B034",
+  "nom": "Belgodère",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [],
+  "zones": [
+    {
+      "nom": "Plage de Losari",
+      "plages": [
+        "FRM022B034M02B275",
+        "FRM022B034M02B276"
+      ],
+      "regles": [
+        {
+          "statut": "laisse",
+          "du": "05-01",
+          "au": "10-30",
+          "source": "https://belgodere.corsica/uploads/arrete_chiens_plage_de_losari.pdf"
+        },
+        {
+          "statut": "autorise",
+          "implicite": true,
+          "source": "https://belgodere.corsica/uploads/arrete_chiens_plage_de_losari.pdf"
+        }
+      ],
+      "note": "Laisse assez courte pour éviter tout risque d'accident."
+    }
+  ],
+  "sources": [
+    {
+      "type": "arrete",
+      "url": "https://belgodere.corsica/uploads/arrete_chiens_plage_de_losari.pdf",
+      "titre": "Arrêté municipal : chien en laisse sur la plage de Losari",
+      "date": "2025-05-26",
+      "extrait": "Chiens tenus en laisse sur la plage de Losari, du 1er mai au 30 octobre de chaque année."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://balagne-corsica.com/decouvrir-la-balagne/mer-et-plages/losari-cote-plage/",
+      "titre": "Losari côté plage (office de tourisme, page non datée)",
+      "extrait": "La plage de Losari est interdite aux animaux même tenus en laisse."
+    }
+  ],
+  "note": "L'office de tourisme annonce la plage interdite aux animaux, ce que contredit l'arrêté publié par la mairie, retenu ici."
+}

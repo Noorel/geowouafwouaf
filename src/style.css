@@ -1,0 +1,93 @@
+:root {
+  --encre: #12302a;
+  --discret: #50685f;
+  /* Couleurs du logo. */
+  --vert: #125e41;
+  --pomme: #4f8a22;
+  --marine: #02386b;
+  --sable: #ffc45c;
+  --fond: #fff;
+  --creux: #eef5ee;
+  --trait: #dae6dc;
+  --bord: #7a9488;
+  --ombre: 0 1px 2px rgb(12 48 36 / 12%), 0 12px 32px rgb(12 48 36 / 18%);
+  font-family: 'Bricolage Grotesque Variable', system-ui, sans-serif;
+  font-size: 16px;
+  line-height: 1.45;
+  color: var(--encre);
+}
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  background: #cfe3ea;
+}
+h1,
+h2,
+h3,
+p,
+ul {
+  margin: 0;
+}
+ul {
+  padding: 0;
+  list-style: none;
+}
+button,
+input,
+select {
+  font: inherit;
+  color: inherit;
+}
+button {
+  cursor: pointer;
+}
+a {
+  color: var(--marine);
+}
+:focus-visible {
+  outline: 3px solid #2f7fc0;
+  outline-offset: 2px;
+}
+.discret {
+  color: var(--discret);
+  font-size: 0.875rem;
+}
+select {
+  height: 2.75rem;
+  border: 1.5px solid var(--bord);
+  border-radius: 12px;
+  padding: 0 2rem 0 0.8rem;
+  appearance: none;
+  background: var(--fond)
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23125e41' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 9l7 7 7-7'/%3E%3C/svg%3E")
+    right 0.6rem center / 1.1rem no-repeat;
+  font-variant-numeric: tabular-nums;
+  cursor: pointer;
+}
+.pastilles button {
+  min-height: 2rem;
+  border: 0;
+  border-radius: 99px;
+  padding: 0 0.9rem;
+  background: var(--creux);
+  color: var(--vert);
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+.pastilles button:hover {
+  background: var(--trait);
+}
+.pastilles button[aria-pressed='true'] {
+  background: var(--vert);
+  color: #fff;
+}
+/* Sur téléphone : la carte au-dessus, la fiche dessous, rien ne se recouvre. */
+@media (max-width: 800px) {
+  #app {
+    display: grid;
+    grid-template-rows: minmax(0, 1fr) auto;
+    height: 100dvh;
+  }
+}

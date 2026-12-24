@@ -1,0 +1,14 @@
+{
+ "dep": "06",
+ "verifieLe": "2026-12-24",
+ "regles": [],
+ "sources": [
+  {
+   "type": "mairie",
+   "url": "https://www.nice.fr/avoir-un-chien-en-ville/",
+   "titre": "Avoir un chien en ville (Ville de Nice), citant le RSD art. 99.6",
+   "extrait": "Laisse obligatoire sur la voie publique en zone urbaine ; rien sur les plages."
+  }
+ ],
+ "note": "Aucun arrêté préfectoral ni article du règlement sanitaire départemental visant les chiens sur les plages n'a été trouvé. Le texte intégral du RSD 06 n'a pas pu être ouvert. Cap-d'Ail vise un arrêté préfectoral du 18/10/1958 sur la circulation des chiens, non consulté. L'arrêté préfectoral du 24 avril 1997 sur la sécurité des plages (visé par Cannes) n'a pas été trouvé."
+}

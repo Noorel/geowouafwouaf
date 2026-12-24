@@ -1,0 +1,42 @@
+{
+  "insee": "17306",
+  "nom": "Royan",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "interdit",
+      "du": "04-01",
+      "au": "09-30",
+      "source": "https://ville-royan.fr/plages"
+    },
+    {
+      "statut": "autorise",
+      "implicite": true,
+      "source": "https://ville-royan.fr/plages"
+    }
+  ],
+  "zones": [],
+  "sources": [
+    {
+      "type": "mairie",
+      "url": "https://ville-royan.fr/plages",
+      "titre": "Ville de Royan, les plages",
+      "extrait": "Arrêté 22-1388 : plages interdites aux animaux même tenus en laisse, du 1er avril au 30 septembre"
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://www.royanatlantique.fr/plages-charente-maritime/plage-de-la-grande-conche-royan/",
+      "titre": "Royan Atlantique, Grande Conche",
+      "extrait": "Arrêté municipal 22-1388 : plages de la commune interdites aux animaux du 1er avril au 30 septembre"
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://www.royanatlantique.fr/plages-charente-maritime/plage-de-pontaillac-royan/",
+      "titre": "Royan Atlantique, Pontaillac",
+      "extrait": "Même mention de l'arrêté 22-1388"
+    }
+  ],
+  "note": "La page de la mairie cite l'arrêté 22-1388 et ses dates, relues le 24/12/2026 ; le texte intégral de l'arrêté n'a pas pu être ouvert.",
+  "reluLe": "2026-12-24"
+}

@@ -1,0 +1,140 @@
+{
+  "insee": "17360",
+  "nom": "Sainte-Marie-de-Ré",
+  "fiabilite": "indicatif",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "interdit",
+      "du": "05-01",
+      "au": "09-30",
+      "source": "https://www.iledere.com/sinformer/informations-utiles-et-pratiques/chiens-sur-les-plages/"
+    },
+    {
+      "statut": "interdit",
+      "du": "04-01",
+      "au": "04-30",
+      "condition": "Avril : sources divergentes, vérifier l'affichage.",
+      "source": "https://www.iledere.com/en/organizing-activities-and-leisure/sport-and-sensation/schools-clubs-associations/beach-of-montamer-sainte-marie-de-re-en-441586/"
+    },
+    {
+      "statut": "autorise",
+      "source": "https://www.iledere.com/sinformer/informations-utiles-et-pratiques/chiens-sur-les-plages/"
+    }
+  ],
+  "zones": [
+    {
+      "nom": "Plage de Montamer",
+      "plages": [
+        "w194912877"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "04-01",
+          "au": "09-30",
+          "source": "https://www.iledere.com/en/organizing-activities-and-leisure/sport-and-sensation/schools-clubs-associations/beach-of-montamer-sainte-marie-de-re-en-441586/"
+        },
+        {
+          "statut": "autorise",
+          "source": "https://www.iledere.com/en/organizing-activities-and-leisure/sport-and-sensation/schools-clubs-associations/beach-of-montamer-sainte-marie-de-re-en-441586/"
+        }
+      ]
+    },
+    {
+      "nom": "Plage des Grenettes",
+      "plages": [
+        "w194912878"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "04-01",
+          "au": "09-30",
+          "source": "https://www.iledere.com/en/organizing-activities-and-leisure/sport-and-sensation/schools-clubs-associations/grenettes-beach-sainte-marie-de-re-en-441591/"
+        },
+        {
+          "statut": "autorise",
+          "source": "https://www.iledere.com/en/organizing-activities-and-leisure/sport-and-sensation/schools-clubs-associations/grenettes-beach-sainte-marie-de-re-en-441591/"
+        }
+      ]
+    },
+    {
+      "nom": "Plage de la Basse Benaie",
+      "plages": [
+        "w193633153"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "04-01",
+          "au": "09-30",
+          "source": "https://www.iledere.com/en/organizing-activities-and-leisure/sport-and-sensation/schools-clubs-associations/basse-benaie-beach-sainte-marie-de-re-en-4054635/"
+        },
+        {
+          "statut": "autorise",
+          "source": "https://www.iledere.com/en/organizing-activities-and-leisure/sport-and-sensation/schools-clubs-associations/basse-benaie-beach-sainte-marie-de-re-en-4054635/"
+        }
+      ]
+    },
+    {
+      "nom": "Plage de la Salée",
+      "plages": [
+        "w193672559"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "04-01",
+          "au": "09-30",
+          "source": "https://www.iledere.com/en/organizing-activities-and-leisure/sport-and-sensation/schools-clubs-associations/la-salee-beach-sainte-marie-de-re-en-4054637/"
+        },
+        {
+          "statut": "autorise",
+          "source": "https://www.iledere.com/en/organizing-activities-and-leisure/sport-and-sensation/schools-clubs-associations/la-salee-beach-sainte-marie-de-re-en-4054637/"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "type": "office-tourisme",
+      "url": "https://www.iledere.com/sinformer/informations-utiles-et-pratiques/chiens-sur-les-plages/",
+      "titre": "Chiens sur les plages, Destination Île de Ré",
+      "extrait": "Sainte-Marie-de-Ré : l'accès est autorisé d'octobre à avril."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://www.iledere.com/en/organizing-activities-and-leisure/sport-and-sensation/schools-clubs-associations/beach-of-montamer-sainte-marie-de-re-en-441586/",
+      "titre": "Île de Ré Tourisme, plage de Montamer",
+      "extrait": "Chiens admis du 1er octobre au 31 mars ; accès interdit le reste de l'année"
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://www.iledere.com/en/organizing-activities-and-leisure/sport-and-sensation/schools-clubs-associations/grenettes-beach-sainte-marie-de-re-en-441591/",
+      "titre": "Île de Ré Tourisme, plage des Grenettes",
+      "extrait": "Chiens admis du 1er octobre au 31 mars"
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://www.iledere.com/en/organizing-activities-and-leisure/sport-and-sensation/schools-clubs-associations/basse-benaie-beach-sainte-marie-de-re-en-4054635/",
+      "titre": "Île de Ré Tourisme, plage de la Basse Benaie",
+      "extrait": "Chiens admis du 1er octobre au 31 mars ; accès interdit le reste de l'année"
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://www.iledere.com/en/organizing-activities-and-leisure/sport-and-sensation/schools-clubs-associations/la-salee-beach-sainte-marie-de-re-en-4054637/",
+      "titre": "Île de Ré Tourisme, plage de la Salée",
+      "extrait": "Chiens admis du 1er octobre au 31 mars ; accès interdit le reste de l'année"
+    },
+    {
+      "type": "autre",
+      "url": "https://plan-gestion.parc-marin-gironde-pertuis.fr/drupal/sites/default/files/2022-09/Rapport_facteurs_influence_GCI_PNM_EGMP_LPO_2022.pdf",
+      "titre": "Parc naturel marin / LPO : réglementation communale des chiens (2021)",
+      "date": "2022",
+      "extrait": "Arrêté de 2015 : seule la plage du centre-ville, zone balnéaire, est interdite."
+    }
+  ],
+  "note": "Quatre plages ont une fiche de l'office de tourisme : chiens admis du 1er octobre au 31 mars. Sa page générale dit « d'octobre à avril », d'où le doute sur avril pour les autres plages. Une étude de 2021 (arrêté de 2015) ne cite qu'une interdiction sur la plage du centre-ville. Arrêté non trouvé."
+}

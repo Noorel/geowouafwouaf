@@ -1,0 +1,38 @@
+{
+  "insee": "76192",
+  "nom": "Criel-sur-Mer",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "interdit",
+      "source": "https://www.criel-sur-mer.fr/wp-content/uploads/2026/07/Gazette-estivale-2.pdf"
+    }
+  ],
+  "zones": [],
+  "sources": [
+    {
+      "type": "mairie",
+      "url": "https://www.criel-sur-mer.fr/wp-content/uploads/2026/07/Gazette-estivale-2.pdf",
+      "titre": "Gazette estivale de Criel-sur-Mer, règles en vigueur sur les plages",
+      "date": "2026",
+      "extrait": "Chiens interdits sur l'estran"
+    },
+    {
+      "type": "mairie",
+      "url": "https://www.criel-sur-mer.fr/wp-content/uploads/2024/07/reglement-installation-cabine-2023.pdf",
+      "titre": "Règlement des cabines de plage 2023",
+      "date": "2023-02-17",
+      "extrait": "les chiens, même tenus en laisse, sont interdits sur les plages"
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://www.destination-letreport-mers.fr/app/uploads/le-treport/2026/07/2026.-Je-voyage-avec-mon-chien.pdf",
+      "titre": "Destination Le Tréport-Mers : Je voyage avec mon chien",
+      "date": "2026-06-10",
+      "extrait": "Interdits sur l'estran ; tolérés en laisse partie gauche, après le dernier épi en béton."
+    }
+  ],
+  "note": "L'office de tourisme (2026) signale une tolérance en laisse, hors espace de baignade, sur la partie gauche de la plage à partir du dernier épi en béton. Tolérance absente des textes de la mairie, donc non inscrite comme règle."
+}

@@ -1,0 +1,29 @@
+{
+  "insee": "33199",
+  "nom": "Gujan-Mestras",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "laisse",
+      "source": "https://ville-gujanmestras.fr/app/uploads/2023/11/Arrete-relatif-a-la-circulation-et-la-divagation-des-chiens-sur-lensemble-du-territoire-de-la-commune.pdf"
+    }
+  ],
+  "zones": [],
+  "sources": [
+    {
+      "type": "arrete",
+      "url": "https://ville-gujanmestras.fr/app/uploads/2023/11/Arrete-relatif-a-la-circulation-et-la-divagation-des-chiens-sur-lensemble-du-territoire-de-la-commune.pdf",
+      "titre": "Arrêté municipal 2017.247.410, circulation et divagation des chiens (Gujan-Mestras)",
+      "date": "2017-06-20",
+      "extrait": "sur le domaine public communal, les chiens « devront être tenus impérativement en laisse »"
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://www.tourisme-gujanmestras.com/pratique/en-vacances-avec-mon-chien/",
+      "titre": "Office de tourisme de Gujan-Mestras : en vacances avec mon chien",
+      "extrait": "Plage de la Hume : « Il est interdit de promener son chien sur la plage. »"
+    }
+  ],
+  "note": "L'art. 2 cite les plages (pas de divagation) ; l'art. 4 impose la laisse sur les voies et domaines de la commune. Arrêté lié par la page « Animaux » de la mairie. L'arrêté de baignade 2026 de la Hume (scan) ne semble rien dire des chiens (lecture OCR). L'arrêté 2026.354 (la Hume) et ceux de Larros et du Canal ne disent rien des chiens ; l'arrêté général de baignade ARR 2026.176.348 qu'il cite n'a pas été lu. Contradiction : l'office de tourisme (page non datée, lue le 24/12/2026) dit les chiens interdits sur la plage de la Hume, sans citer d'arrêté ; le texte officiel lu est conservé."
+}

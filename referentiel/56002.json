@@ -1,0 +1,31 @@
+{
+  "insee": "56002",
+  "nom": "Ambon",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "interdit",
+      "du": "03-01",
+      "au": "09-30",
+      "source": "https://www.ambon.fr/post/interdiction-des-animaux-sur-les-3-plages-d-ambon"
+    },
+    {
+      "statut": "autorise",
+      "condition": "Hors période, présence soumise à des prescriptions non détaillées (se renseigner en mairie).",
+      "source": "https://www.ambon.fr/post/interdiction-des-animaux-sur-les-3-plages-d-ambon"
+    }
+  ],
+  "zones": [],
+  "sources": [
+    {
+      "type": "mairie",
+      "url": "https://www.ambon.fr/post/interdiction-des-animaux-sur-les-3-plages-d-ambon",
+      "titre": "Mairie d’Ambon : interdiction des animaux sur les plages (arrêté du 11/12/2020)",
+      "date": "2024-04-10",
+      "extrait": "Interdits du 1er mars au 30 septembre ; hors période, présence soumise à prescriptions."
+    }
+  ],
+  "note": "Arrêté du 11/12/2020 non ouvert (cité par la mairie) ; la page « plages et marées » de la mairie donne les mêmes dates."
+}

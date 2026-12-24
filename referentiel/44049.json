@@ -1,0 +1,172 @@
+{
+  "insee": "44049",
+  "nom": "Le Croisic",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "laisse",
+      "du": "10-01",
+      "au": "04-30",
+      "source": "https://static.neopse.com/medias/p/1322/site/2f/bc/55/2fbc55a78a69a252dae90e25c936f5652b6c0739.pdf"
+    }
+  ],
+  "zones": [
+    {
+      "nom": "Plage de Saint-Goustan",
+      "plages": [
+        "w71167018"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "05-01",
+          "au": "09-30",
+          "source": "https://static.neopse.com/medias/p/1322/site/2f/bc/55/2fbc55a78a69a252dae90e25c936f5652b6c0739.pdf"
+        },
+        {
+          "statut": "laisse",
+          "source": "https://static.neopse.com/medias/p/1322/site/2f/bc/55/2fbc55a78a69a252dae90e25c936f5652b6c0739.pdf"
+        }
+      ],
+      "note": "Hors interdiction : en laisse, au plus près des flots."
+    },
+    {
+      "nom": "Plage de Port aux Rocs",
+      "plages": [
+        "w341800625"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "05-01",
+          "au": "09-30",
+          "source": "https://static.neopse.com/medias/p/1322/site/2f/bc/55/2fbc55a78a69a252dae90e25c936f5652b6c0739.pdf"
+        },
+        {
+          "statut": "laisse",
+          "source": "https://static.neopse.com/medias/p/1322/site/2f/bc/55/2fbc55a78a69a252dae90e25c936f5652b6c0739.pdf"
+        }
+      ],
+      "note": "Hors interdiction : en laisse, au plus près des flots."
+    },
+    {
+      "nom": "Plage des Sables Menus",
+      "plages": [
+        "w71167016"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "05-01",
+          "au": "09-30",
+          "source": "https://static.neopse.com/medias/p/1322/site/2f/bc/55/2fbc55a78a69a252dae90e25c936f5652b6c0739.pdf"
+        },
+        {
+          "statut": "laisse",
+          "source": "https://static.neopse.com/medias/p/1322/site/2f/bc/55/2fbc55a78a69a252dae90e25c936f5652b6c0739.pdf"
+        }
+      ],
+      "note": "Hors interdiction : en laisse, au plus près des flots."
+    },
+    {
+      "nom": "Plage de Port Lin",
+      "plages": [
+        "w623417496"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "05-01",
+          "au": "09-30",
+          "source": "https://static.neopse.com/medias/p/1322/site/2f/bc/55/2fbc55a78a69a252dae90e25c936f5652b6c0739.pdf"
+        },
+        {
+          "statut": "laisse",
+          "source": "https://static.neopse.com/medias/p/1322/site/2f/bc/55/2fbc55a78a69a252dae90e25c936f5652b6c0739.pdf"
+        }
+      ],
+      "note": "Hors interdiction : en laisse, au plus près des flots."
+    },
+    {
+      "nom": "Plage de la Barrière",
+      "plages": [],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "05-01",
+          "au": "09-30",
+          "source": "https://static.neopse.com/medias/p/1322/site/2f/bc/55/2fbc55a78a69a252dae90e25c936f5652b6c0739.pdf"
+        },
+        {
+          "statut": "laisse",
+          "source": "https://static.neopse.com/medias/p/1322/site/2f/bc/55/2fbc55a78a69a252dae90e25c936f5652b6c0739.pdf"
+        }
+      ],
+      "note": "Hors interdiction : en laisse, au plus près des flots."
+    },
+    {
+      "nom": "Baie de Castouillet",
+      "plages": [
+        "w137890682",
+        "w137890685"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "05-01",
+          "au": "09-30",
+          "source": "https://static.neopse.com/medias/p/1322/site/2f/bc/55/2fbc55a78a69a252dae90e25c936f5652b6c0739.pdf"
+        },
+        {
+          "statut": "laisse",
+          "source": "https://static.neopse.com/medias/p/1322/site/2f/bc/55/2fbc55a78a69a252dae90e25c936f5652b6c0739.pdf"
+        }
+      ],
+      "note": "Hors interdiction : en laisse, au plus près des flots."
+    },
+    {
+      "nom": "Baie de Jumel",
+      "plages": [
+        "w71167021"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "05-01",
+          "au": "09-30",
+          "source": "https://static.neopse.com/medias/p/1322/site/2f/bc/55/2fbc55a78a69a252dae90e25c936f5652b6c0739.pdf"
+        },
+        {
+          "statut": "laisse",
+          "source": "https://static.neopse.com/medias/p/1322/site/2f/bc/55/2fbc55a78a69a252dae90e25c936f5652b6c0739.pdf"
+        }
+      ],
+      "note": "Hors interdiction : en laisse, au plus près des flots."
+    }
+  ],
+  "sources": [
+    {
+      "type": "arrete",
+      "url": "https://static.neopse.com/medias/p/1322/site/2f/bc/55/2fbc55a78a69a252dae90e25c936f5652b6c0739.pdf",
+      "titre": "Arrêté n° 556, circulation des chiens (publié sur lecroisic.fr)",
+      "date": "2024-07-08",
+      "extrait": "Art. 5 : interdits du 1er mai au 30 septembre sur les plages et baies citées ; en laisse sinon."
+    },
+    {
+      "type": "mairie",
+      "url": "https://www.lecroisic.fr/fr/rb/381851/animaux-2",
+      "titre": "Le Croisic : animaux",
+      "extrait": "La page renvoie à l'arrêté n° 556 du 8 juillet 2024."
+    },
+    {
+      "type": "arrete",
+      "url": "https://api.neopse.com/rest/site/files/download/144512?projectId=1322",
+      "titre": "Arrêté permanent, police générale des plages du Croisic",
+      "date": "2015-07-01",
+      "extrait": "Art. 5 : présence des chiens, même en laisse, interdite, selon l'arrêté du 21 juin 1978."
+    }
+  ],
+  "note": "Art. 7 : laisse sur tout le domaine public. Pour les plages non citées, l'été est laissé inconnu car plusieurs tracés sans nom peuvent appartenir aux plages interdites. L'office de tourisme départemental (« interdits toute l'année, tolérés matin et soir ») contredit l'arrêté, qui est retenu. L'arrêté permanent de police des plages du 01/07/2015, encore publié, interdit les chiens sur les plages sans période, en renvoyant à un arrêté de 1978 : l'arrêté n° 556 de 2024, plus récent et plus précis, est retenu.",
+  "reluLe": "2026-12-24"
+}

@@ -1,0 +1,32 @@
+{
+  "insee": "2B261",
+  "nom": "Rogliano",
+  "fiabilite": "indicatif",
+  "verifieLe": "2026-12-24",
+  "regles": [],
+  "zones": [
+    {
+      "nom": "Plage du Padoule (baie de Macinaggio)",
+      "plages": [
+        "w210580685"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "source": "https://www.odyssea.eu/data/?markerAlias=baie_de_macinaggio_plage_inclusive_u_padulu_cap_corse_capicorsu"
+        }
+      ],
+      "note": "La fiche indique seulement « animaux familiers autorisés : non », sans période, horaires ni arrêté cité."
+    }
+  ],
+  "sources": [
+    {
+      "type": "office-tourisme",
+      "url": "https://www.odyssea.eu/data/?markerAlias=baie_de_macinaggio_plage_inclusive_u_padulu_cap_corse_capicorsu",
+      "titre": "Cap Corse Tourisme : Baie de Macinaggio, plage du Padoule",
+      "extrait": "Animaux familiers autorisés : non."
+    }
+  ],
+  "note": "Aucun arrêté municipal sur les chiens trouvé : les arrêtés 2022 publiés sur commune-rogliano.fr traitent notamment du balisage et de la baignade. Rien pour les autres plages de la commune.",
+  "reluLe": "2026-12-24"
+}

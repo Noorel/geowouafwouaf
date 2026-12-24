@@ -1,0 +1,36 @@
+{
+  "insee": "17300",
+  "nom": "La Rochelle",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "interdit",
+      "du": "04-01",
+      "au": "10-14",
+      "source": "https://www.larochelle.fr/vie-quotidienne/habitat/animaux/chien-en-ville"
+    },
+    {
+      "statut": "laisse",
+      "source": "https://www.larochelle.fr/vie-quotidienne/habitat/animaux/chien-en-ville"
+    }
+  ],
+  "zones": [],
+  "sources": [
+    {
+      "type": "mairie",
+      "url": "https://www.larochelle.fr/vie-quotidienne/habitat/animaux/chien-en-ville",
+      "titre": "Ville de La Rochelle, le chien en ville",
+      "date": "2024-09-18",
+      "extrait": "Autorisés du 15 octobre au 31 mars inclus, interdits du 1er avril au 14 octobre ; laisse sur l'espace public"
+    },
+    {
+      "type": "mairie",
+      "url": "https://www.larochelle.fr/fileadmin/mediatheque/3_Vie_quotidienne/Habitat/Animaux/Depliant_Place-du-chien-en-ville.pdf",
+      "titre": "Ville de La Rochelle, dépliant « La place du chien en ville »",
+      "extrait": "Le chien doit être tenu en laisse sur l'espace public ; il est interdit sur les plages"
+    }
+  ],
+  "note": "Corrigé à la seconde lecture : le dépliant de la ville dit les chiens interdits sans période ; la page de la mairie (18/09/2024) fixe l'interdiction du 1er avril au 14 octobre. Laisse obligatoire sur tout l'espace public. Arrêté non trouvé."
+}

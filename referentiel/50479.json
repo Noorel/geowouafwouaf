@@ -1,0 +1,24 @@
+{
+  "insee": "50479",
+  "nom": "Saint-Germain-de-Varreville",
+  "fiabilite": "indicatif",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "laisse",
+      "source": "https://france3-regions.franceinfo.fr/normandie/carte-les-10-meilleures-plages-normandes-pour-se-promener-avec-son-chien-3012734.html"
+    }
+  ],
+  "zones": [],
+  "sources": [
+    {
+      "type": "autre",
+      "url": "https://france3-regions.franceinfo.fr/normandie/carte-les-10-meilleures-plages-normandes-pour-se-promener-avec-son-chien-3012734.html",
+      "titre": "France 3 Normandie : les plages normandes où se promener avec son chien",
+      "date": "2024-08-02",
+      "extrait": "Saint-Germain-de-Varreville : plage autorisée aux chiens tenus en laisse."
+    }
+  ],
+  "note": "Article de presse qui reprend une liste de 30 millions d'amis datée de 2023 et conseille de vérifier auprès de la commune. Arrêté non trouvé (site de la commune sans résultat). Site au nom de la commune, sans mentions légales (saintgermaindevarreville.fr), lu le 24/12/2026 : rubriques vides ou protégées par mot de passe."
+}

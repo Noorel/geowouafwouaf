@@ -1,0 +1,64 @@
+{
+ "insee": "83071",
+ "nom": "La Londe-les-Maures",
+ "fiabilite": "indicatif",
+ "verifieLe": "2026-12-24",
+ "reluLe": "2026-12-24",
+ "regles": [],
+ "zones": [
+  {
+   "nom": "Plage Miramar",
+   "plages": [
+    "w659789251"
+   ],
+   "regles": [
+    {
+     "statut": "interdit",
+     "condition": "Mention « animaux non acceptés », sans période",
+     "source": "https://cotedazurfrance.fr/offres/plage-miramar-la-londe-les-maures-fr-3008731/"
+    }
+   ]
+  },
+  {
+   "nom": "Plage de Tamaris",
+   "plages": [
+    "FRL0583071M083332"
+   ],
+   "regles": [
+    {
+     "statut": "interdit",
+     "source": "https://cotedazurfrance.fr/offres/plage-de-tamaris-la-londe-les-maures-fr-3009392/"
+    }
+   ]
+  },
+  {
+   "nom": "Partie du littoral à l'est de la plage de Tamaris (tolérance)",
+   "plages": [],
+   "partielle": true,
+   "regles": [
+    {
+     "statut": "autorise",
+     "source": "https://cotedazurfrance.fr/offres/plage-de-tamaris-la-londe-les-maures-fr-3009392/"
+    }
+   ],
+   "note": "Limites non précisées."
+  }
+ ],
+ "sources": [
+  {
+   "type": "office-tourisme",
+   "url": "https://cotedazurfrance.fr/offres/plage-de-tamaris-la-londe-les-maures-fr-3009392/",
+   "titre": "Plage de Tamaris (Côte d'Azur France)",
+   "extrait": "Animaux non acceptés ; chiens tolérés sur une partie du littoral à l'est.",
+   "date": "2025-12-02"
+  },
+  {
+   "type": "office-tourisme",
+   "url": "https://cotedazurfrance.fr/offres/plage-miramar-la-londe-les-maures-fr-3008731/",
+   "titre": "Plage Miramar (Côte d'Azur France)",
+   "extrait": "Animaux non acceptés.",
+   "date": "2025-09-05"
+  }
+ ],
+ "note": "Fiches de l'office de tourisme : mention « animaux non acceptés » sans période, aussi à l'Argentière et au Pellegrin (non codées). Arrêté non trouvé."
+}

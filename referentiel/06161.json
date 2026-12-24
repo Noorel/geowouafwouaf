@@ -1,0 +1,69 @@
+{
+  "insee": "06161",
+  "nom": "Villeneuve-Loubet",
+  "fiabilite": "indicatif",
+  "verifieLe": "2026-12-24",
+  "regles": [],
+  "zones": [
+    {
+      "nom": "Plage de Vaugrenier",
+      "plages": [
+        "w178364189"
+      ],
+      "regles": [
+        {
+          "statut": "laisse",
+          "source": "https://www.villeneuve-tourisme.com/etablissements/plage-de-vaugrenier"
+        }
+      ],
+      "note": "Seule plage acceptant les animaux selon l'office de tourisme ; la laisse vient d'un rappel général de la Ville (juillet 2021), qui ne nomme pas la plage."
+    },
+    {
+      "nom": "Plage du Centre Nautique",
+      "plages": [
+        "w168993994"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "condition": "période non précisée par la source : vérifier l'affichage sur place",
+          "source": "https://provence-alpes-cotedazur.com/en/things-to-do/leisure-relaxation/all-relaxation-and-leisure-activities/plage-du-centre-nautique-villeneuve-loubet-en-3310397/"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "type": "office-tourisme",
+      "url": "https://www.villeneuve-tourisme.com/etablissements/plage-de-vaugrenier",
+      "titre": "Office de tourisme de Villeneuve-Loubet : plage de Vaugrenier",
+      "extrait": "« La seule plage qui accepte les animaux sur la commune. »"
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://www.villeneuve-tourisme.com/etablissements/plage-de-la-batterie",
+      "titre": "Office de tourisme de Villeneuve-Loubet : plage de la Batterie",
+      "extrait": "« Animaux de compagnie acceptés. »"
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://provence-alpes-cotedazur.com/en/things-to-do/leisure-relaxation/all-relaxation-and-leisure-activities/plage-de-vaugrenier-villeneuve-loubet-en-3310554/",
+      "titre": "Provence-Alpes-Côte d'Azur Tourisme : plage de Vaugrenier",
+      "extrait": "Animaux acceptés ; seule plage de la commune à les accepter."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://provence-alpes-cotedazur.com/en/things-to-do/leisure-relaxation/all-relaxation-and-leisure-activities/plage-du-centre-nautique-villeneuve-loubet-en-3310397/",
+      "titre": "Provence-Alpes-Côte d'Azur Tourisme : plage du Centre Nautique",
+      "extrait": "« Animals not accepted » (animaux non acceptés)."
+    },
+    {
+      "type": "mairie",
+      "url": "https://www.villeneuveloubet.fr/post/brigade-littorale-et-nautique-et%C3%A9-tranquille",
+      "titre": "Brigade littorale et nautique, été tranquille (Ville de Villeneuve-Loubet)",
+      "date": "2021-07-08",
+      "extrait": "Rappel : promener son chien en laisse, avec de quoi ramasser."
+    }
+  ],
+  "note": "Doute non levé : l'office de tourisme dit Vaugrenier seule plage à accepter les animaux, mais écrit aussi « Animaux de compagnie acceptés » pour la Batterie, qui n'est donc pas codée. Laisse à Vaugrenier déduite du rappel général de 2021. Arrêté municipal non trouvé : fiche non confirmée en seconde lecture."
+}

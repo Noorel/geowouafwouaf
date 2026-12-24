@@ -1,0 +1,40 @@
+{
+  "insee": "14652",
+  "nom": "Saint-Pierre-du-Mont",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [],
+  "zones": [
+    {
+      "nom": "Réserve naturelle nationale des falaises jurassiques du Calvados, zone 1 dite du Bessin occidental (partie maritime)",
+      "plages": [
+        "w262806506"
+      ],
+      "regles": [
+        {
+          "statut": "laisse",
+          "source": "https://files.appli-intramuros.com/files/news/attachments/10521/2026921142123765341_2026-decret-2026-848-creation-reserve-naturelle.pdf"
+        }
+      ],
+      "note": "Plage au pied des falaises, située dans la réserve d'après les limites du décret (entre les points B1 et B2, du zéro hydrographique au pied de la falaise). Falaise et éboulements : piétons seulement sur les chemins balisés (art. 18)."
+    }
+  ],
+  "sources": [
+    {
+      "type": "arrete",
+      "url": "https://files.appli-intramuros.com/files/news/attachments/10521/2026921142123765341_2026-decret-2026-848-creation-reserve-naturelle.pdf",
+      "titre": "Décret n° 2026-848 du 2 septembre 2026, réserve naturelle nationale des falaises jurassiques du Calvados, art. 1, 3 et 5 (Journal officiel, publié par la mairie de Longues-sur-Mer)",
+      "date": "2026-09-02",
+      "extrait": "Interdit d'introduire des animaux domestiques ; ne s'applique pas « aux animaux tenus en laisse »."
+    },
+    {
+      "type": "autre",
+      "url": "https://data.geopf.fr/wfs/ows?SERVICE=WFS&VERSION=2.0.0&REQUEST=GetFeature&TYPENAMES=patrinat_rnn:rnn&OUTPUTFORMAT=application/json&SRSNAME=EPSG:4326&CQL_FILTER=id_mnhn='FR3600189'",
+      "titre": "INPN et IGN : périmètre de la réserve naturelle nationale FR3600189",
+      "date": "2026-10-15",
+      "extrait": "Contour officiel de la réserve, croisé avec les plages de la carte."
+    }
+  ],
+  "note": "Réserve en vigueur depuis le 10 septembre 2026 : laisse obligatoire toute l'année. Aucun arrêté municipal ni site de mairie trouvé ; un texte communal ou préfectoral plus strict reste possible. Seconde lecture : décret relu en entier, position de la plage confirmée dans la zone 1. Contrôle : texte du Journal officiel lu en entier ; l'article 3 l'applique à toutes les zones ; contour officiel de la réserve (INPN) croisé avec la carte."
+}

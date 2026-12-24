@@ -1,0 +1,152 @@
+{
+  "insee": "62774",
+  "nom": "Sangatte",
+  "fiabilite": "indicatif",
+  "verifieLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "laisse",
+      "condition": "selon le secteur et la saison : interdit à Blériot de l'aire des Mouettes à la plage de Calais jusqu'au 30 septembre, libre du sémaphore au VVF",
+      "source": "https://www.radio6.fr/article-65534-nouvel-arrete-reglementant-la-presence-des-chiens-sur-les-plages-de-sangatte-et-bleriot.html"
+    }
+  ],
+  "zones": [
+    {
+      "nom": "De l'aire des Mouettes à la plage de Calais (Blériot-Plage)",
+      "plages": [
+        "r12146698"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "condition": "en saison, jusqu'au 30 septembre ; date de début non précisée",
+          "source": "https://www.radio6.fr/article-65534-nouvel-arrete-reglementant-la-presence-des-chiens-sur-les-plages-de-sangatte-et-bleriot.html"
+        }
+      ],
+      "partielle": true,
+      "entre": [
+        [
+          1.81839,
+          50.96204
+        ],
+        [
+          1.82858,
+          50.96347
+        ]
+      ],
+      "repere": "du parking des Mouettes à la limite de Calais (IGN)"
+    },
+    {
+      "nom": "Du sémaphore (extrémité est de la digue de Sangatte) à l'escalier du VVF",
+      "plages": [
+        "r12146698"
+      ],
+      "regles": [
+        {
+          "statut": "autorise",
+          "condition": "jusqu'au 30 septembre ; hors saison l'article ne dit rien",
+          "source": "https://www.radio6.fr/article-65534-nouvel-arrete-reglementant-la-presence-des-chiens-sur-les-plages-de-sangatte-et-bleriot.html"
+        }
+      ],
+      "partielle": true,
+      "entre": [
+        [
+          1.77469,
+          50.95422
+        ],
+        [
+          1.79915,
+          50.95978
+        ]
+      ],
+      "repere": "du bout est de la digue de Sangatte à l'escalier du village vacances Les Argousiers (VVF) (IGN)"
+    },
+    {
+      "nom": "Du Cap Blanc-Nez au sémaphore et digue de Sangatte, hors zone de baignade",
+      "plages": [
+        "r12146698"
+      ],
+      "regles": [
+        {
+          "statut": "laisse",
+          "condition": "jusqu'au 30 septembre ; hors saison l'article ne dit rien",
+          "source": "https://www.radio6.fr/article-65534-nouvel-arrete-reglementant-la-presence-des-chiens-sur-les-plages-de-sangatte-et-bleriot.html"
+        }
+      ],
+      "partielle": true
+    },
+    {
+      "nom": "De l'escalier du VVF à l'aire des Mouettes (Blériot-Plage)",
+      "plages": [
+        "r12146698"
+      ],
+      "partielle": true,
+      "regles": [
+        {
+          "statut": "laisse",
+          "condition": "jusqu'au 30 septembre ; hors saison l'article ne dit rien",
+          "source": "https://www.radio6.fr/article-65534-nouvel-arrete-reglementant-la-presence-des-chiens-sur-les-plages-de-sangatte-et-bleriot.html"
+        }
+      ],
+      "entre": [
+        [
+          1.79915,
+          50.95978
+        ],
+        [
+          1.81839,
+          50.96204
+        ]
+      ],
+      "repere": "de l'escalier du village vacances Les Argousiers (VVF) au parking des Mouettes (IGN)"
+    },
+    {
+      "nom": "Zone de baignade de Sangatte, 300 m de part et d'autre du Belvédère (escaliers E4 à E6)",
+      "plages": [
+        "r12146698"
+      ],
+      "partielle": true,
+      "regles": [
+        {
+          "statut": "interdit",
+          "condition": "zone de baignade surveillée ; dates non précisées",
+          "source": "https://www.cote-dopale.com/tourisme/plages-autorisees-aux-chiens-cote-d-opale"
+        }
+      ],
+      "entre": [
+        [
+          1.75357,
+          50.94718
+        ],
+        [
+          1.76128,
+          50.94952
+        ]
+      ],
+      "repere": "300 m de chaque côté de l'escalier du Belvédère, sur la digue de Sangatte (IGN)"
+    }
+  ],
+  "sources": [
+    {
+      "type": "mairie",
+      "url": "https://www.ville-sangatte.fr/index.aspx",
+      "titre": "Ville de Sangatte : carte de la réglementation des chiens sur nos plages (2025)",
+      "date": "2025",
+      "extrait": "Vignette de 200 pixels : dates, heures et limites illisibles."
+    },
+    {
+      "type": "autre",
+      "url": "https://www.radio6.fr/article-65534-nouvel-arrete-reglementant-la-presence-des-chiens-sur-les-plages-de-sangatte-et-bleriot.html",
+      "titre": "Radio 6 : nouvel arrêté chiens à Sangatte et Blériot",
+      "date": "2023-07-11",
+      "extrait": "Libres du sémaphore au VVF ; interdits des Mouettes à Calais."
+    },
+    {
+      "type": "autre",
+      "url": "https://www.cote-dopale.com/tourisme/plages-autorisees-aux-chiens-cote-d-opale",
+      "titre": "Plages autorisées aux chiens (guide Côte d'Opale)",
+      "extrait": "Interdits sur la zone de baignade surveillée et de l'aire des Mouettes à la plage de Calais."
+    }
+  ],
+  "note": "La mairie publie une carte 2025 de la réglementation, mais en vignette trop petite pour être lue : elle semble reprendre des secteurs en laisse, libres et interdits, sans qu'on puisse confirmer dates ni limites. Arrêté non trouvé : règles gardées d'après la presse de 2023, à confirmer en mairie. Pas-de-Calais Tourisme n'autorise que la plage de la Descenderie, hors zones surveillées. Horizon Actu (2024) reprend le même découpage."
+}

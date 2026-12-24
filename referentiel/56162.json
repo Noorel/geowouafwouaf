@@ -1,0 +1,60 @@
+{
+  "insee": "56162",
+  "nom": "Ploemeur",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "interdit",
+      "du": "06-15",
+      "au": "09-15",
+      "source": "https://www.ploemeur.com/wp-content/uploads/2024/06/2024DST112-SECURITE-HYGIENE-ENVIRONNEMENT-PLAGES.pdf"
+    },
+    {
+      "statut": "autorise",
+      "implicite": true,
+      "source": "https://www.ploemeur.com/wp-content/uploads/2024/06/2024DST112-SECURITE-HYGIENE-ENVIRONNEMENT-PLAGES.pdf"
+    }
+  ],
+  "zones": [
+    {
+      "nom": "Cani-plage des Sables Rouges (selon l'office de tourisme)",
+      "plages": [
+        "w27114603"
+      ],
+      "partielle": true,
+      "regles": [
+        {
+          "statut": "autorise",
+          "du": "06-15",
+          "au": "09-15",
+          "condition": "selon l'office de tourisme seul ; l'arrêté de 2024 interdit toutes les plages à ces dates",
+          "source": "https://www.lorientbretagnesudtourisme.fr/fr/experiences/que-faire-avec-mon-chien-a-lorient-bretagne-sud/"
+        },
+        {
+          "statut": "autorise",
+          "implicite": true,
+          "source": "https://www.ploemeur.com/wp-content/uploads/2024/06/2024DST112-SECURITE-HYGIENE-ENVIRONNEMENT-PLAGES.pdf"
+        }
+      ],
+      "note": "Aucun texte municipal trouvé sur cette cani-plage, limites non précisées. Suivre la signalisation."
+    }
+  ],
+  "sources": [
+    {
+      "type": "arrete",
+      "url": "https://www.ploemeur.com/wp-content/uploads/2024/06/2024DST112-SECURITE-HYGIENE-ENVIRONNEMENT-PLAGES.pdf",
+      "titre": "Arrêté permanent DST 112, ensemble des plages (art. 6)",
+      "date": "2024-06-15",
+      "extrait": "Strictement interdit sur l'ensemble des plages, du 15 juin au 15 septembre."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://www.lorientbretagnesudtourisme.fr/fr/experiences/que-faire-avec-mon-chien-a-lorient-bretagne-sud/",
+      "titre": "Lorient Bretagne Sud : que faire avec mon chien",
+      "extrait": "Du 15 juin au 15 septembre pour Ploemeur ; cani-plages de Pocoubar et des Sables Rouges."
+    }
+  ],
+  "note": "L'office de tourisme cite aussi une cani-plage à Pocoubar (absente de la carte), sans texte municipal trouvé."
+}

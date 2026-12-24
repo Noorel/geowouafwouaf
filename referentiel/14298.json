@@ -1,0 +1,24 @@
+{
+  "insee": "14298",
+  "nom": "Géfosse-Fontenay",
+  "fiabilite": "indicatif",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "autorise",
+      "source": "https://isigny-omaha-tourisme.fr/ma-destination/vacances-avec-mon-chien-toutourisme/"
+    }
+  ],
+  "zones": [],
+  "sources": [
+    {
+      "type": "office-tourisme",
+      "url": "https://isigny-omaha-tourisme.fr/ma-destination/vacances-avec-mon-chien-toutourisme/",
+      "titre": "Isigny Omaha Tourisme : mes vacances avec mon chien",
+      "date": "2026-04-09",
+      "extrait": "Pas de plage équipée ; étendues de sable où les animaux sont autorisés."
+    }
+  ],
+  "note": "Littoral non équipé pour la baignade ; laisse conseillée (vasières, nids de gravelots). Recherche du site de la mairie le 24/12/2026 (web, Wikidata, essais d'adresses) : aucun site officiel trouvé."
+}

@@ -1,0 +1,53 @@
+{
+ "insee": "97118",
+ "nom": "Petit-Bourg",
+ "fiabilite": "verifie",
+ "verifieLe": "2026-12-24",
+ "regles": [],
+ "zones": [
+  {
+   "nom": "Cascade aux Écrevisses (cœur du Parc national)",
+   "plages": [
+    "FRY1097118D971003"
+   ],
+   "regles": [
+    {
+     "statut": "interdit",
+     "source": "https://ville-petitbourg.fr/wp-content/uploads/2024/11/a.-Decret-delimitation-et-reglementation-PNG.pdf"
+    }
+   ],
+   "note": "Chiens guides ou d'assistance exceptés, sauf zones définies par le directeur du parc."
+  },
+  {
+   "nom": "Corossol et Bras David (cœur du Parc national)",
+   "plages": [
+    "FRY1097118D971004",
+    "FRY1097118D971005"
+   ],
+   "regles": [
+    {
+     "statut": "interdit",
+     "source": "https://ville-petitbourg.fr/wp-content/uploads/2024/11/a.-Decret-delimitation-et-reglementation-PNG.pdf"
+    }
+   ],
+   "note": "Position contrôlée sur la couche IGN du cœur de parc."
+  }
+ ],
+ "sources": [
+  {
+   "type": "arrete",
+   "url": "https://ville-petitbourg.fr/wp-content/uploads/2024/11/a.-Decret-delimitation-et-reglementation-PNG.pdf",
+   "titre": "Décret n° 2009-614 du 3 juin 2009 (Parc national de la Guadeloupe), art. 3",
+   "date": "2009-06-03",
+   "extrait": "Interdit d'introduire des chiens à l'intérieur du cœur du parc national."
+  },
+  {
+   "type": "autre",
+   "url": "https://geotrek.guadeloupe-parcnational.fr/api/fr/treks/2752/cascade-aux-ecrevisses.pdf",
+   "titre": "Parc national de la Guadeloupe, fiche « Cascade aux écrevisses »",
+   "extrait": "Le site est en cœur de parc."
+  }
+ ],
+ "note": "Aucun arrêté communal sur les chiens trouvé. Plage de Viard, Duquerry et Diane : hors du cœur de parc, sans règle connue. Seconde lecture : Corossol et Bras David ajoutés.",
+ "reluLe": "2026-12-24"
+}

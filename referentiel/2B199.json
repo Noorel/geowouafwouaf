@@ -1,0 +1,78 @@
+{
+  "insee": "2B199",
+  "nom": "Palasca",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [],
+  "zones": [
+    {
+      "nom": "Plage de l'Ostriconi",
+      "plages": [
+        "r8941183"
+      ],
+      "regles": [
+        {
+          "statut": "laisse",
+          "source": "https://palasca.corsica/download/460-reglementation-baignade-2022/"
+        }
+      ],
+      "note": "Les animaux ne doivent pas se baigner dans la zone de surveillance (poste de secours du 1er juillet au 31 août, 11 h à 19 h)."
+    },
+    {
+      "nom": "Plage de Lozari, partie située à Belgodère",
+      "plages": [
+        "w211903625"
+      ],
+      "partielle": true,
+      "regles": [
+        {
+          "statut": "laisse",
+          "du": "05-01",
+          "au": "10-30",
+          "source": "https://belgodere.corsica/uploads/arrete_chiens_plage_de_losari.pdf"
+        },
+        {
+          "statut": "autorise",
+          "implicite": true,
+          "source": "https://belgodere.corsica/uploads/arrete_chiens_plage_de_losari.pdf"
+        }
+      ],
+      "note": "Sur la carte, toute la plage est rattachée à Palasca alors que sa partie ouest est à Belgodère, dont l'arrêté s'applique là.",
+      "entre": [
+        [
+          9.0182,
+          42.64257
+        ],
+        [
+          9.00741,
+          42.64033
+        ]
+      ],
+      "repere": "De la limite communale Belgodère-Palasca (cadastre), là où elle atteint la plage, au bout ouest"
+    }
+  ],
+  "sources": [
+    {
+      "type": "arrete",
+      "url": "https://palasca.corsica/download/460-reglementation-baignade-2022/",
+      "titre": "Arrêté n° 460/2022 portant réglementation de la baignade sur la commune de Palasca",
+      "date": "2022-02-21",
+      "extrait": "Art. 1 (Ostriconi) : « Ils devront être tenus en laisse » ; baignade interdite dans la zone surveillée."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://balagne-corsica.com/decouvrir-la-balagne/mer-et-plages/plage-lostriconi/",
+      "titre": "Plage de l'Ostriconi (office de tourisme, page non datée)",
+      "extrait": "Les animaux en laisse sont acceptés."
+    },
+    {
+      "type": "arrete",
+      "url": "https://belgodere.corsica/uploads/arrete_chiens_plage_de_losari.pdf",
+      "titre": "Arrêté municipal de Belgodère : chien en laisse sur la plage de Losari",
+      "date": "2025-05-26",
+      "extrait": "Chiens tenus en laisse sur la plage de Losari, du 1er mai au 30 octobre de chaque année."
+    }
+  ],
+  "note": "L'arrêté de Palasca traite aussi sa portion de la plage de Lozari (art. 2) sans rien dire des animaux. Plage de Vana non citée."
+}

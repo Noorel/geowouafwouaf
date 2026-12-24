@@ -1,0 +1,81 @@
+{
+  "insee": "22214",
+  "nom": "Plouézec",
+  "fiabilite": "indicatif",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [],
+  "zones": [
+    {
+      "nom": "Grève de Port Lazo",
+      "plages": [
+        "FRH0122214M022325"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "06-15",
+          "au": "09-15",
+          "source": "https://www.cotesdarmor.com/fr/fiche/equipements-de-loisirs/greve-de-port-lazo-plouezec_TFOLOIBRE022V50D5J2/"
+        },
+        {
+          "statut": "autorise",
+          "source": "https://www.cotesdarmor.com/fr/fiche/equipements-de-loisirs/greve-de-port-lazo-plouezec_TFOLOIBRE022V50D5J2/"
+        }
+      ]
+    },
+    {
+      "nom": "Plage de Bréhec (côté Plouézec)",
+      "plages": [],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "06-15",
+          "au": "09-15",
+          "source": "https://www.cotesdarmor.com/fr/fiche/equipements-de-loisirs/plage-de-brehec-plouezec_TFOLOIBRE022V50D5KW/"
+        },
+        {
+          "statut": "autorise",
+          "source": "https://www.cotesdarmor.com/fr/fiche/equipements-de-loisirs/plage-de-brehec-plouezec_TFOLOIBRE022V50D5KW/"
+        }
+      ]
+    },
+    {
+      "nom": "Grève de Pors Pin",
+      "plages": [],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "06-15",
+          "au": "09-15",
+          "source": "https://www.cotesdarmor.com/fr/fiche/equipements-de-loisirs/greve-de-pors-pin-plouezec_TFOLOIBRE022V50D5KD/"
+        },
+        {
+          "statut": "autorise",
+          "source": "https://www.cotesdarmor.com/fr/fiche/equipements-de-loisirs/greve-de-pors-pin-plouezec_TFOLOIBRE022V50D5KD/"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "type": "office-tourisme",
+      "url": "https://www.cotesdarmor.com/fr/fiche/equipements-de-loisirs/greve-de-port-lazo-plouezec_TFOLOIBRE022V50D5J2/",
+      "titre": "Côtes d'Armor Tourisme, grève de Port Lazo",
+      "extrait": "Chiens tolérés sauf du 15 juin au 15 septembre."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://www.cotesdarmor.com/fr/fiche/equipements-de-loisirs/plage-de-brehec-plouezec_TFOLOIBRE022V50D5KW/",
+      "titre": "Côtes d'Armor Tourisme, plage de Bréhec",
+      "extrait": "Même règle."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://www.cotesdarmor.com/fr/fiche/equipements-de-loisirs/greve-de-pors-pin-plouezec_TFOLOIBRE022V50D5KD/",
+      "titre": "Côtes d'Armor Tourisme, grève de Pors Pin",
+      "extrait": "Même règle."
+    }
+  ],
+  "note": "Arrêté municipal non trouvé."
+}

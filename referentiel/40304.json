@@ -1,0 +1,48 @@
+{
+  "insee": "40304",
+  "nom": "Soorts-Hossegor",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "interdit",
+      "du": "06-01",
+      "au": "09-30",
+      "source": "https://www.soorts-hossegor.fr/soorts-hossegor/documents-reglementaires"
+    },
+    {
+      "statut": "laisse",
+      "source": "https://www.hossegor.fr/mon-sejour/idees-sejours/avec-mon-chien/"
+    }
+  ],
+  "zones": [],
+  "sources": [
+    {
+      "type": "mairie",
+      "url": "https://www.soorts-hossegor.fr/soorts-hossegor/documents-reglementaires",
+      "titre": "Mairie de Soorts-Hossegor : documents réglementaires",
+      "extrait": "Interdits par arrêté du 1er juin au 30 septembre, toutes plages océan et lac."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://www.tourismelandes.com/decouvrir-la-destination/atmospheres-landaises/partir-en-vacances-avec-son-chien-dans-les-landes/les-chiens-autorises-sur-les-plages-landaises/les-plages-qui-tolerent-les-chiens/",
+      "titre": "Tourisme Landes : les plages qui tolèrent les chiens",
+      "extrait": "Interdits sur toutes les plages océan et lac du 1er juin au 30 septembre."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://www.hossegor.fr/mon-sejour/idees-sejours/avec-mon-chien/",
+      "titre": "Office de tourisme d'Hossegor : séjours avec mon chien",
+      "extrait": "Interdits du 1er juin au 30 septembre ; le reste de l'année, tolérés en laisse."
+    },
+    {
+      "type": "mairie",
+      "url": "https://www.soorts-hossegor.fr/sites/default/files/document-pdf/Guide%20des%20plages%20-%20Edition%202025_0.pdf",
+      "titre": "Mairie de Soorts-Hossegor : guide des plages 2025",
+      "date": "2025",
+      "extrait": "Chiens autorisés en dehors de la zone réglementée lorsqu'ils sont tenus en laisse."
+    }
+  ],
+  "note": "Seconde lecture : la mairie confirme l'interdiction par arrêté (texte non trouvé en ligne). Une autre page de la mairie (infos plages) et un passage de l'office de tourisme ne parlent que des zones réglementées ou surveillées : la règle datée et la plus stricte est retenue. La laisse hors saison vient de l'office de tourisme. Le « Guide des plages 2025 » de la mairie autorise aussi les chiens en laisse hors de la zone réglementée, et l'arrêté du lac de 2018 ne les interdit que sur les plages surveillées : contradiction à lever en mairie."
+}

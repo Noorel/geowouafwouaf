@@ -1,0 +1,103 @@
+{
+  "insee": "98803",
+  "nom": "Bourail",
+  "fiabilite": "indicatif",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [],
+  "zones": [
+    {
+      "nom": "Réserve naturelle de la Roche Percée et de la Baie des Tortues",
+      "plages": [
+        "w73518090",
+        "w73518091"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "source": "https://www.province-sud.nc/wp-content/Guides/GuideDuLagon/"
+        }
+      ],
+      "note": "Interdiction toute l'année selon le Guide du Lagon 2026 et le code provincial. L'office de tourisme ne la cite que de novembre à février."
+    },
+    {
+      "nom": "Réserve de la Roche Percée, côté pointe Vidoire (jusqu’à la laisse des plus hautes eaux)",
+      "plages": [
+        "w73518257"
+      ],
+      "partielle": true,
+      "regles": [
+        {
+          "statut": "interdit",
+          "source": "https://policy.asiapacificenergy.org/sites/default/files/Southern%20Province%20Environmental%20Code%20(2019%20Ed.)(FR).pdf"
+        }
+      ],
+      "note": "Ici la réserve s'arrête à la laisse des plus hautes eaux (points N à O)."
+    },
+    {
+      "nom": "Poé",
+      "plages": [
+        "w73518606"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "source": "https://www.province-sud.nc/wp-content/Guides/GuideDuLagon/"
+        }
+      ],
+      "note": "Le Guide du Lagon 2026 interdit les chiens toute l'année sur Poé. Le code arrête la réserve à la laisse des plus hautes eaux."
+    },
+    {
+      "nom": "Réserve naturelle de Poé, autres plages (jusqu’à la laisse des plus hautes eaux)",
+      "plages": [
+        "w450002190",
+        "w473914502",
+        "w473915868",
+        "r14985025"
+      ],
+      "partielle": true,
+      "regles": [
+        {
+          "statut": "interdit",
+          "source": "https://policy.asiapacificenergy.org/sites/default/files/Southern%20Province%20Environmental%20Code%20(2019%20Ed.)(FR).pdf"
+        }
+      ],
+      "note": "Le haut de plage n'est pas couvert par la réserve."
+    },
+    {
+      "nom": "Réserve naturelle de l'île Verte",
+      "plages": [
+        "w244246641"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "source": "https://policy.asiapacificenergy.org/sites/default/files/Southern%20Province%20Environmental%20Code%20(2019%20Ed.)(FR).pdf"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "type": "autre",
+      "url": "https://www.province-sud.nc/wp-content/Guides/GuideDuLagon/",
+      "titre": "Province Sud : Guide du Lagon 2026",
+      "date": "2026",
+      "extrait": "Interdit d'emmener un chien « toute l'année sur Poé, Baie des tortues et Roche Percée »."
+    },
+    {
+      "type": "autre",
+      "url": "https://policy.asiapacificenergy.org/sites/default/files/Southern%20Province%20Environmental%20Code%20(2019%20Ed.)(FR).pdf",
+      "titre": "Code de l'environnement de la province Sud (édition 2019, copie tierce)",
+      "date": "2019",
+      "extrait": "Art. 211-11 (réserve naturelle) : toute introduction d'espèces, « notamment les chiens », interdite."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://www.nouvellecaledonie.travel/offres/plage-de-la-roche-percee-bourail-fr-5845252/",
+      "titre": "Plage de la Roche Percée (Bourail)",
+      "extrait": "De novembre à février, les chiens sont interdits sur la plage (ponte des tortues)."
+    }
+  ],
+  "note": "Aucun arrêté municipal sur les chiens trouvé. Limites des réserves tirées de l'édition 2019 du code (copie tierce). Seconde lecture : guide provincial 2026 ajouté, plage de Poé interdite en entier, côté pointe Vidoire limité au bas de plage."
+}

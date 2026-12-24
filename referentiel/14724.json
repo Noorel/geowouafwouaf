@@ -1,0 +1,69 @@
+{
+  "insee": "14724",
+  "nom": "Varaville",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "laisse",
+      "source": "https://www.varaville.fr/wp-content/uploads/2021/12/obligation_tenir_laisse_chiens_ramasser_dejections_canines_1.pdf"
+    }
+  ],
+  "zones": [
+    {
+      "nom": "Entre l'avenue des Devises et la rue Bracke Morel (Le Home)",
+      "plages": [
+        "FRD1114724M014090"
+      ],
+      "regles": [
+        {
+          "statut": "laisse",
+          "du": "06-16",
+          "au": "09-30",
+          "de": "00:00",
+          "a": "09:00",
+          "condition": "sur le sable mouillé",
+          "source": "https://www.varaville.fr/wp-content/uploads/2022/03/arrete_circulation_chiens_plage_1.pdf"
+        },
+        {
+          "statut": "laisse",
+          "du": "06-16",
+          "au": "09-30",
+          "de": "20:00",
+          "a": "24:00",
+          "condition": "sur le sable mouillé",
+          "source": "https://www.varaville.fr/wp-content/uploads/2022/03/arrete_circulation_chiens_plage_1.pdf"
+        },
+        {
+          "statut": "interdit",
+          "du": "06-16",
+          "au": "09-30",
+          "source": "https://www.varaville.fr/wp-content/uploads/2022/03/arrete_circulation_chiens_plage_1.pdf"
+        },
+        {
+          "statut": "laisse",
+          "source": "https://www.varaville.fr/wp-content/uploads/2021/12/obligation_tenir_laisse_chiens_ramasser_dejections_canines_1.pdf"
+        }
+      ],
+      "note": "À l'ouest de la rue Bracke Morel : autorisés en permanence."
+    }
+  ],
+  "sources": [
+    {
+      "type": "arrete",
+      "url": "https://www.varaville.fr/wp-content/uploads/2022/03/arrete_circulation_chiens_plage_1.pdf",
+      "titre": "Arrêté permanent n°14-2011/AG, circulation des chiens sur la plage",
+      "date": "2011-06-10",
+      "extrait": "16/06-30/09 : en laisse sur sable mouillé avant 9h et après 20h."
+    },
+    {
+      "type": "arrete",
+      "url": "https://www.varaville.fr/wp-content/uploads/2021/12/obligation_tenir_laisse_chiens_ramasser_dejections_canines_1.pdf",
+      "titre": "Arrêté n°52-2021/AG, chiens en laisse sur les voies et lieux publics",
+      "date": "2021-12-17",
+      "extrait": "Chiens tenus en laisse sur les voies publiques et les lieux publics."
+    }
+  ],
+  "note": "L'arrêté de 2011 autorise les chiens sur la plage hors restriction d'été, sans parler de laisse ; la laisse vient de l'arrêté de 2021 sur les lieux publics, qui ne nomme pas la plage."
+}

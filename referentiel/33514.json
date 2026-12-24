@@ -1,0 +1,50 @@
+{
+  "insee": "33514",
+  "nom": "Soulac-sur-Mer",
+  "fiabilite": "indicatif",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "laisse",
+      "source": "https://www.medocpleinsud.com/plages-ou-les-chiens-sont-acceptes-medoc/"
+    }
+  ],
+  "zones": [
+    {
+      "nom": "300 m de part et d'autre de la zone de baignade surveillée",
+      "plages": [
+        "w1201200098"
+      ],
+      "partielle": true,
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "06-01",
+          "au": "09-15",
+          "source": "https://www.mairie-soulac.fr/wp-content/uploads/2024/10/Climats-84.pdf"
+        },
+        {
+          "statut": "laisse",
+          "source": "https://www.medocpleinsud.com/plages-ou-les-chiens-sont-acceptes-medoc/"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "type": "office-tourisme",
+      "url": "https://www.medocpleinsud.com/plages-ou-les-chiens-sont-acceptes-medoc/",
+      "titre": "OT Médoc Plein Sud : plages autorisées aux chiens (informations recueillies auprès des mairies)",
+      "extrait": "Centrale, Olives, Naïades, Amélie : laisse hors zones surveillées en été."
+    },
+    {
+      "type": "mairie",
+      "url": "https://www.mairie-soulac.fr/wp-content/uploads/2024/10/Climats-84.pdf",
+      "titre": "Climats n° 84, bulletin municipal de Soulac-sur-Mer",
+      "date": "2024-10",
+      "extrait": "Chiens interdits du 1er juin au 15 septembre sur 300 m autour de la baignade surveillée."
+    }
+  ],
+  "note": "L'interdiction d'été vient du bulletin municipal, la laisse ailleurs et hors saison de l'office de tourisme (plages Centrale, des Olives, des Naïades et de l'Amélie). Arrêté municipal non trouvé. Le cahier des charges de la concession de plage (douze ans à partir de 2021) prévoit que le règlement de la plage concédée interdise les animaux, sans dates ; ce règlement n'a pas été trouvé et le bulletin de 2024, plus récent et précis, est retenu."
+}

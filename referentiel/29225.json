@@ -1,0 +1,51 @@
+{
+  "insee": "29225",
+  "nom": "Pouldreuzic",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "interdit",
+      "du": "06-01",
+      "au": "09-30",
+      "source": "https://www.destination-paysbigouden.com/app/uploads/otpaysbigouden/2026/09/Arrete-prefectoral-et-arretes-municipaux-Reglementation-des-chiens-sur-les-plages-02-09-2026.pdf"
+    },
+    {
+      "statut": "laisse",
+      "du": "03-01",
+      "au": "05-31",
+      "source": "https://www.destination-paysbigouden.com/app/uploads/otpaysbigouden/2026/09/Arrete-prefectoral-et-arretes-municipaux-Reglementation-des-chiens-sur-les-plages-02-09-2026.pdf"
+    },
+    {
+      "statut": "autorise",
+      "du": "10-01",
+      "au": "02-29",
+      "source": "https://www.destination-paysbigouden.com/app/uploads/otpaysbigouden/2026/09/Arrete-prefectoral-et-arretes-municipaux-Reglementation-des-chiens-sur-les-plages-02-09-2026.pdf"
+    }
+  ],
+  "zones": [],
+  "sources": [
+    {
+      "type": "arrete",
+      "url": "https://www.destination-paysbigouden.com/app/uploads/otpaysbigouden/2026/09/Arrete-prefectoral-et-arretes-municipaux-Reglementation-des-chiens-sur-les-plages-02-09-2026.pdf",
+      "titre": "Arrêté municipal, sites naturels littoraux de Pouldreuzic",
+      "date": "2022-06-22",
+      "extrait": "Plage et galets : liberté d'octobre à février, laisse mars-mai, interdits juin-septembre."
+    },
+    {
+      "type": "arrete",
+      "url": "https://www.pouldreuzic.bzh/wp-content/uploads/2023/06/arrete_surveillance_plage_2023.pdf",
+      "titre": "Arrêté municipal, surveillance de la plage de Penhors, été 2023",
+      "date": "2023-06-16",
+      "extrait": "Art. 6 : chiens, même en laisse, interdits sur la plage du 1er juin au 30 septembre."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://www.tourismebretagne.com/offres/plage-de-penhors-pouldreuzic-fr-1981488/",
+      "titre": "Tourisme Bretagne, plage de Penhors à Pouldreuzic",
+      "extrait": "Du 1er juin au 30 septembre, accès de 20h à 10h en laisse ; Gourined interdite."
+    }
+  ],
+  "note": "L'arrêté vise les sites naturels littoraux de la commune. Dunes : chiens interdits toute l'année hors chemins balisés ; laisse sur les sentiers. Contradiction : l'office de tourisme annonce, du port de Penhors au restaurant Penn ar Bed, un accès de 20h à 10h en laisse du 1er juin au 30 septembre, et la laisse le reste de l'année. L'arrêté de surveillance de Penhors du 16 juin 2023 confirme l'interdiction, même en laisse, du 1er juin au 30 septembre. Le texte officiel de 2022, repris dans la compilation de septembre 2026, est retenu. Une page de la mairie dit les animaux « strictement interdits » à Penhors, sans période : elle reprend l'arrêté de surveillance de 2016."
+}

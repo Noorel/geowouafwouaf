@@ -1,0 +1,73 @@
+{
+  "insee": "22218",
+  "nom": "Plougrescant",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "interdit",
+      "du": "04-01",
+      "au": "10-31",
+      "source": "https://plougrescant.fr/wp-content/uploads/2026/07/a.m-n%C2%B02026-93-circulation-sur-les-voies-de-la-commune-equides-et-animaux-.pdf"
+    },
+    {
+      "statut": "laisse",
+      "source": "https://plougrescant.fr/wp-content/uploads/2026/07/a.m-n%C2%B02026-93-circulation-sur-les-voies-de-la-commune-equides-et-animaux-.pdf"
+    }
+  ],
+  "zones": [
+    {
+      "nom": "De l'anse de Gouermel à la grève de Pors Scaff",
+      "plages": [
+        "FRH0122218M022385",
+        "r5449870"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "source": "https://plougrescant.fr/wp-content/uploads/2026/07/a.m-n%C2%B02026-93-circulation-sur-les-voies-de-la-commune-equides-et-animaux-.pdf"
+        }
+      ]
+    },
+    {
+      "nom": "De l'anse de Gouermel à la grève de Pors Scaff (plages entre les deux)",
+      "plages": [
+        "r4081619",
+        "r4081620",
+        "r4081621",
+        "w243592671",
+        "w243592673"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "source": "https://plougrescant.fr/wp-content/uploads/2026/07/a.m-n%C2%B02026-93-circulation-sur-les-voies-de-la-commune-equides-et-animaux-.pdf"
+        }
+      ],
+      "partielle": true,
+      "note": "Rattachement déduit de la position entre Gouermel et Pors Scaff ; vérifier les panneaux."
+    },
+    {
+      "nom": "De Al Keg à l'anse de l'Enfer",
+      "plages": [],
+      "regles": [
+        {
+          "statut": "interdit",
+          "source": "https://plougrescant.fr/wp-content/uploads/2026/07/a.m-n%C2%B02026-93-circulation-sur-les-voies-de-la-commune-equides-et-animaux-.pdf"
+        }
+      ],
+      "note": "Lieux non localisés sur la carte."
+    }
+  ],
+  "sources": [
+    {
+      "type": "arrete",
+      "url": "https://plougrescant.fr/wp-content/uploads/2026/07/a.m-n%C2%B02026-93-circulation-sur-les-voies-de-la-commune-equides-et-animaux-.pdf",
+      "titre": "Arrêté municipal n° 2026/93, conditions de circulation",
+      "date": "2026-06-26",
+      "extrait": "Animaux interdits sur les grèves du 1/04 au 31/10 ; chiens interdits toute l'année Gouermel-Pors Scaff et Al Keg-anse de l'Enfer."
+    }
+  ],
+  "note": "Hors interdiction, laisse obligatoire sur les grèves (art. 1). Le secteur d'Al Keg à l'anse de l'Enfer, interdit toute l'année, n'est pas identifié sur la carte. La zone naturelle du Gouffre relève en plus de l'arrêté 2023-72."
+}

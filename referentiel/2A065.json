@@ -1,0 +1,63 @@
+{
+  "insee": "2A065",
+  "nom": "Cargèse",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "interdit",
+      "source": "https://www.cargese.corsica/wp-content/uploads/2021/07/Arrete-2021-20-Portant-reglementation-de-la-circulation-des-animaux-domestiques.pdf"
+    }
+  ],
+  "zones": [
+    {
+      "nom": "Plage de Chiuni",
+      "plages": [
+        "w244169064"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "source": "https://www.cargese.corsica/wp-content/uploads/2023/04/Arrete-2023-13-Portant-diverses-mesures-dhygiene-et-de-securite-sur-la-plage-de-CHIUNI.pdf"
+        }
+      ]
+    },
+    {
+      "nom": "Plage du Peru",
+      "plages": [
+        "w244169065"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "source": "https://www.cargese.corsica/wp-content/uploads/2023/07/Arrete-2023-23-Portant-sur-la-securite-et-lhygiene-sur-la-plage-du-Peru.pdf"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "type": "arrete",
+      "url": "https://www.cargese.corsica/wp-content/uploads/2021/07/Arrete-2021-20-Portant-reglementation-de-la-circulation-des-animaux-domestiques.pdf",
+      "titre": "Arrêté n° 2021-20 sur la circulation des animaux domestiques",
+      "date": "2021-07-09",
+      "extrait": "Article 5 : l'accès aux plages est interdit aux chiens."
+    },
+    {
+      "type": "arrete",
+      "url": "https://www.cargese.corsica/wp-content/uploads/2023/04/Arrete-2023-13-Portant-diverses-mesures-dhygiene-et-de-securite-sur-la-plage-de-CHIUNI.pdf",
+      "titre": "Arrêté n° 2023-13, hygiène et sécurité sur la plage de Chiuni",
+      "date": "2023-04-14",
+      "extrait": "Animaux attachés ou en liberté interdits sur toute la plage de Chiuni."
+    },
+    {
+      "type": "arrete",
+      "url": "https://www.cargese.corsica/wp-content/uploads/2023/07/Arrete-2023-23-Portant-sur-la-securite-et-lhygiene-sur-la-plage-du-Peru.pdf",
+      "titre": "Arrêté n° 2023-23, sécurité et hygiène sur la plage du Peru",
+      "date": "2023-06-30",
+      "extrait": "Chiens et autres animaux interdits sur toute la plage."
+    }
+  ],
+  "note": "Interdiction sans période dans les trois arrêtés (2021-20, art. 5 ; 2023/13, art. 1 ; 2023/23, art. 10)."
+}

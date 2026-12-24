@@ -1,0 +1,48 @@
+{
+  "insee": "22168",
+  "nom": "Perros-Guirec",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "interdit",
+      "du": "04-01",
+      "au": "10-30",
+      "source": "https://www.perros-guirec.com/app/uploads/perros-guirec/2026/09/Arreete-municipal-chiens.pdf"
+    },
+    {
+      "statut": "laisse",
+      "source": "https://www.perros-guirec.com/app/uploads/perros-guirec/2026/09/Arreete-municipal-chiens.pdf"
+    }
+  ],
+  "zones": [
+    {
+      "nom": "Grève des Arcades (boulevard de la Mer)",
+      "plages": [],
+      "regles": [
+        {
+          "statut": "laisse",
+          "source": "https://www.perros-guirec.com/app/uploads/perros-guirec/2026/09/Arreete-municipal-chiens.pdf"
+        }
+      ],
+      "note": "Toute l'année. La page touristique dit « hors laisse » ; l'arrêté (laisse) est retenu. Non rattachée : peut-être la plage sans nom n14022000428, près du quartier des Arcades."
+    }
+  ],
+  "sources": [
+    {
+      "type": "arrete",
+      "url": "https://www.perros-guirec.com/app/uploads/perros-guirec/2026/09/Arreete-municipal-chiens.pdf",
+      "titre": "Arrêté général PSH 06-2025 (art. 3)",
+      "date": "2025-05-13",
+      "extrait": "Plages interdites aux animaux du 1er avril au 30 octobre ; sinon laisse."
+    },
+    {
+      "type": "mairie",
+      "url": "https://www.perros-guirec.com/accueil/preparer-mon-sejour/sortir-et-bouger/perros-guirec-avec-mon-chien/",
+      "titre": "Perros-Guirec avec mon chien",
+      "extrait": "Chiens interdits du 1er avril au 31 octobre ; plage des Arcades accessible à l'année."
+    }
+  ],
+  "note": "La page touristique donne le 31 octobre comme fin ; l'arrêté dit le 30."
+}

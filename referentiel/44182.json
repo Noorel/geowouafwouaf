@@ -1,0 +1,66 @@
+{
+  "insee": "44182",
+  "nom": "Saint-Michel-Chef-Chef",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "interdit",
+      "du": "06-15",
+      "au": "09-15",
+      "source": "https://www.pornic.com/medias/images/prestataires/2023-108-nouvel-arr-t-plages-23274.pdf"
+    },
+    {
+      "statut": "laisse",
+      "du": "09-16",
+      "au": "10-31",
+      "de": "19:00",
+      "a": "10:00",
+      "condition": "À marée basse, sur sable mouillé",
+      "source": "https://www.pornic.com/medias/images/prestataires/2023-108-nouvel-arr-t-plages-23274.pdf"
+    },
+    {
+      "statut": "laisse",
+      "du": "04-01",
+      "au": "06-14",
+      "de": "19:00",
+      "a": "10:00",
+      "condition": "À marée basse, sur sable mouillé",
+      "source": "https://www.pornic.com/medias/images/prestataires/2023-108-nouvel-arr-t-plages-23274.pdf"
+    },
+    {
+      "statut": "interdit",
+      "du": "09-16",
+      "au": "10-31",
+      "source": "https://www.pornic.com/medias/images/prestataires/2023-108-nouvel-arr-t-plages-23274.pdf"
+    },
+    {
+      "statut": "interdit",
+      "du": "04-01",
+      "au": "06-14",
+      "source": "https://www.pornic.com/medias/images/prestataires/2023-108-nouvel-arr-t-plages-23274.pdf"
+    },
+    {
+      "statut": "laisse",
+      "source": "https://www.pornic.com/medias/images/prestataires/2023-108-nouvel-arr-t-plages-23274.pdf"
+    }
+  ],
+  "zones": [],
+  "sources": [
+    {
+      "type": "arrete",
+      "url": "https://www.pornic.com/medias/images/prestataires/2023-108-nouvel-arr-t-plages-23274.pdf",
+      "titre": "Arrêté n° 108-2023 de Saint-Michel-Chef-Chef, art. 7",
+      "date": "2023-04-14",
+      "extrait": "1/11-31/03 en laisse ; 16/09-31/10 et 1/04-14/06 en laisse, marée basse, 19h-10h ; été interdits."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://tourisme-loireatlantique.com/destinations/decouvrez-la-liste-des-plages-autorisees-aux-chiens-en-loire-atlantique/",
+      "titre": "Loire-Atlantique Tourisme : plages autorisées aux chiens",
+      "extrait": "Interdits du 15 juin au 15 septembre ; marée basse, de 19h à 10h en dehors."
+    }
+  ],
+  "note": "En intersaison, le texte n'autorise que de 19 h à 10 h : le reste de la journée est codé interdit. Tous les animaux sont interdits dans les dunes."
+}

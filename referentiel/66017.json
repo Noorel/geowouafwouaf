@@ -1,0 +1,40 @@
+{
+  "insee": "66017",
+  "nom": "Le Barcarès",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [],
+  "zones": [
+    {
+      "nom": "Embouchure de l'Agly (zone délimitée sur le plan de l'arrêté)",
+      "plages": [
+        "r12362767"
+      ],
+      "regles": [
+        {
+          "statut": "autorise",
+          "source": "https://www.lebarcares.fr/docs/ete_plage_2020/AR68.pdf"
+        }
+      ],
+      "partielle": true,
+      "note": "Accès interdit en période de crue. Déjections à ramasser."
+    }
+  ],
+  "sources": [
+    {
+      "type": "mairie",
+      "url": "https://www.lebarcares.fr/activites-et-loisirs/la-plage/",
+      "titre": "La plage, ville du Barcarès",
+      "extrait": "À l'embouchure de l'Agly, les chiens sont autorisés à se promener et à se baigner"
+    },
+    {
+      "type": "arrete",
+      "url": "https://www.lebarcares.fr/docs/ete_plage_2020/AR68.pdf",
+      "titre": "Arrêté AM 068/2020, accès aux chiens à l'embouchure de l'Agly",
+      "date": "2020-07-22",
+      "extrait": "Les chiens sont autorisés à se promener et se baigner à l'embouchure de l'Agly"
+    }
+  ],
+  "note": "Hors embouchure, aucun texte en vigueur lu ne fixe la règle. L'arrêté A208/2020, propre à la saison 2020, interdisait les animaux sur les zones de baignade surveillée pendant la surveillance : à vérifier sur place."
+}

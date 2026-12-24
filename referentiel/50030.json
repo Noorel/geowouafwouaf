@@ -1,0 +1,82 @@
+{
+  "insee": "50030",
+  "nom": "Barfleur",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "laisse",
+      "du": "06-01",
+      "au": "09-30",
+      "source": "https://www.barfleur.fr/wp-content/uploads/2023/08/ARRETE-2023-46-MM.pdf"
+    },
+    {
+      "statut": "autorise",
+      "implicite": true,
+      "source": "https://www.barfleur.fr/wp-content/uploads/2023/08/ARRETE-2023-46-MM.pdf"
+    }
+  ],
+  "zones": [
+    {
+      "nom": "Plage de l'Église",
+      "plages": [
+        "FRD1250030M050100"
+      ],
+      "regles": [
+        {
+          "statut": "laisse",
+          "du": "06-01",
+          "au": "09-30",
+          "source": "https://www.barfleur.fr/wp-content/uploads/2023/08/ARRETE-2023-46-MM.pdf"
+        },
+        {
+          "statut": "autorise",
+          "implicite": true,
+          "source": "https://www.barfleur.fr/wp-content/uploads/2023/08/ARRETE-2023-46-MM.pdf"
+        }
+      ]
+    },
+    {
+      "nom": "Plage de la Sambière",
+      "plages": [
+        "FRD1250030M050092"
+      ],
+      "regles": [
+        {
+          "statut": "laisse",
+          "du": "06-01",
+          "au": "09-30",
+          "source": "https://www.barfleur.fr/wp-content/uploads/2023/08/ARRETE-2023-46-MM.pdf"
+        },
+        {
+          "statut": "autorise",
+          "implicite": true,
+          "source": "https://www.barfleur.fr/wp-content/uploads/2023/08/ARRETE-2023-46-MM.pdf"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "type": "arrete",
+      "url": "https://www.barfleur.fr/wp-content/uploads/2023/08/ARRETE-2023-46-MM.pdf",
+      "titre": "Arrêté permanent 2023/46/MM, circulation des animaux domestiques (art. 2 et 3)",
+      "date": "2023-08-11",
+      "extrait": "Laisse obligatoire ; sur les plages, « ne s’applique que du 1er juin au 30 septembre »."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://www.encotentin.fr/loisirs/plage-de-leglise/",
+      "titre": "Office de tourisme du Cotentin : Plage de l'Église, Barfleur",
+      "extrait": "Laisse du 1er juin au 30 septembre, arrêté permanent 2023/46/MM"
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://www.encotentin.fr/loisirs/plage-de-la-sambriere/",
+      "titre": "Office de tourisme du Cotentin : Plage de la Sambière, Barfleur",
+      "extrait": "Laisse du 1er juin au 30 septembre, arrêté permanent 2023/46/MM"
+    }
+  ],
+  "note": "Arrêté lu (PDF scanné) : il confirme la règle donnée par l'office de tourisme et vaut pour toutes les plages de la commune. Il ne demande rien hors période. Les zones de nidification signalées par rubalise sont à éviter."
+}

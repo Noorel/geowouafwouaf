@@ -1,0 +1,14 @@
+{
+  "dep": "22",
+  "verifieLe": "2026-12-24",
+  "regles": [],
+  "sources": [
+    {
+      "type": "prefecture",
+      "url": "https://www.bretagne.ars.sante.fr/media/2079/download",
+      "titre": "Règlement sanitaire départemental des Côtes-d'Armor",
+      "extrait": "Art. 99-6 : voie publique seulement ; rien sur les plages."
+    }
+  ],
+  "note": "Aucun texte départemental visant les chiens sur les plages : les règles relèvent des maires."
+}

@@ -1,0 +1,48 @@
+{
+ "insee": "97361",
+ "nom": "Awala-Yalimapo",
+ "fiabilite": "verifie",
+ "verifieLe": "2026-12-24",
+ "regles": [],
+ "zones": [
+  {
+   "nom": "Réserve naturelle de l'Amana : plage des Hattes",
+   "plages": [
+    "n318135014",
+    "w916842271"
+   ],
+   "regles": [
+    {
+     "statut": "interdit",
+     "source": "https://www.guyane.developpement-durable.gouv.fr/IMG/pdf/RNAMDM130398.pdf"
+    }
+   ],
+   "note": "Périmètre contrôlé sur la couche IGN apicarto."
+  },
+  {
+   "nom": "Réserve naturelle de l'Amana : partie de la plage située dans le périmètre",
+   "plages": [
+    "w916853163"
+   ],
+   "partielle": true,
+   "regles": [
+    {
+     "statut": "interdit",
+     "source": "https://www.guyane.developpement-durable.gouv.fr/IMG/pdf/RNAMDM130398.pdf"
+    }
+   ],
+   "note": "Environ la moitié du contour est dans le périmètre."
+  }
+ ],
+ "sources": [
+  {
+   "type": "prefecture",
+   "url": "https://www.guyane.developpement-durable.gouv.fr/IMG/pdf/RNAMDM130398.pdf",
+   "titre": "Décret n° 98-165 du 13 mars 1998, réserve naturelle de l'Amana, art. 22",
+   "date": "1998-03-13",
+   "extrait": "Il est interdit d'introduire des animaux domestiques sur l'ensemble de la réserve naturelle."
+  }
+ ],
+ "note": "Seule la réserve de l'Amana est couverte ; aucun arrêté municipal trouvé pour les portions hors réserve. Exceptions du décret : chasse et activités agricoles autorisées. Recherche du site de la mairie (24/12/2026) : awala-yalimapo.fr présente un certificat invalide : non lu, à ouvrir dans un navigateur. Aucun arrêté municipal trouvé ailleurs.",
+ "reluLe": "2026-12-24"
+}

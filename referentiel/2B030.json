@@ -1,0 +1,24 @@
+{
+  "insee": "2B030",
+  "nom": "Barrettali",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "laisse",
+      "condition": "Laisse obligatoire sur les plages situées à l'intérieur de l'agglomération ; l'arrêté ne dit rien des plages hors agglomération.",
+      "source": "https://www.corsenetinfos.corsica/photo/art/grande/73393091-51083641.jpg?v=1686304258"
+    }
+  ],
+  "zones": [],
+  "sources": [
+    {
+      "type": "arrete",
+      "url": "https://www.corsenetinfos.corsica/photo/art/grande/73393091-51083641.jpg?v=1686304258",
+      "titre": "Arrêté n° 09/2023 interdisant la divagation des chiens à Barrettali (copie publiée par Corse Net Infos)",
+      "date": "2023-06-08",
+      "extrait": "« tenir son animal en laisse sur les voies, chemins et plage à l'intérieur de l'agglomération »"
+    }
+  ]
+}

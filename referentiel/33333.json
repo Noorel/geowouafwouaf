@@ -1,0 +1,175 @@
+{
+  "insee": "33333",
+  "nom": "Le Porge",
+  "fiabilite": "indicatif",
+  "verifieLe": "2026-12-24",
+  "regles": [],
+  "zones": [
+    {
+      "nom": "Plages du Gressier et de La Jenny, hors zones réglementées",
+      "plages": [
+        "n5225013921",
+        "FRI1233333M033055",
+        "w1287007725"
+      ],
+      "regles": [
+        {
+          "statut": "laisse",
+          "du": "05-30",
+          "au": "09-20",
+          "condition": "À au moins 300 m des drapeaux. Le site Le Porge Océan dit les chiens interdits sur la plage pendant la surveillance.",
+          "source": "https://www.medocpleinsud.com/plages-ou-les-chiens-sont-acceptes-medoc/"
+        },
+        {
+          "statut": "laisse",
+          "source": "https://www.medocpleinsud.com/plages-ou-les-chiens-sont-acceptes-medoc/"
+        }
+      ]
+    },
+    {
+      "nom": "Zone réglementée du Gressier (300 m de part et d'autre du poste de secours)",
+      "plages": [
+        "n5225013921",
+        "FRI1233333M033055"
+      ],
+      "partielle": true,
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "05-30",
+          "au": "05-31",
+          "de": "13:30",
+          "a": "18:00",
+          "source": "https://www.mairie-le-porge.com/_files/ugd/da6524_df134cef3e964eb889ac2a6bb2c22f44.pdf"
+        },
+        {
+          "statut": "interdit",
+          "du": "06-05",
+          "au": "06-06",
+          "de": "13:30",
+          "a": "18:00",
+          "source": "https://www.mairie-le-porge.com/_files/ugd/da6524_df134cef3e964eb889ac2a6bb2c22f44.pdf"
+        },
+        {
+          "statut": "interdit",
+          "du": "06-13",
+          "au": "06-30",
+          "de": "13:30",
+          "a": "18:00",
+          "source": "https://www.mairie-le-porge.com/_files/ugd/da6524_df134cef3e964eb889ac2a6bb2c22f44.pdf"
+        },
+        {
+          "statut": "interdit",
+          "du": "07-01",
+          "au": "08-30",
+          "de": "11:00",
+          "a": "18:30",
+          "source": "https://www.mairie-le-porge.com/_files/ugd/da6524_df134cef3e964eb889ac2a6bb2c22f44.pdf"
+        },
+        {
+          "statut": "interdit",
+          "du": "08-31",
+          "au": "09-13",
+          "de": "13:30",
+          "a": "18:00",
+          "source": "https://www.mairie-le-porge.com/_files/ugd/da6524_df134cef3e964eb889ac2a6bb2c22f44.pdf"
+        },
+        {
+          "statut": "laisse",
+          "source": "https://www.medocpleinsud.com/plages-ou-les-chiens-sont-acceptes-medoc/"
+        }
+      ],
+      "note": "Dates et heures d'ouverture du poste en 2026. L'arrêté écrit « samedi 5 juin au dimanche 6 juin », mais ce week-end tombe les 6 et 7 juin.",
+      "entre": [
+        [
+          -1.21778,
+          44.89696
+        ],
+        [
+          -1.21858,
+          44.89159
+        ]
+      ],
+      "repere": "Poste de secours du Gressier (base Géo'DAE, bâtiment IGN) ; 300 m de chaque côté selon l'arrêté 2026-108"
+    },
+    {
+      "nom": "Zone réglementée de La Jenny (300 m de part et d'autre du poste de secours)",
+      "plages": [
+        "w1287007725"
+      ],
+      "partielle": true,
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "06-06",
+          "au": "07-03",
+          "de": "12:00",
+          "a": "18:00",
+          "source": "https://www.mairie-le-porge.com/_files/ugd/da6524_df134cef3e964eb889ac2a6bb2c22f44.pdf"
+        },
+        {
+          "statut": "interdit",
+          "du": "07-04",
+          "au": "08-30",
+          "de": "11:00",
+          "a": "18:30",
+          "source": "https://www.mairie-le-porge.com/_files/ugd/da6524_df134cef3e964eb889ac2a6bb2c22f44.pdf"
+        },
+        {
+          "statut": "interdit",
+          "du": "08-31",
+          "au": "09-20",
+          "de": "12:00",
+          "a": "18:00",
+          "source": "https://www.mairie-le-porge.com/_files/ugd/da6524_df134cef3e964eb889ac2a6bb2c22f44.pdf"
+        },
+        {
+          "statut": "laisse",
+          "source": "https://www.medocpleinsud.com/plages-ou-les-chiens-sont-acceptes-medoc/"
+        }
+      ],
+      "note": "Dates et heures d'ouverture du poste en 2026.",
+      "entre": [
+        [
+          -1.22592,
+          44.84394
+        ],
+        [
+          -1.22704,
+          44.8386
+        ]
+      ],
+      "repere": "Poste de secours de La Jenny (OpenStreetMap, base Géo'DAE) ; 300 m de chaque côté selon l'arrêté 2026-108"
+    }
+  ],
+  "sources": [
+    {
+      "type": "office-tourisme",
+      "url": "https://www.medocpleinsud.com/plages-ou-les-chiens-sont-acceptes-medoc/",
+      "titre": "OT Médoc Plein Sud : plages autorisées aux chiens (informations recueillies auprès des mairies)",
+      "extrait": "Gressier et La Jenny : tolérés en laisse à 300 m au moins des drapeaux."
+    },
+    {
+      "type": "arrete",
+      "url": "https://www.mairie-le-porge.com/_files/ugd/da6524_df134cef3e964eb889ac2a6bb2c22f44.pdf",
+      "titre": "Arrêté 2026-108 : baignades et activités nautiques (modifie 2026-45)",
+      "date": "2026-08-06",
+      "extrait": "Zones réglementées, aux heures des postes : chiens interdits même tenus en laisse."
+    },
+    {
+      "type": "autre",
+      "url": "https://leporge-ocean.fr/baignade-secours.html",
+      "titre": "Le Porge Océan : baignade et secours",
+      "extrait": "Durant la période de surveillance, les chiens sont interdits sur la plage."
+    },
+    {
+      "type": "arrete",
+      "url": "https://www.mairie-le-porge.com/_files/ugd/da6524_67bf8426ffca456c9bd932825d69a15c.pdf",
+      "titre": "Arrêté 2026-148 : interdiction temporaire d'accès aux plages",
+      "date": "2026-10-29",
+      "extrait": "Accès du public à toutes les plages interdit dès le 29/10/2026, jusqu'à nouvel ordre."
+    }
+  ],
+  "note": "ATTENTION : depuis le 29/10/2026 et jusqu'à nouvel ordre, l'accès de tout public à l'ensemble des plages est interdit (arrêté 2026-148, risque d'échouage de ballots) ; aucune levée trouvée au 24/12/2026. Les règles ci-dessous sont celles qui valent hors de cette fermeture. Hors zones réglementées, la laisse vient de l'office de tourisme.",
+  "reluLe": "2026-12-24"
+}

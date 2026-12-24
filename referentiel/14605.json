@@ -1,0 +1,71 @@
+{
+  "insee": "14605",
+  "nom": "Saint-Laurent-sur-Mer",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "interdit",
+      "du": "06-15",
+      "au": "09-15",
+      "de": "12:00",
+      "a": "19:00",
+      "source": "https://mairieslm.blogspot.com/2020/05/littoral-poste-de-secours.html"
+    },
+    {
+      "statut": "laisse",
+      "du": "06-15",
+      "au": "09-15",
+      "source": "https://mairieslm.blogspot.com/2020/05/littoral-poste-de-secours.html"
+    },
+    {
+      "statut": "autorise",
+      "source": "https://isigny-omaha-tourisme.fr/wp-content/uploads/sites/2/2026/03/Vacances-avec-mon-chien-Isigny-Omaha-2026.pdf"
+    }
+  ],
+  "zones": [
+    {
+      "nom": "Zone de baignade surveillée",
+      "plages": [
+        "w610822999"
+      ],
+      "partielle": true,
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "06-15",
+          "au": "09-15",
+          "source": "https://mairieslm.blogspot.com/2020/05/littoral-poste-de-secours.html"
+        },
+        {
+          "statut": "autorise",
+          "source": "https://isigny-omaha-tourisme.fr/wp-content/uploads/sites/2/2026/03/Vacances-avec-mon-chien-Isigny-Omaha-2026.pdf"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "type": "mairie",
+      "url": "https://mairieslm.blogspot.com/2020/05/littoral-poste-de-secours.html",
+      "titre": "Site officiel de la mairie de Saint-Laurent-sur-Mer, plage et poste de secours",
+      "date": "2026-10-31",
+      "extrait": "15 juin-15 sept. : interdit zone baignade ; en dehors interdit 12h-19h, autrement en laisse."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://isigny-omaha-tourisme.fr/wp-content/uploads/sites/2/2026/03/Vacances-avec-mon-chien-Isigny-Omaha-2026.pdf",
+      "titre": "Guide « Les vacances avec mon chien » 2026, p. 11",
+      "date": "2026",
+      "extrait": "Juillet-août : interdits sur la zone de baignade surveillée, en laisse ailleurs."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://isigny-omaha-tourisme.fr/ma-destination/vacances-avec-mon-chien-toutourisme/",
+      "titre": "Isigny Omaha Tourisme : mes vacances avec mon chien",
+      "date": "2026-04"
+    }
+  ],
+  "note": "Arrêté municipal non trouvé. Le tableau de la mairie (page mise à jour le 31 octobre 2026) l'emporte sur le guide 2026 de l'office de tourisme, qui dit juillet-août et la seule laisse hors zone de baignade. Une coupure de presse de 2020 reproduite sur la même page donne une autre lecture : interdiction en zone de baignade de 12h à 19h seulement. Hors 15 juin-15 septembre : office de tourisme."
+}

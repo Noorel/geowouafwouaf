@@ -1,0 +1,77 @@
+{
+  "insee": "29042",
+  "nom": "Crozon",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "interdit",
+      "du": "06-01",
+      "au": "09-30",
+      "source": "https://www.crozon.bzh/plage-et-greve/securite-et-reglementation/"
+    },
+    {
+      "statut": "laisse",
+      "source": "https://www.crozon.bzh/wp-content/uploads/wpfd/1259/67d847efe0f18.pdf"
+    }
+  ],
+  "zones": [
+    {
+      "nom": "Plage de Morgat",
+      "plages": [
+        "w25590397"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "06-01",
+          "au": "09-30",
+          "source": "https://www.crozon.bzh/plage-et-greve/securite-et-reglementation/"
+        },
+        {
+          "statut": "interdit",
+          "du": "04-15",
+          "au": "05-31",
+          "condition": "Arrêté pris pour 2025 seulement (nidification du grand gravelot) ; aucun arrêté trouvé pour 2026. Vérifier en mairie et sur les panneaux.",
+          "source": "https://www.crozon.bzh/wp-content/uploads/wpfd/184/67fe05ebe0efd.pdf"
+        },
+        {
+          "statut": "laisse",
+          "source": "https://www.crozon.bzh/wp-content/uploads/wpfd/1259/67d847efe0f18.pdf"
+        }
+      ],
+      "note": "De la pointe de Rulianec au port de plaisance. 2025 : interdits du 15 avril au 30 septembre (arrêté n° 309-2025). 2023 : dès le 8 avril (arrêté n° 271-2023, cité par le site de la mairie)."
+    }
+  ],
+  "sources": [
+    {
+      "type": "mairie",
+      "url": "https://www.crozon.bzh/plage-et-greve/securite-et-reglementation/",
+      "titre": "Plages : sécurité et réglementation (mairie de Crozon)",
+      "extrait": "chiens (même tenus en laisse) et chevaux strictement interdits sur les plages du 1er juin au 30 septembre"
+    },
+    {
+      "type": "mairie",
+      "url": "https://www.crozon.bzh/?s=chien",
+      "titre": "Recherche « chien » sur le site de Crozon : arrêtés de la plage de Morgat",
+      "date": "2023",
+      "extrait": "à compter du 8 avril et jusqu'au 30 septembre 2023, les chiens interdits sur la plage de Morgat"
+    },
+    {
+      "type": "arrete",
+      "url": "https://www.crozon.bzh/wp-content/uploads/wpfd/184/67fe05ebe0efd.pdf",
+      "titre": "Arrêté municipal n° 309-2025, chiens sur la plage de Morgat",
+      "date": "2025-04-14",
+      "extrait": "accès des chiens sur la plage de Morgat interdit du 15 avril au 30 septembre 2025"
+    },
+    {
+      "type": "arrete",
+      "url": "https://www.crozon.bzh/wp-content/uploads/wpfd/1259/67d847efe0f18.pdf",
+      "titre": "Arrêté municipal permanent n° 297/2023, divagation des chiens",
+      "date": "2023-04-14",
+      "extrait": "Tout chien circulant sur la voie publique doit être constamment tenu en laisse"
+    }
+  ],
+  "note": "Hors saison, la laisse vient de l'arrêté n° 297/2023, qui vise la voie publique sans citer les plages. Morgat : un arrêté peut avancer l'interdiction au printemps."
+}

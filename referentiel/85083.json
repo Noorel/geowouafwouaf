@@ -1,0 +1,39 @@
+{
+ "insee": "85083",
+ "nom": "L'Épine",
+ "fiabilite": "verifie",
+ "verifieLe": "2026-12-24",
+ "reluLe": "2026-12-24",
+ "regles": [
+  {
+   "statut": "interdit",
+   "du": "04-01",
+   "au": "09-30",
+   "de": "10:00",
+   "a": "20:00",
+   "source": "https://www.lepine-iledenoirmoutier.fr/wp-content/uploads/2026/07/070-CHIEN-PLAGES.pdf"
+  },
+  {
+   "statut": "laisse",
+   "source": "https://www.ile-noirmoutier.com/sites/default/files/uplodaed_files/Guide%202026%20-%20s%C3%A9jour%20chien%20%C3%AEle%20de%20Noirmoutier.pdf"
+  }
+ ],
+ "zones": [],
+ "sources": [
+  {
+   "type": "arrete",
+   "url": "https://www.lepine-iledenoirmoutier.fr/wp-content/uploads/2026/07/070-CHIEN-PLAGES.pdf",
+   "titre": "Arrêté permanent n° 2023/070, présence des chiens sur les plages",
+   "date": "2023-04-25",
+   "extrait": "Chiens interdits, même en laisse, du 1er avril au 30 septembre entre 10h et 20h."
+  },
+  {
+   "type": "office-tourisme",
+   "url": "https://www.ile-noirmoutier.com/sites/default/files/uplodaed_files/Guide%202026%20-%20s%C3%A9jour%20chien%20%C3%AEle%20de%20Noirmoutier.pdf",
+   "titre": "L'île de Noirmoutier avec mon chien, guide 2026",
+   "date": "2026",
+   "extrait": "Les plages : périodes et horaires par commune, chiens tenus en laisse."
+  }
+ ],
+ "note": "Seconde lecture : arrêté trouvé sur le site de la mairie ; il vise toutes les plages de la commune et remplace ceux de 2017 et 2019. La laisse hors interdiction vient du guide 2026 de l'office de tourisme. La synthèse 2023 de l'office (interdiction à toute heure du 01/06 au 30/09) est écartée."
+}

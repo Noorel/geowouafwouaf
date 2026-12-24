@@ -1,0 +1,70 @@
+{
+  "insee": "22111",
+  "nom": "Lanmodez",
+  "fiabilite": "indicatif",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [],
+  "zones": [
+    {
+      "nom": "Plage Kastel Yar (Porz-Guyon)",
+      "plages": [
+        "FRH0122111M022366"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "06-15",
+          "au": "09-15",
+          "source": "https://www.cotesdarmor.com/fr/fiche/equipements-de-loisirs/plage-kastel-yar-lanmodez_TFOLOIBRE022FS000A8/"
+        },
+        {
+          "statut": "autorise",
+          "implicite": true,
+          "source": "https://www.cotesdarmor.com/fr/fiche/equipements-de-loisirs/plage-kastel-yar-lanmodez_TFOLOIBRE022FS000A8/"
+        }
+      ]
+    },
+    {
+      "nom": "Plage Beg Melard",
+      "plages": [],
+      "regles": [
+        {
+          "statut": "autorise",
+          "source": "https://www.cotesdarmor.com/fr/fiche/equipements-de-loisirs/plage-beg-melard-lanmodez_TFOLOIBRE022V50CE79/"
+        }
+      ]
+    },
+    {
+      "nom": "Plage Beg Sable",
+      "plages": [],
+      "regles": [
+        {
+          "statut": "autorise",
+          "source": "https://www.cotesdarmor.com/fr/fiche/equipements-de-loisirs/plage-beg-sable-lanmodez_TFOLOIBRE022V50CE7V/"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "type": "office-tourisme",
+      "url": "https://www.cotesdarmor.com/fr/fiche/equipements-de-loisirs/plage-kastel-yar-lanmodez_TFOLOIBRE022FS000A8/",
+      "titre": "Côtes d'Armor Tourisme, plage Kastel Yar",
+      "extrait": "Chiens interdits du 15 juin au 15 septembre."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://www.cotesdarmor.com/fr/fiche/equipements-de-loisirs/plage-beg-melard-lanmodez_TFOLOIBRE022V50CE79/",
+      "titre": "Côtes d'Armor Tourisme, plage Beg Melard",
+      "extrait": "Chiens autorisés."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://www.cotesdarmor.com/fr/fiche/equipements-de-loisirs/plage-beg-sable-lanmodez_TFOLOIBRE022V50CE7V/",
+      "titre": "Côtes d'Armor Tourisme, plage Beg Sable",
+      "extrait": "Chiens autorisés."
+    }
+  ],
+  "note": "Arrêté municipal non trouvé."
+}

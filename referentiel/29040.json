@@ -1,0 +1,31 @@
+{
+  "insee": "29040",
+  "nom": "Le Conquet",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "interdit",
+      "du": "06-01",
+      "au": "09-30",
+      "source": "https://www.leconquet.bzh/actualites/les-chiens-et-la-plage/"
+    },
+    {
+      "statut": "autorise",
+      "implicite": true,
+      "source": "https://www.leconquet.bzh/actualites/les-chiens-et-la-plage/"
+    }
+  ],
+  "zones": [],
+  "sources": [
+    {
+      "type": "mairie",
+      "url": "https://www.leconquet.bzh/actualites/les-chiens-et-la-plage/",
+      "titre": "Les chiens et la plage (mairie du Conquet)",
+      "date": "2024-06-08",
+      "extrait": "les chiens même tenus en laisse sont interdits sur les plages du 1er juin au 30 septembre"
+    }
+  ],
+  "note": "Les nombreuses plages des îlots de l'archipel de Molène rattachées au Conquet héritent de la règle ; des arrêtés de protection de biotope ou de réserve peuvent en restreindre l'accès (non vérifié)."
+}

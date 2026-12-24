@@ -1,0 +1,10 @@
+{
+  "insee": "22174",
+  "nom": "Pléboulle",
+  "fiabilite": "introuvable",
+  "verifieLe": "2026-12-24",
+  "regles": [],
+  "zones": [],
+  "sources": [],
+  "note": "Recherche web et essai de site communal : aucune règle trouvée. 2e passe (24/12/2026) : web et essais d'adresses du site communal : aucune règle trouvée. Recherche du site de la mairie le 24/12/2026 (web, Wikidata, essais d'adresses) : aucun site officiel lisible (pleboulle.bzh en construction ; pleboulle.com, certificat invalide, non consulté)."
+}

@@ -1,0 +1,30 @@
+{
+  "insee": "56085",
+  "nom": "Hœdic",
+  "fiabilite": "indicatif",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "laisse",
+      "source": "https://oceane.breizhgo.bzh/vacances-avec-son-animal-dans-les-iles-bretonnes/"
+    }
+  ],
+  "zones": [],
+  "sources": [
+    {
+      "type": "autre",
+      "url": "https://oceane.breizhgo.bzh/vacances-avec-son-animal-dans-les-iles-bretonnes/",
+      "titre": "BreizhGo Océane (Région Bretagne) : vacances avec son animal dans les îles",
+      "date": "2025-02-06",
+      "extrait": "Plages de Houat et Hoëdic : chiens obligatoirement tenus en laisse, pour protéger les oiseaux."
+    },
+    {
+      "type": "autre",
+      "url": "https://www.iles-du-ponant.com/iles/ile-de-hoedic/",
+      "titre": "Les Îles du Ponant : Hoëdic",
+      "extrait": "Les chiens doivent être tenus en laisse (consigne pour l'île entière)."
+    }
+  ],
+  "note": "Les plages sont citées par BreizhGo ; l'association des Îles du Ponant donne la même consigne pour toute l'île. Aucun arrêté ni page de mairie trouvé ; la carte de l'office de tourisme ne parle pas des chiens."
+}

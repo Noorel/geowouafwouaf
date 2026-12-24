@@ -1,0 +1,31 @@
+{
+ "insee": "29280",
+ "nom": "Telgruc-sur-Mer",
+ "fiabilite": "verifie",
+ "verifieLe": "2026-12-24",
+ "reluLe": "2026-12-24",
+ "regles": [
+  {
+   "statut": "interdit",
+   "du": "06-01",
+   "au": "09-30",
+   "source": "https://www.telgruc-sur-mer.bzh/download/27/bulletins/5337/keleier-terrug-14.pdf"
+  },
+  {
+   "statut": "autorise",
+   "implicite": true,
+   "source": "https://www.telgruc-sur-mer.bzh/download/27/bulletins/5337/keleier-terrug-14.pdf"
+  }
+ ],
+ "zones": [],
+ "sources": [
+  {
+   "type": "mairie",
+   "url": "https://www.telgruc-sur-mer.bzh/download/27/bulletins/5337/keleier-terrug-14.pdf",
+   "titre": "Keleier Terrug n° 14, bulletin de Telgruc-sur-Mer, juillet-août 2026",
+   "date": "2026-07",
+   "extrait": "accès de la plage est strictement interdit aux chiens et aux chevaux du 1er juin au 30 septembre"
+  }
+ ],
+ "note": "Le bulletin ajoute qu'« une certaine tolérance est admise hors périodes estivales » : ni interdiction ni autorisation écrite hors saison. Aucune plage nommée."
+}

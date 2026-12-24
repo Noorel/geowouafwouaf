@@ -1,0 +1,70 @@
+{
+  "insee": "56168",
+  "nom": "Plouharnel",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "interdit",
+      "du": "04-01",
+      "au": "09-15",
+      "source": "https://api.neopse.com/rest/site/files/download/2059196"
+    },
+    {
+      "statut": "autorise",
+      "implicite": true,
+      "source": "https://api.neopse.com/rest/site/files/download/2059196"
+    }
+  ],
+  "zones": [
+    {
+      "nom": "Plage du Mané Guen",
+      "plages": [
+        "n12118363686"
+      ],
+      "regles": [
+        {
+          "statut": "laisse",
+          "source": "https://api.neopse.com/rest/site/files/download/2059196"
+        }
+      ],
+      "note": "Exception écrite dans l'arrêté : accès autorisé toute l'année aux animaux tenus en laisse."
+    }
+  ],
+  "sources": [
+    {
+      "type": "arrete",
+      "url": "https://api.neopse.com/rest/site/files/download/2059196",
+      "titre": "Arrêté permanent AR/PM/2025-10, circulation et divagation des animaux (art. 2)",
+      "date": "2025-10-10",
+      "extrait": "Interdit sur les plages du 1er avril au 15 septembre, sauf Mané Guen, en laisse toute l’année."
+    },
+    {
+      "type": "arrete",
+      "url": "https://api.neopse.com/rest/site/files/download/2034174",
+      "titre": "Arrêté AR/VOIRIE/2025-20, police des baignades (art. 23)",
+      "date": "2025-03-03",
+      "extrait": "Chiens interdits sur la plage, même en laisse, sauf Mané Guen en laisse."
+    },
+    {
+      "type": "autre",
+      "url": "https://gavres-quiberon.fr/animations-et-activites/les-plages-et-sports-nautiques/",
+      "titre": "Grand Site de France Gâvres-Quiberon : les chiens sur les plages",
+      "extrait": "Plouharnel : interdits du 1er avril au 15 septembre sauf Mané Guen."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://www.baiedequiberon.bzh/les-plages-autorisees-aux-chiens",
+      "titre": "Office de tourisme Baie de Quiberon : plages autorisées aux chiens",
+      "extrait": "Mané Gwen autorisée toute l'année ; autres plages interdites du 1er mai au 15 septembre."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://www.ot-carnac.fr/station-balneaire/plages/",
+      "titre": "Office de tourisme de Carnac : les plages",
+      "extrait": "Mané Guen : autorisés en laisse toute l’année."
+    }
+  ],
+  "note": "Arrêtés lus depuis la page « Arrêtés préfectoraux et municipaux » de mairieplouharnel.fr. Celui du 3 mars 2025 interdit les chiens sans donner de période ; celui du 10 octobre 2025, plus récent et propre aux animaux, fixe du 1er avril au 15 septembre : il est retenu. L'office de tourisme, qui dit 1er mai, est dépassé. Laisse obligatoire toute l'année dans les dunes et les espaces naturels protégés (art. 3)."
+}

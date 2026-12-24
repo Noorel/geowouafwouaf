@@ -1,0 +1,116 @@
+{
+  "insee": "17168",
+  "nom": "Fouras",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "regles": [],
+  "zones": [
+    {
+      "nom": "Plage Sud, dite de la Coue",
+      "plages": [
+        "w89679916"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "04-01",
+          "au": "10-31",
+          "source": "https://www.fouras-les-bains.fr/wp-content/uploads/2025/07/Arretes-municipaux-avril-2025.pdf"
+        },
+        {
+          "statut": "laisse",
+          "source": "https://www.fouras-les-bains.fr/actualites/une-plage-dog-friendly/"
+        }
+      ]
+    },
+    {
+      "nom": "Plage de l'Espérance",
+      "plages": [
+        "w89687658"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "source": "https://www.fouras-les-bains.fr/wp-content/uploads/2025/07/Arretes-municipaux-avril-2025.pdf"
+        }
+      ]
+    },
+    {
+      "nom": "Plage Ouest (Grande Plage)",
+      "plages": [
+        "w89679914"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "source": "https://www.fouras-les-bains.fr/wp-content/uploads/2025/07/Arretes-municipaux-avril-2025.pdf"
+        }
+      ]
+    },
+    {
+      "nom": "Plage de la Vierge",
+      "plages": [
+        "w95806108",
+        "w89679886"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "source": "https://www.fouras-les-bains.fr/wp-content/uploads/2025/07/Arretes-municipaux-avril-2025.pdf"
+        }
+      ]
+    },
+    {
+      "nom": "Plage Nord",
+      "plages": [
+        "w89679888"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "source": "https://www.fouras-les-bains.fr/wp-content/uploads/2025/07/Arretes-municipaux-avril-2025.pdf"
+        }
+      ]
+    },
+    {
+      "nom": "Plage du Bois Vert",
+      "plages": [],
+      "regles": [
+        {
+          "statut": "interdit",
+          "source": "https://www.fouras-les-bains.fr/wp-content/uploads/2025/07/Arretes-municipaux-avril-2025.pdf"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "type": "arrete",
+      "url": "https://www.fouras-les-bains.fr/wp-content/uploads/2025/07/Arretes-municipaux-avril-2025.pdf",
+      "titre": "Arrêté AR2025270, interdiction d'accès des chiens, chats et chevaux sur les plages (recueil d'avril 2025, page 81)",
+      "date": "2025-04-17",
+      "extrait": "Interdits toute l'année à l'Espérance, Ouest, Vierge, Nord, Bois Vert ; plage Sud du 1er avril au 31 octobre."
+    },
+    {
+      "type": "mairie",
+      "url": "https://www.fouras-les-bains.fr/actualites/une-plage-dog-friendly/",
+      "titre": "Mairie de Fouras-les-Bains, une plage « dog friendly »",
+      "date": "2025-01-20",
+      "extrait": "Accès aux chiens à une plage, « uniquement durant l'hiver (du 1er novembre au 30 mars) »."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://www.rochefort-ocean.com/organiser/activites/bouger/plage-sud-111295",
+      "titre": "Rochefort Océan, plage Sud",
+      "extrait": "Chiens en laisse du 1er novembre au 30 mars"
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://www.rochefort-ocean.com/organiser/activites/bouger/grande-plage-110880",
+      "titre": "Rochefort Océan, Grande Plage",
+      "extrait": "La Grande Plage est aussi appelée « Plage ouest » ; animaux non acceptés."
+    }
+  ],
+  "note": "Arrêté scanné, lu sur l'image de la page ; il remplace celui du 3 mars 2025. Il ne dit rien de la laisse : elle vient de l'actualité de la mairie sur la plage Sud, qui annonce l'accès du 1er novembre au 30 mars, alors que l'arrêté n'interdit qu'à partir du 1er avril. Aucun autre arrêté sur les chiens dans les recueils publiés d'avril à décembre 2025 ; ceux de 2026 ne sont pas en ligne.",
+  "reluLe": "2026-12-24"
+}

@@ -1,0 +1,38 @@
+{
+  "insee": "22103",
+  "nom": "Langrolay-sur-Rance",
+  "fiabilite": "indicatif",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [],
+  "zones": [
+    {
+      "nom": "Grève du Roué",
+      "plages": [
+        "FRH0122103M022665"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "06-15",
+          "au": "09-15",
+          "source": "https://www.tourismebretagne.com/preparer-mon-sejour/bouger-visiter/toutes-les-activites/greve-du-roue-langrolay-sur-rance-fr-1979933/"
+        },
+        {
+          "statut": "autorise",
+          "implicite": true,
+          "source": "https://www.tourismebretagne.com/preparer-mon-sejour/bouger-visiter/toutes-les-activites/greve-du-roue-langrolay-sur-rance-fr-1979933/"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "type": "office-tourisme",
+      "url": "https://www.tourismebretagne.com/preparer-mon-sejour/bouger-visiter/toutes-les-activites/greve-du-roue-langrolay-sur-rance-fr-1979933/",
+      "titre": "Tourisme Bretagne, grève du Roué",
+      "extrait": "Plage interdite aux chiens du 15 juin au 15 septembre."
+    }
+  ],
+  "note": "Arrêté municipal non trouvé."
+}

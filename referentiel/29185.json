@@ -1,0 +1,32 @@
+{
+  "insee": "29185",
+  "nom": "Plouescat",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "interdit",
+      "du": "06-01",
+      "au": "09-30",
+      "source": "https://www.destination-paysbigouden.com/app/uploads/otpaysbigouden/2026/09/Arrete-prefectoral-et-arretes-municipaux-Reglementation-des-chiens-sur-les-plages-02-09-2026.pdf"
+    }
+  ],
+  "zones": [],
+  "sources": [
+    {
+      "type": "mairie",
+      "url": "https://www.mairie-plouescat.fr/surveillance-de-la-plage-de-porsmeur/",
+      "titre": "Mairie de Plouescat, Surveillance de la plage de Porsmeur",
+      "extrait": "Un arrêté préfectoral interdit chiens et chevaux sur les plages."
+    },
+    {
+      "type": "prefecture",
+      "url": "https://www.destination-paysbigouden.com/app/uploads/otpaysbigouden/2026/09/Arrete-prefectoral-et-arretes-municipaux-Reglementation-des-chiens-sur-les-plages-02-09-2026.pdf",
+      "titre": "Arrêté préfectoral n° 2018019-0003 du 19 janvier 2018 (copie, p. 39-40 de la compilation du Pays bigouden)",
+      "date": "2018-01-19",
+      "extrait": "accès des chiens aux plages du Finistère interdit du 1er juin au 30 septembre inclus"
+    }
+  ],
+  "note": "La page de la mairie ne donne pas de dates : elles viennent de l'arrêté préfectoral du 19/01/2018 qu'elle cite. Hors été, voir la fiche départementale."
+}

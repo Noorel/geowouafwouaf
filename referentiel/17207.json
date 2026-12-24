@@ -1,0 +1,29 @@
+{
+  "insee": "17207",
+  "nom": "Loix",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "interdit",
+      "source": "https://www.loix.fr/wp-content/uploads/2023/11/4a136f49151405d7d352695d9402108753dcc3e1.pdf"
+    }
+  ],
+  "zones": [],
+  "sources": [
+    {
+      "type": "arrete",
+      "url": "https://www.loix.fr/wp-content/uploads/2023/11/4a136f49151405d7d352695d9402108753dcc3e1.pdf",
+      "titre": "Arrêté A 62-20 : divagation, chiens dangereux, déjections",
+      "date": "2020-06-02",
+      "extrait": "Art. 3 : plages et abords interdits aux chiens, même tenus en laisse."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://www.iledere.com/sinformer/informations-utiles-et-pratiques/chiens-sur-les-plages/",
+      "titre": "Chiens sur les plages, Destination Île de Ré",
+      "extrait": "Règles village par village."
+    }
+  ],
+  "reluLe": "2026-12-24"
+}

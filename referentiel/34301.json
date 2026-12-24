@@ -1,0 +1,78 @@
+{
+  "insee": "34301",
+  "nom": "Sète",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "laisse",
+      "du": "10-01",
+      "au": "05-31",
+      "source": "https://www.sete.fr/vie-quotidienne/infos-pratiques/animaux/"
+    },
+    {
+      "statut": "interdit",
+      "source": "https://www.sete.fr/vie-quotidienne/infos-pratiques/animaux/"
+    }
+  ],
+  "zones": [
+    {
+      "nom": "Plage du domaine de Vassal, entre les entrées 73 et 74",
+      "plages": [
+        "r2224707"
+      ],
+      "regles": [
+        {
+          "statut": "autorise",
+          "source": "https://www.sete.fr/vie-quotidienne/infos-pratiques/animaux/"
+        }
+      ],
+      "partielle": true,
+      "note": "Page de la mairie : entrées 73 et 74 ; article de la mairie mis à jour en 2023 et office de tourisme : entrées 72 et 73. Hérault Tourisme indique un accueil de 6 h à 18 h, que la mairie ne mentionne pas.",
+      "entre": [
+        [
+          3.574088,
+          43.333054
+        ],
+        [
+          3.572449,
+          43.331634
+        ]
+      ],
+      "repere": "Entre les entrées 73 et 74 selon la mairie (accès numérotés, OpenStreetMap) ; l'office de tourisme dit 72 à 73"
+    },
+    {
+      "nom": "Plage de Jalabert (entrées 62 à 65)",
+      "plages": [
+        "n13121478819"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "03-01",
+          "au": "09-30",
+          "source": "https://www.sete.fr/vie-quotidienne/infos-pratiques/animaux/"
+        },
+        {
+          "statut": "laisse",
+          "source": "https://www.sete.fr/vie-quotidienne/infos-pratiques/animaux/"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "type": "mairie",
+      "url": "https://www.sete.fr/vie-quotidienne/infos-pratiques/animaux/",
+      "titre": "Les animaux de compagnie, Ville de Sète",
+      "extrait": "Vassal autorisé toute l'année ; ailleurs en laisse du 1er octobre au 31 mai"
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://www.herault-tourisme.com/fr/fiche/equipements-de-loisirs/plage-du-vassal-sete_TFOLOILAR034V52PFBG/",
+      "titre": "Hérault Tourisme : plage du Vassal",
+      "extrait": "Chiens accueillis de 6h à 18h, toute l'année, entre les accès 72 et 73."
+    }
+  ],
+  "reluLe": "2026-12-24"
+}

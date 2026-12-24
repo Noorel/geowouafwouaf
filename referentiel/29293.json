@@ -1,0 +1,167 @@
+{
+  "insee": "29293",
+  "nom": "Trégunc",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "interdit",
+      "du": "06-01",
+      "au": "09-30",
+      "source": "https://www.deconcarneauapontaven.com/wp-content/uploads/2026/08/Tregunc-guide-chien-chevaux.pdf"
+    },
+    {
+      "statut": "laisse",
+      "source": "https://www.tregunc.fr/decouvrir-2-cote-mer-balades-chiens-autorises/"
+    }
+  ],
+  "zones": [
+    {
+      "nom": "Plage de Feunteun Aodou",
+      "plages": [
+        "w493320359"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "source": "https://www.deconcarneauapontaven.com/wp-content/uploads/2026/08/Tregunc-guide-chien-chevaux.pdf"
+        }
+      ],
+      "note": "Site protégé du Conservatoire du littoral."
+    },
+    {
+      "nom": "Plage de la Baleine",
+      "plages": [
+        "w259334383"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "source": "https://www.deconcarneauapontaven.com/wp-content/uploads/2026/08/Tregunc-guide-chien-chevaux.pdf"
+        }
+      ],
+      "note": "Site protégé du Conservatoire du littoral."
+    },
+    {
+      "nom": "Plage de Pen Loc'h",
+      "plages": [
+        "n13094728680"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "source": "https://www.deconcarneauapontaven.com/wp-content/uploads/2026/08/Tregunc-guide-chien-chevaux.pdf"
+        }
+      ],
+      "note": "Site protégé du Conservatoire du littoral."
+    },
+    {
+      "nom": "Plage de Kerouini",
+      "plages": [
+        "w259332572"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "source": "https://www.deconcarneauapontaven.com/wp-content/uploads/2026/08/Tregunc-guide-chien-chevaux.pdf"
+        }
+      ],
+      "note": "Site protégé du Conservatoire du littoral."
+    },
+    {
+      "nom": "Plage de Kerannouat",
+      "plages": [
+        "n4853099443"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "source": "https://www.deconcarneauapontaven.com/wp-content/uploads/2026/08/Tregunc-guide-chien-chevaux.pdf"
+        }
+      ],
+      "note": "Site protégé du Conservatoire du littoral."
+    },
+    {
+      "nom": "Plage de Kerdalé",
+      "plages": [
+        "n4853099444"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "source": "https://www.deconcarneauapontaven.com/wp-content/uploads/2026/08/Tregunc-guide-chien-chevaux.pdf"
+        }
+      ],
+      "note": "Site protégé du Conservatoire du littoral."
+    },
+    {
+      "nom": "Plages de Kerdalé, Kerannouat et Kerouini (ensemble)",
+      "plages": [
+        "w154986422"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "source": "https://www.deconcarneauapontaven.com/wp-content/uploads/2026/08/Tregunc-guide-chien-chevaux.pdf"
+        }
+      ],
+      "note": "Site protégé du Conservatoire du littoral."
+    },
+    {
+      "nom": "Plage de Kerlaëren",
+      "plages": [
+        "w1204009636"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "source": "https://www.deconcarneauapontaven.com/wp-content/uploads/2026/08/Tregunc-guide-chien-chevaux.pdf"
+        }
+      ],
+      "note": "Site protégé du Conservatoire du littoral."
+    },
+    {
+      "nom": "Autres plages du site protégé, de Feunteun Aodou à Kerlaëren",
+      "plages": [
+        "w154982461",
+        "w259332573"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "source": "https://www.deconcarneauapontaven.com/wp-content/uploads/2026/08/Tregunc-guide-chien-chevaux.pdf"
+        }
+      ],
+      "note": "Non nommées par le guide, mais situées dans le site : l'une entre Kerdalé et Kerannouat, l'autre entre Pen Loc'h et la Baleine. Le guide applique la règle du site à toutes ses plages."
+    },
+    {
+      "nom": "Plage de Corn Pao",
+      "plages": [],
+      "regles": [
+        {
+          "statut": "interdit",
+          "source": "https://www.tregunc.fr/decouvrir-2-cote-mer-balades-chiens-autorises/"
+        }
+      ],
+      "note": "Site protégé du Conservatoire du littoral. Citée par la page de la mairie, absente du guide ; position non certaine sur la carte."
+    }
+  ],
+  "sources": [
+    {
+      "type": "mairie",
+      "url": "https://www.tregunc.fr/decouvrir-2-cote-mer-balades-chiens-autorises/",
+      "titre": "Ville de Trégunc, Se balader avec un chien",
+      "extrait": "D'octobre à mai : « autorisés tenus en laisse » ; site protégé : interdits toute l'année.",
+      "date": "2025-07-17"
+    },
+    {
+      "type": "mairie",
+      "url": "https://www.deconcarneauapontaven.com/wp-content/uploads/2026/08/Tregunc-guide-chien-chevaux.pdf",
+      "titre": "Ville de Trégunc, Guide du littoral des sentiers et des plages pour chiens et chevaux",
+      "extrait": "Plages : autorisés 1er oct-31 mai ; interdits toute l'année sur le site du Conservatoire.",
+      "date": "2026-06"
+    }
+  ],
+  "note": "Guide publié par la mairie (copie hébergée par l'office de tourisme). Seconde lecture : Kerlaëren rattachée, et deux plages du site ajoutées d'après la carte du guide. D'octobre à mai, la page de la mairie impose la laisse sur les plages (Kersidan, Don, Trescao, Pendruc, Pouldohan, pointe de la Jument) ; le guide de juin 2026 dit seulement « autorisés » : la laisse est retenue."
+}

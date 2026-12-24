@@ -1,0 +1,42 @@
+{
+ "insee": "83036",
+ "nom": "Cavalaire-sur-Mer",
+ "fiabilite": "indicatif",
+ "verifieLe": "2026-12-24",
+ "regles": [
+  {
+   "statut": "laisse",
+   "de": "21:00",
+   "a": "06:00",
+   "source": "https://cotedazurfrance.fr/offres/grande-plage-de-cavalaire-cavalaire-sur-mer-fr-3010138/"
+  },
+  {
+   "statut": "interdit",
+   "source": "https://www.cavalairesurmer.fr/wp-content/uploads/2026/06/Guide-Nautique-2026-2027.pdf"
+  }
+ ],
+ "zones": [],
+ "sources": [
+  {
+   "type": "office-tourisme",
+   "url": "https://cotedazurfrance.fr/offres/grande-plage-de-cavalaire-cavalaire-sur-mer-fr-3010138/",
+   "titre": "Grande plage de Cavalaire (Côte d'Azur France)",
+   "date": "2026-09-01",
+   "extrait": "Chiens en laisse autorisés sur toutes les plages de 21 h à 6 h, toute l'année."
+  },
+  {
+   "type": "office-tourisme",
+   "url": "https://www.cavalairesurmer.fr/wp-content/uploads/2026/06/Guide-Nautique-2026-2027.pdf",
+   "titre": "Office de tourisme de Cavalaire, guide nautique 2026-2027",
+   "date": "2026",
+   "extrait": "Animaux interdits sur les plages de 6 h à 21 h, même tenus en laisse."
+  },
+  {
+   "type": "office-tourisme",
+   "url": "https://www.cavalairesurmer.fr/les-ingredients-du-bonheur/vagues-de-detente/les-plages/",
+   "titre": "Les plages (Office de tourisme de Cavalaire)",
+   "extrait": "Interdits même en laisse : avril-octobre de 6 h à 22 h, novembre-mars de 10 h à 17 h."
+  }
+ ],
+ "note": "Horaires à vérifier sur place : l'office de tourisme en publie deux. Ses documents de 2026 disent interdit de 6 h à 21 h toute l'année, règle retenue ici. Sa page « Les plages », sans date, dit 6 h-22 h d'avril à octobre et 10 h-17 h de novembre à mars. Arrêté non lu."
+}

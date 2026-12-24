@@ -1,0 +1,127 @@
+{
+ "insee": "83153",
+ "nom": "Saint-Mandrier-sur-Mer",
+ "fiabilite": "verifie",
+ "verifieLe": "2026-12-24",
+ "reluLe": "2026-12-24",
+ "regles": [],
+ "zones": [
+  {
+   "nom": "Plage du Canon",
+   "plages": [
+    "w260624908"
+   ],
+   "regles": [
+    {
+     "statut": "interdit",
+     "source": "https://www.ville-saintmandrier.fr/wp-content/uploads/2025/11/Panneau-Canon-2025-2048x1365.jpg"
+    }
+   ]
+  },
+  {
+   "nom": "Plage du Touring",
+   "plages": [
+    "w263844909"
+   ],
+   "regles": [
+    {
+     "statut": "interdit",
+     "source": "https://www.ville-saintmandrier.fr/wp-content/uploads/2025/11/Panneau-Touring-2025-2048x1181.jpg"
+    }
+   ]
+  },
+  {
+   "nom": "Plage de Sainte-Asile",
+   "plages": [
+    "w260624907"
+   ],
+   "regles": [
+    {
+     "statut": "interdit",
+     "source": "https://www.ville-saintmandrier.fr/wp-content/uploads/2025/11/Panneau-Sainte-Asile-2048x1181.jpg"
+    }
+   ]
+  },
+  {
+   "nom": "Plage de Cavalas",
+   "plages": [
+    "w38611361"
+   ],
+   "regles": [
+    {
+     "statut": "interdit",
+     "source": "https://www.ville-saintmandrier.fr/wp-content/uploads/2025/11/Panneau-Cavalas-2025-2048x1365.jpg"
+    }
+   ]
+  },
+  {
+   "nom": "Plage de la Coudoulière",
+   "plages": [
+    "w38611355"
+   ],
+   "regles": [
+    {
+     "statut": "interdit",
+     "source": "https://www.ville-saintmandrier.fr/wp-content/uploads/2025/11/Panneau-Coudouliere-2025-2048x1181.jpg"
+    }
+   ]
+  },
+  {
+   "nom": "Plage de la Vieille",
+   "plages": [
+    "w260624909"
+   ],
+   "regles": [
+    {
+     "statut": "interdit",
+     "source": "https://www.ville-saintmandrier.fr/wp-content/uploads/2025/11/Panneau-Vieille-2025-2048x1181.jpg"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "type": "mairie",
+   "url": "https://www.ville-saintmandrier.fr/wp-content/uploads/2025/11/Panneau-Canon-2025-2048x1365.jpg",
+   "titre": "Panneau de plage 2025 de la commune : Plage du Canon",
+   "date": "2025",
+   "extrait": "Les chiens sont interdits sur la plage, même tenus en laisse."
+  },
+  {
+   "type": "mairie",
+   "url": "https://www.ville-saintmandrier.fr/wp-content/uploads/2025/11/Panneau-Touring-2025-2048x1181.jpg",
+   "titre": "Panneau de plage 2025 de la commune : Plage du Touring",
+   "date": "2025",
+   "extrait": "Les chiens sont interdits sur la plage, même tenus en laisse."
+  },
+  {
+   "type": "mairie",
+   "url": "https://www.ville-saintmandrier.fr/wp-content/uploads/2025/11/Panneau-Sainte-Asile-2048x1181.jpg",
+   "titre": "Panneau de plage 2025 de la commune : Plage de Sainte-Asile",
+   "date": "2025",
+   "extrait": "Les chiens sont interdits sur la plage, même tenus en laisse."
+  },
+  {
+   "type": "mairie",
+   "url": "https://www.ville-saintmandrier.fr/wp-content/uploads/2025/11/Panneau-Cavalas-2025-2048x1365.jpg",
+   "titre": "Panneau de plage 2025 de la commune : Plage de Cavalas",
+   "date": "2025",
+   "extrait": "Les chiens sont interdits sur la plage, même tenus en laisse."
+  },
+  {
+   "type": "mairie",
+   "url": "https://www.ville-saintmandrier.fr/wp-content/uploads/2025/11/Panneau-Coudouliere-2025-2048x1181.jpg",
+   "titre": "Panneau de plage 2025 de la commune : Plage de la Coudoulière",
+   "date": "2025",
+   "extrait": "Les chiens sont interdits sur la plage, même tenus en laisse."
+  },
+  {
+   "type": "mairie",
+   "url": "https://www.ville-saintmandrier.fr/wp-content/uploads/2025/11/Panneau-Vieille-2025-2048x1181.jpg",
+   "titre": "Panneau de plage 2025 de la commune : Plage de la Vieille",
+   "date": "2025",
+   "extrait": "Les chiens sont interdits sur la plage, même tenus en laisse."
+  }
+ ],
+ "note": "Panneaux 2025 publiés par la mairie, même texte que ceux de 2020 ; aucune date ni heure n'y limite l'interdiction. Arrêté non trouvé. Seconde lecture : plage de la Vieille ajoutée."
+}

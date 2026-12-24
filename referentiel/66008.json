@@ -1,0 +1,84 @@
+{
+  "insee": "66008",
+  "nom": "Argelès-sur-Mer",
+  "fiabilite": "indicatif",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [],
+  "zones": [
+    {
+      "nom": "Au sud de la digue, parking des pêcheurs, entre le port et le Racou",
+      "plages": [
+        "w80445334"
+      ],
+      "regles": [
+        {
+          "statut": "laisse",
+          "source": "https://www.argeles-sur-mer.com/app/uploads/argeles-v2/2026/02/Guide-argelessurmer-2026-EN-1.pdf"
+        }
+      ],
+      "partielle": true,
+      "note": "Baignade et dressage des chiens interdits de 9 h 30 à 19 h."
+    },
+    {
+      "nom": "Au nord du poste de secours n° 1, réserve naturelle du Mas Larrieu",
+      "plages": [
+        "w10066088"
+      ],
+      "regles": [
+        {
+          "statut": "laisse",
+          "source": "https://www.argeles-sur-mer.com/app/uploads/argeles-v2/2026/02/Guide-argelessurmer-2026-EN-1.pdf"
+        }
+      ],
+      "partielle": true,
+      "note": "Baignade et dressage des chiens interdits de 9 h 30 à 19 h.",
+      "entre": [
+        [
+          3.04556,
+          42.5758
+        ],
+        [
+          3.045,
+          42.5888
+        ]
+      ],
+      "repere": "de la Riberette, limite sud de la réserve du Mas Larrieu, au bout nord de la plage (INPN, IGN)"
+    },
+    {
+      "nom": "Plages du Racou, Sud, Centre, des Pins, du Tamariguer et de la Marenda",
+      "plages": [
+        "w80445334",
+        "w297892646",
+        "w1389754750",
+        "w1389757724",
+        "w1389758219",
+        "w1389766894",
+        "w10066088"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "source": "https://www.argeles-sur-mer.com/app/uploads/argeles-v2/2026/02/Guide-argelessurmer-2026-EN-1.pdf"
+        }
+      ],
+      "note": "Pictogramme « chiens non admis » sur chacune de ces plages."
+    }
+  ],
+  "sources": [
+    {
+      "type": "office-tourisme",
+      "url": "https://www.tourisme-pyrenees-mediterranee.com/vacances-avec-son-chien/",
+      "titre": "Vacances avec son chien, Office de tourisme Pyrénées Méditerranée",
+      "extrait": "Deux plages autorisées aux chiens : parking des pêcheurs et nord du poste n° 1."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://www.argeles-sur-mer.com/app/uploads/argeles-v2/2026/02/Guide-argelessurmer-2026-EN-1.pdf",
+      "titre": "Office de tourisme d'Argelès-sur-Mer : guide 2026 (anglais), plan des plages",
+      "date": "2026",
+      "extrait": "Plan : chiens non admis sur les six plages ; en laisse aux deux secteurs autorisés."
+    }
+  ],
+  "note": "Arrêté municipal non trouvé, période non précisée. La plage de l'Ouille n'est pas sur le plan : aucune règle lue."
+}

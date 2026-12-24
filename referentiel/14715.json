@@ -1,0 +1,37 @@
+{
+  "insee": "14715",
+  "nom": "Trouville-sur-Mer",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "interdit",
+      "de": "10:00",
+      "a": "19:00",
+      "source": "https://www.trouvillesurmer.org/infos-pratiques/reglementation-sur-la-plage/"
+    },
+    {
+      "statut": "laisse",
+      "source": "https://www.trouville.fr/wp-content/uploads/2024/12/GUIDE-VOISINAGE-A4.pdf"
+    }
+  ],
+  "zones": [],
+  "sources": [
+    {
+      "type": "mairie",
+      "url": "https://www.trouville.fr/wp-content/uploads/2024/12/GUIDE-VOISINAGE-A4.pdf",
+      "titre": "Guide du voisinage (mairie), citant l'arrêté municipal du 03/04/2014",
+      "date": "2024-12",
+      "extrait": "Sur les plages, animaux interdits entre 10h et 19h."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://www.trouvillesurmer.org/infos-pratiques/reglementation-sur-la-plage/",
+      "titre": "Office de tourisme de Trouville-sur-Mer : réglementation sur la plage",
+      "date": "2026-07-04",
+      "extrait": "Plage autorisée aux chiens toute l'année, avant 10h et après 19h."
+    }
+  ],
+  "note": "La mairie donne les heures sans période ; l'office de tourisme précise « toute l'année ». Laisse : la mairie l'exige de façon générale ; l'office admet les chiens lâchés sous contrôle pendant les heures permises. Planches (promenade Savignac) : chiens en laisse."
+}

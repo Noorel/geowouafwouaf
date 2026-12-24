@@ -1,0 +1,51 @@
+{
+  "insee": "44010",
+  "nom": "Batz-sur-Mer",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "interdit",
+      "du": "04-15",
+      "au": "09-30",
+      "de": "10:00",
+      "a": "20:00",
+      "source": "https://www.batzsurmer.fr/fileadmin/Batz_sur_mer/PDF/Principaux_arr%C3%AAt%C3%A9s_municipaux_-_permanents/Plages_et_nautisme/23-0185R%C3%A8glement-de-police-g%C3%A9n%C3%A9rale-de-la-baignade-et-des-activit%C3%A9s-nautiques-commune-batz-sur-mer.pdf"
+    },
+    {
+      "statut": "laisse",
+      "du": "04-15",
+      "au": "09-30",
+      "source": "https://tourisme-loireatlantique.com/destinations/decouvrez-la-liste-des-plages-autorisees-aux-chiens-en-loire-atlantique/"
+    },
+    {
+      "statut": "autorise",
+      "implicite": true,
+      "source": "https://www.batzsurmer.fr/fileadmin/Batz_sur_mer/PDF/Principaux_arr%C3%AAt%C3%A9s_municipaux_-_permanents/Plages_et_nautisme/23-0185R%C3%A8glement-de-police-g%C3%A9n%C3%A9rale-de-la-baignade-et-des-activit%C3%A9s-nautiques-commune-batz-sur-mer.pdf"
+    }
+  ],
+  "zones": [],
+  "sources": [
+    {
+      "type": "arrete",
+      "url": "https://www.batzsurmer.fr/fileadmin/Batz_sur_mer/PDF/Principaux_arr%C3%AAt%C3%A9s_municipaux_-_permanents/Plages_et_nautisme/23-0185R%C3%A8glement-de-police-g%C3%A9n%C3%A9rale-de-la-baignade-et-des-activit%C3%A9s-nautiques-commune-batz-sur-mer.pdf",
+      "titre": "Arrêté municipal n° 25-274, règlement de police générale des plages (site de la mairie)",
+      "date": "2025-08",
+      "extrait": "Art. 4 : du 15 avril au 30 septembre, accès interdit aux chiens, même en laisse, de 10 h à 20 h."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://admin-rando.loire-atlantique.fr/api/fr/touristiccontents/184469/plage-de-la-govelle.pdf",
+      "titre": "Fiche Loire-Atlantique : plage de la Govelle",
+      "extrait": "Toutes les plages interdites aux chiens de 10h à 20h du 15 avril au 30 septembre."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://tourisme-loireatlantique.com/destinations/decouvrez-la-liste-des-plages-autorisees-aux-chiens-en-loire-atlantique/",
+      "titre": "Loire-Atlantique Tourisme : plages autorisées aux chiens",
+      "extrait": "Autorisés en laisse du 15 avril au 30 septembre avant 10h et après 20h."
+    }
+  ],
+  "note": "Le fichier s'appelle encore « 23-0185 », mais le texte en ligne est l'arrêté n° 25-274, reçu en préfecture le 11 août 2025, qui remplace le n° 25-235. Il est muet hors du créneau 10 h - 20 h et hors saison ; la laisse avant 10 h et après 20 h vient de l'office de tourisme.",
+  "reluLe": "2026-12-24"
+}

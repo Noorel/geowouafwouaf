@@ -1,0 +1,235 @@
+import { expect, test as base, type Page } from '@playwright/test'
+import type { Referentiel } from '../src/regles'
+
+const ARRETE = 'https://mairie.example/arrete-2026.pdf'
+
+/** Règles figées : les tests ne doivent pas dépendre des fiches, qui changent chaque année. */
+const REGLES: Referentiel = {
+  departements: {},
+  communes: {
+    '64024': {
+      insee: '64024',
+      nom: 'Anglet',
+      fiabilite: 'verifie',
+      verifieLe: '2026-12-24',
+      regles: [
+        { statut: 'laisse', du: '06-15', au: '09-15', de: '19:00', a: '10:00', source: ARRETE },
+        { statut: 'interdit', du: '06-15', au: '09-15', source: ARRETE },
+        { statut: 'autorise', implicite: true, source: ARRETE },
+      ],
+      zones: [],
+      sources: [{ type: 'arrete', url: ARRETE, titre: 'Arrêté de test', date: '2026-06-03', extrait: 'Texte cité' }], // prettier-ignore
+    },
+  },
+}
+const TUILE = Buffer.from(
+  'iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg==',
+  'base64',
+)
+
+/** Niveaux de zoom demandés à l'IGN, seule trace visible du zoom de la carte. */
+const test = base.extend<{ zooms: number[] }>({
+  zooms: [
+    async ({ page }, use) => {
+      const zooms: number[] = []
+      await page.clock.install({ time: new Date('2026-07-15T14:00:00+02:00') })
+      await page.route('**/data/regles.json', (r) => r.fulfill({ json: REGLES }))
+      await page.route('https://data.geopf.fr/**', (r) => {
+        zooms.push(Number(new URL(r.request().url()).searchParams.get('TILEMATRIX')))
+        return r.fulfill({ body: TUILE, contentType: 'image/png' })
+      })
+      await page.goto('/')
+      await expect(page.getByText(/^1 communes littorales sur \d+/)).toBeVisible()
+      await expect.poll(() => zooms.length).toBeGreaterThan(0)
+      await use(zooms)
+    },
+    { auto: true },
+  ],
+})
+
+async function ouvrir(page: Page, saisie: string) {
+  await page.getByRole('searchbox').fill(saisie)
+  await page.getByRole('search').getByRole('button').first().click()
+}
+
+test('la molette zoome dès l’ouverture, sans clic préalable', async ({ page, zooms, isMobile }) => {
+  test.skip(isMobile, 'pas de molette sur mobile')
+  const depart = Math.max(...zooms)
+  await page.mouse.move(900, 300)
+  await expect(async () => {
+    await page.mouse.wheel(0, -300)
+    expect(Math.max(...zooms)).toBeGreaterThan(depart)
+  }).toPass({ timeout: 5000 })
+  expect(await page.evaluate(() => document.activeElement?.tagName)).toBe('BODY')
+})
+
+test('une plage montre son statut, la fin du créneau et sa source', async ({ page }) => {
+  await ouvrir(page, 'marinella anglet')
+  await expect(page.getByRole('status')).toHaveText(/Interdit\s+jusqu’à 19 h/)
+  await expect(page.getByRole('heading', { name: 'Du 15 juin au 15 septembre' })).toBeVisible()
+  await expect(page.getByText('de 19 h à 10 h')).toBeVisible()
+  const source = page.getByRole('link', { name: /Arrêté 03\/06\/2026/ })
+  await expect(source).toHaveAttribute('href', ARRETE)
+})
+
+test('la fiche dit la nature du sol et sa source, la légende explique les motifs', async ({
+  page,
+}) => {
+  await expect(page.getByRole('list', { name: 'Filtrer par sol' })).toContainText(
+    'Galets ou graviers',
+  )
+  await ouvrir(page, 'marinella anglet')
+  await expect(page.getByText(/Sable, d’après/)).toBeVisible()
+  await expect(page.getByRole('link', { name: 'OpenStreetMap' }).first()).toHaveAttribute('href', /openstreetmap\.org/) // prettier-ignore
+})
+
+test('une plage en partie interdite dit où, et trace la portion située', async ({ page }) => {
+  const portion = { nom: 'Zone de baignade', partielle: true, plages: ['ID'], repere: 'poste de secours', entre: [[0, 0], [1, 1]], regles: [{ statut: 'interdit' }] } // prettier-ignore
+  await page.route('**/data/regles.json', async (r) => {
+    const plages = await (await page.request.get('/data/plages.json')).json()
+    const f = plages.features.find((f: { properties: { insee: string; nom: string | null } }) => f.properties.insee === '64024' && /marinella/i.test(f.properties.nom ?? '')) // prettier-ignore
+    const anneau = f.geometry.coordinates.flat(f.geometry.type === 'Polygon' ? 1 : 2)
+    const zone = { ...portion, plages: [f.properties.id], entre: [anneau[0], anneau[anneau.length >> 1]] } // prettier-ignore
+    const anglet = { ...REGLES.communes['64024'], regles: [{ statut: 'laisse' }], zones: [zone] }
+    await r.fulfill({ json: { departements: {}, communes: { '64024': anglet } } })
+  })
+  await page.reload()
+  await ouvrir(page, 'marinella anglet')
+  await expect(page.getByRole('status')).toHaveText('Tenu en laisse, sauf une zone')
+  const lieux = page.getByRole('list', { name: 'Selon l’endroit' })
+  await expect(lieux).toContainText(/Interdit\s*Zone de baignade/)
+  await expect(lieux).toContainText('d’après : poste de secours')
+  await expect(lieux).toContainText(/Tenu en laisse\s*Reste de la plage/)
+})
+
+test('changer l’heure puis le jour change le statut', async ({ page }) => {
+  await ouvrir(page, 'marinella anglet')
+  await page.getByRole('combobox', { name: 'Heure' }).selectOption('20 h')
+  await expect(page.getByRole('status')).toHaveText(/Tenu en laisse/)
+  await page.getByLabel('Date', { exact: true }).fill('2027-01-11')
+  await expect(page.getByRole('status')).toHaveText(/Pas d’interdiction connue/)
+})
+
+test('le moment, la plage et le fond survivent au rechargement', async ({ page }) => {
+  await ouvrir(page, 'marinella anglet')
+  await page.getByLabel('Date', { exact: true }).fill('2027-08-03')
+  await page.getByRole('button', { name: 'Jour suivant' }).click()
+  await page.getByRole('combobox', { name: 'Heure' }).selectOption('8 h 30')
+  await page.getByText('Photo', { exact: true }).click()
+  await page.reload()
+  await expect(page.getByText('mercredi 4 août, 8 h 30')).toBeVisible()
+  await expect(page.getByRole('heading', { level: 2 })).toHaveText(/marinella/i)
+  await expect(page.getByRole('radio', { name: 'Photo' })).toBeChecked()
+
+  await page.getByRole('button', { name: 'Maintenant' }).click()
+  await page.reload()
+  await expect(page.getByText('mercredi 15 juillet, 14 h', { exact: true })).toBeVisible()
+})
+
+test('une commune sans fiche reste non vérifiée', async ({ page }) => {
+  await ouvrir(page, 'grande plage biarritz')
+  await expect(page.getByRole('status')).toHaveText('Non vérifié')
+  await expect(page.getByText('n’a pas encore été vérifiée')).toBeVisible()
+})
+
+test('toucher une plage sur la carte ouvre sa fiche', async ({ page }) => {
+  // Plage connue par un point : son cercle est exactement au centre du cadrage.
+  await ouvrir(page, 'ilbarritz bidart')
+  await expect(page.getByRole('heading', { level: 2 })).toHaveText(/ilbarritz/i)
+  await page.waitForTimeout(600) // fin de l'animation de cadrage
+  await page.getByRole('button', { name: 'Fermer la fiche' }).click()
+  await page.waitForTimeout(600) // le panneau change de hauteur, puis la carte
+  // Le cadrage laisse la plage au centre de l'espace libre entre les panneaux.
+  const b = (await page.getByRole('application').boundingBox())!
+  const centre = b.width > 800 ? [(420 + b.width - 60) / 2, (40 + b.height - 130) / 2] : [b.width / 2, (170 + b.height - 30) / 2] // prettier-ignore
+  await page.getByRole('application').click({ position: { x: centre[0]!, y: centre[1]! } })
+  await expect(page.getByRole('heading', { level: 2 })).toHaveText(/ilbarritz/i)
+})
+
+test('un département se choisit, se classe, puis la liste suit la carte zoomée', async ({
+  page,
+}) => {
+  await page.getByRole('combobox', { name: 'Département' }).selectOption('64')
+  await expect(page.getByRole('heading', { name: 'Les plus ouvertes aux chiens' })).toBeVisible()
+  const anglet = page.getByRole('button', { name: /Anglet/ })
+  await expect(anglet).toContainText(/ouvert [78]\d %/)
+  await page.getByRole('button', { name: 'Du 15 juin au 15 sept.' }).click()
+  await expect(anglet).toContainText(/ouvert \d %|ouvert [12]\d %/)
+  await anglet.click()
+  await expect(page.getByRole('heading', { name: 'Plages à l’écran' })).toBeVisible()
+  await page
+    .getByRole('button', { name: /Marinella/ })
+    .first()
+    .click()
+  await expect(page.getByRole('status')).toHaveText(/Interdit/)
+  await page.getByRole('button', { name: 'Fermer la fiche' }).click()
+  await page.getByRole('button', { name: 'Classement : Pyrénées-Atlantiques' }).click()
+  await expect(page.getByRole('heading', { name: 'Les plus ouvertes aux chiens' })).toBeVisible()
+})
+
+test('la légende filtre la carte et la liste, et le filtre se garde', async ({ page }) => {
+  await ouvrir(page, 'anglet')
+  const interdit = page.getByRole('button', { name: 'Interdit', exact: true })
+  const liste = page.getByRole('heading', { name: 'Plages à l’écran' }).locator('..')
+  await expect(liste.getByRole('button', { name: /Marinella/ })).toBeVisible()
+
+  await page.getByRole('button', { name: 'Tenu en laisse', exact: true }).click()
+  await expect(liste).toContainText('Aucune plage ici ne passe le filtre.')
+  await interdit.click()
+  await page.getByRole('button', { name: 'Sable', exact: true }).click()
+  await expect(liste.getByRole('button', { name: /Marinella/ })).toBeVisible()
+
+  await page.reload()
+  await expect(interdit).toHaveAttribute('aria-pressed', 'true')
+  await page.getByRole('button', { name: 'Tout afficher' }).click()
+  await expect(interdit).toHaveAttribute('aria-pressed', 'false')
+})
+
+test('le fond photo se choisit, le tableur se télécharge', async ({ page }) => {
+  const photo = page.waitForRequest(/ORTHOPHOTOS/)
+  await page.getByText('Photo', { exact: true }).click()
+  await photo
+  const lien = page.getByRole('link', { name: /Toutes les règles et leurs sources/ })
+  const csv = await page.request.get((await lien.getAttribute('href'))!)
+  expect(await csv.text()).toContain('Département;INSEE;Commune')
+})
+
+test('rien ne déborde en largeur', async ({ page }) => {
+  await ouvrir(page, 'marinella anglet')
+  const [contenu, ecran] = await page.evaluate(() => [
+    document.documentElement.scrollWidth,
+    window.innerWidth,
+  ])
+  expect(contenu).toBeLessThanOrEqual(ecran!)
+})
+
+test('une panne de données est annoncée', async ({ page }) => {
+  await page.route('**/data/regles.json', (r) => r.fulfill({ status: 500 }))
+  await page.reload()
+  await expect(page.getByRole('alert')).toContainText('n’ont pas pu être chargées')
+})
+
+test('« Autour de moi » cadre les plages proches, un refus est expliqué', async ({
+  page,
+  context,
+}) => {
+  const bouton = page.getByRole('button', { name: 'Autour de moi' })
+  await bouton.click()
+  await expect(page.getByRole('alert')).toContainText('Position indisponible')
+  await context.grantPermissions(['geolocation'])
+  await context.setGeolocation({ latitude: 43.506, longitude: -1.538 })
+  await bouton.click()
+  await expect(page.getByRole('heading', { name: 'Plages à l’écran' })).toBeVisible()
+  await expect(page.getByRole('button', { name: /Marinella/ }).first()).toBeVisible()
+  await expect(page.getByRole('alert')).toHaveCount(0)
+})
+
+test('l’adresse de la page mène à la plage ouverte', async ({ page, browser, baseURL }) => {
+  await ouvrir(page, 'marinella anglet')
+  await expect(page).toHaveURL(/#.+/)
+  const ami = await (await browser.newContext({ baseURL })).newPage()
+  await ami.goto(page.url())
+  await expect(ami.getByRole('heading', { level: 2 })).toHaveText(/marinella/i)
+  await page.getByRole('button', { name: 'Fermer la fiche' }).click()
+  await expect(page).not.toHaveURL(/#/)
+})

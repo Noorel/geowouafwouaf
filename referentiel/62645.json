@@ -1,0 +1,62 @@
+{
+ "insee": "62645",
+ "nom": "Oye-Plage",
+ "fiabilite": "verifie",
+ "verifieLe": "2026-12-24",
+ "reluLe": "2026-12-24",
+ "regles": [],
+ "zones": [
+  {
+   "nom": "Plage des Écardines, zone de baignade (sable et eau)",
+   "plages": [
+    "n10873978905",
+    "FRE1262645M062015"
+   ],
+   "partielle": true,
+   "regles": [
+    {
+     "statut": "interdit",
+     "du": "07-01",
+     "au": "08-31",
+     "condition": "dans la zone de baignade",
+     "source": "https://www.horizonactu.fr/actualite-38122-ces-plages-de-la-cote-d-opale-qui-acceptent-la-presence-des-chiens"
+    },
+    {
+     "statut": "interdit",
+     "condition": "dans la zone de baignade ; la mairie ne donne pas de dates pour les chiens, la presse les limite à juillet-août",
+     "source": "https://www.oye-plage.fr/articles/surveillance-de-la-baignade-plage-des-ecardines/"
+    }
+   ]
+  },
+  {
+   "nom": "Plage des Hemmes d'Oye",
+   "plages": [
+    "FRE1262645M062030"
+   ],
+   "regles": [
+    {
+     "statut": "laisse",
+     "condition": "selon la presse ; une page de Pas-de-Calais Tourisme dit les chiens interdits à Oye-Plage",
+     "source": "https://www.horizonactu.fr/actualite-38122-ces-plages-de-la-cote-d-opale-qui-acceptent-la-presence-des-chiens"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "type": "mairie",
+   "url": "https://www.oye-plage.fr/articles/surveillance-de-la-baignade-plage-des-ecardines/",
+   "titre": "Surveillance de la baignade plage des Écardines",
+   "date": "2025",
+   "extrait": "Chiens non admis dans la zone de baignade, sur le sable et dans l'eau."
+  },
+  {
+   "type": "autre",
+   "url": "https://www.horizonactu.fr/actualite-38122-ces-plages-de-la-cote-d-opale-qui-acceptent-la-presence-des-chiens",
+   "titre": "Horizon Actu : ces plages de la Côte d'Opale qui acceptent les chiens",
+   "date": "2024-07-28",
+   "extrait": "En laisse sur la plage des Hemmes et du camping ; interdits zone de baignade des Escardines 1er juillet-31 août."
+  }
+ ],
+ "note": "Rien d'officiel pour le reste des Écardines ni les Hemmes d'Oye ; les offices de tourisme se contredisent (tout interdit, ou seulement la zone surveillée). L'arrêté 2025/06 impose la laisse sur le domaine public routier et les espaces verts, sans nommer les plages."
+}

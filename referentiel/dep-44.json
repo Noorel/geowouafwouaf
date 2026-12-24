@@ -1,0 +1,15 @@
+{
+  "dep": "44",
+  "verifieLe": "2026-12-24",
+  "regles": [],
+  "sources": [
+    {
+      "type": "arrete",
+      "url": "https://www.saint-herblain.fr/app/uploads/2023/02/2023-0150.pdf",
+      "titre": "Arrêté DPR-2023-0150 de Saint-Herblain, citant le RSD de Loire-Atlantique (art. 450-6)",
+      "date": "2023",
+      "extrait": "« Il est interdit de laisser vaquer les animaux domestiques sur les plages »"
+    }
+  ],
+  "note": "Aucun arrêté préfectoral sur les chiens aux plages trouvé. L'art. 450-6 du RSD (lu seulement tel que cité par Saint-Herblain) interdit la divagation sur les plages : ce n'est ni une interdiction d'accès ni une obligation de laisse explicite, donc pas de règle départementale."
+}

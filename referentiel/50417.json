@@ -1,0 +1,31 @@
+{
+  "insee": "50417",
+  "nom": "Quettehou",
+  "fiabilite": "indicatif",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "autorise",
+      "source": "https://canitourismenormandie.com/les-plages-autorisees-aux-chiens-dans-la-manche/"
+    }
+  ],
+  "zones": [],
+  "sources": [
+    {
+      "type": "autre",
+      "url": "https://canitourismenormandie.com/les-plages-autorisees-aux-chiens-dans-la-manche/",
+      "titre": "Canitourisme Normandie : plages de la Manche (blog, mairies appelées, vérifié en 2024)",
+      "date": "2024",
+      "extrait": "Pas d'arrêté ; chiens autorisés toute l'année."
+    },
+    {
+      "type": "autre",
+      "url": "https://france3-regions.franceinfo.fr/normandie/carte-les-10-meilleures-plages-normandes-pour-se-promener-avec-son-chien-3012734.html",
+      "titre": "France 3 Normandie : plages normandes accessibles aux chiens (liste reprise de 30 millions d'amis)",
+      "date": "2024-08-02",
+      "extrait": "Plage autorisée aux chiens."
+    }
+  ],
+  "note": "Deux sources non officielles concordantes. L'office de tourisme du Cotentin renvoie à la mairie pour la Redoute. quettehou.fr impose la laisse sur la voie publique, sans citer les plages : tenir son chien en laisse reste prudent."
+}

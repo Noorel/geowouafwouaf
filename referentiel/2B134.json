@@ -1,0 +1,41 @@
+{
+  "insee": "2B134",
+  "nom": "L'Île-Rousse",
+  "fiabilite": "indicatif",
+  "verifieLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "interdit",
+      "source": "https://balagne-corsica.com/decouvrir-la-balagne/mer-et-plages/lile-rousse-cote-plage/"
+    }
+  ],
+  "zones": [
+    {
+      "nom": "Plage de Ginepara (exception citée par la presse)",
+      "plages": [],
+      "regles": [
+        {
+          "statut": "laisse",
+          "source": "https://www.corsenetinfos.corsica/Sur-quelles-plages-corses-peut-on-promener-son-chien-l-ete_a78523.html"
+        }
+      ],
+      "note": "Corse Net Infos (2024) la cite comme exception à l'interdiction, en laisse, sans préciser sa commune. Correspondance sur la carte non établie : le nom rappelle la Punta di Ginebre, à Corbara, où un arrêté de 2026 interdit les chiens sur les plages."
+    }
+  ],
+  "sources": [
+    {
+      "type": "office-tourisme",
+      "url": "https://balagne-corsica.com/decouvrir-la-balagne/mer-et-plages/lile-rousse-cote-plage/",
+      "titre": "L'Île-Rousse côté plage (office de tourisme, page non datée)",
+      "extrait": "Les animaux sont interdits sur les plages de la ville."
+    },
+    {
+      "type": "autre",
+      "url": "https://www.corsenetinfos.corsica/Sur-quelles-plages-corses-peut-on-promener-son-chien-l-ete_a78523.html",
+      "titre": "Corse Net Infos : sur quelles plages corses peut-on promener son chien l'été ?",
+      "date": "2024-06-29",
+      "extrait": "Accès à l'intégralité des plages de la ville proscrit aux chiens, sauf Ginepara en laisse."
+    }
+  ],
+  "note": "L'interdiction vient de l'office de tourisme et de la presse, sans période connue : à vérifier en mairie. La mairie référence deux arrêtés, n° 161/2023 (présence d'animaux) et n° 41/01 (chiens sans laisse), dont le contenu n'a pas pu être lu."
+}

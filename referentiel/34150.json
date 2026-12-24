@@ -1,0 +1,131 @@
+{
+  "insee": "34150",
+  "nom": "Marseillan",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [],
+  "zones": [
+    {
+      "nom": "Plage du Littoral : 50 m de chaque côté du chemin d'accès principal",
+      "plages": [
+        "w25661666"
+      ],
+      "regles": [
+        {
+          "statut": "laisse",
+          "du": "07-01",
+          "au": "08-31",
+          "source": "https://www.ville-marseillan.fr/actualites/plages-autorisees-aux-chiens/"
+        },
+        {
+          "statut": "autorise",
+          "implicite": true,
+          "source": "https://www.ville-marseillan.fr/actualites/plages-autorisees-aux-chiens/"
+        }
+      ],
+      "partielle": true,
+      "entre": [
+        [
+          3.542361,
+          43.305192
+        ],
+        [
+          3.543083,
+          43.305922
+        ]
+      ],
+      "repere": "50 m de chaque côté du débouché du chemin du Littoral, près du poste de secours Littoral (mairie, OpenStreetMap)"
+    },
+    {
+      "nom": "Plage du Pous : bande de 50 m côté est depuis le chemin du Pous",
+      "plages": [
+        "w81639396"
+      ],
+      "regles": [
+        {
+          "statut": "laisse",
+          "du": "07-01",
+          "au": "08-31",
+          "source": "https://www.ville-marseillan.fr/actualites/plages-autorisees-aux-chiens/"
+        },
+        {
+          "statut": "autorise",
+          "implicite": true,
+          "source": "https://www.ville-marseillan.fr/actualites/plages-autorisees-aux-chiens/"
+        }
+      ],
+      "partielle": true,
+      "entre": [
+        [
+          3.548999,
+          43.311326
+        ],
+        [
+          3.549376,
+          43.311682
+        ]
+      ],
+      "repere": "Du débouché du chemin du Pous sur la plage à 50 m plus à l'est (mairie, OpenStreetMap)"
+    },
+    {
+      "nom": "Plage de Robinson : 50 m à partir de la mise à l'eau",
+      "plages": [
+        "n5780241012"
+      ],
+      "regles": [
+        {
+          "statut": "laisse",
+          "du": "07-01",
+          "au": "08-31",
+          "source": "https://www.ville-marseillan.fr/actualites/plages-autorisees-aux-chiens/"
+        },
+        {
+          "statut": "autorise",
+          "implicite": true,
+          "source": "https://www.ville-marseillan.fr/actualites/plages-autorisees-aux-chiens/"
+        }
+      ],
+      "partielle": true
+    },
+    {
+      "nom": "Plage des Dunes : 150 m en limite de Sète, entrées 79 et 80",
+      "plages": [],
+      "regles": [
+        {
+          "statut": "laisse",
+          "du": "07-01",
+          "au": "08-31",
+          "source": "https://www.ville-marseillan.fr/actualites/plages-autorisees-aux-chiens/"
+        },
+        {
+          "statut": "autorise",
+          "implicite": true,
+          "source": "https://www.ville-marseillan.fr/actualites/plages-autorisees-aux-chiens/"
+        }
+      ],
+      "partielle": true,
+      "entre": [
+        [
+          3.566001,
+          43.326386
+        ],
+        [
+          3.564682,
+          43.325439
+        ]
+      ],
+      "repere": "De la limite communale avec Sète à 150 m vers Marseillan-Plage, accès 79 et 80 (mairie, IGN, OpenStreetMap)"
+    }
+  ],
+  "sources": [
+    {
+      "type": "mairie",
+      "url": "https://www.ville-marseillan.fr/actualites/plages-autorisees-aux-chiens/",
+      "titre": "Quelles sont les plages accessibles aux chiens ?",
+      "extrait": "Accès des chiens autorisé dans quatre zones du 1er juillet au 31 août, en laisse",
+      "date": "2026-06-12"
+    }
+  ],
+  "note": "La page de la mairie n'écrit pas que les chiens sont interdits ailleurs en juillet-août, même si elle le laisse entendre : la règle générale déduite a été retirée. Rien n'est dit hors saison. La page « Plages » de la mairie situe la zone du Littoral de part et d'autre du « chemin du Pous » ; l'actualité parle du chemin d'accès principal. Arrêté non trouvé."
+}

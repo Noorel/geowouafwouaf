@@ -1,0 +1,18 @@
+{
+  "insee": "98805",
+  "nom": "Dumbéa",
+  "fiabilite": "introuvable",
+  "verifieLe": "2026-12-24",
+  "regles": [],
+  "zones": [],
+  "sources": [
+    {
+      "type": "autre",
+      "url": "https://policy.asiapacificenergy.org/sites/default/files/Southern%20Province%20Environmental%20Code%20(2019%20Ed.)(FR).pdf",
+      "titre": "Code de l'environnement de la province Sud (édition 2019, copie tierce)",
+      "date": "2019",
+      "extrait": "Perturbation intentionnelle : chiens sur les sites de ponte des tortues et de reproduction des oiseaux marins."
+    }
+  ],
+  "note": "Plage de Nouré : un annuaire canin la dit interdite aux chiens (source non retenue seule) ; aucun arrêté trouvé, site de la mairie inaccessible. L'arrêté 2025 sur le parc provincial de la Dumbéa ne vise pas la plage. Le code provincial (art. 240) interdit seulement d'introduire des chiens sur les sites et en période de ponte des tortues ou de reproduction des oiseaux marins, sites non listés. Seconde recherche (24/12/2026) : recherche de l'arrêté de la plage de Nouré : seuls des arrêtés de baignade/intempéries et le parc provincial apparaissent dans les résultats (non ouverts) ; ville-dumbea.nc répond 403, non forcé. Le formulaire de réservation de la plage de Nouré (demarches.ville-dumbea.nc) a été lu : aucune mention des chiens ou des animaux relevée. La liste des arrêtés municipaux (ville-dumbea.nc), lue le 24/12/2026, ne montre aucun arrêté sur les chiens à la plage."
+}

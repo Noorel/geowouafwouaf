@@ -1,0 +1,38 @@
+{
+  "insee": "50576",
+  "nom": "Siouville-Hague",
+  "fiabilite": "indicatif",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "interdit",
+      "du": "07-01",
+      "au": "09-15",
+      "de": "09:00",
+      "a": "19:00",
+      "source": "https://www.encotentin.fr/loisirs/plage-de-siouville-hague/"
+    },
+    {
+      "statut": "autorise",
+      "implicite": true,
+      "source": "https://www.encotentin.fr/loisirs/plage-de-siouville-hague/"
+    }
+  ],
+  "zones": [],
+  "sources": [
+    {
+      "type": "office-tourisme",
+      "url": "https://www.encotentin.fr/loisirs/plage-de-siouville-hague/",
+      "titre": "Plage de Siouville-Hague",
+      "extrait": "Arrêté permanent : interdits même en laisse 1/07-15/09, 9h-19h."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://www.encotentin.fr/activites/plages-chiens/",
+      "titre": "Accessibilité aux chiens des plages du Cotentin",
+      "extrait": "Tréauville : la plage du Platé, les chiens sont autorisés."
+    }
+  ],
+  "note": "Vaut pour le côté Siouville de la plage du Platé ; le côté Tréauville a sa propre fiche."
+}

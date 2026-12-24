@@ -1,0 +1,32 @@
+{
+  "insee": "2A249",
+  "nom": "Propriano",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [],
+  "zones": [
+    {
+      "nom": "Plage du Lido",
+      "plages": [
+        "w234880669"
+      ],
+      "regles": [
+        {
+          "statut": "laisse",
+          "source": "https://www.mairie-propriano.com/attachment/2869793/"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "type": "arrete",
+      "url": "https://www.mairie-propriano.com/attachment/2869793/",
+      "titre": "Arrêté n° 2026-017, police de sécurité de la plage du Lido",
+      "date": "2026-04-24",
+      "extrait": "L'accès à la plage est toléré aux chiens tenus en laisse exclusivement."
+    }
+  ],
+  "note": "Page des arrêtés d'avril 2026 : https://www.mairie-propriano.com/Arretes-municipaux-Avril-2026_a634.html (PDF scanné, lu par reconnaissance de caractères). Même clause dans l'arrêté 2024-023. L'arrêté ne vise que la plage du Lido."
+}

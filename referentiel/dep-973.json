@@ -1,0 +1,21 @@
+{
+ "dep": "973",
+ "verifieLe": "2026-12-24",
+ "regles": [],
+ "sources": [
+  {
+   "type": "autre",
+   "url": "https://kwata.net/wp-content/uploads/2024/04/protection-tortues-marines_2022.pdf",
+   "titre": "Arrêté du 10 novembre 2022 sur la protection des tortues marines (copie du JO hébergée par Kwata)",
+   "date": "2022-11-10"
+  },
+  {
+   "type": "prefecture",
+   "url": "https://www.guyane.gouv.fr/contenu/telechargement/22878/158676/file/2022_07_10%20CP%20Tortues%20marines.pdf",
+   "titre": "Préfecture de Guyane : communiqué « 15 attaques mortelles de chiens divagants »",
+   "date": "2022-07-11",
+   "extrait": "Les propriétaires doivent garder leurs chiens sous responsabilité stricte ; la divagation est sanctionnée."
+  }
+ ],
+ "note": "Aucun arrêté préfectoral interdisant les chiens sur les plages de Guyane trouvé. Règlement sanitaire départemental du 12/03/1984 : le fichier de l'ARS consulté ne contient que le sommaire. Tortues marines : l'arrêté du 10/11/2022 ne mentionne pas les chiens (il interdit la perturbation, la poursuite et le harcèlement des tortues) ; la préfecture rappelle que la divagation sur les plages de ponte est sanctionnée. Interdictions propres : réserve de l'Amana et plages de Rémire-Montjoly. Nouvelle recherche (24/12/2026) : aucun texte couvrant les plages de plusieurs communes trouvé. L'association Kwata évoque une interdiction des chiens sur « les plages » et des panneaux posés en 2023, sans citer de texte pour Cayenne : non retenu. Îles du Salut et îlets de Rémire (Conservatoire du littoral) : aucune règle sur les chiens trouvée."
+}

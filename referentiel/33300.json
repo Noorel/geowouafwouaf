@@ -1,0 +1,32 @@
+{
+  "insee": "33300",
+  "nom": "NAUJAC-SUR-MER",
+  "fiabilite": "indicatif",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [],
+  "zones": [
+    {
+      "nom": "Plage du Pin Sec Nord",
+      "plages": [
+        "FRI1233300M033035"
+      ],
+      "regles": [
+        {
+          "statut": "laisse",
+          "condition": "Hors zone surveillée.",
+          "source": "https://www.medocpleinsud.com/plages-ou-les-chiens-sont-acceptes-medoc/"
+        }
+      ],
+      "partielle": true
+    }
+  ],
+  "sources": [
+    {
+      "type": "office-tourisme",
+      "url": "https://www.medocpleinsud.com/plages-ou-les-chiens-sont-acceptes-medoc/",
+      "titre": "OT Médoc Plein Sud : plages autorisées aux chiens (informations recueillies auprès des mairies)",
+      "extrait": "Pin Sec Nord : autorisés toute l'année en laisse, hors zone surveillée."
+    }
+  ]
+}

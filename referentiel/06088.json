@@ -1,0 +1,74 @@
+{
+ "insee": "06088",
+ "nom": "Nice",
+ "fiabilite": "indicatif",
+ "verifieLe": "2026-12-24",
+ "regles": [
+  {
+   "statut": "interdit",
+   "source": "https://www.explorenicecotedazur.com/sejourner/votre-sejour-pet-friendly/plages-autorisees-pour-les-chiens/"
+  }
+ ],
+ "zones": [
+  {
+   "nom": "Plage de La Lanterne (400 promenade des Anglais, derrière le port de Carras)",
+   "plages": [
+    "w846227345"
+   ],
+   "regles": [
+    {
+     "statut": "autorise",
+     "source": "https://www.nice.fr/avoir-un-chien-en-ville/"
+    }
+   ],
+   "note": "Chiens de catégorie 1 interdits ; catégorie 2 muselés et en laisse ; catégorie 3 libres."
+  },
+  {
+   "nom": "Plage de Lenval (n° 137 à 147, promenade des Anglais)",
+   "plages": [
+    "w961374583"
+   ],
+   "regles": [
+    {
+     "statut": "autorise",
+     "source": "https://www.nice.fr/avoir-un-chien-en-ville/"
+    }
+   ],
+   "note": "Chiens de catégorie 1 interdits ; catégorie 2 muselés et en laisse ; catégorie 3 libres."
+  }
+ ],
+ "sources": [
+  {
+   "type": "mairie",
+   "url": "https://www.nice.fr/?p=10224",
+   "titre": "Les plages accessibles aux chiens (Ville de Nice)",
+   "extrait": "2 plages sont accessibles aux chiens toute l'année, dont La Lanterne."
+  },
+  {
+   "type": "mairie",
+   "url": "https://www.nice.fr/avoir-un-chien-en-ville/",
+   "titre": "Avoir un chien en ville (Ville de Nice)",
+   "date": "2026-10-05",
+   "extrait": "La Lanterne et Lenval accessibles toute l'année (arrêtés 2008-00481 et 2010-2049, art. 26)."
+  },
+  {
+   "type": "office-tourisme",
+   "url": "https://www.explorenicecotedazur.com/sejourner/votre-sejour-pet-friendly/plages-autorisees-pour-les-chiens/",
+   "titre": "Plages autorisées pour les chiens (Office de tourisme Nice Côte d'Azur)",
+   "extrait": "En dehors de ces zones, les chiens ne sont pas admis sur les autres plages."
+  },
+  {
+   "type": "office-tourisme",
+   "url": "https://www.explorenicecotedazur.com/structure/plage-de-lenval/",
+   "titre": "Plage de Lenval (OT Nice Côte d'Azur)",
+   "extrait": "Plage créée pour les chiens ; catégorie 1 interdite."
+  },
+  {
+   "type": "office-tourisme",
+   "url": "https://www.explorenicecotedazur.com/structure/plage-de-la-lanterne/",
+   "titre": "Plage de la Lanterne (OT Nice Côte d'Azur)",
+   "extrait": "Plage créée pour les chiens ; catégorie 1 interdite."
+  }
+ ],
+ "note": "Les deux plages à chiens sont confirmées par la Ville. L'interdiction ailleurs vient de l'office de tourisme seul ; les arrêtés n'ont pas pu être ouverts (un arrêté de police des plages plus récent, 2024-00530, est signalé mais non lu)."
+}

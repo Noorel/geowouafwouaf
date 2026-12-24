@@ -1,0 +1,36 @@
+{
+ "insee": "80182",
+ "nom": "Cayeux-sur-Mer",
+ "fiabilite": "indicatif",
+ "verifieLe": "2026-12-24",
+ "regles": [
+  {
+   "statut": "laisse",
+   "source": "https://www.destination-letreport-mers.fr/app/uploads/le-treport/2026/07/2026.-Je-voyage-avec-mon-chien.pdf",
+   "condition": "en dehors de la zone de baignade surveillée ; ni dates ni heures données"
+  }
+ ],
+ "zones": [
+  {
+   "nom": "Brighton et la Mollière",
+   "plages": [],
+   "regles": [
+    {
+     "statut": "laisse",
+     "source": "https://www.destination-letreport-mers.fr/app/uploads/le-treport/2026/07/2026.-Je-voyage-avec-mon-chien.pdf"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "type": "office-tourisme",
+   "url": "https://www.destination-letreport-mers.fr/app/uploads/le-treport/2026/07/2026.-Je-voyage-avec-mon-chien.pdf",
+   "titre": "Guide Je voyage avec mon chien (Destination Le Tréport-Mers)",
+   "date": "2026",
+   "extrait": "Autorisés en laisse hors zone de baignade surveillée."
+  }
+ ],
+ "note": "Source secondaire seulement, aucun arrêté municipal trouvé. Chiens tolérés en laisse sur le chemin de planches. Seconde lecture : l'interdiction en zone surveillée, déduite et non écrite, est remplacée par une condition ; Brighton et la Mollière ajoutées.",
+ "reluLe": "2026-12-24"
+}

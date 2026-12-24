@@ -1,0 +1,43 @@
+{
+ "insee": "06123",
+ "nom": "Saint-Laurent-du-Var",
+ "fiabilite": "verifie",
+ "verifieLe": "2026-12-24",
+ "reluLe": "2026-12-24",
+ "regles": [
+  {
+   "statut": "interdit",
+   "source": "https://saintlaurentduvar.fr/infos-plages/"
+  }
+ ],
+ "zones": [
+  {
+   "nom": "Plage des Vespins",
+   "plages": [
+    "w1066905434"
+   ],
+   "regles": [
+    {
+     "statut": "autorise",
+     "source": "https://saintlaurentduvar.fr/infos-plages/"
+    }
+   ],
+   "note": "Selon l'office de tourisme : chiens libres, baignade dans la zone délimitée par deux poteaux au bout de la plage."
+  }
+ ],
+ "sources": [
+  {
+   "type": "mairie",
+   "url": "https://saintlaurentduvar.fr/infos-plages/",
+   "titre": "Infos plages (Ville de Saint-Laurent-du-Var)",
+   "extrait": "Une seule plage publique est autorisée aux chiens : les Vespins."
+  },
+  {
+   "type": "office-tourisme",
+   "url": "https://www.explorenicecotedazur.com/structure/plage-vespins-plage-du-port/",
+   "titre": "Plage Vespins (OT Nice Côte d'Azur)",
+   "extrait": "Chiens en liberté, baignade entre deux poteaux au bout de la plage."
+  }
+ ],
+ "note": "Aucune période ni horaire publiés. La phrase de la Ville vise les plages publiques ; rien n'est dit des deux plages privées."
+}

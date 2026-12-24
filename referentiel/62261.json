@@ -1,0 +1,46 @@
+{
+ "insee": "62261",
+ "nom": "Cucq",
+ "fiabilite": "verifie",
+ "verifieLe": "2026-12-24",
+ "reluLe": "2026-12-24",
+ "regles": [
+  {
+   "statut": "laisse",
+   "source": "https://cucq.fr/informations-divagation-des-chiens/"
+  }
+ ],
+ "zones": [
+  {
+   "nom": "Plage de Stella-Plage, zone de surveillance de baignade",
+   "plages": [
+    "FRE1262261M062250"
+   ],
+   "partielle": true,
+   "regles": [
+    {
+     "statut": "interdit",
+     "condition": "pendant la saison estivale, dont la mairie ne précise pas les dates ; en laisse hors saison",
+     "source": "https://www.destinationmontreuilloisencotedopale.com/wp-content/uploads/2024/01/montreuillois-a-4-pattes-2026-v1.pdf"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "type": "mairie",
+   "url": "https://cucq.fr/informations-divagation-des-chiens/",
+   "titre": "Informations : divagation des chiens",
+   "date": "2025-04-29",
+   "extrait": "En saison : en laisse hors zone de surveillance ; hors saison : en laisse."
+  },
+  {
+   "type": "office-tourisme",
+   "url": "https://www.destinationmontreuilloisencotedopale.com/wp-content/uploads/2024/01/montreuillois-a-4-pattes-2026-v1.pdf",
+   "titre": "Montreuillois à 4 pattes 2026",
+   "date": "2026",
+   "extrait": "Présence des chiens interdite dans la zone de baignade surveillée (Stella et Merlimont)."
+  }
+ ],
+ "note": "La mairie autorise les chiens en laisse hors de la zone de surveillance en saison ; l'interdiction dans cette zone est écrite par le guide de l'office de tourisme."
+}

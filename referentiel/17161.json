@@ -1,0 +1,31 @@
+{
+  "insee": "17161",
+  "nom": "La Flotte",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "interdit",
+      "source": "https://laflotte.fr/wp-content/uploads/2026/01/AM-26017-plage-de-lArnairaud.pdf"
+    }
+  ],
+  "zones": [],
+  "sources": [
+    {
+      "type": "arrete",
+      "url": "https://laflotte.fr/wp-content/uploads/2026/01/AM-26017-plage-de-lArnairaud.pdf",
+      "titre": "Arrêté 2026-017, plages de La Flotte, saison 2026 (art. 6)",
+      "date": "2026-01-15",
+      "extrait": "Sur l'ensemble des plages et des criques, tous les animaux (même tenus en laisse) sont interdits"
+    },
+    {
+      "type": "arrete",
+      "url": "https://laflotte.fr/wp-content/uploads/2024/08/AM-024194-Interdiction-des-chiens-plage-de-lArnairaud.pdf",
+      "titre": "Arrêté PM 024/194, plage de l'Arnairaud",
+      "date": "2024",
+      "extrait": "Chiens, même tenus en laisse, interdits toute l'année"
+    }
+  ],
+  "note": "L'arrêté 2026-017 porte sur la saison 2026 : à revérifier en 2027. Celui de 2024 interdit l'Arnérault toute l'année.",
+  "reluLe": "2026-12-24"
+}

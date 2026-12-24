@@ -1,0 +1,93 @@
+{
+  "insee": "85127",
+  "nom": "Longeville-sur-Mer",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "interdit",
+      "du": "05-01",
+      "au": "09-15",
+      "source": "https://www.mairie-longevillesurmer.fr/medias/2026/04/2026-152-Reglementation-baignades-et-securite-des-plages-Legalise.pdf"
+    },
+    {
+      "statut": "laisse",
+      "source": "https://www.mairie-longevillesurmer.fr/medias/2026/04/2026-152-Reglementation-baignades-et-securite-des-plages-Legalise.pdf"
+    }
+  ],
+  "zones": [
+    {
+      "nom": "Entre les accès LONGE 14 et LONGE 18 (plage des Conches et au sud, jusqu'à La Tranche)",
+      "plages": [
+        "w112382995",
+        "w109224592"
+      ],
+      "regles": [
+        {
+          "statut": "laisse",
+          "source": "https://www.mairie-longevillesurmer.fr/medias/2026/04/2026-152-Reglementation-baignades-et-securite-des-plages-Legalise.pdf"
+        }
+      ],
+      "partielle": true,
+      "entre": [
+        [
+          -1.49257,
+          46.38583
+        ],
+        [
+          -1.48197,
+          46.37144
+        ]
+      ],
+      "repere": "De l'accès 14 (plage des Pignons) à l'accès 18 (plage de la Passerelle), en limite de La Tranche-sur-Mer"
+    },
+    {
+      "nom": "Plage du Bouil, entre les accès LONGE 01 et LONGE 06",
+      "plages": [
+        "r21473162"
+      ],
+      "regles": [
+        {
+          "statut": "laisse",
+          "source": "https://www.mairie-longevillesurmer.fr/medias/2026/04/2026-152-Reglementation-baignades-et-securite-des-plages-Legalise.pdf"
+        }
+      ],
+      "partielle": true,
+      "entre": [
+        [
+          -1.54303,
+          46.40885
+        ],
+        [
+          -1.52244,
+          46.40512
+        ]
+      ],
+      "repere": "De l'accès 1 (plage du Goulet), en limite de Saint-Vincent-sur-Jard, à l'accès 6 (plage de Rampillon)"
+    }
+  ],
+  "sources": [
+    {
+      "type": "arrete",
+      "url": "https://www.mairie-longevillesurmer.fr/medias/2026/04/2026-152-Reglementation-baignades-et-securite-des-plages-Legalise.pdf",
+      "titre": "Arrêté DIV-2026-152, réglementation des baignades et sécurité des plages, art. 5",
+      "date": "2026-04-21",
+      "extrait": "Du 1er mai au 15 septembre : interdit, sauf chiens en laisse entre LONGE 01-06 et LONGE 14-18."
+    },
+    {
+      "type": "mairie",
+      "url": "https://www.mairie-longevillesurmer.fr/securite-et-reglementation-des-plages/",
+      "titre": "Sécurité et réglementation des plages, mairie de Longeville-sur-Mer",
+      "extrait": "Mêmes règles que l'arrêté."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://www.destination-vendeegrandlittoral.com/inspiration/escapades/escapade-avec-mon-chien-en-vendee-grand-littoral/",
+      "titre": "Escapade avec mon chien en Destination Vendée Grand Littoral",
+      "date": "2026-09-24",
+      "extrait": "Périodes et plages par commune."
+    }
+  ],
+  "note": "Seconde lecture : arrêté 2026 trouvé sur le site de la mairie ; il confirme l'office de tourisme. L'accès LONGE 18 est à la limite de La Tranche-sur-Mer."
+}

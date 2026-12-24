@@ -1,0 +1,67 @@
+{
+  "insee": "13028",
+  "nom": "La Ciotat",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "interdit",
+      "source": "https://www.laciotat.com/mer-environnement/mer-et-nautisme/15155-plages-et-calanques"
+    }
+  ],
+  "zones": [
+    {
+      "nom": "Plage canine, entre la Villa des Tours et la plage des Capucins Est",
+      "plages": [
+        "w366519440"
+      ],
+      "regles": [
+        {
+          "statut": "autorise",
+          "source": "https://www.laciotat.com/mer-environnement/mer-et-nautisme/15155-plages-et-calanques"
+        }
+      ]
+    },
+    {
+      "nom": "Criques de l'Île Verte (Saint-Pierre, Seynerolles, La Plageolle)",
+      "plages": [
+        "w496826095",
+        "w496826309"
+      ],
+      "regles": [
+        {
+          "statut": "laisse",
+          "condition": "L'office de tourisme y invite les chiens, mais écrit aussi qu'ils sont interdits sur toutes les plages sauf la plage canine ; la mairie ne dit rien pour l'île",
+          "source": "https://en.destinationlaciotat.com/stay/practical-information/enjoying-la-ciotat-with-your-dog/"
+        }
+      ],
+      "note": "L'office de tourisme invite à y baigner son chien (laisse sur la navette et les sentiers) ; la mairie ne précise rien pour l'île."
+    }
+  ],
+  "sources": [
+    {
+      "type": "mairie",
+      "url": "https://www.laciotat.com/mer-environnement/mer-et-nautisme/15155-plages-et-calanques",
+      "titre": "Plages et calanques - Ville de La Ciotat",
+      "extrait": "Plages : « les chiens n'y sont pas admis » ; plage canine dédiée."
+    },
+    {
+      "type": "mairie",
+      "url": "https://www.laciotat.com/mer-environnement/cause-animale",
+      "titre": "Cause animale - Ville de La Ciotat"
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://en.destinationlaciotat.com/stay/practical-information/enjoying-la-ciotat-with-your-dog/",
+      "titre": "Enjoying La Ciotat with your dog",
+      "date": "2026-10-28"
+    },
+    {
+      "type": "autre",
+      "url": "https://www.frequencenautique.com/article/2174-vacances-sous-conditions-a-la-ciotat-les-plages-publiques-entre-regles-strictes-et-liberte-contrariee.html",
+      "titre": "Presse : arrêté n° 545 du 15 avril 2025"
+    }
+  ],
+  "note": "Interdiction annoncée sans période. Le texte de l'arrêté (n° 545 du 15/04/2025 selon la presse) n'a pas été lu.",
+  "reluLe": "2026-12-24"
+}

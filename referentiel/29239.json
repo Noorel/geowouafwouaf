@@ -1,0 +1,25 @@
+{
+  "insee": "29239",
+  "nom": "Roscoff",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "interdit",
+      "du": "06-01",
+      "au": "09-30",
+      "source": "https://www.roscoff.bzh/demarches-administratives/reglementation/"
+    }
+  ],
+  "zones": [],
+  "sources": [
+    {
+      "type": "mairie",
+      "url": "https://www.roscoff.bzh/demarches-administratives/reglementation/",
+      "titre": "Ville de Roscoff, Réglementations",
+      "extrait": "Accès interdit aux chiens du 1er juin au 30 septembre (arrêté préfectoral)."
+    }
+  ],
+  "note": "La commune relaie l'arrêté préfectoral du 19/01/2018, sans règle propre ; hors été, voir la fiche départementale.",
+  "reluLe": "2026-12-24"
+}

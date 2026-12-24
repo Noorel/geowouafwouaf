@@ -1,0 +1,61 @@
+{
+  "insee": "14409",
+  "nom": "Merville-Franceville-Plage",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "laisse",
+      "source": "https://merville-franceville.fr/wp-content/uploads/2023/06/P-2022-003-Arrete-permanent-Plage-1.pdf"
+    }
+  ],
+  "zones": [
+    {
+      "nom": "Entre l'extrémité ouest de la zone de baignade du poste n°3 (dunes) et l'extrémité est de celle du poste n°2 (camping)",
+      "plages": [
+        "FRD1114409M014100"
+      ],
+      "partielle": true,
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "07-01",
+          "au": "08-31",
+          "de": "09:00",
+          "a": "20:00",
+          "source": "https://merville-franceville.fr/wp-content/uploads/2023/06/P-2022-003-Arrete-permanent-Plage-1.pdf"
+        },
+        {
+          "statut": "laisse",
+          "source": "https://merville-franceville.fr/wp-content/uploads/2023/06/P-2022-003-Arrete-permanent-Plage-1.pdf"
+        }
+      ],
+      "entre": [
+        [
+          -0.2133,
+          49.28716
+        ],
+        [
+          -0.19274,
+          49.28642
+        ]
+      ],
+      "repere": "D'environ 75 m à l'ouest du poste des Dunes (n° 3) au mât à l'est du poste du Camping (n° 2) ; à 30 m près"
+    }
+  ],
+  "sources": [
+    {
+      "type": "arrete",
+      "url": "https://merville-franceville.fr/wp-content/uploads/2023/06/P-2022-003-Arrete-permanent-Plage-1.pdf",
+      "titre": "Arrêté permanent n°P-2022/003, police et sécurité de la plage (art. 13)",
+      "date": "2022-06-07",
+      "extrait": "En laisse toute l'année ; secteur entre postes 3 et 2 interdit 9h-20h en juillet-août."
+    },
+    {
+      "type": "mairie",
+      "url": "https://merville-franceville.fr/plage/",
+      "titre": "Page « Plage » de la mairie (Les chiens et notre plage)"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "insee": "56003",
+  "nom": "Arradon",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "interdit",
+      "du": "06-01",
+      "au": "09-30",
+      "source": "https://www.arradon.fr/pratique/police-municipale/fourriere-animale/"
+    },
+    {
+      "statut": "laisse",
+      "source": "https://www.arradon.fr/pratique/police-municipale/fourriere-animale/"
+    }
+  ],
+  "zones": [],
+  "sources": [
+    {
+      "type": "mairie",
+      "url": "https://www.arradon.fr/pratique/police-municipale/fourriere-animale/",
+      "titre": "Mairie d’Arradon : droits et devoirs des animaux",
+      "extrait": "Interdits du 1er juin au 30 septembre ; laisse hors période estivale."
+    },
+    {
+      "type": "mairie",
+      "url": "https://www.arradon.fr/actualites/chiens-interdit-sur-les-plages/",
+      "titre": "Mairie d’Arradon : chiens interdits sur les plages",
+      "date": "2025-05-30",
+      "extrait": "Interdits du 1er juin au 30 septembre ; laisse toute l’année, plages comprises (arrêté ST-2020-416)."
+    }
+  ]
+}

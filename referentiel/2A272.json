@@ -1,0 +1,31 @@
+{
+  "insee": "2A272",
+  "nom": "Sartène",
+  "fiabilite": "indicatif",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [],
+  "zones": [
+    {
+      "nom": "Plage de Tizzano",
+      "plages": [
+        "w212728151"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "source": "https://lacorsedesorigines.com/offres/plage-de-tizzano-sartene-fr-4224405/"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "type": "office-tourisme",
+      "url": "https://lacorsedesorigines.com/offres/plage-de-tizzano-sartene-fr-4224405/",
+      "titre": "Office de tourisme Sartenais Valinco Taravo : plage de Tizzano",
+      "extrait": "Services : « Animaux non acceptés »."
+    }
+  ],
+  "note": "Champ de la fiche touristique : ni période ni arrêté cités. Autres plages de la commune : règle inconnue ; aucun texte municipal trouvé."
+}

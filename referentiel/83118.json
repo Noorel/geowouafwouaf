@@ -1,0 +1,348 @@
+{
+  "insee": "83118",
+  "nom": "Saint-Raphaël",
+  "fiabilite": "indicatif",
+  "verifieLe": "2026-12-24",
+  "regles": [],
+  "zones": [
+    {
+      "nom": "Plage Beau Rivage",
+      "plages": [
+        "w743668257"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "06-15",
+          "au": "09-15",
+          "source": "https://cotedazurfrance.fr/offres/plage-beau-rivage-saint-raphael-fr-3008814/"
+        },
+        {
+          "statut": "autorise",
+          "implicite": true,
+          "source": "https://cotedazurfrance.fr/offres/plage-beau-rivage-saint-raphael-fr-3008814/"
+        }
+      ],
+      "note": "En 2026, une portion entre l'épi Diana et la digue du poste de secours était ouverte aux chiens en laisse jusqu'au 30 septembre, selon la presse. Reconduction inconnue."
+    },
+    {
+      "nom": "Plage du Pourrousset",
+      "plages": [
+        "w236851872"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "06-15",
+          "au": "09-15",
+          "source": "https://cotedazurfrance.fr/offres/plage-du-pourrousset-saint-raphael-fr-3009648/"
+        },
+        {
+          "statut": "autorise",
+          "implicite": true,
+          "source": "https://cotedazurfrance.fr/offres/plage-du-pourrousset-saint-raphael-fr-3009648/"
+        }
+      ]
+    },
+    {
+      "nom": "Plage de la Baumette",
+      "plages": [
+        "w121021744"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "06-15",
+          "au": "09-15",
+          "source": "https://cotedazurfrance.fr/offres/plage-de-la-baumette-saint-raphael-fr-3008361/"
+        },
+        {
+          "statut": "autorise",
+          "implicite": true,
+          "source": "https://cotedazurfrance.fr/offres/plage-de-la-baumette-saint-raphael-fr-3008361/"
+        }
+      ]
+    },
+    {
+      "nom": "Plage de la Péguière",
+      "plages": [
+        "w180167311"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "06-15",
+          "au": "09-15",
+          "source": "https://cotedazurfrance.fr/offres/plage-de-la-peguiere-saint-raphael-fr-3008613/"
+        },
+        {
+          "statut": "autorise",
+          "implicite": true,
+          "source": "https://cotedazurfrance.fr/offres/plage-de-la-peguiere-saint-raphael-fr-3008613/"
+        }
+      ]
+    },
+    {
+      "nom": "Calanque des Anglais",
+      "plages": [
+        "w432817853"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "06-15",
+          "au": "09-15",
+          "source": "https://cotedazurfrance.fr/offres/calanque-des-anglais-saint-raphael-fr-3009858/"
+        },
+        {
+          "statut": "autorise",
+          "implicite": true,
+          "source": "https://cotedazurfrance.fr/offres/calanque-des-anglais-saint-raphael-fr-3009858/"
+        }
+      ]
+    },
+    {
+      "nom": "Plage d'Anthéor",
+      "plages": [
+        "w122184149"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "06-15",
+          "au": "09-15",
+          "source": "https://cotedazurfrance.fr/offres/plage-dantheor-saint-raphael-fr-3009635/"
+        },
+        {
+          "statut": "autorise",
+          "implicite": true,
+          "source": "https://cotedazurfrance.fr/offres/plage-dantheor-saint-raphael-fr-3009635/"
+        }
+      ]
+    },
+    {
+      "nom": "Plage d'Arène Grosse",
+      "plages": [
+        "w743668258"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "06-15",
+          "au": "09-15",
+          "source": "https://cotedazurfrance.fr/offres/plage-darene-grosse-saint-raphael-fr-3008292/"
+        },
+        {
+          "statut": "autorise",
+          "implicite": true,
+          "source": "https://cotedazurfrance.fr/offres/plage-darene-grosse-saint-raphael-fr-3008292/"
+        }
+      ]
+    },
+    {
+      "nom": "Plage de Boulouris",
+      "plages": [
+        "w30102163"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "06-15",
+          "au": "09-15",
+          "source": "https://cotedazurfrance.fr/offres/plage-de-boulouris-saint-raphael-fr-3008695/"
+        },
+        {
+          "statut": "autorise",
+          "implicite": true,
+          "source": "https://cotedazurfrance.fr/offres/plage-de-boulouris-saint-raphael-fr-3008695/"
+        }
+      ]
+    },
+    {
+      "nom": "Plage de Camp Long",
+      "plages": [
+        "w26283328"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "06-15",
+          "au": "09-15",
+          "source": "https://cotedazurfrance.fr/offres/plage-de-camp-long-saint-raphael-fr-3009828/"
+        },
+        {
+          "statut": "autorise",
+          "implicite": true,
+          "source": "https://cotedazurfrance.fr/offres/plage-de-camp-long-saint-raphael-fr-3009828/"
+        }
+      ]
+    },
+    {
+      "nom": "Plage du Débarquement du Dramont",
+      "plages": [
+        "w26283204"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "06-15",
+          "au": "09-15",
+          "source": "https://cotedazurfrance.fr/offres/plage-du-debarquement-du-dramont-saint-raphael-fr-3009863/"
+        },
+        {
+          "statut": "autorise",
+          "implicite": true,
+          "source": "https://cotedazurfrance.fr/offres/plage-du-debarquement-du-dramont-saint-raphael-fr-3009863/"
+        }
+      ]
+    },
+    {
+      "nom": "Plage du Veillat",
+      "plages": [
+        "w30102231"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "06-15",
+          "au": "09-15",
+          "source": "https://cotedazurfrance.fr/offres/plage-du-veillat-saint-raphael-fr-3010019/"
+        },
+        {
+          "statut": "autorise",
+          "implicite": true,
+          "source": "https://cotedazurfrance.fr/offres/plage-du-veillat-saint-raphael-fr-3010019/"
+        }
+      ]
+    },
+    {
+      "nom": "Plage d'Agay",
+      "plages": [
+        "w80645456"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "condition": "pendant la saison balnéaire, dates non précisées par la Ville ; l'office de tourisme écrit du 15 juin au 15 septembre pour les autres plages",
+          "source": "https://www.ville-saintraphael.fr/fileadmin/PUBLICATIONS/DIVERS/Guide_de_l_animal.pdf"
+        }
+      ]
+    },
+    {
+      "nom": "Plage du Lido",
+      "plages": [],
+      "regles": [
+        {
+          "statut": "interdit",
+          "condition": "pendant la saison balnéaire, dates non précisées par la Ville ; l'office de tourisme écrit du 15 juin au 15 septembre pour les autres plages",
+          "source": "https://www.ville-saintraphael.fr/fileadmin/PUBLICATIONS/DIVERS/Guide_de_l_animal.pdf"
+        }
+      ]
+    },
+    {
+      "nom": "Calanque des Lucioles",
+      "plages": [],
+      "regles": [
+        {
+          "statut": "interdit",
+          "condition": "pendant la saison balnéaire, dates non précisées par la Ville ; l'office de tourisme écrit du 15 juin au 15 septembre pour les autres plages",
+          "source": "https://www.ville-saintraphael.fr/fileadmin/PUBLICATIONS/DIVERS/Guide_de_l_animal.pdf"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "type": "mairie",
+      "url": "https://www.ville-saintraphael.fr/fileadmin/PUBLICATIONS/DIVERS/Guide_de_l_animal.pdf",
+      "titre": "Ville de Saint-Raphaël, Guide de l'animal, p. 25",
+      "date": "2024",
+      "extrait": "Les plages […] surveillées (Veillat, Beau Rivage, Agay, Lido, Péguière et Dramont) ainsi que […] sont interdites aux chiens (même tenus en laisse) durant la saison balnéaire."
+    },
+    {
+      "type": "autre",
+      "url": "https://info.fr/saint-raphael-plage-reservee-chiens-beaurivage/",
+      "titre": "Saint-Raphaël : une plage réservée aux chiens à Beaurivage (info.fr)",
+      "date": "2026",
+      "extrait": "Portion de Beaurivage ouverte aux chiens en laisse jusqu'au 30 septembre 2026."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://cotedazurfrance.fr/offres/plage-beau-rivage-saint-raphael-fr-3008814/",
+      "titre": "Plage Beau Rivage (Côte d'Azur France)",
+      "date": "2025-11-13",
+      "extrait": "Interdit aux chiens, même tenus en laisse, du 15 juin au 15 septembre."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://cotedazurfrance.fr/offres/plage-du-pourrousset-saint-raphael-fr-3009648/",
+      "titre": "Plage du Pourrousset (Côte d'Azur France)",
+      "date": "2025-11-13",
+      "extrait": "Interdit aux chiens, même tenus en laisse, du 15 juin au 15 septembre."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://cotedazurfrance.fr/offres/plage-de-la-baumette-saint-raphael-fr-3008361/",
+      "titre": "Plage de la Baumette (Côte d'Azur France)",
+      "date": "2025-11-13",
+      "extrait": "Interdit aux chiens, même tenus en laisse, du 15 juin au 15 septembre."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://cotedazurfrance.fr/offres/plage-de-la-peguiere-saint-raphael-fr-3008613/",
+      "titre": "Plage de la Péguière (Côte d'Azur France)",
+      "date": "2025-11-13",
+      "extrait": "Interdit aux chiens, même tenus en laisse, du 15 juin au 15 septembre."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://cotedazurfrance.fr/offres/calanque-des-anglais-saint-raphael-fr-3009858/",
+      "titre": "Calanque des Anglais (Côte d'Azur France)",
+      "date": "2025-11-13",
+      "extrait": "Interdit aux chiens, même tenus en laisse, du 15 juin au 15 septembre."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://cotedazurfrance.fr/offres/plage-dantheor-saint-raphael-fr-3009635/",
+      "titre": "Plage d'Anthéor (Côte d'Azur France)",
+      "date": "2025-11-13",
+      "extrait": "Interdit aux chiens, même tenus en laisse, du 15 juin au 15 septembre."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://cotedazurfrance.fr/offres/plage-darene-grosse-saint-raphael-fr-3008292/",
+      "titre": "Plage d'Arène Grosse (Côte d'Azur France)",
+      "date": "2025-11-13",
+      "extrait": "Interdit aux chiens, même tenus en laisse, du 15 juin au 15 septembre."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://cotedazurfrance.fr/offres/plage-de-boulouris-saint-raphael-fr-3008695/",
+      "titre": "Plage de Boulouris (Côte d'Azur France)",
+      "date": "2025-11-13",
+      "extrait": "Interdit aux chiens, même tenus en laisse, du 15 juin au 15 septembre."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://cotedazurfrance.fr/offres/plage-de-camp-long-saint-raphael-fr-3009828/",
+      "titre": "Plage de Camp Long (Côte d'Azur France)",
+      "date": "2025-11-13",
+      "extrait": "Interdit aux chiens, même tenus en laisse, du 15 juin au 15 septembre."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://cotedazurfrance.fr/offres/plage-du-debarquement-du-dramont-saint-raphael-fr-3009863/",
+      "titre": "Plage du Débarquement du Dramont (Côte d'Azur France)",
+      "date": "2025-11-13",
+      "extrait": "Interdit aux chiens, même tenus en laisse, du 15 juin au 15 septembre."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://cotedazurfrance.fr/offres/plage-du-veillat-saint-raphael-fr-3010019/",
+      "titre": "Plage du Veillat (Côte d'Azur France)",
+      "date": "2025-11-13",
+      "extrait": "Interdit aux chiens, même tenus en laisse, du 15 juin au 15 septembre."
+    }
+  ],
+  "note": "Le guide de la Ville (2024) nomme les plages interdites « durant la saison balnéaire », sans dates ; celles du 15 juin au 15 septembre viennent des fiches de l'office de tourisme, relues une à une le 24/12/2026 (11 plages). Agay, le Lido et les Lucioles : aucune page lue ne donne de dates. Les plages non nommées restent non vérifiées. Cani-plage de Beaurivage : un seul article de presse, dispositif terminé au 30/09/2026, retiré des règles. Fiche indicative : les dates reposent sur l'office de tourisme, l'arrêté n'a pas été trouvé."
+}

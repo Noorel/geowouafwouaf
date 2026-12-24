@@ -1,0 +1,73 @@
+{
+  "insee": "50178",
+  "nom": "Fermanville",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "laisse",
+      "du": "07-01",
+      "au": "08-31",
+      "source": "https://fermanville.fr/wp-content/uploads/2024/01/Arrete_PlagesBaignade.pdf"
+    },
+    {
+      "statut": "autorise",
+      "implicite": true,
+      "source": "https://fermanville.fr/wp-content/uploads/2024/01/Arrete_PlagesBaignade.pdf"
+    }
+  ],
+  "zones": [
+    {
+      "nom": "Plage de l'anse du Brick",
+      "plages": ["w39669119"],
+      "regles": [
+        {
+          "statut": "laisse",
+          "du": "07-01",
+          "au": "08-31",
+          "source": "https://fermanville.fr/wp-content/uploads/2024/01/Arrete_PlagesBaignade.pdf"
+        },
+        {
+          "statut": "laisse",
+          "source": "https://www.encotentin.fr/activites/plages-chiens/"
+        }
+      ],
+      "note": "Hors juillet-août, la laisse vient de l'office de tourisme ; l'arrêté n'en dit rien."
+    },
+    {
+      "nom": "Plage de la Mondrée",
+      "plages": [],
+      "regles": [
+        {
+          "statut": "laisse",
+          "du": "07-01",
+          "au": "08-31",
+          "source": "https://fermanville.fr/wp-content/uploads/2024/01/Arrete_PlagesBaignade.pdf"
+        },
+        {
+          "statut": "laisse",
+          "source": "https://www.encotentin.fr/activites/plages-chiens/"
+        }
+      ],
+      "note": "Hors juillet-août, la laisse vient de l'office de tourisme ; l'arrêté n'en dit rien."
+    }
+  ],
+  "sources": [
+    {
+      "type": "arrete",
+      "url": "https://fermanville.fr/wp-content/uploads/2024/01/Arrete_PlagesBaignade.pdf",
+      "titre": "Arrêté ALP 03/2018, police des plages, de la sécurité et de la baignade",
+      "date": "2018-07-10",
+      "extrait": "Du 1er juillet au 31 août : la présence des chiens tenus en laisse est autorisée sur les plages"
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://www.encotentin.fr/activites/plages-chiens/",
+      "titre": "Office de tourisme du Cotentin : les plages et les chiens",
+      "date": "2026-07-02",
+      "extrait": "Plages de l'anse du Brick et de la Mondrée : uniquement tenus en laisse."
+    }
+  ],
+  "note": "L'article 5 de l'arrêté est titré « du 1er juillet au 31 août inclus » et ne dit rien des chiens le reste de l'année."
+}

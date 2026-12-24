@@ -1,0 +1,54 @@
+{
+  "insee": "14191",
+  "nom": "Courseulles-sur-Mer",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "laisse",
+      "du": "06-01",
+      "au": "09-30",
+      "de": "00:00",
+      "a": "11:30",
+      "condition": "à marée basse",
+      "source": "https://www.courseulles-sur-mer.com/wp-content/uploads/2025/05/arrete-reglementant-les-activites-sur-la-plage.pdf"
+    },
+    {
+      "statut": "laisse",
+      "du": "06-01",
+      "au": "09-30",
+      "de": "18:30",
+      "a": "24:00",
+      "condition": "à marée basse",
+      "source": "https://www.courseulles-sur-mer.com/wp-content/uploads/2025/05/arrete-reglementant-les-activites-sur-la-plage.pdf"
+    },
+    {
+      "statut": "interdit",
+      "du": "06-01",
+      "au": "09-30",
+      "source": "https://www.courseulles-sur-mer.com/wp-content/uploads/2025/05/arrete-reglementant-les-activites-sur-la-plage.pdf"
+    },
+    {
+      "statut": "laisse",
+      "source": "https://www.courseulles-sur-mer.com/wp-content/uploads/2025/05/arrete-reglementant-les-activites-sur-la-plage.pdf"
+    }
+  ],
+  "zones": [],
+  "sources": [
+    {
+      "type": "arrete",
+      "url": "https://www.courseulles-sur-mer.com/wp-content/uploads/2025/05/arrete-reglementant-les-activites-sur-la-plage.pdf",
+      "titre": "Arrêté A2024-282 réglementant les activités sur la plage (art. 10)",
+      "date": "2024-05-07",
+      "extrait": "1er juin-30 septembre : en laisse, à marée basse, avant 11h30 et après 18h30."
+    },
+    {
+      "type": "mairie",
+      "url": "https://www.courseulles-sur-mer.com/mes-loisirs/plages/plages-et-postes-de-secours/",
+      "titre": "Plages et postes de secours : les chiens sur la plage",
+      "extrait": "Mêmes dates et heures que l'arrêté ; en laisse sur toutes les plages le reste de l'année."
+    }
+  ],
+  "note": "Laisse obligatoire toute l'année sur les plages, la dune, la digue et la jetée ; muselière pour les chiens dangereux."
+}

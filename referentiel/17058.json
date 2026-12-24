@@ -1,0 +1,30 @@
+{
+  "insee": "17058",
+  "nom": "Bourcefranc-le-Chapus",
+  "fiabilite": "indicatif",
+  "verifieLe": "2026-12-24",
+  "regles": [],
+  "zones": [
+    {
+      "nom": "Plage de Bourcefranc-le-Chapus",
+      "plages": [
+        "FRI3217058M017110"
+      ],
+      "regles": [
+        {
+          "statut": "laisse",
+          "source": "https://www.ile-oleron-marennes.com/preparer-mes-vacances/quoi-faire/activites-nautiques/plages/plage-de-bourcefranc-le-chapus"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "type": "office-tourisme",
+      "url": "https://www.ile-oleron-marennes.com/preparer-mes-vacances/quoi-faire/activites-nautiques/plages/plage-de-bourcefranc-le-chapus",
+      "titre": "Office de tourisme, plage de Bourcefranc-le-Chapus",
+      "extrait": "Chiens tenus en laisse autorisés toute l'année"
+    }
+  ],
+  "reluLe": "2026-12-24"
+}

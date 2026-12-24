@@ -1,0 +1,278 @@
+{
+  "insee": "22198",
+  "nom": "Pleumeur-Bodou",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "laisse",
+      "source": "https://www.pleumeurbodou.com/IMG/pdf/arrete_municipal_interdisant_les_chiens_acces_aux_plages.pdf"
+    }
+  ],
+  "zones": [
+    {
+      "nom": "Pors Gelen (Île-Grande)",
+      "plages": [
+        "w228592421"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "05-01",
+          "au": "09-30",
+          "source": "https://www.pleumeurbodou.com/IMG/pdf/arrete_municipal_interdisant_les_chiens_acces_aux_plages.pdf"
+        },
+        {
+          "statut": "laisse",
+          "source": "https://www.cotesdarmor.com/fr/fiche/equipements-de-loisirs/plage-de-pors-gelen-ile-grande-pleumeur-bodou_TFOLOIBRE022V50S71G/"
+        }
+      ]
+    },
+    {
+      "nom": "Landrellec",
+      "plages": [
+        "r10436629"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "05-01",
+          "au": "09-30",
+          "source": "https://www.pleumeurbodou.com/IMG/pdf/arrete_municipal_interdisant_les_chiens_acces_aux_plages.pdf"
+        },
+        {
+          "statut": "laisse",
+          "source": "https://www.tourismebretagne.com/offres/plage-de-landrellec-pleumeur-bodou-fr-1975428/"
+        }
+      ]
+    },
+    {
+      "nom": "Keryvon",
+      "plages": [
+        "w481449006"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "05-01",
+          "au": "09-30",
+          "source": "https://www.pleumeurbodou.com/IMG/pdf/arrete_municipal_interdisant_les_chiens_acces_aux_plages.pdf"
+        },
+        {
+          "statut": "laisse",
+          "source": "https://www.tourismebretagne.com/offres/plage-de-keryvon-pleumeur-bodou-fr-1975475/"
+        }
+      ]
+    },
+    {
+      "nom": "Plage du Dourlin",
+      "plages": [
+        "w1545424292"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "05-01",
+          "au": "09-30",
+          "source": "https://www.pleumeurbodou.com/IMG/pdf/arrete_municipal_interdisant_les_chiens_acces_aux_plages.pdf"
+        },
+        {
+          "statut": "laisse",
+          "source": "https://www.tourismebretagne.com/offres/plage-du-dourlin-pleumeur-bodou-fr-1994481/"
+        }
+      ]
+    },
+    {
+      "nom": "Plage de Pors Gwen",
+      "plages": [
+        "w328949294"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "05-01",
+          "au": "09-30",
+          "source": "https://www.pleumeurbodou.com/IMG/pdf/arrete_municipal_interdisant_les_chiens_acces_aux_plages.pdf"
+        },
+        {
+          "statut": "laisse",
+          "source": "https://www.tourismebretagne.com/offres/plage-de-pors-gwen-ile-grande-pleumeur-bodou-fr-1975352/"
+        }
+      ]
+    },
+    {
+      "nom": "Plage des Dames",
+      "plages": [
+        "w343320707"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "05-01",
+          "au": "09-30",
+          "source": "https://www.pleumeurbodou.com/IMG/pdf/arrete_municipal_interdisant_les_chiens_acces_aux_plages.pdf"
+        },
+        {
+          "statut": "laisse",
+          "source": "https://www.tourismebretagne.com/offres/plage-des-dames-ile-grande-pleumeur-bodou-fr-1975372"
+        }
+      ]
+    },
+    {
+      "nom": "Plage de Treiz Lern",
+      "plages": [
+        "w267461565"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "05-01",
+          "au": "09-30",
+          "source": "https://www.pleumeurbodou.com/IMG/pdf/arrete_municipal_interdisant_les_chiens_acces_aux_plages.pdf"
+        },
+        {
+          "statut": "laisse",
+          "source": "https://www.tourismebretagne.com/offres/plage-de-treiz-lern-landrellec-pleumeur-bodou-fr-1975529/"
+        }
+      ],
+      "note": "Rattachée par la position donnée par l'office de tourisme (20 m). L'arrêté vise toutes les plages du lieu-dit Landrellec."
+    },
+    {
+      "nom": "Plage de l'île Jaouen (Landrellec)",
+      "plages": [
+        "w228592589",
+        "w269843214"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "05-01",
+          "au": "09-30",
+          "source": "https://www.pleumeurbodou.com/IMG/pdf/arrete_municipal_interdisant_les_chiens_acces_aux_plages.pdf"
+        },
+        {
+          "statut": "laisse",
+          "source": "https://www.tourismebretagne.com/preparer-mon-sejour/bouger-visiter/toutes-les-activites/plage-de-lile-jaouen-landrellec-pleumeur-bodou-fr-1975435/"
+        }
+      ],
+      "note": "L'arrêté vise toutes les plages du lieu-dit Landrellec. Rattachée par la position de l'office de tourisme et par celle de l'île Jaouen (IGN)."
+    },
+    {
+      "nom": "Plage de Toul Gwenn",
+      "plages": [
+        "w1545488756"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "05-01",
+          "au": "09-30",
+          "source": "https://www.pleumeurbodou.com/IMG/pdf/arrete_municipal_interdisant_les_chiens_acces_aux_plages.pdf"
+        },
+        {
+          "statut": "laisse",
+          "source": "https://www.pleumeurbodou.com/IMG/pdf/arrete_municipal_interdisant_les_chiens_acces_aux_plages.pdf"
+        }
+      ]
+    },
+    {
+      "nom": "Plage de Mouton",
+      "plages": [],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "05-01",
+          "au": "09-30",
+          "source": "https://www.pleumeurbodou.com/IMG/pdf/arrete_municipal_interdisant_les_chiens_acces_aux_plages.pdf"
+        },
+        {
+          "statut": "laisse",
+          "source": "https://www.pleumeurbodou.com/IMG/pdf/arrete_municipal_interdisant_les_chiens_acces_aux_plages.pdf"
+        }
+      ],
+      "note": "Non localisée sur la carte."
+    },
+    {
+      "nom": "Petites plages sans nom voisines de Toul Gwenn, du Dourlin et des Dames",
+      "plages": [
+        "w1545488754",
+        "w1545353247",
+        "w1545424291",
+        "w1545424284"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "05-01",
+          "au": "09-30",
+          "condition": "si elle fait partie de la plage voisine citée par l'arrêté",
+          "source": "https://www.pleumeurbodou.com/IMG/pdf/arrete_municipal_interdisant_les_chiens_acces_aux_plages.pdf"
+        },
+        {
+          "statut": "laisse",
+          "source": "https://www.pleumeurbodou.com/IMG/pdf/arrete_municipal_interdisant_les_chiens_acces_aux_plages.pdf"
+        }
+      ],
+      "note": "L'arrêté ne donne pas les limites des plages : vérifier les panneaux."
+    }
+  ],
+  "sources": [
+    {
+      "type": "arrete",
+      "url": "https://www.pleumeurbodou.com/IMG/pdf/arrete_municipal_interdisant_les_chiens_acces_aux_plages.pdf",
+      "titre": "Arrêté de police 2026-PM-059, accès aux plages pour les animaux domestiques",
+      "date": "2026-05-28",
+      "extrait": "Accès autorisé sur tout le littoral, sauf huit plages ou secteurs du 1er mai au 30 septembre 2026."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://www.tourismebretagne.com/offres/plage-du-dourlin-pleumeur-bodou-fr-1994481/",
+      "titre": "Tourisme Bretagne, plage du Dourlin",
+      "extrait": "Chiens en laisse du 1er octobre au 30 avril, interdits du 1er mai au 30 septembre."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://www.tourismebretagne.com/offres/plage-de-pors-gwen-ile-grande-pleumeur-bodou-fr-1975352/",
+      "titre": "Tourisme Bretagne, plage de Pors Gwen",
+      "extrait": "Chiens en laisse du 1er octobre au 30 avril, interdits du 1er mai au 30 septembre."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://www.tourismebretagne.com/offres/plage-des-dames-ile-grande-pleumeur-bodou-fr-1975372",
+      "titre": "Tourisme Bretagne, plage des Dames",
+      "extrait": "Chiens en laisse du 1er octobre au 30 avril, interdits du 1er mai au 30 septembre."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://www.tourismebretagne.com/offres/plage-de-treiz-lern-landrellec-pleumeur-bodou-fr-1975529/",
+      "titre": "Tourisme Bretagne, plage de Treiz Lern",
+      "extrait": "Chiens en laisse du 1er octobre au 30 avril, interdits du 1er mai au 30 septembre."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://www.tourismebretagne.com/offres/plage-de-keryvon-pleumeur-bodou-fr-1975475/",
+      "titre": "Tourisme Bretagne, plage de Keryvon",
+      "extrait": "Chiens en laisse du 1er octobre au 30 avril, interdits du 1er mai au 30 septembre."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://www.tourismebretagne.com/offres/plage-de-landrellec-pleumeur-bodou-fr-1975428/",
+      "titre": "Tourisme Bretagne, plage de Landrellec",
+      "extrait": "Chiens en laisse du 1er octobre au 30 avril, interdits du 1er mai au 30 septembre."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://www.cotesdarmor.com/fr/fiche/equipements-de-loisirs/plage-de-pors-gelen-ile-grande-pleumeur-bodou_TFOLOIBRE022V50S71G/",
+      "titre": "Côtes d'Armor Tourisme, plage de Pors Gelen",
+      "extrait": "Chiens en laisse du 1er octobre au 30 avril, interdits du 1er mai au 30 septembre."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://www.tourismebretagne.com/preparer-mon-sejour/bouger-visiter/toutes-les-activites/plage-de-lile-jaouen-landrellec-pleumeur-bodou-fr-1975435/",
+      "titre": "Tourisme Bretagne, plage de l'île Jaouen",
+      "extrait": "Chiens en laisse du 1er octobre au 30 avril, interdits du 1er mai au 30 septembre."
+    }
+  ],
+  "note": "L'arrêté du 28 mai 2026 abroge la réglementation antérieure ; la page non datée de la mairie qui donnait 15 juin-15 septembre est écartée. Dates écrites pour 2026 : à revérifier chaque printemps ; effet lié à la pose des panneaux (art. 3). Laisse : l'arrêté rappelle dans ses visas qu'elle est obligatoire dans les lieux ouverts au public, et l'office de tourisme la demande d'octobre à avril ; aucun article ne la répète pour les plages."
+}

@@ -1,0 +1,36 @@
+{
+  "insee": "29039",
+  "nom": "Concarneau",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "interdit",
+      "du": "03-15",
+      "au": "11-15",
+      "source": "https://www.concarneau.fr/app/uploads/2024/04/arrete-2018-285-concarneau-chiens-plage.pdf"
+    },
+    {
+      "statut": "laisse",
+      "source": "https://www.concarneau.fr/app/uploads/2024/04/arrete-2018-285-concarneau-chiens-plage.pdf"
+    }
+  ],
+  "zones": [],
+  "sources": [
+    {
+      "type": "arrete",
+      "url": "https://www.concarneau.fr/app/uploads/2024/04/arrete-2018-285-concarneau-chiens-plage.pdf",
+      "titre": "Arrêté 2018-285 relatif à la circulation des animaux, art. 1 et 2",
+      "date": "2018-04",
+      "extrait": "Les chiens même tenus en laisse sont interdits sur les plages, du 15 mars au 15 novembre de chaque année. En dehors de cette période, [ils] peuvent être admis sur les plages [à] condition d'être tenus en laisse."
+    },
+    {
+      "type": "mairie",
+      "url": "https://www.concarneau.fr/mon-quotidien/population-citoyennete/regles-de-citoyennete/",
+      "titre": "Ville de Concarneau, Règles de citoyenneté",
+      "extrait": "Les chiens sont interdits sur les plages du 15 mars au 15 novembre chaque année même tenus en laisse. […] Les chiens circulant sur la voie publique doivent être tenus en laisse."
+    }
+  ],
+  "note": "Arrêté scanné, lu par reconnaissance de caractères ; la page « Règles de citoyenneté » de la ville donne les mêmes dates.",
+  "reluLe": "2026-12-24"
+}

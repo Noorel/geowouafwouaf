@@ -1,0 +1,38 @@
+{
+  "insee": "76693",
+  "nom": "Le Tilleul",
+  "fiabilite": "indicatif",
+  "verifieLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "laisse",
+      "condition": "Si la plage est ouverte : l'office de tourisme (2024) la signalait fermée",
+      "source": "https://www.tendanceouest.com/actualite-441591-pratique-quelles-sont-les-plages-de-seine-maritime-accessibles-avec-votre-chien"
+    }
+  ],
+  "zones": [],
+  "sources": [
+    {
+      "type": "autre",
+      "url": "https://www.tendanceouest.com/actualite-441591-pratique-quelles-sont-les-plages-de-seine-maritime-accessibles-avec-votre-chien",
+      "titre": "Tendance Ouest : plages de Seine-Maritime accessibles avec votre chien",
+      "date": "2026-08-07",
+      "extrait": "Le Tilleul : autorisé en laisse toute l'année"
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://lehavre-etretat-tourisme.com/uploads/2024/07/Plages-autorisees-aux-chiens-saison-2024.pdf",
+      "titre": "Le Havre Étretat Tourisme : plages autorisées aux chiens, saison 2024",
+      "date": "2024",
+      "extrait": "Le Tilleul : plage fermée"
+    },
+    {
+      "type": "autre",
+      "url": "https://www.tendanceouest.com/actualite-392366-photos-video-un-nouvel-effondrement-de-falaise-massif-pres-d-etretat",
+      "titre": "Tendance Ouest : un nouvel effondrement de falaise près d'Étretat",
+      "date": "2022-01-01",
+      "extrait": "Plage du Tilleul inaccessible ; accès interdit par arrêté communal du 10 décembre 2021."
+    }
+  ],
+  "note": "On ne sait pas si la plage est ouverte : le maire en avait interdit l'accès en décembre 2021 après un éboulement, et l'office de tourisme la disait encore fermée en 2024. Aucun arrêté sur les chiens trouvé."
+}

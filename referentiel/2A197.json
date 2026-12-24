@@ -1,0 +1,31 @@
+{
+ "insee": "2A197",
+ "nom": "Osani",
+ "fiabilite": "indicatif",
+ "verifieLe": "2026-12-24",
+ "reluLe": "2026-12-24",
+ "regles": [],
+ "zones": [
+  {
+   "nom": "Plage de Gradelle",
+   "plages": [
+    "w40328151"
+   ],
+   "regles": [
+    {
+     "statut": "autorise",
+     "source": "https://www.visit-corsica.com/fr/Mon-sejour/Patrimoine-naturel/Tout-le-patrimoine-naturel/PLAGE-DE-GRADELLE"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "type": "office-tourisme",
+   "url": "https://www.visit-corsica.com/fr/Mon-sejour/Patrimoine-naturel/Tout-le-patrimoine-naturel/PLAGE-DE-GRADELLE",
+   "titre": "Plage de Gradelle (Visit Corsica, agence du tourisme de la Corse)",
+   "extrait": "Animaux autorisés : oui."
+  }
+ ],
+ "note": "Aucun arrêté municipal trouvé. Rien pour Girolata, Tuara ni les autres plages. Recherche du site de la mairie (24/12/2026) : aucun site officiel de mairie trouvé. Focaghia (Girolata) : Plages.tv dit les chiens admis, mais bord-de-mer.com et Emmène ton chien reprennent les mêmes fiches ou phrases que Plages.tv : pas de seconde source indépendante."
+}

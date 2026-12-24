@@ -1,0 +1,44 @@
+{
+  "insee": "76351",
+  "nom": "Le Havre",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "interdit",
+      "du": "04-01",
+      "au": "09-30",
+      "source": "https://lehavre.fr/services-au-quotidien/cadre-de-vie/animal-en-ville/reglementations-et-obligations-des-4"
+    },
+    {
+      "statut": "laisse",
+      "source": "https://lehavre.fr/services-au-quotidien/cadre-de-vie/animal-en-ville/les-animaux-de-compagnie/les-activites-faire"
+    }
+  ],
+  "zones": [],
+  "sources": [
+    {
+      "type": "mairie",
+      "url": "https://lehavre.fr/services-au-quotidien/cadre-de-vie/animal-en-ville/reglementations-et-obligations-des-4",
+      "titre": "Ville du Havre : lieux admis aux animaux de compagnie",
+      "date": "2024-11-12",
+      "extrait": "La plage du Havre est interdite aux chiens du 1er avril au 30 septembre"
+    },
+    {
+      "type": "mairie",
+      "url": "https://lehavre.fr/services-au-quotidien/cadre-de-vie/animal-en-ville/les-animaux-de-compagnie/les-activites-faire",
+      "titre": "Ville du Havre : les activités à faire avec son animal",
+      "date": "2024-11-13",
+      "extrait": "Laisse sur le domaine public ; plage et baignade interdites du 1er avril au 30 septembre."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://lehavre-etretat-tourisme.com/uploads/2024/07/Plages-autorisees-aux-chiens-saison-2024.pdf",
+      "titre": "Le Havre Étretat Tourisme : plages autorisées aux chiens, saison 2024",
+      "date": "2024",
+      "extrait": "Le Havre : accès en laisse sauf d'avril à septembre (version anglaise)"
+    }
+  ],
+  "note": "Jardins, galets et estran. Digue-promenade et contre-allée autorisées en laisse toute l'année ; jardins de la plage interdits en permanence. Hors période, la laisse vient de la règle générale de la Ville sur le domaine public ; l'office de tourisme (2024) la confirme pour la plage."
+}

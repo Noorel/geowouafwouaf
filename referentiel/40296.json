@@ -1,0 +1,32 @@
+{
+  "insee": "40296",
+  "nom": "Seignosse",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "interdit",
+      "du": "06-01",
+      "au": "09-30",
+      "de": "11:00",
+      "a": "19:00",
+      "source": "https://www.seignosse.fr/sites/seignosse/files/document/2026-07/arrete-permanent-municipal-chiens.pdf"
+    },
+    {
+      "statut": "laisse",
+      "source": "https://www.seignosse.fr/sites/seignosse/files/document/2026-07/arrete-permanent-municipal-chiens.pdf"
+    }
+  ],
+  "zones": [],
+  "sources": [
+    {
+      "type": "arrete",
+      "url": "https://www.seignosse.fr/sites/seignosse/files/document/2026-07/arrete-permanent-municipal-chiens.pdf",
+      "titre": "Arrêté permanent PM 221/2026 : accès des plages aux chiens",
+      "date": "2026-06-22",
+      "extrait": "Interdit de 11h à 19h du 1er juin au 30 septembre ; laisse obligatoire sinon."
+    }
+  ],
+  "note": "Seconde lecture : l'office de tourisme annonce encore une interdiction du 1er mai au 31 octobre, dépassée par l'arrêté permanent de 2026, qui vise toutes les plages de Seignosse."
+}

@@ -1,0 +1,49 @@
+{
+  "insee": "13098",
+  "nom": "SAINT-MITRE-LES-REMPARTS",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "regles": [],
+  "zones": [
+    {
+      "nom": "Plages de Varage, Massane et Patorgue",
+      "plages": [
+        "FRL0413098M013099",
+        "FRL0413098M013100"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "06-15",
+          "au": "09-15",
+          "source": "https://www.saintmitrelesremparts.fr/actualites/chiens-sur-les-plages-ce-qui-change-cet-ete/"
+        },
+        {
+          "statut": "laisse",
+          "source": "https://www.saintmitrelesremparts.fr/actualites/chiens-sur-les-plages-ce-qui-change-cet-ete/"
+        }
+      ]
+    },
+    {
+      "nom": "Plages de Calieux et d'Arthur",
+      "plages": [],
+      "regles": [
+        {
+          "statut": "laisse",
+          "source": "https://www.saintmitrelesremparts.fr/actualites/chiens-sur-les-plages-ce-qui-change-cet-ete/"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "type": "mairie",
+      "url": "https://www.saintmitrelesremparts.fr/actualites/chiens-sur-les-plages-ce-qui-change-cet-ete/",
+      "titre": "Chiens sur les plages : ce qui change cet été",
+      "date": "2026-07-20",
+      "extrait": "Du 15 juin au 15 septembre : laisse à Calieux et Arthur, interdits Varage, Massane, Patorgue."
+    }
+  ],
+  "note": "Chiens de catégories 1 et 2 muselés.",
+  "reluLe": "2026-12-24"
+}

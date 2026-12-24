@@ -1,0 +1,31 @@
+{
+ "insee": "62264",
+ "nom": "Dannes",
+ "fiabilite": "indicatif",
+ "verifieLe": "2026-12-24",
+ "reluLe": "2026-12-24",
+ "regles": [
+  {
+   "statut": "autorise",
+   "condition": "hors zones de baignade surveillées, fermées aux chiens en saison (dates non précisées)",
+   "source": "https://www.visitpasdecalais.com/newsroom/dog-friendly-beaches"
+  }
+ ],
+ "zones": [],
+ "sources": [
+  {
+   "type": "office-tourisme",
+   "url": "https://www.pas-de-calais-tourisme.com/faq/",
+   "titre": "FAQ Pas-de-Calais Tourisme",
+   "extrait": "En dehors des zones surveillées."
+  },
+  {
+   "type": "office-tourisme",
+   "url": "https://www.visitpasdecalais.com/newsroom/dog-friendly-beaches",
+   "titre": "Dog friendly beaches on the Opal Coast (Pas-de-Calais Tourisme)",
+   "date": "2026-11-26",
+   "extrait": "Outside supervised areas ; supervised areas closed in season."
+  }
+ ],
+ "note": "Source secondaire seulement, aucun arrêté municipal trouvé. Aucun texte lu n'impose la laisse pour cette commune, mais Pas-de-Calais Tourisme demande de tenir son chien en laisse sur toutes les plages."
+}

@@ -1,0 +1,73 @@
+{
+  "insee": "17333",
+  "nom": "Saint-Georges-de-Didonne",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [],
+  "zones": [
+    {
+      "nom": "La Crique du Port",
+      "plages": [
+        "w92762431"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "06-15",
+          "au": "09-14",
+          "source": "https://www.saintgeorgesdedidonne.fr/actualites/chienb-sur-la-plage-ce-qui-change-pour-la-saison-2026/"
+        },
+        {
+          "statut": "autorise",
+          "source": "https://www.saintgeorgesdedidonne.fr/actualites/chienb-sur-la-plage-ce-qui-change-pour-la-saison-2026/"
+        }
+      ]
+    },
+    {
+      "nom": "Plage de Vallières",
+      "plages": [
+        "FRI3217333M017190"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "04-01",
+          "au": "09-30",
+          "source": "https://www.saintgeorgesdedidonne.fr/actualites/chienb-sur-la-plage-ce-qui-change-pour-la-saison-2026/"
+        },
+        {
+          "statut": "autorise",
+          "source": "https://www.saintgeorgesdedidonne.fr/actualites/chienb-sur-la-plage-ce-qui-change-pour-la-saison-2026/"
+        }
+      ]
+    },
+    {
+      "nom": "La Grande Plage",
+      "plages": [
+        "w224195112"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "04-01",
+          "au": "09-30",
+          "source": "https://www.saintgeorgesdedidonne.fr/actualites/chienb-sur-la-plage-ce-qui-change-pour-la-saison-2026/"
+        },
+        {
+          "statut": "autorise",
+          "source": "https://www.saintgeorgesdedidonne.fr/actualites/chienb-sur-la-plage-ce-qui-change-pour-la-saison-2026/"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "type": "mairie",
+      "url": "https://www.saintgeorgesdedidonne.fr/actualites/chienb-sur-la-plage-ce-qui-change-pour-la-saison-2026/",
+      "titre": "Chiens sur la plage : ce qui change pour la saison 2026",
+      "date": "2026-06-02",
+      "extrait": "Crique : interdit 15 juin-14 septembre ; Vallières et Grande Plage : 1er avril-30 septembre (arrêtés DGS_2026_PLAG_ARR_001 et 003)"
+    }
+  ]
+}

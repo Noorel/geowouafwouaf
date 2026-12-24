@@ -1,0 +1,68 @@
+{
+ "insee": "13078",
+ "nom": "Port-Saint-Louis-du-Rhône",
+ "fiabilite": "indicatif",
+ "verifieLe": "2026-12-24",
+ "regles": [],
+ "zones": [
+  {
+   "nom": "Plage Olga",
+   "plages": [
+    "w688434224"
+   ],
+   "regles": [
+    {
+     "statut": "laisse",
+     "source": "https://www.frequence-sud.fr/art-84912-les_plages_accessibles_aux_chiens_dans_les_bouches-du-rhone_bouches_du_rhone"
+    }
+   ]
+  },
+  {
+   "nom": "Plage de Carteau",
+   "plages": [],
+   "regles": [
+    {
+     "statut": "laisse",
+     "source": "https://www.frequence-sud.fr/art-84912-les_plages_accessibles_aux_chiens_dans_les_bouches-du-rhone_bouches_du_rhone"
+    }
+   ],
+   "note": "Citée par le seul article de 2022 ; plage absente de la carte."
+  },
+  {
+   "nom": "Plage Napoléon",
+   "plages": [
+    "w155285163"
+   ],
+   "regles": [
+    {
+     "statut": "interdit",
+     "condition": "période non précisée par la source ; la presse y admet les chiens en laisse hors zone surveillée : vérifier l'affichage sur place",
+     "source": "https://www.myprovence.fr/les-guides/loisirs/paysages-de-provence/port-saint-louis-du-rhone/plage-napoleon"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "type": "autre",
+   "url": "https://www.frequence-sud.fr/art-84912-les_plages_accessibles_aux_chiens_dans_les_bouches-du-rhone_bouches_du_rhone",
+   "titre": "Frequence-Sud : les plages accessibles aux chiens dans les Bouches-du-Rhône",
+   "date": "2022-08",
+   "extrait": "Chiens tenus en laisse à Napoléon (hors zone de surveillance), Carteau et Olga."
+  },
+  {
+   "type": "autre",
+   "url": "https://france3-regions.franceinfo.fr/provence-alpes-cote-d-azur/bouches-du-rhone/marseille/carte-ou-se-baigner-avec-son-chien-cet-ete-decouvrez-les-plages-et-plans-d-eau-autorises-dans-les-bouches-du-rhone-et-le-vaucluse-3367435.html",
+   "titre": "France 3 Provence-Alpes-Côte d'Azur : où se baigner avec son chien",
+   "date": "2026-06-20",
+   "extrait": "Cite Napoléon et la petite plage d'Olga parmi les plages où aller avec son chien."
+  },
+  {
+   "type": "office-tourisme",
+   "url": "https://www.myprovence.fr/les-guides/loisirs/paysages-de-provence/port-saint-louis-du-rhone/plage-napoleon",
+   "titre": "MyProvence (Provence Tourisme) : plage Napoléon",
+   "extrait": "Animaux : « Non acceptés »."
+  }
+ ],
+ "note": "Plage Napoléon, sources contradictoires : Provence Tourisme dit « animaux non acceptés », sans donner de période ; la presse admet les chiens (en laisse, hors zone surveillée). Ce doute n'est pas levé. Olga et Carteau : presse seule. Arrêté municipal non trouvé."
+}

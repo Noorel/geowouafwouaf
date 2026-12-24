@@ -1,0 +1,95 @@
+{
+  "insee": "14384",
+  "nom": "Luc-sur-Mer",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "interdit",
+      "du": "04-01",
+      "au": "09-30",
+      "source": "https://lucsurmer.fr/wp-content/uploads/2021/05/plateformes-de-baignade.pdf"
+    },
+    {
+      "statut": "autorise",
+      "source": "https://lucsurmer.fr/wp-content/uploads/2021/05/plateformes-de-baignade.pdf"
+    }
+  ],
+  "zones": [
+    {
+      "nom": "Partie est de la plage, au-delà du second épi maçonné",
+      "plages": [
+        "w1294867768"
+      ],
+      "partielle": true,
+      "regles": [
+        {
+          "statut": "autorise",
+          "source": "https://lucsurmer.fr/wp-content/uploads/2021/05/plateformes-de-baignade.pdf"
+        }
+      ],
+      "note": "L'arrêté n'y exige pas la laisse et l'office de tourisme y admet les chiens sans laisse. À partir de la rue de la Falaise en direction de Lion-sur-Mer. Baignade et dressage des chiens admis ; limites à vérifier sur place.",
+      "entre": [
+        [
+          -0.34345,
+          49.31628
+        ],
+        [
+          -0.34187,
+          49.31517
+        ]
+      ],
+      "repere": "Du second épi maçonné après la jetée des Pêcheurs, face à la rue de la Falaise, au bout est de la plage"
+    },
+    {
+      "nom": "Réserve naturelle nationale des falaises jurassiques du Calvados, zone 3 dite du Cap Romain et des Confessionnaux : estran au pied des falaises, vers Lion-sur-Mer",
+      "plages": [],
+      "partielle": true,
+      "regles": [
+        {
+          "statut": "laisse",
+          "source": "https://files.appli-intramuros.com/files/news/attachments/10521/2026921142123765341_2026-decret-2026-848-creation-reserve-naturelle.pdf"
+        }
+      ],
+      "note": "Commence à une centaine de mètres après le bout est de la plage dessinée sur la carte. La laisse y est obligatoire, alors que l'arrêté municipal de 2019 ne l'exige pas sur la partie est de la plage. Falaise et éboulements : piétons seulement sur les chemins balisés (art. 18)."
+    }
+  ],
+  "sources": [
+    {
+      "type": "arrete",
+      "url": "https://lucsurmer.fr/wp-content/uploads/2021/05/plateformes-de-baignade.pdf",
+      "titre": "Arrêté municipal permanent n° 2019/0010, police et sécurité de la plage (section 4)",
+      "date": "2019-01-22",
+      "extrait": "Chiens interdits du 1er avril au 30 septembre, sauf à l'est au-delà du second épi maçonné."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://www.coeurdenacretourisme.com/voyager-avec-son-chien/",
+      "titre": "Cœur de Nacre : voyager avec son chien",
+      "extrait": "Toute l'année à l'est après le second épi ; toute la plage du 1er octobre au 31 mars.",
+      "date": "2026-07"
+    },
+    {
+      "type": "autre",
+      "url": "https://www.gites-de-france-calvados.fr/plages-chiens-calvados.html",
+      "titre": "Plages autorisant les chiens dans le Calvados (Gîtes de France)",
+      "extrait": "1/04-30/09 : non autorisés sur la plage principale ; en laisse du 1/10 au 31/03."
+    },
+    {
+      "type": "arrete",
+      "url": "https://files.appli-intramuros.com/files/news/attachments/10521/2026921142123765341_2026-decret-2026-848-creation-reserve-naturelle.pdf",
+      "titre": "Décret n° 2026-848 du 2 septembre 2026, réserve naturelle nationale des falaises jurassiques du Calvados, art. 1, 3 et 5 (Journal officiel, publié par la mairie de Longues-sur-Mer)",
+      "date": "2026-09-02",
+      "extrait": "Interdit d'introduire des animaux domestiques ; ne s'applique pas « aux animaux tenus en laisse »."
+    },
+    {
+      "type": "autre",
+      "url": "https://data.geopf.fr/wfs/ows?SERVICE=WFS&VERSION=2.0.0&REQUEST=GetFeature&TYPENAMES=patrinat_rnn:rnn&OUTPUTFORMAT=application/json&SRSNAME=EPSG:4326&CQL_FILTER=id_mnhn='FR3600189'",
+      "titre": "INPN et IGN : périmètre de la réserve naturelle nationale FR3600189",
+      "date": "2026-10-15",
+      "extrait": "Contour officiel de la réserve, croisé avec les plages de la carte."
+    }
+  ],
+  "note": "L'arrêté n'impose la laisse que sur la digue, en toutes saisons ; Gîtes de France l'indique aussi sur la plage d'octobre à mars. Seconde lecture : arrêté toujours publié par la mairie, aucun texte plus récent trouvé. La réserve naturelle nationale (décret du 2 septembre 2026, en vigueur depuis le 10) commence plus à l'est : la laisse y est obligatoire."
+}

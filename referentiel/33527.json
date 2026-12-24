@@ -1,0 +1,66 @@
+{
+  "insee": "33527",
+  "nom": "Le Teich",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "laisse",
+      "source": "https://leteich.fr/wp-content/uploads/2019/07/SKMBT_C36019070413570.pdf"
+    }
+  ],
+  "zones": [
+    {
+      "nom": "Baignade aménagée du Teich (port, bord de l'Eyre)",
+      "plages": [
+        "w199042980",
+        "w199042981"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "source": "https://leteich.fr/wp-content/uploads/2019/07/SKMBT_C36019070413570.pdf"
+        }
+      ],
+      "note": "Rattachée aux deux rives de la « Plage du Jaugà » : elles bordent le plan d'eau où Gironde Tourisme situe la baignade aménagée. Le plan du périmètre, annexé à l'arrêté, n'est pas publié."
+    }
+  ],
+  "sources": [
+    {
+      "type": "arrete",
+      "url": "https://leteich.fr/wp-content/uploads/2019/07/SKMBT_C36019070413570.pdf",
+      "titre": "Arrêté 178/2017, accès au périmètre de la baignade aménagée",
+      "date": "2017-07-21",
+      "extrait": "Art. 1 : chiens interdits, même en laisse, dans le périmètre ; art. 2 : autorisés en laisse à l'extérieur."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://www.arcachon.com/app/uploads/arcachon/2023/06/Vacances-BA-animaux-domestiques-1.pdf",
+      "titre": "SIBA / Gironde Tourisme : vacances sur le Bassin avec son animal",
+      "date": "2023",
+      "extrait": "Chiens tenus en laisse sur le sentier du littoral, les plages et les dunes des digues."
+    },
+    {
+      "type": "mairie",
+      "url": "https://leteich.fr/wp-content/uploads/2024/05/Reglement-interieur-de-la-baignade-amenagee-1.pdf",
+      "titre": "Règlement intérieur de la baignade aménagée",
+      "date": "2024-04-15",
+      "extrait": "Animaux interdits sur l'ensemble de l'espace de baignade aménagée."
+    },
+    {
+      "type": "arrete",
+      "url": "https://leteich.fr/wp-content/uploads/2026/06/132-2026-Arrete-portant-ouverture-de-la-baignade-amenagee.pdf",
+      "titre": "Arrêté 132/2026 : ouverture de la baignade",
+      "date": "2026-05-11",
+      "extrait": "Surveillance du 4 juillet au 30 août 2026."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://www.gironde-tourisme.com/en/loisirs/baignade-amenagee-au-teich/",
+      "titre": "Gironde Tourisme : baignade aménagée au Teich",
+      "extrait": "Situe la baignade près du port, au bord de l'Eyre (44.64035, -1.01512)."
+    }
+  ],
+  "note": "L'arrêté de 2017 et le règlement de 2024 interdisent les chiens à la baignade aménagée sans donner de période. La laisse hors du périmètre vient de l'arrêté ; le SIBA la confirme pour les plages et le sentier du littoral. La plage du Jaugà est la rive de cette baignade : elle suit l'interdiction."
+}

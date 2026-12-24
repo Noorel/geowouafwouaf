@@ -1,0 +1,151 @@
+{
+  "insee": "98714",
+  "nom": "Bora-Bora",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "regles": [],
+  "zones": [
+    {
+      "nom": "Plage publique Matira et plage du snack Matira",
+      "plages": [
+        "w96471663"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "source": "https://www.borabora.pf/pavillon-bleu-affiche.jpg"
+        }
+      ],
+      "partielle": true,
+      "note": "Deux sites labellisés sur la même plage de la carte ; limites non connues, d'où une portion. Le règlement de la partie publique, cité par la presse en 2020, interdit aussi les animaux."
+    },
+    {
+      "nom": "Plage Hôtel Maitai Polynesia",
+      "plages": [
+        "w96471693"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "source": "https://www.borabora.pf/pavillon-bleu-affiche.jpg"
+        }
+      ],
+      "partielle": true,
+      "note": "Plage de la carte située devant l'hôtel ; étendue exacte du site labellisé non connue."
+    },
+    {
+      "nom": "Plage Hôtel Conrad",
+      "plages": [
+        "w96471670"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "source": "https://www.borabora.pf/pavillon-bleu-affiche.jpg"
+        }
+      ],
+      "partielle": true,
+      "note": "Seule plage de la carte près de l'hôtel (environ 280 m) ; étendue exacte du site labellisé non connue."
+    },
+    {
+      "nom": "Plage Hôtel Intercontinental Moana Beach",
+      "plages": [],
+      "regles": [
+        {
+          "statut": "interdit",
+          "source": "https://www.borabora.pf/pavillon-bleu-affiche.jpg"
+        }
+      ],
+      "note": "Correspondance avec les plages de la carte non certaine."
+    },
+    {
+      "nom": "Plage Hôtel Intercontinental Thalasso Resort & Spa",
+      "plages": [],
+      "regles": [
+        {
+          "statut": "interdit",
+          "source": "https://www.borabora.pf/pavillon-bleu-affiche.jpg"
+        }
+      ],
+      "note": "Correspondance avec les plages de la carte non certaine."
+    },
+    {
+      "nom": "Plage Hôtel Meridien",
+      "plages": [],
+      "regles": [
+        {
+          "statut": "interdit",
+          "source": "https://www.borabora.pf/pavillon-bleu-affiche.jpg"
+        }
+      ],
+      "note": "Correspondance avec les plages de la carte non certaine."
+    },
+    {
+      "nom": "Plage Hôtel Pearl Beach",
+      "plages": [],
+      "regles": [
+        {
+          "statut": "interdit",
+          "source": "https://www.borabora.pf/pavillon-bleu-affiche.jpg"
+        }
+      ],
+      "note": "Correspondance avec les plages de la carte non certaine."
+    },
+    {
+      "nom": "Plage Hôtel Four Seasons",
+      "plages": [],
+      "regles": [
+        {
+          "statut": "interdit",
+          "source": "https://www.borabora.pf/pavillon-bleu-affiche.jpg"
+        }
+      ],
+      "note": "Correspondance avec les plages de la carte non certaine."
+    },
+    {
+      "nom": "Plage Hôtel St Régis",
+      "plages": [],
+      "regles": [
+        {
+          "statut": "interdit",
+          "source": "https://www.borabora.pf/pavillon-bleu-affiche.jpg"
+        }
+      ],
+      "note": "Correspondance avec les plages de la carte non certaine."
+    },
+    {
+      "nom": "Complexe sportif Teriimaevarua (salle omnisport Pago)",
+      "plages": [],
+      "regles": [
+        {
+          "statut": "interdit",
+          "source": "https://www.borabora.pf/pavillon-bleu-affiche.jpg"
+        }
+      ],
+      "note": "Correspondance avec les plages de la carte non certaine."
+    }
+  ],
+  "sources": [
+    {
+      "type": "mairie",
+      "url": "https://www.borabora.pf/pavillon-bleu-affiche.jpg",
+      "titre": "Commune de Bora Bora : affiche Pavillon Bleu posée sur les plages labellisées",
+      "extrait": "Code de bonne conduite : « Je ne viens pas avec mon animal sur la plage »."
+    },
+    {
+      "type": "autre",
+      "url": "https://pavillonbleu.org/laureats/plage-publique-matira/",
+      "titre": "Pavillon Bleu (Teragir) : lauréat 2026, plage publique Matira",
+      "date": "2026",
+      "extrait": "Lauréat 2026, commune de Bora Bora. Une page semblable existe pour chacun des onze sites."
+    },
+    {
+      "type": "autre",
+      "url": "https://la1ere.franceinfo.fr/polynesie/bora-bora/bora-bora-la-plage-de-matira-reouvre-au-public-902460.html",
+      "titre": "Polynésie la 1ère : Bora Bora, la plage de Matira rouvre au public",
+      "date": "2020-12-13",
+      "extrait": "Règlement intérieur de la plage : « Les animaux sont interdits »."
+    }
+  ],
+  "note": "L'affiche municipale est un code de bonne conduite, pas un arrêté ; elle vaut pour les plages labellisées (onze lauréats en 2026), pas pour les autres. Texte officiel du règlement de Matira non trouvé. Un arrêté communal contre la divagation des chiens (2024) est signalé, texte non consulté. Troisième recherche (24/12/2026) : site officiel borabora.pf : affiche lue ; liste des documents municipaux (2022 à 2026) passée au filtre de mots-clés, aucun arrêté sur les chiens. Seconde lecture (24/12/2026) : affiche relue et onze lauréats 2026 confirmés ; pas de date de relecture, car l'article de Polynésie la 1ère (règlement de Matira) n'a pas pu être rouvert, le site refusant les robots : à lire dans un navigateur."
+}

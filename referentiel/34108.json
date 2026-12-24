@@ -1,0 +1,58 @@
+{
+  "insee": "34108",
+  "nom": "Frontignan",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "interdit",
+      "du": "04-01",
+      "au": "09-30",
+      "source": "https://www.frontignan.fr/nos-animaux-aussi-peuvent-profiter-de-notre-littoral-toute-lannee/"
+    },
+    {
+      "statut": "laisse",
+      "source": "https://www.frontignan.fr/nos-animaux-aussi-peuvent-profiter-de-notre-littoral-toute-lannee/"
+    }
+  ],
+  "zones": [
+    {
+      "nom": "Plage des Aresquiers, accès 34 à 40 (du parking Saint-Eugène vers Vic-la-Gardiole)",
+      "plages": [
+        "w389802478",
+        "w1415828865",
+        "w1416452809"
+      ],
+      "regles": [
+        {
+          "statut": "laisse",
+          "du": "04-01",
+          "au": "09-30",
+          "source": "https://www.frontignan.fr/la-plage-des-aresquiers-reste-accessible-a-nos-amis-les-chiens/"
+        },
+        {
+          "statut": "laisse",
+          "source": "https://www.frontignan.fr/nos-animaux-aussi-peuvent-profiter-de-notre-littoral-toute-lannee/"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "type": "mairie",
+      "url": "https://www.frontignan.fr/la-plage-des-aresquiers-reste-accessible-a-nos-amis-les-chiens/",
+      "titre": "La plage des Aresquiers reste accessible à nos amis les chiens",
+      "date": "2026-03-26",
+      "extrait": "Du 1er avril au 30 septembre, seuls les accès 34 à 40 accueillent les chiens"
+    },
+    {
+      "type": "mairie",
+      "url": "https://www.frontignan.fr/nos-animaux-aussi-peuvent-profiter-de-notre-littoral-toute-lannee/",
+      "titre": "Nos animaux aussi peuvent profiter de notre littoral toute l'année",
+      "date": "2025-04-29",
+      "extrait": "En hiver, chiens autorisés en laisse sur les plages"
+    }
+  ],
+  "note": "La numérotation des accès diffère de celle des postes de secours (arrêté 2025) : se fier au repère du parking Saint-Eugène."
+}

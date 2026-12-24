@@ -1,0 +1,37 @@
+{
+  "insee": "22134",
+  "nom": "Louannec",
+  "fiabilite": "indicatif",
+  "verifieLe": "2026-12-24",
+  "regles": [],
+  "zones": [
+    {
+      "nom": "Plage de Nantouar",
+      "plages": [
+        "w246653391"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "07-01",
+          "au": "08-31",
+          "source": "https://www.bretagne-cotedegranitrose.com/app/uploads/lannion-tourisme/2023/03/2023-Editions-Guides-des-Loisirs-pages-Mer.pdf"
+        },
+        {
+          "statut": "autorise",
+          "source": "https://www.bretagne-cotedegranitrose.com/app/uploads/lannion-tourisme/2023/03/2023-Editions-Guides-des-Loisirs-pages-Mer.pdf"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "type": "office-tourisme",
+      "url": "https://www.bretagne-cotedegranitrose.com/app/uploads/lannion-tourisme/2023/03/2023-Editions-Guides-des-Loisirs-pages-Mer.pdf",
+      "titre": "Office de tourisme Côte de Granit Rose, guide des loisirs mer, Côte de Granit Rose",
+      "date": "2023",
+      "extrait": "Nantouar : chiens interdits en juillet et août, tolérés le reste de l'année."
+    }
+  ],
+  "note": "Arrêté municipal non trouvé. Source unique, de 2023. Le guide titre sur Penn an Hent Nevez mais son texte décrit Nantouar : la règle est notée pour Nantouar seulement, à vérifier sur place."
+}

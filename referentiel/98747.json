@@ -1,0 +1,40 @@
+{
+  "insee": "98747",
+  "nom": "Taiarapu-Est",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [],
+  "zones": [
+    {
+      "nom": "Parc public de Tatatua (pointe de Tautira)",
+      "plages": [
+        "n14277811879"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "source": "https://www.service-public.pf/sdt/wp-content/uploads/sites/40/2021/07/Reglement-interieur-Tatatua.pdf"
+        }
+      ],
+      "note": "Le règlement couvre la plage de sable noir du parc et ses abords. Le repère du Service du tourisme est à une cinquantaine de mètres du point « Plage de Tautira » de la carte ; le parking, l'aire de musculation et le terrain de beach soccer relevés dans OpenStreetMap longent ce point sur 150 m environ (le repère de Tahiti Tourisme est 280 m plus au sud) ; étendue exacte non connue, d'où une portion. Ouvert de 8 h à 18 h selon la page du site.",
+      "partielle": true
+    }
+  ],
+  "sources": [
+    {
+      "type": "arrete",
+      "url": "https://www.service-public.pf/sdt/wp-content/uploads/sites/40/2021/07/Reglement-interieur-Tatatua.pdf",
+      "titre": "Arrêté n° 171 CM du 12/02/2015, règlement intérieur du parc public de Tatatua",
+      "date": "2015-02-12",
+      "extrait": "Art. 8 : « L'entrée et la circulation de tout animal même de compagnie sont interdites. »"
+    },
+    {
+      "type": "autre",
+      "url": "https://www.service-public.pf/sdt/st-tatatua/",
+      "titre": "Service du tourisme : plage de Tatatua (position et horaires)",
+      "extrait": "Plage de Tatatua, à la pointe de Tautira, bordée de sable noir."
+    }
+  ],
+  "note": "Aucun arrêté communal sur les autres plages trouvé. Troisième recherche (24/12/2026) : taiarapu-est.pf est bien le site de la commune ; sa recherche interne (« chien », « animaux », « divagation », « plage », « Tatatua ») ne donne aucune règle. Seconde lecture : arrêté relu en entier, toujours proposé par la page du Service du tourisme ; aucun texte plus récent trouvé."
+}

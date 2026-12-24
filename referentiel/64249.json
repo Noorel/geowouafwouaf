@@ -1,0 +1,30 @@
+{
+  "insee": "64249",
+  "nom": "Guéthary",
+  "fiabilite": "indicatif",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "interdit",
+      "source": "https://www.tourisme64.com/en/travelling-with-your-dog-in-the-basque-country-our-dog-friendly-tips/"
+    }
+  ],
+  "zones": [],
+  "sources": [
+    {
+      "type": "office-tourisme",
+      "url": "https://www.tourisme64.com/en/travelling-with-your-dog-in-the-basque-country-our-dog-friendly-tips/",
+      "titre": "Tourisme 64, voyager avec son chien au Pays basque (version anglaise)",
+      "extrait": "Forbidden all year round in Hendaye, Saint-Jean-de-Luz, Ciboure and Guéthary.",
+      "date": "2026-12-12"
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://www.en-pays-basque.fr/votre-sejour/le-pays-basque-avec-votre-chien/",
+      "titre": "En Pays Basque, le Pays Basque avec votre chien",
+      "extrait": "Saint-Jean-de-Luz, Ciboure, Guéthary : chiens interdits sur toutes les plages toute l'année."
+    }
+  ],
+  "note": "Aucun arrêté ni règle de plage trouvé sur guethary.fr (recherche du site ; bulletins 2019 à 2023 parcourus, seule la divagation est évoquée en 2019 ; les bulletins 2024-2025 et arrêtés de plage 2025 référencés renvoient une erreur 404). La fiche En Pays Basque de Parlementia (plage partagée avec Bidart) ne mentionne qu'une interdiction pendant la surveillance. À confirmer auprès de la mairie."
+}

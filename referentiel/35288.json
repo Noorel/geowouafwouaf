@@ -1,0 +1,43 @@
+{
+  "insee": "35288",
+  "nom": "Saint-Malo",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "interdit",
+      "du": "05-01",
+      "au": "09-30",
+      "source": "https://www.saint-malo.fr/wp-content/uploads/2023/11/2024-DSP-AC-001-REGLEMENTATION-DES-PLAGES.pdf"
+    },
+    {
+      "statut": "laisse",
+      "source": "https://www.saint-malo.fr/actualites/31972-2/"
+    }
+  ],
+  "zones": [],
+  "sources": [
+    {
+      "type": "arrete",
+      "url": "https://www.saint-malo.fr/wp-content/uploads/2023/11/2024-DSP-AC-001-REGLEMENTATION-DES-PLAGES.pdf",
+      "titre": "Arrêté 2024-DSP/AC/001, réglementation des plages",
+      "date": "2024-03-22",
+      "extrait": "Mammifères domestiques, même en laisse, interdits sur les plages du 1er mai au 30 septembre."
+    },
+    {
+      "type": "arrete",
+      "url": "https://www.saint-malo.fr/wp-content/uploads/2023/08/2023-080-Reglementation-de-la-circulation-des-animaux-tampon.pdf",
+      "titre": "Arrêté n° 2023-080, circulation des animaux",
+      "date": "2023-03-30",
+      "extrait": "Plages interdites du 1er mai au 30 septembre ; laisse sur la voie publique."
+    },
+    {
+      "type": "mairie",
+      "url": "https://www.saint-malo.fr/actualites/31972-2/",
+      "titre": "La lutte contre les déjections canines",
+      "extrait": "La réglementation impose la laisse sur tout le territoire malouin."
+    }
+  ],
+  "note": "Chiens autorisés en laisse sur remparts et digues. Île de Cézembre (plage w270051365) : la règle générale de la commune est appliquée, d'éventuelles restrictions propres au site naturel n'ont pas été vérifiées. Hors période, les arrêtés ne disent rien de propre aux plages ; la laisse vient du rappel de la mairie, valable sur tout le territoire. L'arrêté du 22/03/2024 abroge celui du 04/04/2023, avec la même règle.",
+  "reluLe": "2026-12-24"
+}

@@ -1,0 +1,42 @@
+{
+ "insee": "97132",
+ "nom": "Trois-Rivières",
+ "fiabilite": "verifie",
+ "verifieLe": "2026-12-24",
+ "reluLe": "2026-12-24",
+ "regles": [],
+ "zones": [
+  {
+   "nom": "Plage de Grande-Anse, zone protégée (principalement la partie sud)",
+   "plages": [
+    "w25808892"
+   ],
+   "partielle": true,
+   "regles": [
+    {
+     "statut": "interdit",
+     "condition": "à moins de 40 mètres du rivage",
+     "source": "https://www.tortues-marines-antilles.org/_files/ugd/891b35_eff8af8b8a114670a8ab14c5dd1f778a.pdf"
+    }
+   ],
+   "note": "L'arrêté vise des parcelles des sections AP et AR ; la plage est large d'une vingtaine de mètres selon l'avis de 2023."
+  }
+ ],
+ "sources": [
+  {
+   "type": "prefecture",
+   "url": "https://www.tortues-marines-antilles.org/_files/ugd/891b35_eff8af8b8a114670a8ab14c5dd1f778a.pdf",
+   "titre": "Arrêté préfectoral n° 97-677 AD/1/4 : protection du biotope de la plage de Grande-Anse (copie)",
+   "date": "1997-06-30",
+   "extrait": "Interdit : « l'introduction d'animaux domestiques à moins de 40 mètres du rivage » (art. 3)."
+  },
+  {
+   "type": "autre",
+   "url": "https://www.guadeloupe.developpement-durable.gouv.fr/IMG/pdf/avis_projet_2023apgua1sitemrae.pdf",
+   "titre": "Autorité environnementale (MRAe) de Guadeloupe : avis sur l'aménagement de Grande Anse",
+   "date": "2023",
+   "extrait": "L'arrêté de biotope du 30 juin 1997 concerne principalement la partie sud de la plage."
+  }
+ ],
+ "note": "Arrêté de protection de biotope de 1997, lu sur une copie hébergée par une association ; l'avis de l'autorité environnementale de 2023 le cite comme applicable et précise qu'il concerne principalement la partie sud de la plage. Limites de la portion non situées sur la carte ; rien trouvé pour le reste de la plage. Recherché : requête groupée Basse-Terre, puis requête dédiée (Grande Anse, site de ponte de tortues : aucune règle sur les chiens trouvée). Seconde recherche (24/12/2026) : villetroisrivieres.fr : seulement des délibérations sur les chiens errants ; rien sur les plages."
+}

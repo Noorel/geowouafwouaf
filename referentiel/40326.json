@@ -1,0 +1,67 @@
+{
+  "insee": "40326",
+  "nom": "Vielle-Saint-Girons",
+  "fiabilite": "indicatif",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [],
+  "zones": [
+    {
+      "nom": "Plage de Saint-Girons",
+      "plages": [
+        "w222347863"
+      ],
+      "regles": [
+        {
+          "statut": "autorise",
+          "source": "https://www.tourismelandes.com/idees-de-voyage/selon-vos-envies/avec-son-chien-dans-les-landes/les-plages-autorisees-aux-chiens-dans-les-landes/"
+        }
+      ]
+    },
+    {
+      "nom": "Plage de la Lette Blanche",
+      "plages": [
+        "w222348411"
+      ],
+      "regles": [
+        {
+          "statut": "autorise",
+          "source": "https://www.tourismelandes.com/idees-de-voyage/selon-vos-envies/avec-son-chien-dans-les-landes/les-plages-autorisees-aux-chiens-dans-les-landes/"
+        }
+      ]
+    },
+    {
+      "nom": "Plage d'Arnaoutchot (naturiste)",
+      "plages": [
+        "w222348088"
+      ],
+      "regles": [
+        {
+          "statut": "autorise",
+          "source": "https://www.tourismelandes.com/idees-de-voyage/selon-vos-envies/avec-son-chien-dans-les-landes/les-plages-autorisees-aux-chiens-dans-les-landes/"
+        }
+      ]
+    },
+    {
+      "nom": "Plage du Lac à Vielle",
+      "plages": [
+        "w832254103"
+      ],
+      "regles": [
+        {
+          "statut": "autorise",
+          "source": "https://www.tourismelandes.com/idees-de-voyage/selon-vos-envies/avec-son-chien-dans-les-landes/les-plages-autorisees-aux-chiens-dans-les-landes/"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "type": "office-tourisme",
+      "url": "https://www.tourismelandes.com/idees-de-voyage/selon-vos-envies/avec-son-chien-dans-les-landes/les-plages-autorisees-aux-chiens-dans-les-landes/",
+      "titre": "Tourisme Landes : les plages autorisées aux chiens",
+      "extrait": "Saint-Girons, Lette Blanche, Lac à Vielle et Arnaoutchot : chiens autorisés."
+    }
+  ],
+  "note": "La liste donne les noms seuls, sans commune, période ni laisse. Aucun texte de la mairie trouvé. Seconde lecture : plage du Lac à Vielle rattachée à « Lac de Vielle »."
+}

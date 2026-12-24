@@ -1,0 +1,40 @@
+{
+  "insee": "22278",
+  "nom": "Saint-Brieuc",
+  "fiabilite": "indicatif",
+  "verifieLe": "2026-12-24",
+  "regles": [],
+  "zones": [
+    {
+      "nom": "Plage du Valais",
+      "plages": [
+        "w425935256"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "condition": "Interdiction annoncée jusqu'au 31/12/2026 : à revérifier",
+          "source": "https://www.tourismebretagne.com/preparer-mon-sejour/bouger-visiter/toutes-les-activites/greve-du-valais-saint-brieuc-fr-1976415/"
+        }
+      ],
+      "note": "Interdiction annoncée jusqu'au 31/12/2026 : à revérifier dès janvier 2027."
+    }
+  ],
+  "sources": [
+    {
+      "type": "office-tourisme",
+      "url": "https://www.tourismebretagne.com/preparer-mon-sejour/bouger-visiter/toutes-les-activites/greve-du-valais-saint-brieuc-fr-1976415/",
+      "titre": "Tourisme Bretagne, grève du Valais",
+      "extrait": "Animaux non autorisés sur la plage jusqu'au 31 décembre 2026."
+    },
+    {
+      "type": "autre",
+      "url": "https://info.fr/saint-brieuc-plage-du-valais-baignade-interdite/",
+      "titre": "info.fr, plage du Valais",
+      "date": "2026",
+      "extrait": "Accès des animaux domestiques, chiens compris, strictement proscrit (juillet 2026)."
+    }
+  ],
+  "note": "Arrêté non lu. Plage en partie dans la réserve naturelle de la baie.",
+  "reluLe": "2026-12-24"
+}

@@ -1,0 +1,48 @@
+{
+ "insee": "83009",
+ "nom": "Bandol",
+ "fiabilite": "indicatif",
+ "verifieLe": "2026-12-24",
+ "reluLe": "2026-12-24",
+ "regles": [
+  {
+   "statut": "interdit",
+   "source": "https://www.bandoltourisme.fr/bandol/la-destination/les-plages/"
+  }
+ ],
+ "zones": [
+  {
+   "nom": "Dog Beach, Corniche Bonaparte, en contrebas du parc / stade Deferrari",
+   "plages": [
+    "w622466342"
+   ],
+   "regles": [
+    {
+     "statut": "autorise",
+     "source": "https://www.bandol.fr/mairie/la-ville/les-plages/"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "type": "mairie",
+   "url": "https://www.bandol.fr/mairie/la-ville/les-plages/",
+   "titre": "Les plages - Ville de Bandol",
+   "extrait": "Une plage est dédiée aux chiens : Dog Beach."
+  },
+  {
+   "type": "office-tourisme",
+   "url": "https://www.bandoltourisme.fr/bandol/la-destination/les-plages/",
+   "titre": "Quelles sont les plages à Bandol ?",
+   "extrait": "Chiens « interdits sur les autres plages »."
+  },
+  {
+   "type": "office-tourisme",
+   "url": "https://www.bandoltourisme.fr/equipement/dog-beach/",
+   "titre": "Dog Beach (Bandol Tourisme)",
+   "extrait": "Plage de galets réservée aux chiens, derrière le stade Deferrari, Corniche Bonaparte."
+  }
+ ],
+ "note": "Dog Beach confirmée par la mairie et située sur la carte par la position de la fiche de l'office de tourisme. L'interdiction ailleurs vient de l'office de tourisme, sans période ; arrêté non trouvé."
+}

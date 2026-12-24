@@ -1,0 +1,80 @@
+{
+  "insee": "22201",
+  "nom": "Plévenon",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [],
+  "zones": [
+    {
+      "nom": "Plage des Grèves d'en Bas",
+      "plages": [
+        "FRH0122201M022084"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "07-01",
+          "au": "08-31",
+          "de": "09:00",
+          "a": "22:00",
+          "source": "https://www.plevenon.fr/wp-content/uploads/2026/05/ARRETE-96-2026-SECURITE-ET-POLICE-DES-PLAGES.pdf"
+        },
+        {
+          "statut": "autorise",
+          "source": "https://www.plevenon.fr/wp-content/uploads/2026/05/ARRETE-96-2026-SECURITE-ET-POLICE-DES-PLAGES.pdf"
+        }
+      ]
+    },
+    {
+      "nom": "Plage de la Fosse",
+      "plages": [
+        "w27045848"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "07-01",
+          "au": "08-31",
+          "de": "09:00",
+          "a": "22:00",
+          "source": "https://www.plevenon.fr/wp-content/uploads/2026/05/ARRETE-96-2026-SECURITE-ET-POLICE-DES-PLAGES.pdf"
+        },
+        {
+          "statut": "autorise",
+          "source": "https://www.plevenon.fr/wp-content/uploads/2026/05/ARRETE-96-2026-SECURITE-ET-POLICE-DES-PLAGES.pdf"
+        }
+      ]
+    },
+    {
+      "nom": "Plage de Château Serein",
+      "plages": [
+        "w689482626"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "07-01",
+          "au": "08-31",
+          "de": "09:00",
+          "a": "22:00",
+          "source": "https://www.plevenon.fr/wp-content/uploads/2026/05/ARRETE-96-2026-SECURITE-ET-POLICE-DES-PLAGES.pdf"
+        },
+        {
+          "statut": "autorise",
+          "source": "https://www.plevenon.fr/wp-content/uploads/2026/05/ARRETE-96-2026-SECURITE-ET-POLICE-DES-PLAGES.pdf"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "type": "arrete",
+      "url": "https://www.plevenon.fr/wp-content/uploads/2026/05/ARRETE-96-2026-SECURITE-ET-POLICE-DES-PLAGES.pdf",
+      "titre": "Arrêté n° 96/2026, sécurité et police des plages",
+      "date": "2026-07-06",
+      "extrait": "Animaux interdits de 9h à 22h du 1er juillet au 31 août sur ces trois plages ; tolérés en dehors."
+    }
+  ],
+  "note": "L'arrêté ne vise que ces trois plages. Déjections à ramasser sur les plages et leurs accès."
+}

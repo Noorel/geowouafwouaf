@@ -1,0 +1,25 @@
+{
+  "insee": "29251",
+  "nom": "Saint-Jean-du-Doigt",
+  "fiabilite": "indicatif",
+  "verifieLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "interdit",
+      "du": "06-01",
+      "au": "09-30",
+      "source": "https://www.tourismebretagne.com/preparer-mon-sejour/bouger-visiter/toutes-les-activites/plage-de-plougasnou-saint-jean-du-doigt-plougasnou-fr-1981458/"
+    }
+  ],
+  "zones": [],
+  "sources": [
+    {
+      "type": "office-tourisme",
+      "url": "https://www.tourismebretagne.com/preparer-mon-sejour/bouger-visiter/toutes-les-activites/plage-de-plougasnou-saint-jean-du-doigt-plougasnou-fr-1981458/",
+      "titre": "Plage de Plougasnou - Saint-Jean-du-Doigt",
+      "extrait": "Chiens interdits du 1er juin au 30 septembre."
+    }
+  ],
+  "note": "Fiche touristique qui reprend la période de l'arrêté préfectoral du 19/01/2018 ; hors été, voir la fiche départementale. Aucun texte communal trouvé.",
+  "reluLe": "2026-12-24"
+}

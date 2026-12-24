@@ -1,0 +1,57 @@
+{
+  "insee": "14220",
+  "nom": "Deauville",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "interdit",
+      "du": "06-16",
+      "au": "08-31",
+      "de": "10:00",
+      "a": "19:00",
+      "source": "https://www.mairie-deauville.fr/ville/loisirs/plage-de-deauville?path=bien-manger&search_param=deauville%2F1"
+    },
+    {
+      "statut": "interdit",
+      "du": "05-01",
+      "au": "06-15",
+      "de": "10:00",
+      "a": "19:00",
+      "condition": "les week-ends, jours fériés et ponts seulement",
+      "source": "https://www.mairie-deauville.fr/ville/loisirs/plage-de-deauville?path=bien-manger&search_param=deauville%2F1"
+    },
+    {
+      "statut": "interdit",
+      "du": "09-01",
+      "au": "09-15",
+      "de": "10:00",
+      "a": "19:00",
+      "condition": "les week-ends, jours fériés et ponts seulement",
+      "source": "https://www.mairie-deauville.fr/ville/loisirs/plage-de-deauville?path=bien-manger&search_param=deauville%2F1"
+    },
+    {
+      "statut": "laisse",
+      "source": "https://www.mairie-deauville.fr/ville/agir-pour-la-proprete"
+    }
+  ],
+  "zones": [],
+  "sources": [
+    {
+      "type": "mairie",
+      "url": "https://www.mairie-deauville.fr/ville/loisirs/plage-de-deauville?path=bien-manger&search_param=deauville%2F1",
+      "titre": "Plage de Deauville (site de la mairie) : animaux",
+      "extrait": "16/06-31/08 : avant 10h et après 19h ; week-ends de mai-juin et début septembre aussi.",
+      "date": "2026-11-05"
+    },
+    {
+      "type": "mairie",
+      "url": "https://www.mairie-deauville.fr/ville/agir-pour-la-proprete",
+      "titre": "Agir pour la propreté dans le respect de la nature (Ville de Deauville) : les animaux domestiques",
+      "extrait": "Animaux domestiques tenus en laisse ; mêmes dates et heures sur la plage.",
+      "date": "2026-11-05"
+    }
+  ],
+  "note": "La laisse vient de la règle générale de la page « Agir pour la propreté » ; la page de la plage ne la rappelle que pour les Planches, où les chiens sont admis toute l'année. Arrêté municipal non trouvé.",
+  "reluLe": "2026-12-24"
+}

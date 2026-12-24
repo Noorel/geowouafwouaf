@@ -1,0 +1,33 @@
+{
+  "dep": "29",
+  "verifieLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "interdit",
+      "du": "06-01",
+      "au": "09-30",
+      "source": "https://www.destination-paysbigouden.com/app/uploads/otpaysbigouden/2026/09/Arrete-prefectoral-et-arretes-municipaux-Reglementation-des-chiens-sur-les-plages-02-09-2026.pdf"
+    },
+    {
+      "statut": "autorise",
+      "implicite": true,
+      "source": "https://www.destination-paysbigouden.com/app/uploads/otpaysbigouden/2026/09/Arrete-prefectoral-et-arretes-municipaux-Reglementation-des-chiens-sur-les-plages-02-09-2026.pdf"
+    }
+  ],
+  "sources": [
+    {
+      "type": "prefecture",
+      "url": "https://www.destination-paysbigouden.com/app/uploads/otpaysbigouden/2026/09/Arrete-prefectoral-et-arretes-municipaux-Reglementation-des-chiens-sur-les-plages-02-09-2026.pdf",
+      "titre": "Arrêté préfectoral n° 2018019-0003 du 19 janvier 2018 (accès des chevaux et des chiens aux plages du Finistère), copie dans la compilation du Pays bigouden",
+      "date": "2018-01-19",
+      "extrait": "l'accès des chevaux et des chiens aux plages du département du Finistère est interdit du 1er juin au 30 septembre inclus"
+    },
+    {
+      "type": "mairie",
+      "url": "https://www.saint-pabu.bzh/wp-content/uploads/arrete-prefectoral.pdf",
+      "titre": "Même arrêté n° 2018019-0003, copie publiée par la mairie de Saint-Pabu",
+      "date": "2018-01-19"
+    }
+  ],
+  "note": "Sans préjudice de dispositions plus contraignantes. Les maires peuvent déroger à titre exceptionnel par arrêté motivé précisant dates et lieux. L'article 2 abroge l'article 95-2 du règlement sanitaire départemental (12/08/1980) pour l'accès des chevaux et chiens aux plages : l'arrêté se suffit à lui-même. Aucune modification ultérieure trouvée par recherche web au 24/12/2026 (recueil des actes administratifs non consulté)."
+}

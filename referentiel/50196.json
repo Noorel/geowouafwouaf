@@ -1,0 +1,38 @@
+{
+  "insee": "50196",
+  "nom": "Gatteville-le-Phare",
+  "fiabilite": "indicatif",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "laisse",
+      "source": "https://france3-regions.franceinfo.fr/normandie/carte-les-10-meilleures-plages-normandes-pour-se-promener-avec-son-chien-3012734.html"
+    }
+  ],
+  "zones": [],
+  "sources": [
+    {
+      "type": "autre",
+      "url": "https://france3-regions.franceinfo.fr/normandie/carte-les-10-meilleures-plages-normandes-pour-se-promener-avec-son-chien-3012734.html",
+      "titre": "France 3 Normandie : plages normandes accessibles aux chiens (liste reprise de 30 millions d'amis)",
+      "date": "2024-08-02",
+      "extrait": "Plage autorisée aux chiens tenus en laisse."
+    },
+    {
+      "type": "autre",
+      "url": "https://canitourismenormandie.com/les-plages-autorisees-aux-chiens-dans-la-manche/",
+      "titre": "Canitourisme Normandie : plages de la Manche (blog, mairies appelées, vérifié en 2024)",
+      "date": "2024",
+      "extrait": "Les chiens sont acceptés tenus en laisse."
+    },
+    {
+      "type": "autre",
+      "url": "https://emmenetonchien.com/fiches/plage-chien-autorise/plage-de-lanse-de-la-masse/",
+      "titre": "Emmène ton chien : plage de l'Anse de la Masse (site participatif)",
+      "date": "2025-06-11",
+      "extrait": "Chiens possibles à condition d'être tenus en laisse."
+    }
+  ],
+  "note": "Trois sources non officielles concordantes. Aucun texte de la mairie trouvé ; l'office de tourisme du Cotentin renvoie à elle. Recherche du site de la mairie le 24/12/2026 (web, Wikidata, essais d'adresses) : aucun site officiel trouvé."
+}

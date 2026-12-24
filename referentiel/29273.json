@@ -1,0 +1,10 @@
+{
+ "insee": "29273",
+ "nom": "Santec",
+ "fiabilite": "introuvable",
+ "verifieLe": "2026-12-24",
+ "regles": [],
+ "zones": [],
+ "sources": [],
+ "note": "Cherché arrêté et pages mairie (santec.fr) : rien. L'office de tourisme de Bretagne évoque pour le Dossen des « plages horaires » non précisées. La règle départementale s'applique par défaut. Seconde recherche le 2026-12-24 : santec.fr (page plages), recherche web : la fiche Tourisme Bretagne du Dossen dit « Les chiens sont acceptés sur certaines plages horaires » sans les préciser ; horaires avant 10 h / après 19 h vus seulement sur un site non officiel, non retenus. santec.fr est un guide local et non le site de la mairie, dont le site officiel n'a pas été trouvé."
+}

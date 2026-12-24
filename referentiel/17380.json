@@ -1,0 +1,130 @@
+{
+  "insee": "17380",
+  "nom": "Saint-Palais-sur-Mer",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [],
+  "zones": [
+    {
+      "nom": "Plage du Bureau",
+      "plages": [
+        "r15906311"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "04-01",
+          "au": "09-30",
+          "source": "https://www.stpalaissurmer.fr/wp-content/uploads/2026/08/99_AR-Arrete-reglementant-activites-aquatiques-nautiques-et-terrestres-plage-du-Bureau.pdf"
+        },
+        {
+          "statut": "autorise",
+          "source": "https://www.stpalaissurmer.fr/wp-content/uploads/2026/08/99_AR-Arrete-reglementant-activites-aquatiques-nautiques-et-terrestres-plage-du-Bureau.pdf"
+        }
+      ]
+    },
+    {
+      "nom": "Plage de la Grande Côte",
+      "plages": [
+        "r2953279"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "04-01",
+          "au": "09-30",
+          "source": "https://www.stpalaissurmer.fr/wp-content/uploads/2026/08/99_AR-Reglementation-activites-aquatiques-nautiques-et-terrestres-plagesde-la-Grande-Cote-2026.pdf"
+        },
+        {
+          "statut": "autorise",
+          "source": "https://www.stpalaissurmer.fr/wp-content/uploads/2026/08/99_AR-Reglementation-activites-aquatiques-nautiques-et-terrestres-plagesde-la-Grande-Cote-2026.pdf"
+        }
+      ]
+    },
+    {
+      "nom": "Plage du Platin",
+      "plages": [
+        "w988838665"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "04-01",
+          "au": "09-30",
+          "source": "https://www.stpalaissurmer.fr/wp-content/uploads/2026/08/99_AR-Arrete-reglementant-activites-aquatiques-nautiques-et-terrestres-plage-du-Platin.pdf"
+        },
+        {
+          "statut": "autorise",
+          "source": "https://www.stpalaissurmer.fr/wp-content/uploads/2026/08/99_AR-Arrete-reglementant-activites-aquatiques-nautiques-et-terrestres-plage-du-Platin.pdf"
+        }
+      ]
+    },
+    {
+      "nom": "Plage de Nauzan (côté Saint-Palais)",
+      "plages": [],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "04-01",
+          "au": "09-30",
+          "source": "https://www.stpalaissurmer.fr/wp-content/uploads/2026/08/99_AR-Arrete-reglementant-activites-aquatiques-nautiques-et-terrestres-plage-de-Nauzan-2026.pdf"
+        },
+        {
+          "statut": "autorise",
+          "source": "https://www.stpalaissurmer.fr/wp-content/uploads/2026/08/99_AR-Arrete-reglementant-activites-aquatiques-nautiques-et-terrestres-plage-de-Nauzan-2026.pdf"
+        }
+      ]
+    },
+    {
+      "nom": "Plage du Concié",
+      "plages": [
+        "w337269762"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "condition": "période non précisée par la source : voir l'arrêté affiché à l'entrée de la plage",
+          "source": "https://www.royanatlantique.fr/plages-charente-maritime/plage-du-concie-saint-palais-sur-mer/"
+        }
+      ],
+      "note": "Source : office de tourisme ; aucun arrêté lu pour cette plage."
+    }
+  ],
+  "sources": [
+    {
+      "type": "arrete",
+      "url": "https://www.stpalaissurmer.fr/wp-content/uploads/2026/08/99_AR-Arrete-reglementant-activites-aquatiques-nautiques-et-terrestres-plage-du-Bureau.pdf",
+      "titre": "Arrêté 2026, activités sur la plage du Bureau (1.5.3)",
+      "date": "2026-06-10",
+      "extrait": "Accès aux animaux domestiques interdit du 1er avril au 30 septembre"
+    },
+    {
+      "type": "arrete",
+      "url": "https://www.stpalaissurmer.fr/wp-content/uploads/2026/08/99_AR-Arrete-reglementant-activites-aquatiques-nautiques-et-terrestres-plage-du-Platin.pdf",
+      "titre": "Arrêté 2026, activités sur la plage du Platin (1.5.3)",
+      "date": "2026-06-09",
+      "extrait": "Accès aux animaux domestiques interdit du 1er avril au 30 septembre"
+    },
+    {
+      "type": "arrete",
+      "url": "https://www.stpalaissurmer.fr/wp-content/uploads/2026/08/99_AR-Reglementation-activites-aquatiques-nautiques-et-terrestres-plagesde-la-Grande-Cote-2026.pdf",
+      "titre": "Arrêté 2026, activités sur la plage de la Grande Côte (1.5.3)",
+      "date": "2026-06-23",
+      "extrait": "Accès aux animaux domestiques interdit du 1er avril au 30 septembre"
+    },
+    {
+      "type": "arrete",
+      "url": "https://www.stpalaissurmer.fr/wp-content/uploads/2026/08/99_AR-Arrete-reglementant-activites-aquatiques-nautiques-et-terrestres-plage-de-Nauzan-2026.pdf",
+      "titre": "Arrêté 2026, activités sur la plage de Nauzan (1.5.3)",
+      "date": "2026-06-10",
+      "extrait": "Accès aux animaux domestiques interdit du 1er avril au 30 septembre"
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://www.royanatlantique.fr/plages-charente-maritime/plage-du-concie-saint-palais-sur-mer/",
+      "titre": "Royan Atlantique, Concié",
+      "extrait": "Animaux non acceptés, voir arrêté affiché"
+    }
+  ]
+}

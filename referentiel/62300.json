@@ -1,0 +1,57 @@
+{
+ "insee": "62300",
+ "nom": "Équihen-Plage",
+ "fiabilite": "indicatif",
+ "verifieLe": "2026-12-24",
+ "reluLe": "2026-12-24",
+ "regles": [],
+ "zones": [
+  {
+   "nom": "Plage principale et descente à bateaux",
+   "plages": [
+    "FRE1262300M062180"
+   ],
+   "regles": [
+    {
+     "statut": "interdit",
+     "du": "06-01",
+     "au": "09-30",
+     "source": "https://www.pas-de-calais-tourisme.com/faq/"
+    },
+    {
+     "statut": "autorise",
+     "implicite": true,
+     "source": "https://www.visitpasdecalais.com/newsroom/dog-friendly-beaches"
+    }
+   ]
+  },
+  {
+   "nom": "À droite du poste de secours, hors zone de baignade et de surveillance",
+   "plages": [
+    "FRE1262300M062180"
+   ],
+   "partielle": true,
+   "regles": [
+    {
+     "statut": "autorise",
+     "source": "https://www.pas-de-calais-tourisme.com/faq/"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "type": "office-tourisme",
+   "url": "https://www.pas-de-calais-tourisme.com/faq/",
+   "titre": "FAQ Pas-de-Calais Tourisme",
+   "extrait": "Interdits du 1er juin au 30 septembre sur la plage principale."
+  },
+  {
+   "type": "office-tourisme",
+   "url": "https://www.visitpasdecalais.com/newsroom/dog-friendly-beaches",
+   "titre": "Dog friendly beaches on the Opal Coast (Pas-de-Calais Tourisme)",
+   "extrait": "Main beach and boat ramp closed from 1 June to 30 September ; open again from October"
+  }
+ ],
+ "note": "Source secondaire seulement, aucun arrêté municipal trouvé. Aucun texte lu n'impose la laisse pour cette commune, mais Pas-de-Calais Tourisme demande de tenir son chien en laisse sur toutes les plages."
+}

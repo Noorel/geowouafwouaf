@@ -1,0 +1,65 @@
+{
+  "insee": "59107",
+  "nom": "Bray-Dunes",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "laisse",
+      "source": "https://www.bray-dunes.fr/wp-content/uploads/2025/04/MAG-29.pdf"
+    }
+  ],
+  "zones": [
+    {
+      "nom": "Plage le long de la digue (toute sa longueur)",
+      "plages": [
+        "r10626833"
+      ],
+      "partielle": true,
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "04-01",
+          "au": "10-31",
+          "de": "09:00",
+          "a": "20:00",
+          "condition": "seulement pendant les vacances scolaires, les mercredis et les week-ends ; sinon en laisse",
+          "source": "https://www.bray-dunes.fr/wp-content/uploads/2025/04/MAG-29.pdf"
+        },
+        {
+          "statut": "laisse",
+          "source": "https://www.bray-dunes.fr/wp-content/uploads/2025/04/MAG-29.pdf"
+        }
+      ],
+      "entre": [
+        [
+          2.50661,
+          51.07758
+        ],
+        [
+          2.5246,
+          51.08297
+        ]
+      ],
+      "repere": "D'un bout à l'autre du mur de la digue de mer (IGN)"
+    }
+  ],
+  "sources": [
+    {
+      "type": "mairie",
+      "url": "https://www.bray-dunes.fr/wp-content/uploads/2025/04/MAG-29.pdf",
+      "titre": "BD Mag n° 29, bulletin municipal",
+      "date": "2025-03",
+      "extrait": "Interdit du 01/04 au 31/10, vacances, mercredis, week-ends, 9h-20h, le long de la digue."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://www.dunkerque-tourisme.fr/app/uploads/dunkerque/2022/11/SPIRIT_OF_DUNKERQUE_CARTE_LITTORAL_CHIENS.pdf",
+      "titre": "Plages et espaces accessibles aux chiens (Dunkerque Tourisme)",
+      "date": "2022-11",
+      "extrait": "Interdiction 1/04-30/09, 9h-20h, mercredis, week-ends, vacances ; extrémités autorisées en laisse."
+    }
+  ],
+  "note": "La carte de l'office de tourisme (2022) arrête la période au 30/09 : le bulletin municipal, plus récent, est retenu. Dune Marchand interdite aux animaux, dune du Perroquet en laisse."
+}

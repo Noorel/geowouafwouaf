@@ -1,0 +1,33 @@
+{
+  "insee": "2B050",
+  "nom": "Calvi",
+  "fiabilite": "indicatif",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [],
+  "zones": [
+    {
+      "nom": "Plage de Calvi (la Pinède)",
+      "plages": [
+        "w40323298",
+        "w622379633"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "source": "https://balagne-corsica.com/decouvrir-la-balagne/mer-et-plages/calvi-cote-plage/"
+        }
+      ],
+      "note": "Aucune période ni horaire indiqués par la source ; arrêté municipal non lu. La grande plage est d'un seul tenant : le tronçon « Le Blockos », contigu à la Pinède côté ville, a été ajouté à la relecture."
+    }
+  ],
+  "sources": [
+    {
+      "type": "office-tourisme",
+      "url": "https://balagne-corsica.com/decouvrir-la-balagne/mer-et-plages/calvi-cote-plage/",
+      "titre": "Calvi côté plage (office de tourisme, page non datée)",
+      "extrait": "Les animaux, même en laisse, sont interdits sur la plage."
+    }
+  ],
+  "note": "La source ne vise que la grande plage de Calvi. Rien trouvé pour l'Alga, la Revellata, le Roncu et les autres criques ; aucun arrêté trouvé sur le site de la ville."
+}

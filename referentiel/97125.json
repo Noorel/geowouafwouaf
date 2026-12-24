@@ -1,0 +1,135 @@
+{
+  "insee": "97125",
+  "nom": "Saint-François",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [],
+  "zones": [
+    {
+      "nom": "Anse à la Gourde",
+      "plages": [
+        "w54701115"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "source": "https://www.villesaintfrancois.fr/IMG/pdf/2025-04_arrete_municipal_portant_interdiction_de_camping_sur_certaines_plages_de_saint-franc_ois.pdf"
+        }
+      ]
+    },
+    {
+      "nom": "Anse Tarare",
+      "plages": [
+        "w54705301"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "source": "https://www.villesaintfrancois.fr/IMG/pdf/2025-04_arrete_municipal_portant_interdiction_de_camping_sur_certaines_plages_de_saint-franc_ois.pdf"
+        }
+      ]
+    },
+    {
+      "nom": "Anse des Salines",
+      "plages": [
+        "w54719626"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "source": "https://www.villesaintfrancois.fr/IMG/pdf/2025-04_arrete_municipal_portant_interdiction_de_camping_sur_certaines_plages_de_saint-franc_ois.pdf"
+        }
+      ]
+    },
+    {
+      "nom": "Anse des Châteaux",
+      "plages": [
+        "r18380502"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "source": "https://www.villesaintfrancois.fr/IMG/pdf/2025-04_arrete_municipal_portant_interdiction_de_camping_sur_certaines_plages_de_saint-franc_ois.pdf"
+        }
+      ]
+    },
+    {
+      "nom": "Pointe à Cabrits",
+      "plages": [],
+      "regles": [
+        {
+          "statut": "interdit",
+          "source": "https://www.villesaintfrancois.fr/IMG/pdf/2025-04_arrete_municipal_portant_interdiction_de_camping_sur_certaines_plages_de_saint-franc_ois.pdf"
+        }
+      ]
+    },
+    {
+      "nom": "La Petite Gourde",
+      "plages": [],
+      "regles": [
+        {
+          "statut": "interdit",
+          "source": "https://www.villesaintfrancois.fr/IMG/pdf/2025-04_arrete_municipal_portant_interdiction_de_camping_sur_certaines_plages_de_saint-franc_ois.pdf"
+        }
+      ]
+    },
+    {
+      "nom": "Anse à Plumes",
+      "plages": [],
+      "regles": [
+        {
+          "statut": "interdit",
+          "source": "https://www.villesaintfrancois.fr/IMG/pdf/2025-04_arrete_municipal_portant_interdiction_de_camping_sur_certaines_plages_de_saint-franc_ois.pdf"
+        }
+      ]
+    },
+    {
+      "nom": "Anse Degrat",
+      "plages": [],
+      "regles": [
+        {
+          "statut": "interdit",
+          "source": "https://www.villesaintfrancois.fr/IMG/pdf/2025-04_arrete_municipal_portant_interdiction_de_camping_sur_certaines_plages_de_saint-franc_ois.pdf"
+        }
+      ]
+    },
+    {
+      "nom": "Petite Anse Kahouanne",
+      "plages": [],
+      "regles": [
+        {
+          "statut": "interdit",
+          "source": "https://www.villesaintfrancois.fr/IMG/pdf/2025-04_arrete_municipal_portant_interdiction_de_camping_sur_certaines_plages_de_saint-franc_ois.pdf"
+        }
+      ]
+    },
+    {
+      "nom": "Zone naturelle de la Pointe des Châteaux (parcelles AS 1-11 et AR 1-20)",
+      "plages": [],
+      "regles": [
+        {
+          "statut": "interdit",
+          "source": "https://www.villesaintfrancois.fr/explorer/documents-administratifs/arretes-municipaux/article/arrete-reglementation-sur-la-zone-naturelle-de-la-pointe-des-chateaux"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "type": "arrete",
+      "url": "https://www.villesaintfrancois.fr/IMG/pdf/2025-04_arrete_municipal_portant_interdiction_de_camping_sur_certaines_plages_de_saint-franc_ois.pdf",
+      "titre": "Arrêté AM/DGS/2025-04/220 : camping et chiens, plages de la Pointe des Châteaux",
+      "date": "2025-04-02",
+      "extrait": "« Les chiens même tenus en laisse sont interdits, tout au long de l'année »"
+    },
+    {
+      "type": "arrete",
+      "url": "https://www.villesaintfrancois.fr/explorer/documents-administratifs/arretes-municipaux/article/arrete-reglementation-sur-la-zone-naturelle-de-la-pointe-des-chateaux",
+      "titre": "Arrêté permanent AM/DGS/2022-07/230 : zone naturelle de la Pointe des Châteaux",
+      "date": "2022-07-11",
+      "extrait": "« Les chiens et les chats sont interdits, même tenus en laisse, sur la zone »"
+    }
+  ],
+  "note": "Les deux textes ne visent que la Pointe des Châteaux. L'article 3 de 2025 renvoie aux « parcelles mentionnées à l'article 1 » : il n'a pas été étendu aux Raisins Clairs, cités au même article comme « zones » interdites au camping. Rien trouvé sur les chiens pour les autres plages de la commune."
+}

@@ -1,0 +1,126 @@
+{
+ "insee": "13022",
+ "nom": "Cassis",
+ "fiabilite": "verifie",
+ "verifieLe": "2026-12-24",
+ "regles": [
+  {
+   "statut": "interdit",
+   "condition": "En période estivale (dates non précisées)",
+   "source": "https://www.cassis.fr/gerer-mon-quotidien/environnement-et-nature/lieux-de-baignades"
+  }
+ ],
+ "zones": [
+  {
+   "nom": "Plage du Bestouan",
+   "plages": [
+    "w42413292"
+   ],
+   "regles": [
+    {
+     "statut": "interdit",
+     "du": "05-01",
+     "au": "09-30",
+     "source": "https://www.cassis.fr/sites/default/files/2024-05/Saison-Estivale.pdf"
+    },
+    {
+     "statut": "autorise",
+     "implicite": true,
+     "source": "https://www.cassis.fr/sites/default/files/2024-05/Saison-Estivale.pdf"
+    }
+   ],
+   "note": "L'arrêté vise la zone surveillée de la plage, « de mai à fin septembre » ; la fiche de baignade 2025 étend l'interdiction à toute la plage en période estivale."
+  },
+  {
+   "nom": "Plage de la Grande Mer",
+   "plages": [
+    "w42413294"
+   ],
+   "regles": [
+    {
+     "statut": "interdit",
+     "du": "05-01",
+     "au": "09-30",
+     "source": "https://www.cassis.fr/sites/default/files/2024-05/Saison-Estivale.pdf"
+    },
+    {
+     "statut": "autorise",
+     "implicite": true,
+     "source": "https://www.cassis.fr/sites/default/files/2024-05/Saison-Estivale.pdf"
+    }
+   ],
+   "note": "L'arrêté vise la zone surveillée de la plage, « de mai à fin septembre » ; la fiche de baignade 2025 étend l'interdiction à toute la plage en période estivale."
+  },
+  {
+   "nom": "Plage de l'Arène",
+   "plages": [
+    "w1482190994"
+   ],
+   "regles": [
+    {
+     "statut": "interdit",
+     "condition": "En période estivale (dates non précisées)",
+     "source": "https://cassis.fr/sites/default/files/2025-03/Ar%C3%A8ne%202025.pdf"
+    }
+   ]
+  },
+  {
+   "nom": "Plage du Corton",
+   "plages": [
+    "w172067427"
+   ],
+   "regles": [
+    {
+     "statut": "interdit",
+     "condition": "En période estivale (dates non précisées)",
+     "source": "https://www.cassis.fr/sites/default/files/2025-03/Corton%202025.pdf"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "type": "arrete",
+   "url": "https://www.cassis.fr/sites/default/files/2024-05/Saison-Estivale.pdf",
+   "titre": "Arrêté n° 1347.2022, réglementation sur le littoral communal (art. 4)",
+   "date": "2022-07-20",
+   "extrait": "De mai à fin septembre, zones surveillées Grande Mer et Bestouan : animaux interdits, même en laisse."
+  },
+  {
+   "type": "mairie",
+   "url": "https://www.cassis.fr/gerer-mon-quotidien/environnement-et-nature/lieux-de-baignades",
+   "titre": "Lieux de baignades (Ville de Cassis), rubrique « Saison estivale »",
+   "extrait": "Animaux interdits sur les plages, même tenus en laisse."
+  },
+  {
+   "type": "mairie",
+   "url": "https://www.cassis.fr/sites/default/files/2025-03/Bestouan%202025-2.pdf",
+   "titre": "Fiche baignade Bestouan 2025",
+   "date": "2025-03",
+   "extrait": "Plage interdite aux animaux en période estivale."
+  },
+  {
+   "type": "mairie",
+   "url": "https://www.cassis.fr/sites/default/files/2025-03/Grande%20Mer%202025-2.pdf",
+   "titre": "Fiche baignade Grande Mer 2025",
+   "date": "2025-03",
+   "extrait": "Plage interdite aux animaux en période estivale."
+  },
+  {
+   "type": "mairie",
+   "url": "https://cassis.fr/sites/default/files/2025-03/Ar%C3%A8ne%202025.pdf",
+   "titre": "Fiche baignade Arène 2025",
+   "date": "2025-03",
+   "extrait": "Plage interdite aux animaux en période estivale."
+  },
+  {
+   "type": "mairie",
+   "url": "https://www.cassis.fr/sites/default/files/2025-03/Corton%202025.pdf",
+   "titre": "Fiche baignade Corton 2025",
+   "date": "2025-03",
+   "extrait": "Plage interdite aux animaux en période estivale."
+  }
+ ],
+ "note": "Dates fixées par l'arrêté pour la Grande Mer et le Bestouan seulement. Pour l'Arène, le Corton et les autres plages, la Ville écrit « en période estivale » ou « saison estivale » sans dates : statut marqué variable. Les fiches de baignade sont publiées par la Ville : retenues comme source de mairie.",
+ "reluLe": "2026-12-24"
+}

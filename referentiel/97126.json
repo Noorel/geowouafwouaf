@@ -1,0 +1,23 @@
+{
+  "insee": "97126",
+  "nom": "Saint-Louis",
+  "fiabilite": "indicatif",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "interdit",
+      "source": "https://www.ot-mariegalante.com/les-plages"
+    }
+  ],
+  "zones": [],
+  "sources": [
+    {
+      "type": "office-tourisme",
+      "url": "https://www.ot-mariegalante.com/les-plages",
+      "titre": "Office de tourisme de Marie-Galante : Les plages",
+      "extrait": "« L'accès aux plages est interdit aux animaux. »"
+    }
+  ],
+  "note": "Interdiction générale énoncée par l'office de tourisme pour les plages de Marie-Galante (il cite notamment Saint-Louis, Moustique, Anse Canot, Vieux-Fort, Anse Bambou), sans arrêté, date ni période. Aucun arrêté municipal trouvé. Recherché : requête groupée Marie-Galante et requête sur l'office de tourisme de l'île. Recherche du site de la mairie (24/12/2026) : saintlouis-mg.fr (domaine du courriel de la mairie) présente un certificat invalide : non lu. Aucun arrêté municipal trouvé."
+}

@@ -1,0 +1,61 @@
+{
+  "insee": "83042",
+  "nom": "Cogolin",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [],
+  "zones": [
+    {
+      "nom": "Plage des Marines",
+      "plages": [
+        "w95565061"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "06-15",
+          "au": "10-15",
+          "de": "01:00",
+          "a": "19:00",
+          "source": "https://www.cogolin.fr/wp-content/uploads/2026/07/Reglement-de-la-plage-des-Marines-de-Cogolin-Saison-2026.pdf"
+        },
+        {
+          "statut": "laisse",
+          "du": "06-15",
+          "au": "10-15",
+          "source": "https://www.cogolin.fr/wp-content/uploads/2026/07/Reglement-de-la-plage-des-Marines-de-Cogolin-Saison-2026.pdf"
+        },
+        {
+          "statut": "autorise",
+          "source": "https://www.ramatuelle-tourisme.com/wp-content/uploads/2025/04/Dog-friendly-2025.pdf"
+        }
+      ],
+      "note": "En saison, chiens interdits à toute heure dans la zone réservée à la baignade ; chiens de garde et de défense (2e catégorie) exclus du créneau de 19 h à 1 h. Divagation interdite sur toute la plage."
+    }
+  ],
+  "sources": [
+    {
+      "type": "arrete",
+      "url": "https://www.cogolin.fr/wp-content/uploads/2026/07/Reglement-de-la-plage-des-Marines-de-Cogolin-Saison-2026.pdf",
+      "titre": "Arrêté n° 2026/634, plage des Marines, saison 2026 (art. 6)",
+      "date": "2026-04-28",
+      "extrait": "Du 15 juin au 15 octobre : interdits de 1 h à 19 h, en laisse de 19 h à 1 h."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://www.ramatuelle-tourisme.com/wp-content/uploads/2025/04/Dog-friendly-2025.pdf",
+      "titre": "Ramatuelle, destination dog friendly (office de tourisme)",
+      "date": "2025",
+      "extrait": "Plage des Marines : en laisse de 19 h à 1 h ; hors saison, accessible toute la journée."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://cotedazurfrance.fr/offres/plage-des-marines-de-cogolin-cogolin-fr-3008266/",
+      "titre": "Plage des Marines de Cogolin (Côte d'Azur France)",
+      "date": "2026-02-03",
+      "extrait": "Chiens tolérés en laisse de 19 h à 1 h."
+    }
+  ],
+  "note": "Arrêté propre à la saison 2026 : dates à revérifier en 2027. Hors saison, l'accès toute la journée vient du dépliant touristique de 2025. Rien de lu pour la Plage Sud."
+}

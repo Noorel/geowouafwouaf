@@ -1,0 +1,37 @@
+{
+  "insee": "22363",
+  "nom": "Trélévern",
+  "fiabilite": "indicatif",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [],
+  "zones": [
+    {
+      "nom": "Plage de Keriec",
+      "plages": [
+        "w246651821"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "06-15",
+          "au": "09-15",
+          "source": "https://www.cotesdarmor.com/fr/fiche/equipements-de-loisirs/plage-de-keriec-trelevern_TFOLOIBRE022V547GA9/"
+        },
+        {
+          "statut": "laisse",
+          "source": "https://www.cotesdarmor.com/fr/fiche/equipements-de-loisirs/plage-de-keriec-trelevern_TFOLOIBRE022V547GA9/"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "type": "office-tourisme",
+      "url": "https://www.cotesdarmor.com/fr/fiche/equipements-de-loisirs/plage-de-keriec-trelevern_TFOLOIBRE022V547GA9/",
+      "titre": "Côtes d'Armor Tourisme, plage de Keriec",
+      "extrait": "En laisse du 16 septembre au 14 juin ; interdits du 15 juin au 15 septembre."
+    }
+  ],
+  "note": "Arrêté municipal non trouvé ; aucune règle fiable pour les autres plages. Les profils de baignade 2023 de la mairie affichent un pictogramme animaux barré à Keriec, Port l'Épine et Porz Garo, sans dates."
+}

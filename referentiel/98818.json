@@ -1,0 +1,163 @@
+{
+  "insee": "98818",
+  "nom": "Nouméa",
+  "fiabilite": "indicatif",
+  "verifieLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "interdit",
+      "source": "https://la1ere.franceinfo.fr/nouvellecaledonie/plage-de-magenta-cohabitation-difficile-entre-les-chiens-et-les-promeneurs-1016401.html"
+    }
+  ],
+  "zones": [
+    {
+      "nom": "Plage de Magenta",
+      "plages": [
+        "w72894206"
+      ],
+      "regles": [
+        {
+          "statut": "laisse",
+          "source": "https://www.nouvellecaledonie.travel/offres/magenta-plage-noumea-fr-5771732/"
+        }
+      ],
+      "note": "Chiens acceptés en laisse selon l'office de tourisme, déjections à ramasser. La 1ère (2021) parle d'une tolérance de la mairie, les plages de Nouméa étant interdites en principe."
+    },
+    {
+      "nom": "Aire de gestion durable de la Pointe Kuendu",
+      "plages": [
+        "w70372828",
+        "w114895412",
+        "w114895473",
+        "w114895484",
+        "w114895422"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "source": "https://policy.asiapacificenergy.org/sites/default/files/Southern%20Province%20Environmental%20Code%20(2019%20Ed.)(FR).pdf"
+        }
+      ],
+      "partielle": true,
+      "note": "Limite à la laisse des plus hautes mers. Plage du CHS : seule l'extrémité ouest est dans l'aire, jusqu'au point C du code."
+    },
+    {
+      "nom": "Aire de gestion durable de l'îlot Canard",
+      "plages": [
+        "w754863200"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "source": "https://policy.asiapacificenergy.org/sites/default/files/Southern%20Province%20Environmental%20Code%20(2019%20Ed.)(FR).pdf"
+        }
+      ],
+      "note": "La limite touche aussi le rivage face à l'îlot : voir la zone suivante."
+    },
+    {
+      "nom": "Aire de gestion durable de l'îlot Canard : rivage face à l'îlot (jusqu'à la ligne des plus hautes mers)",
+      "plages": [
+        "w220799499",
+        "w220799498",
+        "w115698193"
+      ],
+      "partielle": true,
+      "regles": [
+        {
+          "statut": "interdit",
+          "source": "https://policy.asiapacificenergy.org/sites/default/files/Southern%20Province%20Environmental%20Code%20(2019%20Ed.)(FR).pdf"
+        }
+      ],
+      "note": "Entre les points D et E du code, sur environ 580 m."
+    },
+    {
+      "nom": "Aire de gestion durable de l'îlot Maître",
+      "plages": [
+        "w759851836"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "source": "https://policy.asiapacificenergy.org/sites/default/files/Southern%20Province%20Environmental%20Code%20(2019%20Ed.)(FR).pdf"
+        }
+      ]
+    },
+    {
+      "nom": "Réserve naturelle de l'îlot Larégnère",
+      "plages": [
+        "r19340924"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "source": "https://policy.asiapacificenergy.org/sites/default/files/Southern%20Province%20Environmental%20Code%20(2019%20Ed.)(FR).pdf"
+        }
+      ]
+    },
+    {
+      "nom": "Réserve naturelle de l'îlot Signal",
+      "plages": [
+        "r19340206"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "source": "https://policy.asiapacificenergy.org/sites/default/files/Southern%20Province%20Environmental%20Code%20(2019%20Ed.)(FR).pdf"
+        }
+      ]
+    },
+    {
+      "nom": "Aire de gestion durable de l'îlot Amédée (parties émergées et rayon de 200 m)",
+      "plages": [],
+      "regles": [
+        {
+          "statut": "interdit",
+          "source": "https://policy.asiapacificenergy.org/sites/default/files/Southern%20Province%20Environmental%20Code%20(2019%20Ed.)(FR).pdf"
+        }
+      ]
+    },
+    {
+      "nom": "Réserve naturelle intégrale saisonnière de l'îlot Goéland",
+      "plages": [],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "10-01",
+          "au": "03-31",
+          "source": "https://policy.asiapacificenergy.org/sites/default/files/Southern%20Province%20Environmental%20Code%20(2019%20Ed.)(FR).pdf"
+        }
+      ],
+      "note": "Période modifiable par arrêté provincial. Hors période, le code ne dit rien de cet îlot."
+    }
+  ],
+  "sources": [
+    {
+      "type": "autre",
+      "url": "https://la1ere.franceinfo.fr/nouvellecaledonie/plage-de-magenta-cohabitation-difficile-entre-les-chiens-et-les-promeneurs-1016401.html",
+      "titre": "La 1ère : Plage de Magenta, cohabitation difficile",
+      "date": "2021-05-24",
+      "extrait": "« les chiens sont bien interdits sur les plages de Nouméa » ; tolérance à Magenta, en laisse."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://www.nouvellecaledonie.travel/offres/magenta-plage-noumea-fr-5771732/",
+      "titre": "Nouvelle-Calédonie Tourisme : Magenta plage (Nouméa)",
+      "extrait": "Animaux acceptés en laisse uniquement.",
+      "date": "2026-12-18"
+    },
+    {
+      "type": "autre",
+      "url": "https://policy.asiapacificenergy.org/sites/default/files/Southern%20Province%20Environmental%20Code%20(2019%20Ed.)(FR).pdf",
+      "titre": "Code de l'environnement de la province Sud (édition 2019, copie tierce)",
+      "date": "2019",
+      "extrait": "Art. 211-11 (réserve naturelle) : toute introduction d'espèces, « notamment les chiens », interdite. Art. 211-13 (aire de gestion durable) : interdit de faire circuler toute espèce animale domestique. Art. 211-9 (réserve intégrale) : même interdiction."
+    },
+    {
+      "type": "mairie",
+      "url": "https://www.noumea.nc/sites/default/files/noumea-pratique/demarches/dcpr-reglement-interieur-place-cocotiers_0.pdf",
+      "titre": "Ville de Nouméa : règlement intérieur de la place des Cocotiers",
+      "extrait": "Cite l'arrêté n° 2020/1941 du 21/07/2020 (squares, promenades, plages…) : interdit « de promener les chiens sans laisse »."
+    }
+  ],
+  "note": "Interdiction générale à confirmer en mairie : elle vient de la presse (La 1ère, mai 2021, avec la police municipale). Un règlement de la Ville cite l'arrêté n° 2020/1941, qui couvre aussi les plages, et n'y rappelle que la laisse. Ni cet arrêté ni le n° 2007/1621, cité par une recherche, n'ont pu être lus. Limites des aires protégées tirées de l'édition 2019 du code (copie tierce)."
+}

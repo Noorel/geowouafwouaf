@@ -1,0 +1,66 @@
+{
+  "insee": "66016",
+  "nom": "Banyuls-sur-Mer",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "interdit",
+      "source": "https://www.banyuls-sur-mer.com/app/uploads/banyuls-sur-mer/2026/06/40_AP_2026-Autorisation-dacces-des-chiens-sur-la-plage-situee-derriere-lEspace-Mediterranee.pdf"
+    }
+  ],
+  "zones": [
+    {
+      "nom": "Plage située derrière l'Espace Méditerranée (panneau « Plage canine »)",
+      "plages": [],
+      "partielle": true,
+      "regles": [
+        {
+          "statut": "laisse",
+          "source": "https://www.banyuls-sur-mer.com/app/uploads/banyuls-sur-mer/2026/06/40_AP_2026-Autorisation-dacces-des-chiens-sur-la-plage-situee-derriere-lEspace-Mediterranee.pdf"
+        }
+      ],
+      "note": "Zone délimitée sur le plan de l'arrêté ; ne s'étend pas à la plage centrale."
+    },
+    {
+      "nom": "Plages des Grandes Elmes (Sana), des Petites Elmes (Elmes), du Fontaulé (Centrale) et du Troc Pinell",
+      "plages": [
+        "w104803382",
+        "w67026585",
+        "r2151651",
+        "w552401182"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "source": "https://www.banyuls-sur-mer.com/app/uploads/banyuls-sur-mer/2024/08/12_AP_2024-Reglementation-de-lacces-des-chiens-aux-plages.pdf"
+        }
+      ],
+      "note": "Même tenus en laisse, toute l'année. Le lieu-dit Les Arcades est inclus."
+    }
+  ],
+  "sources": [
+    {
+      "type": "arrete",
+      "url": "https://www.banyuls-sur-mer.com/app/uploads/banyuls-sur-mer/2026/06/40_AP_2026-Autorisation-dacces-des-chiens-sur-la-plage-situee-derriere-lEspace-Mediterranee.pdf",
+      "titre": "Arrêté 40/AP/2026, accès des chiens derrière l'Espace Méditerranée",
+      "date": "2026-06-04",
+      "extrait": "Chiens interdits sur l'ensemble des plages ; autorisés en laisse derrière l'Espace Méditerranée."
+    },
+    {
+      "type": "arrete",
+      "url": "https://www.banyuls-sur-mer.com/app/uploads/banyuls-sur-mer/2024/08/12_AP_2024-Reglementation-de-lacces-des-chiens-aux-plages.pdf",
+      "titre": "Arrêté 12/AP/2024, accès des chiens aux plages",
+      "date": "2024-07-30",
+      "extrait": "Interdits, même en laisse, sur quatre plages « durant toute l'année »."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://www.tourisme-pyrenees-mediterranee.com/vacances-avec-son-chien/",
+      "titre": "Vacances avec son chien, Office de tourisme Pyrénées Méditerranée",
+      "extrait": "La mairie autorise, par dérogation, les chiens sur une zone derrière l'Espace Méditerranée."
+    }
+  ],
+  "note": "L'arrêté de 2026 rattache l'interdiction générale à l'arrêté 06/D/2018, dont l'intitulé porte sur les gobelets jetables : référence sans doute erronée. Celui de 2024 nomme quatre plages."
+}

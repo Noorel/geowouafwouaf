@@ -1,0 +1,32 @@
+{
+ "insee": "80713",
+ "nom": "Saint-Quentin-en-Tourmont",
+ "fiabilite": "verifie",
+ "verifieLe": "2026-12-24",
+ "reluLe": "2026-12-24",
+ "regles": [],
+ "zones": [
+  {
+   "nom": "Réserve naturelle de la baie de Somme (parcelles classées et domaine public maritime délimité par le décret)",
+   "plages": [],
+   "partielle": true,
+   "regles": [
+    {
+     "statut": "interdit",
+     "source": "https://aida.ineris.fr/node/34643/printable/pdf"
+    }
+   ],
+   "note": "Limite nord : de la nouvelle pointe de Saint-Quentin à la laisse de basse mer. Il n'est pas établi que la plage du Domaine de Marquenterre soit dans ce périmètre."
+  }
+ ],
+ "sources": [
+  {
+   "type": "arrete",
+   "url": "https://aida.ineris.fr/node/34643/printable/pdf",
+   "titre": "Décret n° 94-231 du 21 mars 1994, réserve naturelle de la baie de Somme (art. 1 et 18)",
+   "date": "1994-03-21",
+   "extrait": "« Il est interdit d'introduire dans la réserve des chiens » (sauf missions de police, secours)."
+  }
+ ],
+ "note": "Ne vaut que dans la réserve naturelle, pas pour toute la commune. Texte lu sur AIDA (seule la version du Journal officiel fait foi). Aucun arrêté municipal trouvé (saint-quentin-en-tourmont.com exploré). Exploration automatique partielle (220 pages et 30 PDF au plus par site, PDF scannés non lus)."
+}

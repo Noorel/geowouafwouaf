@@ -1,0 +1,29 @@
+{
+  "insee": "29176",
+  "nom": "Plonévez-Porzay",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "interdit",
+      "du": "06-01",
+      "au": "09-30",
+      "source": "https://www.plonevez-porzay.bzh/protection-du-littoral-et-plages-propres/"
+    },
+    {
+      "statut": "autorise",
+      "implicite": true,
+      "source": "https://www.plonevez-porzay.bzh/protection-du-littoral-et-plages-propres/"
+    }
+  ],
+  "zones": [],
+  "sources": [
+    {
+      "type": "mairie",
+      "url": "https://www.plonevez-porzay.bzh/protection-du-littoral-et-plages-propres/",
+      "titre": "Commune de Plonévez-Porzay, Littoral et plages",
+      "extrait": "Interdiction d'accès limitée à la période du 1er juin au 30 septembre."
+    }
+  ]
+}

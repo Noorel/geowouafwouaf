@@ -1,0 +1,30 @@
+{
+ "insee": "2B010",
+ "nom": "Algajola",
+ "fiabilite": "indicatif",
+ "verifieLe": "2026-12-24",
+ "reluLe": "2026-12-24",
+ "regles": [],
+ "zones": [
+  {
+   "nom": "Plage d'Algajola - Aregno",
+   "plages": [],
+   "regles": [
+    {
+     "statut": "laisse",
+     "source": "https://balagne-corsica.com/decouvrir-la-balagne/mer-et-plages/algajola-cote-plage/"
+    }
+   ],
+   "note": "Aucune période ni horaire indiqués par la source ; arrêté municipal non lu. Sur la carte, cette plage est rattachée à Aregno ; les deux petites plages sans nom d'Algajola ne sont pas identifiables avec certitude (rattachement retiré à la relecture)."
+  }
+ ],
+ "sources": [
+  {
+   "type": "office-tourisme",
+   "url": "https://balagne-corsica.com/decouvrir-la-balagne/mer-et-plages/algajola-cote-plage/",
+   "titre": "Algajola côté plage (office de tourisme, page non datée)",
+   "extrait": "Les animaux en laisse sont tolérés sur la plage."
+  }
+ ],
+ "note": "Recherche du site de la mairie (24/12/2026) : sites officiels mairie-algajola.corsica et mairie-algajola.com lus en partie : page des arrêtés sans document, rien sur les chiens."
+}

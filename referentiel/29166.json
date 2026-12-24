@@ -1,0 +1,31 @@
+{
+ "insee": "29166",
+ "nom": "Ploéven",
+ "fiabilite": "verifie",
+ "verifieLe": "2026-12-24",
+ "reluLe": "2026-12-24",
+ "regles": [
+  {
+   "statut": "interdit",
+   "du": "06-01",
+   "au": "09-30",
+   "source": "https://ploeven.bzh/wp-content/uploads/sites/254/2022/12/PETIT-BULLETIN-SEPTEMBRE-2026.pdf"
+  },
+  {
+   "statut": "autorise",
+   "implicite": true,
+   "source": "https://ploeven.bzh/wp-content/uploads/sites/254/2022/12/PETIT-BULLETIN-SEPTEMBRE-2026.pdf"
+  }
+ ],
+ "zones": [],
+ "sources": [
+  {
+   "type": "mairie",
+   "url": "https://ploeven.bzh/wp-content/uploads/sites/254/2022/12/PETIT-BULLETIN-SEPTEMBRE-2026.pdf",
+   "titre": "Petit bulletin de Ploéven, septembre 2026",
+   "date": "2026-09",
+   "extrait": "les chiens (même tenus en laisse) et les chevaux sont interdits [...] du 1er juin au 30 septembre"
+  }
+ ],
+ "note": "Rappel par la commune de l'arrêté préfectoral de 2018, pour l'ensemble du littoral. Rien sur la période hors saison."
+}

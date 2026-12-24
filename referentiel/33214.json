@@ -1,0 +1,153 @@
+{
+  "insee": "33214",
+  "nom": "Lacanau",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "laisse",
+      "source": "https://www.lacanau.fr/wp-content/uploads/2020/12/arrete-chiens-avec-plans-1.pdf"
+    }
+  ],
+  "zones": [
+    {
+      "nom": "Plages océanes entre la limite nord du poste Nord et la limite sud du poste Super Sud",
+      "plages": [
+        "FRI1233214M033048",
+        "w373864007",
+        "w373825572",
+        "w697650793",
+        "w697650794"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "05-01",
+          "au": "09-30",
+          "source": "https://www.lacanau.fr/wp-content/uploads/2020/12/arrete-chiens-avec-plans-1.pdf"
+        },
+        {
+          "statut": "laisse",
+          "source": "https://www.lacanau.fr/wp-content/uploads/2020/12/arrete-chiens-avec-plans-1.pdf"
+        }
+      ]
+    },
+    {
+      "nom": "Plage ensablée du Moutchic",
+      "plages": [
+        "w62061700"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "04-01",
+          "au": "11-30",
+          "source": "https://www.lacanau.fr/wp-content/uploads/2020/12/arrete-chiens-avec-plans-1.pdf"
+        },
+        {
+          "statut": "laisse",
+          "source": "https://www.lacanau.fr/wp-content/uploads/2020/12/arrete-chiens-avec-plans-1.pdf"
+        }
+      ]
+    },
+    {
+      "nom": "Plage de la Grande Escoure",
+      "plages": [
+        "w341061425"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "04-01",
+          "au": "11-30",
+          "source": "https://www.lacanau.fr/wp-content/uploads/2020/12/arrete-chiens-avec-plans-1.pdf"
+        },
+        {
+          "statut": "laisse",
+          "source": "https://www.lacanau.fr/wp-content/uploads/2020/12/arrete-chiens-avec-plans-1.pdf"
+        }
+      ]
+    },
+    {
+      "nom": "Zone réglementée de la plage Centrale (230 m au nord, 200 m au sud du poste)",
+      "plages": [
+        "w373825572"
+      ],
+      "partielle": true,
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "05-01",
+          "au": "09-30",
+          "source": "https://www.lacanau.fr/wp-content/uploads/2020/12/arrete-chiens-avec-plans-1.pdf"
+        },
+        {
+          "statut": "interdit",
+          "du": "04-25",
+          "au": "04-30",
+          "de": "12:00",
+          "a": "18:30",
+          "source": "https://www.lacanau.fr/wp-content/uploads/2026/04/AR2026-0461-activites-nautiques-plages-oceanes.pdf"
+        },
+        {
+          "statut": "interdit",
+          "du": "10-01",
+          "au": "10-04",
+          "de": "12:00",
+          "a": "18:00",
+          "source": "https://www.lacanau.fr/wp-content/uploads/2026/04/AR2026-0461-activites-nautiques-plages-oceanes.pdf"
+        },
+        {
+          "statut": "interdit",
+          "du": "10-10",
+          "au": "10-11",
+          "de": "12:00",
+          "a": "18:00",
+          "source": "https://www.lacanau.fr/wp-content/uploads/2026/04/AR2026-0461-activites-nautiques-plages-oceanes.pdf"
+        },
+        {
+          "statut": "interdit",
+          "du": "10-17",
+          "au": "11-01",
+          "de": "12:00",
+          "a": "17:00",
+          "source": "https://www.lacanau.fr/wp-content/uploads/2026/04/AR2026-0461-activites-nautiques-plages-oceanes.pdf"
+        },
+        {
+          "statut": "laisse",
+          "source": "https://www.lacanau.fr/wp-content/uploads/2020/12/arrete-chiens-avec-plans-1.pdf"
+        }
+      ],
+      "note": "Avant mai et en octobre : dates et heures de surveillance 2026.",
+      "entre": [
+        [
+          -1.20228,
+          45.00369
+        ],
+        [
+          -1.20276,
+          44.99984
+        ]
+      ],
+      "repere": "Poste Lestonnat (OpenStreetMap) ; 230 m au nord (380 m du 4/07 au 30/08/2026) et 200 m au sud selon l'arrêté"
+    }
+  ],
+  "sources": [
+    {
+      "type": "arrete",
+      "url": "https://www.lacanau.fr/wp-content/uploads/2020/12/arrete-chiens-avec-plans-1.pdf",
+      "titre": "Arrêté sur la circulation et la divagation des chiens, avec plans",
+      "date": "2020-12-10",
+      "extrait": "Interdits même en laisse : océan 01/05-30/09, Moutchic et Grande Escoure 01/04-30/11."
+    },
+    {
+      "type": "arrete",
+      "url": "https://www.lacanau.fr/wp-content/uploads/2026/04/AR2026-0461-activites-nautiques-plages-oceanes.pdf",
+      "titre": "Arrêté AR2026-0461 : activités nautiques et baignade, plages océanes",
+      "date": "2026-04-22",
+      "extrait": "Zones réglementées, aux heures des postes : chiens interdits même tenus en laisse."
+    }
+  ],
+  "note": "Les panneaux joints à l'arrêté de 2020 mentionnent les périodes de surveillance ; les dates du corps de l'arrêté sont retenues. L'arrêté du lac AR2026-0342 (Moutchic 30/05-31/08, Grande Escoure 04/07-30/08) tient dans ces dates. La plage du Lion, au sud de la zone hachurée du plan, suit la règle générale (laisse). L'office de tourisme dit les chiens tolérés hors zones surveillées : l'arrêté, plus strict, est retenu."
+}

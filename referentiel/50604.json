@@ -1,0 +1,31 @@
+{
+  "insee": "50604",
+  "nom": "Tréauville",
+  "fiabilite": "indicatif",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [],
+  "zones": [
+    {
+      "nom": "Plage du Platé",
+      "plages": [
+        "w210570710-50604"
+      ],
+      "regles": [
+        {
+          "statut": "autorise",
+          "source": "https://www.encotentin.fr/activites/plages-chiens/"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "type": "office-tourisme",
+      "url": "https://www.encotentin.fr/activites/plages-chiens/",
+      "titre": "Office de tourisme du Cotentin : accessibilité aux chiens des plages du Cotentin",
+      "extrait": "Tréauville : la plage du Platé, les chiens sont autorisés."
+    }
+  ],
+  "note": "Arrêté municipal non trouvé : treauville.fr (recherche interne « chien » et « plage », bulletin 2026) n'en dit rien. L'office invite à regarder les arrêtés affichés à l'entrée des plages. Seconde lecture : le guide participatif Emmène ton chien (mai 2025) dit aussi le Platé autorisé toute l'année."
+}

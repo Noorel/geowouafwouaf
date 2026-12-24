@@ -1,0 +1,39 @@
+{
+  "insee": "50143",
+  "nom": "Coudeville-sur-Mer",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "interdit",
+      "du": "07-01",
+      "au": "08-31",
+      "de": "10:00",
+      "a": "18:30",
+      "source": "https://www.mairie-coudevillesurmer.fr/"
+    },
+    {
+      "statut": "laisse",
+      "source": "https://www.mairie-coudevillesurmer.fr/"
+    }
+  ],
+  "zones": [],
+  "sources": [
+    {
+      "type": "arrete",
+      "url": "https://www.mairie-coudevillesurmer.fr/",
+      "titre": "Arrêté municipal ARP-2023-019, police sur le domaine public (affiché sur l'accueil de la mairie)",
+      "date": "2023-05-23",
+      "extrait": "Art. 4 : « Les chiens sont interdits sur la plage du 1er juillet au 31 août de chaque année, de 10 h à 18 h 30 » ; en laisse sur le domaine public."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://www.tourisme-granville-terre-mer.com/sejourner/a-faire-sur-place/voyagez-malin-avec-votre-chien/",
+      "titre": "Voyagez malin avec votre chien (Granville Terre et Mer)",
+      "date": "2026-09-17",
+      "extrait": "Du 1er/07 au 31/08 : de 18h30 à 10h seulement, tenus en laisse"
+    }
+  ],
+  "note": "Hors de l'interdiction d'été, la laisse vient de l'article 4 : elle vise tout le domaine public et suit la phrase sur la plage ; l'office de tourisme la confirme l'été, de 18 h 30 à 10 h. Promenade Jean Girot : chiens admis en laisse (art. 8). La fiche « plage de Coudeville » de l'office de tourisme donne encore une interdiction du 15/06 au 15/09, sans rapport avec l'arrêté.",
+  "reluLe": "2026-12-24"
+}

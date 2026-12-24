@@ -1,0 +1,53 @@
+{
+  "insee": "14565",
+  "nom": "Saint-Côme-de-Fresné",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "laisse",
+      "source": "https://saintcomedefresne.fr/wp-content/uploads/2025/06/2025-24_arrete_permanent_reglementant_po_lice_et_surveillance_plage.pdf"
+    }
+  ],
+  "zones": [
+    {
+      "nom": "Zone de baignade surveillée",
+      "plages": [
+        "w281105490",
+        "w610822997"
+      ],
+      "partielle": true,
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "07-01",
+          "au": "08-31",
+          "condition": "pendant la période de surveillance, fixée chaque année (du 4 juillet au 24 août en 2026)",
+          "source": "https://saintcomedefresne.fr/wp-content/uploads/2025/06/2025-24_arrete_permanent_reglementant_po_lice_et_surveillance_plage.pdf"
+        },
+        {
+          "statut": "laisse",
+          "source": "https://saintcomedefresne.fr/wp-content/uploads/2025/06/2025-24_arrete_permanent_reglementant_po_lice_et_surveillance_plage.pdf"
+        }
+      ],
+      "note": "Bain des chiens interdit pendant les heures de surveillance."
+    }
+  ],
+  "sources": [
+    {
+      "type": "arrete",
+      "url": "https://saintcomedefresne.fr/wp-content/uploads/2025/06/2025-24_arrete_permanent_reglementant_po_lice_et_surveillance_plage.pdf",
+      "titre": "Arrêté permanent 2025-24, police et surveillance de la plage (art. 18)",
+      "date": "2025-06-09",
+      "extrait": "Interdits dans la zone de baignade surveillée ; en laisse en dehors."
+    },
+    {
+      "type": "arrete",
+      "url": "https://saintcomedefresne.fr/wp-content/uploads/2026/07/arrete-temporaire-surveillance-plage-2026.pdf",
+      "titre": "Périodes de baignade surveillée 2026",
+      "date": "2026-07-02",
+      "extrait": "Surveillance du 4 juillet au 24 août 2026, 13h15-18h30."
+    }
+  ]
+}

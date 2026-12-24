@@ -1,0 +1,102 @@
+{
+  "insee": "22186",
+  "nom": "Pléneuf-Val-André",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "interdit",
+      "du": "06-15",
+      "au": "09-15",
+      "source": "https://www.pleneuf-val-andre.fr/app/uploads/1/2026/08/AR675-2026-06-REGLEMENTATION-DES-PLAGES-DE-PLENEUF-VAL-ANDRE.pdf"
+    },
+    {
+      "statut": "autorise",
+      "implicite": true,
+      "source": "https://www.pleneuf-val-andre.fr/app/uploads/1/2026/08/AR675-2026-06-REGLEMENTATION-DES-PLAGES-DE-PLENEUF-VAL-ANDRE.pdf"
+    }
+  ],
+  "zones": [
+    {
+      "nom": "Plages de l'Anse du Pissot, du Val-André, des Vallées et de la Ville Berneuf",
+      "plages": [
+        "w282202694",
+        "w26774751",
+        "w26774752",
+        "w28730831",
+        "FRH0122186M022145"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "06-15",
+          "au": "09-15",
+          "source": "https://www.pleneuf-val-andre.fr/app/uploads/1/2026/08/AR675-2026-06-REGLEMENTATION-DES-PLAGES-DE-PLENEUF-VAL-ANDRE.pdf"
+        },
+        {
+          "statut": "autorise",
+          "implicite": true,
+          "source": "https://www.pleneuf-val-andre.fr/app/uploads/1/2026/08/AR675-2026-06-REGLEMENTATION-DES-PLAGES-DE-PLENEUF-VAL-ANDRE.pdf"
+        }
+      ]
+    },
+    {
+      "nom": "Plage de Nantois",
+      "plages": [
+        "w26774753"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "06-15",
+          "au": "09-15",
+          "de": "10:00",
+          "a": "19:00",
+          "source": "https://www.pleneuf-val-andre.fr/app/uploads/1/2026/08/AR675-2026-06-REGLEMENTATION-DES-PLAGES-DE-PLENEUF-VAL-ANDRE.pdf"
+        },
+        {
+          "statut": "autorise",
+          "du": "06-15",
+          "au": "09-15",
+          "de": "19:00",
+          "a": "10:00",
+          "source": "https://www.pleneuf-val-andre.fr/app/uploads/1/2026/08/AR675-2026-06-REGLEMENTATION-DES-PLAGES-DE-PLENEUF-VAL-ANDRE.pdf"
+        },
+        {
+          "statut": "autorise",
+          "implicite": true,
+          "source": "https://www.pleneuf-val-andre.fr/app/uploads/1/2026/08/AR675-2026-06-REGLEMENTATION-DES-PLAGES-DE-PLENEUF-VAL-ANDRE.pdf"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "type": "arrete",
+      "url": "https://www.pleneuf-val-andre.fr/app/uploads/1/2026/08/AR675-2026-06-REGLEMENTATION-DES-PLAGES-DE-PLENEUF-VAL-ANDRE.pdf",
+      "titre": "Arrêté n° 675-2026/06, réglementation des plages (art. 23)",
+      "date": "2026-06",
+      "extrait": "Du 15 juin au 15 septembre inclus, accès des animaux interdit ; dérogation à Nantois de 19h à 10h."
+    },
+    {
+      "type": "mairie",
+      "url": "https://www.pleneuf-val-andre.fr/quotidien/tranquilite-et-securite-publique/reglementations-chiens-et-plages/",
+      "titre": "Mairie de Pléneuf-Val-André, réglementations chiens et plages",
+      "extrait": "Renvoie à l'arrêté n° 675-2026-06 sur les 5 plages, sans détailler la règle chiens."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://www.capderquy-valandre.com/je-prepare-mon-sejour/a-voir-a-faire/je-voyage-avec-mon-chien",
+      "titre": "Office de tourisme Cap d'Erquy-Val André, Je voyage avec mon chien",
+      "extrait": "Liste des plages accessibles et périodes par commune."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://www.cotesdarmor.com/fr/fiche/equipements-de-loisirs/plage-de-nantois-pleneuf-val-andre_TFOLOIBRE022V547NW1/",
+      "titre": "Côtes d'Armor Tourisme, plage de Nantois",
+      "extrait": "Animaux autorisés en saison de 19h à 10h."
+    }
+  ],
+  "note": "Arrêté de juin 2026 lu en seconde lecture ; il abroge l'arrêté n° 719-2024/06. L'office de tourisme limite la dérogation de Nantois à une partie de la plage ; l'arrêté ne pose pas cette limite. Arrêté relu sur le site de la mairie.",
+  "reluLe": "2026-12-24"
+}

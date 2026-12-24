@@ -1,0 +1,47 @@
+{
+  "insee": "35255",
+  "nom": "Saint-Benoît-des-Ondes",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "regles": [],
+  "zones": [
+    {
+      "nom": "Cordons coquilliers et hauts de plage (périmètre de protection du gravelot)",
+      "plages": [
+        "w623381490"
+      ],
+      "regles": [
+        {
+          "statut": "laisse",
+          "du": "03-01",
+          "au": "08-31",
+          "source": "https://www.bretagne.developpement-durable.gouv.fr/IMG/pdf/2025_06_24_ddtm_appb-cordons_bmsm_et_annexes.pdf"
+        }
+      ],
+      "partielle": true,
+      "note": "Hauts de plage seulement. Laisse de 2 m maximum, chien au pied. Dans les enclos de nidification, chiens interdits même en laisse.",
+      "entre": [
+        [
+          -1.853405,
+          48.622395
+        ],
+        [
+          -1.849924,
+          48.620567
+        ]
+      ],
+      "repere": "Haut de plage seulement, entre les points GPS 25-26 et 29-30 du plan de l'arrêté préfectoral du 24/06/2025"
+    }
+  ],
+  "sources": [
+    {
+      "type": "prefecture",
+      "url": "https://www.bretagne.developpement-durable.gouv.fr/IMG/pdf/2025_06_24_ddtm_appb-cordons_bmsm_et_annexes.pdf",
+      "titre": "Arrêté préfectoral du 24/06/2025 protégeant les cordons coquilliers et le gravelot (DREAL Bretagne)",
+      "date": "2025-06-24",
+      "extrait": "Du 1er mars au 31 août, chiens non tenus en laisse interdits dans le périmètre (laisse de 2 m)."
+    }
+  ],
+  "note": "Aucune règle municipale sur la plage trouvée (page « chiens » de la mairie sans règle lisible sur les plages). Le périmètre protégé recouvre une partie de la plage de l'Épi (repères GPS 27 à 31 de l'arrêté).",
+  "reluLe": "2026-12-24"
+}

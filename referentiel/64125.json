@@ -1,0 +1,36 @@
+{
+  "insee": "64125",
+  "nom": "Bidart",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "interdit",
+      "du": "06-01",
+      "au": "09-30",
+      "source": "https://www.bidart.fr/fileadmin/mediatheque/documents_PDF/Occupation_Domaine_Public/2020-163_ArratC_rCglementation_Littoral_Bidart.pdf"
+    },
+    {
+      "statut": "laisse",
+      "source": "https://www.bidart.fr/fileadmin/mediatheque/documents_PDF/Occupation_Domaine_Public/2020-163_ArratC_rCglementation_Littoral_Bidart.pdf"
+    }
+  ],
+  "zones": [],
+  "sources": [
+    {
+      "type": "arrete",
+      "url": "https://www.bidart.fr/fileadmin/mediatheque/documents_PDF/Occupation_Domaine_Public/2020-163_ArratC_rCglementation_Littoral_Bidart.pdf",
+      "titre": "Arrêté n° 2020/163, réglementation générale du littoral et des plages (art. 16)",
+      "date": "2020-06-03",
+      "extrait": "Plages interdites aux chiens du 1er juin au 30 septembre ; en laisse hors période."
+    },
+    {
+      "type": "mairie",
+      "url": "https://www.bidart.fr/vivre-a-bidart/mon-cadre-de-vie/tranquillite-et-surete/les-animaux",
+      "titre": "Ville de Bidart, les animaux : la réglementation sur la commune",
+      "extrait": "Chiens en laisse toute l'année ; interdits sur toutes les plages du 1er juin au 30 septembre."
+    }
+  ],
+  "note": "Arrêté de 2020 toujours proposé par la page « Plages et littoral » de la mairie (mise à jour le 8 juillet 2026) et conforme à sa page sur les animaux. Aucun horaire : interdiction toute la journée.",
+  "reluLe": "2026-12-24"
+}

@@ -1,0 +1,70 @@
+{
+ "insee": "85163",
+ "nom": "Noirmoutier-en-l'Île",
+ "fiabilite": "verifie",
+ "verifieLe": "2026-12-24",
+ "reluLe": "2026-12-24",
+ "regles": [
+  {
+   "statut": "interdit",
+   "du": "04-01",
+   "au": "09-30",
+   "de": "09:00",
+   "a": "19:00",
+   "source": "https://www.ville-noirmoutier.fr/wp-content/uploads/2025/04/arrete-003_20250402095103.pdf"
+  },
+  {
+   "statut": "laisse",
+   "du": "04-01",
+   "au": "09-30",
+   "source": "https://www.ville-noirmoutier.fr/actualites/plages-ou-promener-votre-chien/"
+  },
+  {
+   "statut": "laisse",
+   "source": "https://www.ile-noirmoutier.com/sites/default/files/uplodaed_files/Guide%202026%20-%20s%C3%A9jour%20chien%20%C3%AEle%20de%20Noirmoutier.pdf"
+  }
+ ],
+ "zones": [
+  {
+   "nom": "Perré des Sénégalais, de la cale du Devin aux épis et enrochements marquant la fin du perré",
+   "plages": [],
+   "regles": [
+    {
+     "statut": "laisse",
+     "source": "https://www.ville-noirmoutier.fr/je-ramasse-les-dejections-de-mon-chien/"
+    }
+   ],
+   "note": "Accès autorisé toute l'année à toute heure (arrêté 2025-003). Ce texte ne parle pas de laisse : elle vient de la règle générale de la mairie dans l'espace public."
+  }
+ ],
+ "sources": [
+  {
+   "type": "arrete",
+   "url": "https://www.ville-noirmoutier.fr/wp-content/uploads/2025/04/arrete-003_20250402095103.pdf",
+   "titre": "Arrêté n° 2025-003, accès aux chiens sur les plages",
+   "date": "2025-03-20",
+   "extrait": "Interdit, même en laisse, de 09h00 à 19h00 du 1er avril au 30 septembre, sauf perré des Sénégalais."
+  },
+  {
+   "type": "mairie",
+   "url": "https://www.ville-noirmoutier.fr/actualites/plages-ou-promener-votre-chien/",
+   "titre": "Mairie de Noirmoutier-en-l'Île, « Plages : où promener votre chien ? »",
+   "date": "2026-07-28",
+   "extrait": "D'avril à septembre, admis avant 9h et après 19h, en laisse ; perré des Sénégalais à toute heure."
+  },
+  {
+   "type": "mairie",
+   "url": "https://www.ville-noirmoutier.fr/je-ramasse-les-dejections-de-mon-chien/",
+   "titre": "Mairie de Noirmoutier-en-l'Île, « Je ramasse les déjections de mon chien »",
+   "extrait": "« les chiens doivent impérativement être tenus en laisse dans l'espace public »"
+  },
+  {
+   "type": "office-tourisme",
+   "url": "https://www.ile-noirmoutier.com/sites/default/files/uplodaed_files/Guide%202026%20-%20s%C3%A9jour%20chien%20%C3%AEle%20de%20Noirmoutier.pdf",
+   "titre": "L'île de Noirmoutier avec mon chien, guide 2026",
+   "date": "2026",
+   "extrait": "Les plages : périodes et horaires par commune, chiens tenus en laisse."
+  }
+ ],
+ "note": "Seconde lecture : arrêté 2025-003 (il remplace l'arrêté 2022-008), actualité de la mairie de juillet 2026 et guide 2026 concordent. D'octobre à mars, la laisse vient du guide de l'office de tourisme. L'arrêté 2012-04 (art. 10 : interdiction à toute heure du 15 juin au 15 septembre) n'est pas expressément abrogé et a été complété en août 2025 pour la baignade ; l'actualité de 2026, plus récente, admet les chiens avant 9 h et après 19 h d'avril à septembre : elle est retenue."
+}

@@ -1,0 +1,71 @@
+{
+  "insee": "50129",
+  "nom": "Cherbourg-en-Cotentin",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [],
+  "zones": [
+    {
+      "nom": "Plage de Collignon (Tourlaville)",
+      "plages": ["w264441792"],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "07-01",
+          "au": "08-31",
+          "source": "https://www.cherbourg.fr/culture-et-loisirs/prendre-lair/les-plages/"
+        },
+        {
+          "statut": "autorise",
+          "source": "https://www.encotentin.fr/activites/plages-chiens/"
+        }
+      ],
+      "note": "Hors été : « tolérés » selon l'office de tourisme ; la page de la mairie n'en dit rien."
+    },
+    {
+      "nom": "Plage de Querqueville",
+      "plages": ["FRD1250129M050170"],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "07-01",
+          "au": "08-31",
+          "source": "https://www.cherbourg.fr/culture-et-loisirs/prendre-lair/les-plages/"
+        },
+        {
+          "statut": "laisse",
+          "source": "https://www.encotentin.fr/activites/plages-chiens/"
+        }
+      ],
+      "note": "Hors été : « tolérés en laisse » selon l'office de tourisme ; la page de la mairie n'en dit rien."
+    },
+    {
+      "nom": "Plage de la Saline (Équeurdreville)",
+      "plages": ["n9286974856"],
+      "regles": [
+        {
+          "statut": "autorise",
+          "source": "https://www.encotentin.fr/activites/plages-chiens/"
+        }
+      ],
+      "note": "Source secondaire seulement : office de tourisme (« autorisée aux chiens »)."
+    }
+  ],
+  "sources": [
+    {
+      "type": "mairie",
+      "url": "https://www.cherbourg.fr/culture-et-loisirs/prendre-lair/les-plages/",
+      "titre": "Ville de Cherbourg-en-Cotentin : les plages",
+      "extrait": "Collignon et Querqueville : chiens interdits du 1er juillet au 31 août."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://www.encotentin.fr/activites/plages-chiens/",
+      "titre": "Office de tourisme du Cotentin : les plages et les chiens",
+      "extrait": "Hors été : Collignon tolérés, Querqueville tolérés en laisse. Saline autorisée aux chiens.",
+      "date": "2026-07-02"
+    }
+  ],
+  "note": "Aucune règle trouvée pour les autres plages de la commune (dont Tourlaville rue des Dauphins)."
+}

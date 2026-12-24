@@ -1,0 +1,84 @@
+{
+  "insee": "29215",
+  "nom": "Plozévet",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [],
+  "zones": [
+    {
+      "nom": "De la plage de Canté (Le Menhir) jusqu'au Gorred",
+      "plages": ["FRH0229215M029748", "n6070039085", "r16263848"],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "06-01",
+          "au": "09-30",
+          "de": "10:00",
+          "a": "20:00",
+          "source": "https://www.destination-paysbigouden.com/app/uploads/otpaysbigouden/2026/09/Arrete-prefectoral-et-arretes-municipaux-Reglementation-des-chiens-sur-les-plages-02-09-2026.pdf"
+        },
+        {
+          "statut": "autorise",
+          "du": "06-01",
+          "au": "09-30",
+          "source": "https://www.destination-paysbigouden.com/app/uploads/otpaysbigouden/2026/09/Arrete-prefectoral-et-arretes-municipaux-Reglementation-des-chiens-sur-les-plages-02-09-2026.pdf"
+        },
+        {
+          "statut": "laisse",
+          "du": "03-01",
+          "au": "05-31",
+          "source": "https://www.destination-paysbigouden.com/app/uploads/otpaysbigouden/2026/09/Arrete-prefectoral-et-arretes-municipaux-Reglementation-des-chiens-sur-les-plages-02-09-2026.pdf"
+        },
+        {
+          "statut": "autorise",
+          "du": "10-01",
+          "au": "02-29",
+          "source": "https://www.destination-paysbigouden.com/app/uploads/otpaysbigouden/2026/09/Arrete-prefectoral-et-arretes-municipaux-Reglementation-des-chiens-sur-les-plages-02-09-2026.pdf"
+        }
+      ]
+    },
+    {
+      "nom": "Plage de Gourinet",
+      "plages": [],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "06-01",
+          "au": "09-30",
+          "source": "https://www.destination-paysbigouden.com/app/uploads/otpaysbigouden/2026/09/Arrete-prefectoral-et-arretes-municipaux-Reglementation-des-chiens-sur-les-plages-02-09-2026.pdf"
+        },
+        {
+          "statut": "laisse",
+          "du": "03-01",
+          "au": "05-31",
+          "source": "https://www.destination-paysbigouden.com/app/uploads/otpaysbigouden/2026/09/Arrete-prefectoral-et-arretes-municipaux-Reglementation-des-chiens-sur-les-plages-02-09-2026.pdf"
+        },
+        {
+          "statut": "autorise",
+          "du": "10-01",
+          "au": "02-29",
+          "source": "https://www.destination-paysbigouden.com/app/uploads/otpaysbigouden/2026/09/Arrete-prefectoral-et-arretes-municipaux-Reglementation-des-chiens-sur-les-plages-02-09-2026.pdf"
+        }
+      ],
+      "note": "La Plage du Gourinet de la carte est rangée sous Pouldreuzic, où les mêmes dates s'appliquent."
+    }
+  ],
+  "sources": [
+    {
+      "type": "arrete",
+      "url": "https://www.destination-paysbigouden.com/app/uploads/otpaysbigouden/2026/09/Arrete-prefectoral-et-arretes-municipaux-Reglementation-des-chiens-sur-les-plages-02-09-2026.pdf",
+      "titre": "Arrêté municipal 50-2026 (modificatif), de la plage de Canté (Le Menhir) au Gorred",
+      "date": "2026-07-06",
+      "extrait": "Du 1er juin au 30 septembre, autorisée de 20h00 à 10h00."
+    },
+    {
+      "type": "arrete",
+      "url": "https://www.destination-paysbigouden.com/app/uploads/otpaysbigouden/2026/09/Arrete-prefectoral-et-arretes-municipaux-Reglementation-des-chiens-sur-les-plages-02-09-2026.pdf",
+      "titre": "Arrêté municipal 51-2026, plage de Gourinet",
+      "date": "2026-07-06",
+      "extrait": "Du 1er juin au 30 septembre inclus, strictement interdite."
+    }
+  ],
+  "note": "Les arrêtés ne visent que ces deux secteurs. Dunes et galets : chiens interdits hors chemins balisés ; laisse sur les sentiers."
+}

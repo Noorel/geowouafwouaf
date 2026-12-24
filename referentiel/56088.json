@@ -1,0 +1,125 @@
+{
+  "insee": "56088",
+  "nom": "Île-d'Arz",
+  "fiabilite": "indicatif",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [],
+  "zones": [
+    {
+      "nom": "La Falaise",
+      "plages": [
+        "FRH0456088M056385"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "06-01",
+          "au": "09-30",
+          "source": "https://www.golfedumorbihan.bzh/que-faire-avec-un-chien-dans-le-golfe-du-morbihan/"
+        },
+        {
+          "statut": "laisse",
+          "du": "10-01",
+          "au": "05-31",
+          "source": "https://www.iles-du-ponant.com/iles/ile-darz/"
+        }
+      ]
+    },
+    {
+      "nom": "Ruidevent-Bilhervé",
+      "plages": [
+        "w633948371",
+        "w633948369"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "06-01",
+          "au": "09-30",
+          "source": "https://www.golfedumorbihan.bzh/que-faire-avec-un-chien-dans-le-golfe-du-morbihan/"
+        },
+        {
+          "statut": "laisse",
+          "du": "10-01",
+          "au": "05-31",
+          "source": "https://www.iles-du-ponant.com/iles/ile-darz/"
+        }
+      ]
+    },
+    {
+      "nom": "Pénéra-Kerrollan",
+      "plages": [
+        "w633948374"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "06-01",
+          "au": "09-30",
+          "source": "https://www.golfedumorbihan.bzh/que-faire-avec-un-chien-dans-le-golfe-du-morbihan/"
+        },
+        {
+          "statut": "laisse",
+          "du": "10-01",
+          "au": "05-31",
+          "source": "https://www.iles-du-ponant.com/iles/ile-darz/"
+        }
+      ]
+    },
+    {
+      "nom": "Brouel",
+      "plages": [
+        "w481426410"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "06-01",
+          "au": "09-30",
+          "source": "https://www.golfedumorbihan.bzh/que-faire-avec-un-chien-dans-le-golfe-du-morbihan/"
+        },
+        {
+          "statut": "laisse",
+          "du": "10-01",
+          "au": "05-31",
+          "source": "https://www.iles-du-ponant.com/iles/ile-darz/"
+        }
+      ]
+    },
+    {
+      "nom": "Berno",
+      "plages": [],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "06-01",
+          "au": "09-30",
+          "source": "https://www.golfedumorbihan.bzh/que-faire-avec-un-chien-dans-le-golfe-du-morbihan/"
+        },
+        {
+          "statut": "laisse",
+          "du": "10-01",
+          "au": "05-31",
+          "source": "https://www.iles-du-ponant.com/iles/ile-darz/"
+        }
+      ],
+      "note": "Plage non située sur la carte."
+    }
+  ],
+  "sources": [
+    {
+      "type": "office-tourisme",
+      "url": "https://www.golfedumorbihan.bzh/que-faire-avec-un-chien-dans-le-golfe-du-morbihan/",
+      "titre": "Golfe du Morbihan Vannes Tourisme : les plages accessibles avec un chien",
+      "extrait": "Île-d'Arz : cinq plages accessibles du 1er octobre au 31 mai, pas en dehors."
+    },
+    {
+      "type": "autre",
+      "url": "https://www.iles-du-ponant.com/iles/ile-darz/",
+      "titre": "Les Îles du Ponant : Île-d'Arz",
+      "extrait": "Les chiens doivent être tenus en laisse (consigne pour l'île entière)."
+    }
+  ],
+  "note": "L'office de tourisme donne la période d'accès et précise que les plages ne sont pas accessibles aux chiens en dehors ; il signale que sa liste peut varier. La laisse vient de la consigne générale des Îles du Ponant, qui ne cite pas les plages. Aucun arrêté ni page de mairie trouvé (mairie-iledarz.fr : recherche interne et arrêtés de mai 2020, rien sur les chiens)."
+}

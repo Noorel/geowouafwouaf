@@ -1,0 +1,31 @@
+{
+  "insee": "50585",
+  "nom": "Surtainville",
+  "fiabilite": "indicatif",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "laisse",
+      "du": "06-15",
+      "au": "09-15",
+      "de": "10:00",
+      "a": "19:00",
+      "source": "https://www.encotentin.fr/loisirs/plage-de-surtainville/"
+    },
+    {
+      "statut": "autorise",
+      "implicite": true,
+      "source": "https://www.encotentin.fr/loisirs/plage-de-surtainville/"
+    }
+  ],
+  "zones": [],
+  "sources": [
+    {
+      "type": "office-tourisme",
+      "url": "https://www.encotentin.fr/loisirs/plage-de-surtainville/",
+      "titre": "Plage de Surtainville",
+      "extrait": "Chiens non tenus en laisse interdits du 15/06 au 15/09, 10h-19h."
+    }
+  ]
+}

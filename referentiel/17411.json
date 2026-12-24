@@ -1,0 +1,55 @@
+{
+  "insee": "17411",
+  "nom": "Saint-Trojan-les-Bains",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "interdit",
+      "du": "07-01",
+      "au": "08-31",
+      "source": "https://saint-trojan-les-bains.fr/wp-content/uploads/2026/05/Arrete-2025-114_plages.pdf"
+    },
+    {
+      "statut": "laisse",
+      "source": "https://saint-trojan-les-bains.fr/wp-content/uploads/2026/05/Arrete-2025-114_plages.pdf"
+    }
+  ],
+  "zones": [
+    {
+      "nom": "Sud de la Grande Plage, à partir de la Passe des Bris",
+      "plages": [
+        "w316981030"
+      ],
+      "regles": [
+        {
+          "statut": "laisse",
+          "source": "https://saint-trojan-les-bains.fr/wp-content/uploads/2026/05/Arrete-2025-114_plages.pdf"
+        }
+      ],
+      "partielle": true,
+      "note": "Seul secteur ouvert aux chiens (en laisse) en juillet et août.",
+      "entre": [
+        [
+          -1.248138,
+          45.830852
+        ],
+        [
+          -1.2289,
+          45.80174
+        ]
+      ],
+      "repere": "Du débouché de la Passe des Bris sur le sable (chemin IGN) à la pointe sud de la Grande Plage"
+    }
+  ],
+  "sources": [
+    {
+      "type": "arrete",
+      "url": "https://saint-trojan-les-bains.fr/wp-content/uploads/2026/05/Arrete-2025-114_plages.pdf",
+      "titre": "Arrêté 2025-114, plages (art. 13)",
+      "date": "2025-12-19",
+      "extrait": "Du 1er juillet au 31 août : chiens interdits sur toutes les plages ; laisse sinon"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+ "insee": "06059",
+ "nom": "Èze",
+ "fiabilite": "indicatif",
+ "verifieLe": "2026-12-24",
+ "regles": [],
+ "zones": [
+  {
+   "nom": "Plage d'Èze-bord-de-Mer (Eze Seaside beach)",
+   "plages": [],
+   "regles": [
+    {
+     "statut": "interdit",
+     "condition": "période non précisée par la source : vérifier l'affichage sur place",
+     "source": "https://www.explorenicecotedazur.com/en/structure/eze-seaside-beach/"
+    }
+   ],
+   "note": "Le point publié tombe entre deux plages de la carte : non rattachée."
+  }
+ ],
+ "sources": [
+  {
+   "type": "office-tourisme",
+   "url": "https://www.explorenicecotedazur.com/en/structure/eze-seaside-beach/",
+   "titre": "Office de tourisme Nice Côte d'Azur : plage d'Èze-bord-de-Mer",
+   "extrait": "« Pets are not allowed » (animaux non admis)."
+  },
+  {
+   "type": "office-tourisme",
+   "url": "https://www.explorenicecotedazur.com/sejourner/votre-sejour-pet-friendly/plages-autorisees-pour-les-chiens/",
+   "titre": "Plages autorisées pour les chiens (Office de tourisme Nice Côte d'Azur)",
+   "extrait": "En dehors de ces zones, les chiens ne sont pas admis sur les autres plages."
+  }
+ ],
+ "note": "Fiche de l'office métropolitain, sans période ni arrêté cité ; sa page générale dit aussi les chiens non admis hors des plages qu'il liste. Arrêté municipal non trouvé.",
+ "reluLe": "2026-12-24"
+}

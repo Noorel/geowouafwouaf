@@ -1,0 +1,67 @@
+{
+ "insee": "13004",
+ "nom": "Arles",
+ "fiabilite": "indicatif",
+ "verifieLe": "2026-12-24",
+ "reluLe": "2026-12-24",
+ "regles": [],
+ "zones": [
+  {
+   "nom": "Plage de Piémanson (dont zone naturiste)",
+   "plages": [
+    "r13587236",
+    "n8768365118"
+   ],
+   "regles": [
+    {
+     "statut": "laisse",
+     "source": "https://provence-alpes-cotedazur.com/que-faire/detente-et-loisirs/toutes-les-activites-detente-et-loisirs/la-plage-darles-plage-de-piemanson-arles-fr-3266703/"
+    }
+   ],
+   "note": "La même fiche dit « sans restriction » sur la plage puis « en laisse obligatoirement » : la plus prudente est retenue."
+  },
+  {
+   "nom": "Piémanson : zone de plage surveillée",
+   "plages": [
+    "r13587236"
+   ],
+   "regles": [
+    {
+     "statut": "interdit",
+     "condition": "Dans la zone de plage surveillée (limites et dates non précisées)",
+     "source": "https://provence-alpes-cotedazur.com/que-faire/detente-et-loisirs/toutes-les-activites-detente-et-loisirs/la-plage-darles-plage-de-piemanson-arles-fr-3266703/"
+    }
+   ],
+   "partielle": true
+  },
+  {
+   "nom": "Plage de Beauduc",
+   "plages": [
+    "r10706295",
+    "w686167604"
+   ],
+   "regles": [
+    {
+     "statut": "laisse",
+     "source": "https://provence-alpes-cotedazur.com/que-faire/detente-et-loisirs/toutes-les-activites-detente-et-loisirs/plage-de-beauduc-arles-fr-3689739/"
+    }
+   ],
+   "note": "La même fiche dit « sans restriction » sur la plage puis « en laisse obligatoirement » : la plus prudente est retenue."
+  }
+ ],
+ "sources": [
+  {
+   "type": "office-tourisme",
+   "url": "https://provence-alpes-cotedazur.com/que-faire/detente-et-loisirs/toutes-les-activites-detente-et-loisirs/la-plage-darles-plage-de-piemanson-arles-fr-3266703/",
+   "titre": "Plage de Piémanson (base touristique régionale)",
+   "extrait": "Chiens acceptés hors zone surveillée et en laisse."
+  },
+  {
+   "type": "office-tourisme",
+   "url": "https://provence-alpes-cotedazur.com/que-faire/detente-et-loisirs/toutes-les-activites-detente-et-loisirs/plage-de-beauduc-arles-fr-3689739/",
+   "titre": "Plage de Beauduc (base touristique régionale)",
+   "extrait": "Chiens acceptés en laisse obligatoirement."
+  }
+ ],
+ "note": "Aucun arrêté trouvé."
+}

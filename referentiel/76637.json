@@ -1,0 +1,51 @@
+{
+  "insee": "76637",
+  "nom": "Saint-Pierre-en-Port",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [],
+  "zones": [
+    {
+      "nom": "Plage de Saint-Pierre-en-Port",
+      "plages": [
+        "w199050879"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "source": "https://www.saint-pierre-en-port.fr/wp-content/uploads/2024/06/Arrete-N°2013-05-017.pdf"
+        }
+      ]
+    },
+    {
+      "nom": "Plage des Grandes Dalles",
+      "plages": [
+        "w199055851"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "source": "https://www.saint-pierre-en-port.fr/wp-content/uploads/2024/06/Arrete-N°2015-04-015-plage-des-Grandes-Dalles.pdf"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "type": "arrete",
+      "url": "https://www.saint-pierre-en-port.fr/wp-content/uploads/2024/06/Arrete-N°2013-05-017.pdf",
+      "titre": "Arrêté n° 2013-05-017",
+      "date": "2013-05-27",
+      "extrait": "Présence d'animaux strictement interdite, même tenus en laisse"
+    },
+    {
+      "type": "arrete",
+      "url": "https://www.saint-pierre-en-port.fr/wp-content/uploads/2024/06/Arrete-N°2015-04-015-plage-des-Grandes-Dalles.pdf",
+      "titre": "Arrêté conjoint n° 2015-04-015, plage des Grandes Dalles",
+      "date": "2015-04-02",
+      "extrait": "Présence d'animaux strictement interdite, même tenus en laisse"
+    }
+  ],
+  "note": "Arrêtés toujours publiés sur la page « Nos plages » de la mairie."
+}

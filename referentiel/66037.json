@@ -1,0 +1,177 @@
+{
+  "insee": "66037",
+  "nom": "Canet-en-Roussillon",
+  "fiabilite": "indicatif",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [],
+  "zones": [
+    {
+      "nom": "Plage de la Jetée",
+      "plages": [
+        "w967852079"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "source": "https://www.tourisme-pyreneesorientales.com/plage-de-la-jetee/canet-en-roussillon/loilar066v50qq8v"
+        }
+      ]
+    },
+    {
+      "nom": "Plage du Roussillon",
+      "plages": [
+        "w967852078"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "source": "https://www.tourisme-pyreneesorientales.com/activites/plage-du-roussillon-canet-en-roussillon-fr-5743818/"
+        }
+      ]
+    },
+    {
+      "nom": "Plage Centrale",
+      "plages": [
+        "w967852077"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "source": "https://www.tourisme-pyreneesorientales.com/activites/plage-centrale-canet-en-roussillon-fr-5743829/"
+        }
+      ]
+    },
+    {
+      "nom": "Plage du Grand Large",
+      "plages": [
+        "w967852076"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "source": "https://www.tourisme-pyreneesorientales.com/activites/plage-du-grand-large-canet-en-roussillon-fr-5743459/"
+        }
+      ]
+    },
+    {
+      "nom": "Plage de la Marenda",
+      "plages": [
+        "w967852075"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "source": "https://www.tourisme-pyreneesorientales.com/plage-de-la-marenda/canet-en-roussillon/loilar066v50qrwk"
+        }
+      ]
+    },
+    {
+      "nom": "Plage du Mar Estang",
+      "plages": [
+        "w967852073"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "source": "https://www.tourisme-pyreneesorientales.com/plage-du-mar-estang/canet-en-roussillon/loilar066v50qvhb"
+        }
+      ]
+    },
+    {
+      "nom": "Plage du Sardinal",
+      "plages": [
+        "w80445331"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "source": "https://www.tourisme-pyreneesorientales.com/plage-du-sardinal/canet-en-roussillon/loilar066v50qq2p"
+        }
+      ]
+    },
+    {
+      "nom": "Plage du Lido",
+      "plages": [
+        "w28421531"
+      ],
+      "regles": [
+        {
+          "statut": "laisse",
+          "source": "https://www.canetenroussillon.fr/services/environnement/nouvelle-strategie-daccueil-du-public-sur-letang-de-canet-st-nazaire"
+        }
+      ],
+      "note": "La mairie la présente comme « Dog Beach » et rappelle que la laisse est obligatoire par arrêté municipal dans la commune. plages.tv parle aussi de chiens tenus en laisse, face aux cabanes de pêcheurs."
+    }
+  ],
+  "sources": [
+    {
+      "type": "office-tourisme",
+      "url": "https://www.tourisme-pyreneesorientales.com/plage-de-la-jetee/canet-en-roussillon/loilar066v50qq8v",
+      "titre": "Pyrénées-Orientales Tourisme : plage de la Jetée",
+      "extrait": "Animaux non acceptés."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://www.tourisme-pyreneesorientales.com/activites/plage-du-roussillon-canet-en-roussillon-fr-5743818/",
+      "titre": "Pyrénées-Orientales Tourisme : plage du Roussillon",
+      "date": "2026-12-23",
+      "extrait": "Animaux non acceptés."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://www.tourisme-pyreneesorientales.com/activites/plage-centrale-canet-en-roussillon-fr-5743829/",
+      "titre": "Pyrénées-Orientales Tourisme : plage Centrale",
+      "date": "2026-12-23",
+      "extrait": "Animaux non acceptés."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://www.tourisme-pyreneesorientales.com/activites/plage-du-grand-large-canet-en-roussillon-fr-5743459/",
+      "titre": "Pyrénées-Orientales Tourisme : plage du Grand Large",
+      "date": "2026-12-23",
+      "extrait": "Animaux non acceptés."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://www.tourisme-pyreneesorientales.com/plage-de-la-marenda/canet-en-roussillon/loilar066v50qrwk",
+      "titre": "Pyrénées-Orientales Tourisme : plage de la Marenda",
+      "date": "2026-12-23",
+      "extrait": "Animaux non acceptés."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://www.tourisme-pyreneesorientales.com/plage-du-mar-estang/canet-en-roussillon/loilar066v50qvhb",
+      "titre": "Pyrénées-Orientales Tourisme : plage du Mar Estang",
+      "date": "2026-12-23",
+      "extrait": "Animaux non acceptés."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://www.tourisme-pyreneesorientales.com/plage-du-sardinal/canet-en-roussillon/loilar066v50qq2p",
+      "titre": "Pyrénées-Orientales Tourisme : plage du Sardinal",
+      "date": "2026-12-15",
+      "extrait": "Animaux non acceptés."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://www.tourisme-occitanie.com/pratique/selon-votre-profil/partir-en-vacances-avec-votre-chien-en-occitanie/",
+      "titre": "Tourisme en Occitanie : partir en vacances avec votre chien",
+      "date": "2025-01-08",
+      "extrait": "Canet, plage du Lido : une belle journée en compagnie de votre chien."
+    },
+    {
+      "type": "mairie",
+      "url": "https://www.canetenroussillon.fr/prestataires/plage-du-lido/",
+      "titre": "Mairie de Canet-en-Roussillon : plage du Lido",
+      "extrait": "« La plage du Lido (Dog Beach) », entre Canet Sud et l'embouchure de l'étang, sans surveillance."
+    },
+    {
+      "type": "mairie",
+      "url": "https://www.canetenroussillon.fr/services/environnement/nouvelle-strategie-daccueil-du-public-sur-letang-de-canet-st-nazaire",
+      "titre": "Mairie de Canet-en-Roussillon : accueil du public sur l'étang de Canet – Saint-Nazaire",
+      "extrait": "« la tenue du chien en laisse est une obligation inscrite en Arrêté Municipal »"
+    }
+  ],
+  "note": "« Animaux non acceptés » est une rubrique de fiche touristique, sans période ni texte cité ; arrêté non lu. Seul le Lido est présenté par la mairie comme plage pour chiens (« Dog Beach »), en laisse. Rien de lu pour la plage Sud et le Lido Sud."
+}

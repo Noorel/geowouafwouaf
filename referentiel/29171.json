@@ -1,0 +1,106 @@
+{
+  "insee": "29171",
+  "nom": "Plomeur",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "laisse",
+      "du": "10-01",
+      "au": "04-30",
+      "source": "https://plomeur.com/wp-content/uploads/2020/07/PLOMEUR_La-Torche-_acce%CC%80s-chiens-en-chevaux.pdf"
+    },
+    {
+      "statut": "interdit",
+      "du": "06-01",
+      "au": "09-30",
+      "source": "https://www.destination-paysbigouden.com/app/uploads/otpaysbigouden/2026/09/Arrete-prefectoral-et-arretes-municipaux-Reglementation-des-chiens-sur-les-plages-02-09-2026.pdf"
+    }
+  ],
+  "zones": [
+    {
+      "nom": "Plage de la Torche",
+      "plages": [
+        "w304662418"
+      ],
+      "regles": [
+        {
+          "statut": "laisse",
+          "du": "10-01",
+          "au": "04-30",
+          "source": "https://plomeur.com/wp-content/uploads/2020/07/PLOMEUR_La-Torche-_acce%CC%80s-chiens-en-chevaux.pdf"
+        },
+        {
+          "statut": "interdit",
+          "du": "05-01",
+          "au": "09-30",
+          "source": "https://www.tourismebretagne.com/preparer-mon-sejour/bouger-visiter/toutes-les-activites/plage-de-la-torche-plomeur-fr-1981394/"
+        }
+      ]
+    },
+    {
+      "nom": "Pors Carn, partie située sur la commune de Penmarc'h",
+      "plages": [
+        "w272711201"
+      ],
+      "partielle": true,
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "05-01",
+          "au": "09-30",
+          "de": "10:00",
+          "a": "20:00",
+          "source": "https://www.penmarch.bzh/wp-content/uploads/2026/05/arrete-municipal-reglementation-acces-chiens-et-chevaux-domaine-public-maritime.pdf"
+        },
+        {
+          "statut": "laisse",
+          "source": "https://www.penmarch.bzh/wp-content/uploads/2026/05/arrete-municipal-reglementation-acces-chiens-et-chevaux-domaine-public-maritime.pdf"
+        }
+      ],
+      "note": "La plage s'étend sur les deux communes ; côté Penmarc'h, l'arrêté 2025-172 PM s'applique.",
+      "entre": [
+        [
+          -4.350846,
+          47.831335
+        ],
+        [
+          -4.36231,
+          47.82639
+        ]
+      ],
+      "repere": "De la limite communale Plomeur-Penmarc'h, là où elle atteint la plage, au bout sud-ouest"
+    }
+  ],
+  "sources": [
+    {
+      "type": "arrete",
+      "url": "https://plomeur.com/wp-content/uploads/2020/07/PLOMEUR_La-Torche-_acce%CC%80s-chiens-en-chevaux.pdf",
+      "titre": "Arrêté municipal 2018-3176, chiens et chevaux sur le domaine public maritime (publié par la mairie)",
+      "date": "2018-06-27",
+      "extrait": "Accès des chiens autorisé du 1er octobre au 30 avril, tenus en laisse."
+    },
+    {
+      "type": "prefecture",
+      "url": "https://www.destination-paysbigouden.com/app/uploads/otpaysbigouden/2026/09/Arrete-prefectoral-et-arretes-municipaux-Reglementation-des-chiens-sur-les-plages-02-09-2026.pdf",
+      "titre": "Arrêté préfectoral n° 2018019-0003, chevaux et chiens sur les plages du Finistère",
+      "date": "2018-01-19",
+      "extrait": "Accès des chiens aux plages interdit du 1er juin au 30 septembre inclus."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://www.tourismebretagne.com/preparer-mon-sejour/bouger-visiter/toutes-les-activites/plage-de-la-torche-plomeur-fr-1981394/",
+      "titre": "Tourisme Bretagne, plage de La Torche à Plomeur",
+      "extrait": "Arrêté municipal : interdits du 1er mai au 30 septembre, en laisse hors période."
+    },
+    {
+      "type": "arrete",
+      "url": "https://www.penmarch.bzh/wp-content/uploads/2026/05/arrete-municipal-reglementation-acces-chiens-et-chevaux-domaine-public-maritime.pdf",
+      "titre": "Arrêté municipal de Penmarc'h 2025-172 PM",
+      "date": "2025-04-03",
+      "extrait": "Du 1er mai au 30 septembre, autorisés uniquement de 20h à 10h, en laisse."
+    }
+  ],
+  "note": "L'arrêté municipal n'autorise les chiens que du 1er octobre au 30 avril. Juin à septembre : interdiction préfectorale. Mai : interdiction écrite seulement par l'office de tourisme, pour La Torche. Site naturel de La Torche (arrêté 2016-2803, terrains du Conservatoire et du Département) : en laisse toute l'année. Pors Carn : l'arrêté de Plomeur ne dit rien pour mai."
+}

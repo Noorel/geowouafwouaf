@@ -1,0 +1,69 @@
+{
+  "insee": "40184",
+  "nom": "Mimizan",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "laisse",
+      "source": "https://www.mimizan.fr/content/download/1603/file/AM%2018-012%20Divagation%20des%20chiens%20et%20chats%20sur%20la%20voie%20publique.pdf"
+    }
+  ],
+  "zones": [
+    {
+      "nom": "Zones réglementées des plages surveillées (panneaux à rayures orange et noires) : Garluche, Remember, Plage Sud, Courant, Lespecier",
+      "plages": [
+        "w123452418",
+        "w222354554",
+        "FRI1340184M040022",
+        "w894331128"
+      ],
+      "partielle": true,
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "05-01",
+          "au": "11-01",
+          "condition": "Pendant les heures de surveillance, fixées chaque année ; en laisse en dehors.",
+          "source": "https://www.mimizan.fr/content/download/1603/file/AM%2018-012%20Divagation%20des%20chiens%20et%20chats%20sur%20la%20voie%20publique.pdf"
+        },
+        {
+          "statut": "laisse",
+          "source": "https://www.mimizan.fr/content/download/1603/file/AM%2018-012%20Divagation%20des%20chiens%20et%20chats%20sur%20la%20voie%20publique.pdf"
+        }
+      ],
+      "note": "En 2026, la Garluche est surveillée du 1er mai au 1er novembre : week-ends et jours fériés, puis tous les jours du 13 juin au 27 septembre (Tourisme Landes). Les autres plages le sont moins longtemps ; dernières périodes publiées par la mairie (page de 2023) : Plage Sud du 15 juin au 15 septembre, Courant et Lespecier en juillet et août."
+    }
+  ],
+  "sources": [
+    {
+      "type": "arrete",
+      "url": "https://www.mimizan.fr/content/download/1603/file/AM%2018-012%20Divagation%20des%20chiens%20et%20chats%20sur%20la%20voie%20publique.pdf",
+      "titre": "Arrêté permanent 18-012-PM, divagation des chiens et des chats",
+      "date": "2018-01-18",
+      "extrait": "Art. 3 : zones réglementées interdites pendant les heures de surveillance ; ailleurs et hors heures, en laisse."
+    },
+    {
+      "type": "mairie",
+      "url": "https://www.mimizan.fr/sport-culture/sorties-visites/plages",
+      "titre": "Mairie de Mimizan : plages",
+      "date": "2023-12-15",
+      "extrait": "Postes de surveillance ouverts de mai à septembre selon les plages."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://www.tourismelandes.com/decouvrir-la-destination/atmospheres-landaises/partir-en-vacances-avec-son-chien-dans-les-landes/les-chiens-autorises-sur-les-plages-landaises/les-plages-qui-tolerent-les-chiens/",
+      "titre": "Tourisme Landes : les plages qui tolèrent les chiens",
+      "extrait": "Pendant la surveillance : en laisse à toute heure, hors zones réglementées."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://www.tourismelandes.com/les-activites-populaires/plage-de-la-garluche-mimizan-plage-mimizan-fr-5850738/",
+      "titre": "Tourisme Landes : plage de la Garluche",
+      "date": "2026",
+      "extrait": "« Plage surveillée du 1er mai au 1er novembre. »"
+    }
+  ],
+  "note": "Arrêté de surveillance 2026 non trouvé : l'interdiction est notée comme condition, du 1er mai au 1er novembre, période la plus large (Garluche). L'office de tourisme conseille l'extrémité nord de la plage Remember et l'extrémité sud de la plage Sud. La Garluche et Remember sont rattachées à la plage Nord de la carte."
+}

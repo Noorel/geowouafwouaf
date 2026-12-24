@@ -1,0 +1,40 @@
+{
+ "insee": "97611",
+ "nom": "Mamoudzou",
+ "fiabilite": "verifie",
+ "verifieLe": "2026-12-24",
+ "reluLe": "2026-12-24",
+ "regles": [],
+ "zones": [
+  {
+   "nom": "Réserve naturelle nationale de l'îlot Mbouzi",
+   "plages": [
+    "w760507976",
+    "w760515813",
+    "w760515814",
+    "w760515815",
+    "w760517469",
+    "w760517470",
+    "w760517471",
+    "w760518779"
+   ],
+   "regles": [
+    {
+     "statut": "interdit",
+     "source": "https://aida.ineris.fr/node/34683"
+    }
+   ],
+   "note": "Plages rattachées par leur position : toutes sur l'îlot (contour OpenStreetMap)."
+  }
+ ],
+ "sources": [
+  {
+   "type": "arrete",
+   "url": "https://aida.ineris.fr/node/34683",
+   "titre": "Décret n° 2007-105 créant la réserve naturelle de l'îlot Mbouzi (copie Ineris AIDA)",
+   "date": "2007-01-26",
+   "extrait": "Art. 6 : interdit « d'introduire dans la réserve des animaux », sauf police, recherche ou sauvetage."
+  }
+ ],
+ "note": "Seul l'îlot Mbouzi, réserve naturelle nationale, est réglementé par un texte lu (décret, copie Ineris). Rien trouvé pour les autres plages de la commune. Cherché au 24/12/2026 (arrêté municipal ou préfectoral sur les chiens aux plages) : rien pour cette commune. Ne signifie pas qu'ils sont autorisés. Seconde recherche (24/12/2026) : requête web dédiée sans texte sur les chiens ; recherche interne de mamoudzou.yt (chien) : aucun résultat. Arrêtés de protection de biotope connus par la presse : Saziley-Charifou et Moya-Papani, plages non rattachées ici à cette commune."
+}

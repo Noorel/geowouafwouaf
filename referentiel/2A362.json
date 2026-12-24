@@ -1,0 +1,30 @@
+{
+  "insee": "2A362",
+  "nom": "Zonza",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "interdit",
+      "du": "05-01",
+      "au": "09-30",
+      "source": "https://www.zonzasantalucia.corsica/app/uploads/2022/06/Chiens-divag-et-Plage-vise.pdf"
+    },
+    {
+      "statut": "laisse",
+      "source": "https://www.zonzasantalucia.corsica/app/uploads/2022/06/Chiens-divag-et-Plage-vise.pdf"
+    }
+  ],
+  "zones": [],
+  "sources": [
+    {
+      "type": "arrete",
+      "url": "https://www.zonzasantalucia.corsica/app/uploads/2022/06/Chiens-divag-et-Plage-vise.pdf",
+      "titre": "Arrêté permanent n° 2017-01-06/2, interdiction de divagation des chiens",
+      "date": "2017-06-01",
+      "extrait": "interdite sur les plages de la Commune (...) entre le 1er mai et le 30 septembre"
+    }
+  ],
+  "note": "Article 3 (plages et bords du Cavo, même en laisse) ; article 2 : chiens tenus en laisse. Publié comme arrêté permanent en vigueur sur https://www.zonzasantalucia.corsica/ma-commune/arretes-municipaux/ (rubrique Animaux). PDF scanné, lu en image."
+}

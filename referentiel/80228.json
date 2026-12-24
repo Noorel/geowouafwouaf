@@ -1,0 +1,106 @@
+{
+  "insee": "80228",
+  "nom": "Le Crotoy",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "laisse",
+      "condition": "seulement de l'allée de la Grève à la Maye ; interdit devant le front de mer bâti et au-delà du parking de la Maye",
+      "source": "https://villeducrotoy.fr/wp-content/uploads/2025/12/ARRETE-GENERAL-2021.-modifie-le-29-janvier-2024-1.pdf"
+    }
+  ],
+  "zones": [
+    {
+      "nom": "De la descente à bateaux (quai de l'Amiral-Courbet) à l'allée de la Grève",
+      "plages": [
+        "w587524736"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "source": "https://villeducrotoy.fr/wp-content/uploads/2025/12/ARRETE-GENERAL-2021.-modifie-le-29-janvier-2024-1.pdf"
+        }
+      ],
+      "note": "Plage située entre le quai et l'allée de la Grève (positions OpenStreetMap)."
+    },
+    {
+      "nom": "De la descente à bateaux (quai de l'Amiral-Courbet) à l'allée de la Grève : extrémité nord",
+      "plages": [
+        "w587532970"
+      ],
+      "partielle": true,
+      "regles": [
+        {
+          "statut": "interdit",
+          "source": "https://villeducrotoy.fr/wp-content/uploads/2025/12/ARRETE-GENERAL-2021.-modifie-le-29-janvier-2024-1.pdf"
+        }
+      ],
+      "note": "L'allée de la Grève débouche au milieu de cette plage : seule la partie au sud est interdite.",
+      "entre": [
+        [
+          1.61262,
+          50.22467
+        ],
+        [
+          1.611,
+          50.22732
+        ]
+      ],
+      "repere": "au sud de l'allée de la Grève ; l'interdiction continue jusqu'à la descente à bateaux du quai Courbet"
+    },
+    {
+      "nom": "De l'allée de la Grève au parking de la Maye",
+      "plages": [
+        "w587532970"
+      ],
+      "partielle": true,
+      "regles": [
+        {
+          "statut": "laisse",
+          "source": "https://villeducrotoy.fr/wp-content/uploads/2025/12/ARRETE-GENERAL-2021.-modifie-le-29-janvier-2024-1.pdf"
+        }
+      ],
+      "note": "Circulation tolérée si les chiens ne troublent pas la tranquillité des autres usagers.",
+      "entre": [
+        [
+          1.611,
+          50.22732
+        ],
+        [
+          1.6093,
+          50.22958
+        ]
+      ],
+      "repere": "au nord de l'allée de la Grève ; la tolérance continue jusqu'au parking de la Maye"
+    },
+    {
+      "nom": "Au-delà du parking de la Maye (réserve naturelle)",
+      "plages": [],
+      "regles": [
+        {
+          "statut": "interdit",
+          "source": "https://villeducrotoy.fr/actualites/a-la-une/festivites-a-la-une/au-crotoy-les-animaux-sont-les-bienvenus/"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "type": "arrete",
+      "url": "https://villeducrotoy.fr/wp-content/uploads/2025/12/ARRETE-GENERAL-2021.-modifie-le-29-janvier-2024-1.pdf",
+      "titre": "Arrêté général n° 26/2021 modifié le 29 janvier 2024, art. 3.9 (Canidés)",
+      "date": "2024-01-29",
+      "extrait": "Laisse sur toute la commune ; plage interdite de la descente à bateaux à l'allée de la Grève."
+    },
+    {
+      "type": "mairie",
+      "url": "https://villeducrotoy.fr/actualites/a-la-une/festivites-a-la-une/au-crotoy-les-animaux-sont-les-bienvenus/",
+      "titre": "Au Crotoy, les animaux sont les bienvenus",
+      "date": "2022-04-06",
+      "extrait": "Admis de l'allée de la Grève au parking de la Maye ; interdits au-delà."
+    }
+  ],
+  "note": "Seconde lecture : laisse au lieu de liberté. L'arrêté général impose la laisse sur toute la commune et le guide touristique 2026 le confirme, alors que l'article de la mairie de 2022 admettait les chiens non tenus sur la portion ouverte.",
+  "reluLe": "2026-12-24"
+}

@@ -1,0 +1,126 @@
+{
+  "insee": "33203",
+  "nom": "Hourtin",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [],
+  "zones": [
+    {
+      "nom": "Zone réglementée de la plage océane (300 m au nord et au sud du poste de secours)",
+      "plages": [
+        "w158366096"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "06-06",
+          "au": "09-06",
+          "source": "https://mairie-hourtin.fr/wp-content/uploads/2026/06/Reglementation-des-activites-nautiques-de-la-securite-et-des-baignades-HOURTIN-PLAGE.pdf"
+        },
+        {
+          "statut": "interdit",
+          "du": "05-14",
+          "au": "06-05",
+          "condition": "Week-ends surveillés de mai seulement (2026 : 14-17, 23-25, 29-30).",
+          "source": "https://mairie-hourtin.fr/wp-content/uploads/2026/06/Reglementation-des-activites-nautiques-de-la-securite-et-des-baignades-HOURTIN-PLAGE.pdf"
+        },
+        {
+          "statut": "interdit",
+          "du": "09-12",
+          "au": "09-13",
+          "condition": "Week-end surveillé (2026).",
+          "source": "https://mairie-hourtin.fr/wp-content/uploads/2026/06/Reglementation-des-activites-nautiques-de-la-securite-et-des-baignades-HOURTIN-PLAGE.pdf"
+        },
+        {
+          "statut": "autorise",
+          "implicite": true,
+          "source": "https://mairie-hourtin.fr/wp-content/uploads/2026/06/Reglementation-des-activites-nautiques-de-la-securite-et-des-baignades-HOURTIN-PLAGE.pdf"
+        }
+      ],
+      "partielle": true,
+      "entre": [
+        [
+          -1.1722,
+          45.22618
+        ],
+        [
+          -1.17294,
+          45.2208
+        ]
+      ],
+      "repere": "Poste de secours d'Hourtin-Plage (OpenStreetMap) ; 300 m au nord et au sud selon l'arrêté 2026/21"
+    },
+    {
+      "nom": "Zone de baignade surveillée de la plage de Hourtin-Port",
+      "plages": [
+        "w127254533"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "04-01",
+          "au": "09-30",
+          "source": "https://mairie-hourtin.fr/environnement/guide-usagers-lac_2025_vf/"
+        },
+        {
+          "statut": "autorise",
+          "implicite": true,
+          "source": "https://mairie-hourtin.fr/wp-content/uploads/2026/06/Reglementation-des-activites-nautique-de-la-securite-et-des-baignades-HOURTIN-PORT.pdf"
+        }
+      ],
+      "partielle": true
+    },
+    {
+      "nom": "Zone de baignade surveillée de la plage de Piqueyrot",
+      "plages": [
+        "w549188949"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "04-01",
+          "au": "09-30",
+          "source": "https://mairie-hourtin.fr/environnement/guide-usagers-lac_2025_vf/"
+        },
+        {
+          "statut": "autorise",
+          "implicite": true,
+          "source": "https://mairie-hourtin.fr/wp-content/uploads/2026/06/Reglementation-des-activites-nautiques-de-la-securite-et-des-baignades-PIQUEYROT.pdf"
+        }
+      ],
+      "partielle": true
+    }
+  ],
+  "sources": [
+    {
+      "type": "arrete",
+      "url": "https://mairie-hourtin.fr/wp-content/uploads/2026/06/Reglementation-des-activites-nautiques-de-la-securite-et-des-baignades-HOURTIN-PLAGE.pdf",
+      "titre": "Arrêté baignades Hourtin-Plage",
+      "date": "2026-05-04",
+      "extrait": "Zone réglementée : chiens interdits même en laisse."
+    },
+    {
+      "type": "arrete",
+      "url": "https://mairie-hourtin.fr/wp-content/uploads/2026/06/Reglementation-des-activites-nautique-de-la-securite-et-des-baignades-HOURTIN-PORT.pdf",
+      "titre": "Arrêté baignades Hourtin-Port",
+      "date": "2026-05-04",
+      "extrait": "Zone réglementée : chiens interdits même en laisse."
+    },
+    {
+      "type": "arrete",
+      "url": "https://mairie-hourtin.fr/wp-content/uploads/2026/06/Reglementation-des-activites-nautiques-de-la-securite-et-des-baignades-PIQUEYROT.pdf",
+      "titre": "Arrêté baignades Piqueyrot",
+      "date": "2026-05-04",
+      "extrait": "Zone réglementée : chiens interdits même en laisse."
+    },
+    {
+      "type": "mairie",
+      "url": "https://mairie-hourtin.fr/environnement/guide-usagers-lac_2025_vf/",
+      "titre": "Guide des usagers du lac",
+      "date": "2025",
+      "extrait": "Zones de baignade surveillées : chiens interdits du 1er avril au 30 septembre."
+    }
+  ],
+  "note": "Pour le lac, la période du guide (01/04-30/09) est retenue, plus large que la surveillance de 2026 (Port : 13/06-31/08 ; Piqueyrot : 04/07-31/08). À l'océan, l'article qui interdit les chiens ne donne ni date ni heure : les périodes notées sont celles de la surveillance 2026, sur la journée entière. L'office de tourisme écrit 250 m de part et d'autre du poste, l'arrêté 300 m."
+}

@@ -1,0 +1,40 @@
+{
+  "insee": "22197",
+  "nom": "Pleudihen-sur-Rance",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [],
+  "zones": [
+    {
+      "nom": "Plage, dune et grève de La Ville-Ger",
+      "plages": [
+        "FRH0122197M022660"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "06-15",
+          "au": "09-15",
+          "de": "10:00",
+          "a": "21:00",
+          "source": "https://pleudihen.fr/wp-content/uploads/2023/10/ARRETE-2023-83-CHIENS-PLAGE-DE-LA-VILLE-GER.pdf"
+        },
+        {
+          "statut": "laisse",
+          "source": "https://pleudihen.fr/wp-content/uploads/2023/10/ARRETE-2023-83-CHIENS-PLAGE-DE-LA-VILLE-GER.pdf"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "type": "arrete",
+      "url": "https://pleudihen.fr/wp-content/uploads/2023/10/ARRETE-2023-83-CHIENS-PLAGE-DE-LA-VILLE-GER.pdf",
+      "titre": "Arrêté n° 2023-83, chiens sur la plage de la Ville-Ger",
+      "date": "2023-10-23",
+      "extrait": "Interdits de 10h à 21h du 15 juin au 15 septembre ; en laisse hors de cette période."
+    }
+  ],
+  "note": "La cale de Mordreuc n'est pas visée. Déjections à ramasser. Un profil de baignade de 2012 publié par la mairie dit la plage de Mordreuc interdite aux chiens : ancien, sans arrêté cité, non retenu. Chiens non admis sur le site des Vendredis Plage l'été, même en laisse."
+}

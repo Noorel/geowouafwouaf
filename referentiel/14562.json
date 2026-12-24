@@ -1,0 +1,90 @@
+{
+  "insee": "14562",
+  "nom": "Saint-Aubin-sur-Mer",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "laisse",
+      "du": "04-01",
+      "au": "10-31",
+      "condition": "le plan annexé à l'arrêté affiche une interdiction sur la plage du 1er avril au 31 octobre, contrairement à l'article",
+      "source": "https://www.saintaubinsurmer.fr/wp-content/uploads/2026/06/AM-PLAGE-ET-DIGUE-2026-65.pdf"
+    },
+    {
+      "statut": "laisse",
+      "source": "https://www.saintaubinsurmer.fr/wp-content/uploads/2026/06/AM-PLAGE-ET-DIGUE-2026-65.pdf"
+    }
+  ],
+  "zones": [
+    {
+      "nom": "Zone de baignade surveillée (du chenal de la rue des Bains à la descente du parking du Général de Gaulle)",
+      "plages": [
+        "w280958982"
+      ],
+      "partielle": true,
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "07-01",
+          "au": "08-31",
+          "source": "https://www.saintaubinsurmer.fr/wp-content/uploads/2026/06/AM-PLAGE-ET-DIGUE-2026-65.pdf"
+        },
+        {
+          "statut": "laisse",
+          "du": "04-01",
+          "au": "10-31",
+          "condition": "le plan annexé à l'arrêté affiche une interdiction sur la plage du 1er avril au 31 octobre, contrairement à l'article",
+          "source": "https://www.saintaubinsurmer.fr/wp-content/uploads/2026/06/AM-PLAGE-ET-DIGUE-2026-65.pdf"
+        },
+        {
+          "statut": "laisse",
+          "source": "https://www.saintaubinsurmer.fr/wp-content/uploads/2026/06/AM-PLAGE-ET-DIGUE-2026-65.pdf"
+        }
+      ],
+      "note": "La petite plage à l'ouest de la rue des Bains, côté Bernières, est hors de cette zone.",
+      "entre": [
+        [
+          -0.39341,
+          49.33216
+        ],
+        [
+          -0.38745,
+          49.33066
+        ]
+      ],
+      "repere": "De la cale face à la rue des Bains à la descente face au parking de la place du Général-de-Gaulle"
+    }
+  ],
+  "sources": [
+    {
+      "type": "arrete",
+      "url": "https://www.saintaubinsurmer.fr/wp-content/uploads/2026/06/AM-PLAGE-ET-DIGUE-2026-65.pdf",
+      "titre": "Arrêté municipal n°2026-65, sécurité de la plage et de la digue (section 3, art. 1)",
+      "date": "2026-06-25",
+      "extrait": "1er juillet-31 août : interdits dans la zone de baignade ; sinon tolérés en laisse."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://www.coeurdenacretourisme.com/voyager-avec-son-chien/",
+      "titre": "Cœur de Nacre : voyager avec son chien",
+      "date": "2026-07",
+      "extrait": "1er juillet-31 août : interdits dans la zone de baignade ; sinon en laisse."
+    },
+    {
+      "type": "mairie",
+      "url": "https://www.saintaubinsurmer.fr/avis-aux-promeneurs-de-chiens/",
+      "titre": "Mairie de Saint-Aubin-sur-Mer, avis aux promeneurs de chiens",
+      "date": "2026-01-15",
+      "extrait": "Chiens « impérativement » tenus en laisse, notamment sur la plage et la digue."
+    },
+    {
+      "type": "mairie",
+      "url": "https://www.saintaubinsurmer.fr/decouvrir/plage/",
+      "titre": "Mairie de Saint-Aubin-sur-Mer, plage",
+      "date": "2026-03-16",
+      "extrait": "Interdit dans la zone de baignade surveillée en juillet et août."
+    }
+  ],
+  "note": "Contradiction dans l'arrêté : le plan annexé indique « chiens interdits sur la plage, tolérés sur la digue » du 1er avril au 31 octobre. L'office de tourisme reprend l'article (juillet-août, zone de baignade seulement). À confirmer auprès de la mairie. La page « Plage » de la mairie (mars 2026, donc antérieure à l'arrêté) va dans le sens de l'article. La réserve naturelle nationale des falaises jurassiques (décret n° 2026-848, en vigueur depuis le 10 septembre 2026) couvre la petite plage à l'ouest de la rue des Bains : la laisse y est obligatoire toute l'année, sans changer la règle ci-dessus, et les interdictions restent."
+}

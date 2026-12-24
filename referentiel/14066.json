@@ -1,0 +1,31 @@
+{
+  "insee": "14066",
+  "nom": "Bernières-sur-Mer",
+  "fiabilite": "indicatif",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "laisse",
+      "du": "07-01",
+      "au": "08-31",
+      "condition": "en dehors des zones de baignade surveillée",
+      "source": "https://www.coeurdenacretourisme.com/voyager-avec-son-chien-sur-la-cote-de-nacre/"
+    },
+    {
+      "statut": "laisse",
+      "source": "https://www.coeurdenacretourisme.com/voyager-avec-son-chien-sur-la-cote-de-nacre/"
+    }
+  ],
+  "zones": [],
+  "sources": [
+    {
+      "type": "office-tourisme",
+      "url": "https://www.coeurdenacretourisme.com/voyager-avec-son-chien-sur-la-cote-de-nacre/",
+      "titre": "Cœur de Nacre : voyager avec son chien",
+      "extrait": "En laisse hors des zones de baignade surveillée.",
+      "date": "2026-07-27"
+    }
+  ],
+  "note": "Arrêté municipal non trouvé. En juillet et août, la page précise que les chiens en laisse sont admis sur la digue, la plage et le sable devant et derrière les cabines. La réserve naturelle nationale des falaises jurassiques (décret n° 2026-848, en vigueur depuis le 10 septembre 2026) couvre le secteur du Cap Romain, à l'est : la laisse y est obligatoire toute l'année, sans changer la règle ci-dessus, et les interdictions restent."
+}

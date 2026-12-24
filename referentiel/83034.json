@@ -1,0 +1,70 @@
+{
+  "insee": "83034",
+  "nom": "Carqueiranne",
+  "fiabilite": "indicatif",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [],
+  "zones": [
+    {
+      "nom": "Plage Peno",
+      "plages": [
+        "w353821720"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "source": "https://provence-alpes-cotedazur.com/en/things-to-do/leisure-relaxation/all-relaxation-and-leisure-activities/plage-peno-carqueiranne-en-3310414"
+        }
+      ]
+    },
+    {
+      "nom": "Plage du Pradon",
+      "plages": [
+        "w359299836"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "source": "https://provence-alpes-cotedazur.com/en/things-to-do/leisure-relaxation/all-relaxation-and-leisure-activities/pradon-beach-carqueiranne-en-3310799/"
+        }
+      ]
+    },
+    {
+      "nom": "Plage Beau Rivage",
+      "plages": [
+        "w1368379743"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "source": "https://provence-alpes-cotedazur.com/en/things-to-do/leisure-relaxation/all-relaxation-and-leisure-activities/plage-beau-rivage-carqueiranne-en-3858996/"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "type": "office-tourisme",
+      "url": "https://provence-alpes-cotedazur.com/en/things-to-do/leisure-relaxation/all-relaxation-and-leisure-activities/plage-peno-carqueiranne-en-3310414",
+      "titre": "Provence-Alpes-Côte d'Azur Tourisme : plage Peno",
+      "date": "2026-08-02",
+      "extrait": "Animaux non acceptés."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://provence-alpes-cotedazur.com/en/things-to-do/leisure-relaxation/all-relaxation-and-leisure-activities/pradon-beach-carqueiranne-en-3310799/",
+      "titre": "Provence-Alpes-Côte d'Azur Tourisme : plage du Pradon",
+      "date": "2026-08-02",
+      "extrait": "Animaux non acceptés."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://provence-alpes-cotedazur.com/en/things-to-do/leisure-relaxation/all-relaxation-and-leisure-activities/plage-beau-rivage-carqueiranne-en-3858996/",
+      "titre": "Provence-Alpes-Côte d'Azur Tourisme : plage Beau Rivage",
+      "date": "2026-08-01",
+      "extrait": "Animaux non acceptés."
+    }
+  ],
+  "note": "« Animaux non acceptés » est une rubrique de fiche touristique, sans période ni texte cité ; arrêté non lu. Des annuaires privés indiquent au contraire les chiens admis. Rien pour Coupereau. carqueiranne.fr (plages, police, actes) : rien sur les chiens."
+}

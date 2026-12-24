@@ -1,0 +1,52 @@
+{
+  "insee": "98738",
+  "nom": "Punaauia",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [],
+  "zones": [
+    {
+      "nom": "Site de Vaiava (PK 18)",
+      "plages": [
+        "w222947319"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "source": "https://www.service-public.pf/sdt/wp-content/uploads/sites/40/2021/07/Reglement-interieur-Vaiava.pdf"
+        }
+      ],
+      "note": "Site public géré par le Service du tourisme (ouvert de 7 h à 19 h selon sa page générale)."
+    },
+    {
+      "nom": "Mahana Park",
+      "plages": [
+        "n933888155"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "source": "https://www.service-public.pf/sdt/wp-content/uploads/sites/40/2021/07/Reglement-interieur-Vaiava.pdf"
+        }
+      ],
+      "note": "Plage nommée Mahana Park sur OpenStreetMap."
+    }
+  ],
+  "sources": [
+    {
+      "type": "arrete",
+      "url": "https://www.service-public.pf/sdt/wp-content/uploads/sites/40/2021/07/Reglement-interieur-Vaiava.pdf",
+      "titre": "Arrêté n° 981 CM du 27/06/2014, règlements intérieurs des sites de Vaiava, Mahana Park, Rohotu et Atioropaa",
+      "date": "2014-06-27",
+      "extrait": "Art. 8 : « L'entrée et la circulation de tout animal même de compagnie sont interdites. »"
+    },
+    {
+      "type": "mairie",
+      "url": "https://www.punaauia.pf/pages-detail/les-regles-du-vivre-ensemble/",
+      "titre": "Ville de Punaauia : Les règles du vivre ensemble",
+      "extrait": "« Dans les lieux publics, je le tiens en laisse ou à portée de voix s'il est dressé »."
+    }
+  ],
+  "note": "Autres plages, dont Toaroto (gérée aussi par le Service du tourisme, sans règlement intérieur trouvé) : aucune règle propre aux plages. La mairie demande, dans les lieux publics, la laisse ou un chien dressé à portée de voix."
+}

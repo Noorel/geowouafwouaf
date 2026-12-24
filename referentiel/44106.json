@@ -1,0 +1,53 @@
+{
+  "insee": "44106",
+  "nom": "Les Moutiers-en-Retz",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "interdit",
+      "source": "https://tourisme-loireatlantique.com/destinations/decouvrez-la-liste-des-plages-autorisees-aux-chiens-en-loire-atlantique/"
+    }
+  ],
+  "zones": [
+    {
+      "nom": "De la plage du Lancastria à la dune du Collet (marais de Lyarne)",
+      "plages": [
+        "w1447014483",
+        "w1447014484",
+        "w1447014485"
+      ],
+      "regles": [
+        {
+          "statut": "laisse",
+          "source": "https://www.mairie-lesmoutiersenretz.fr/actualites/circulation-reglementee-des-chiens-sur-le-front-de-mer/"
+        }
+      ],
+      "note": "Toute l'année. La page de la mairie dit à la fois « tenus en laisse » et qu'on peut les lâcher s'ils obéissent au rappel : la laisse est retenue."
+    }
+  ],
+  "sources": [
+    {
+      "type": "arrete",
+      "url": "https://www.mairie-lesmoutiersenretz.fr/medias/2022/07/100-SURVEILLANCE-PLAGE-ETE-2022.pdf",
+      "titre": "Arrêté R/100-06/2022, règles des plages",
+      "date": "2022-06",
+      "extrait": "Art. 11 : chiens, en laisse ou non, interdits du chemin du Lancastria à la rue des Plantes Débarquées."
+    },
+    {
+      "type": "mairie",
+      "url": "https://www.mairie-lesmoutiersenretz.fr/actualites/circulation-reglementee-des-chiens-sur-le-front-de-mer/",
+      "titre": "Circulation réglementée des chiens sur le front de mer",
+      "date": "2022-07-19",
+      "extrait": "Interdits entre le Lancastria et les Plantes débarquées ; autorisés en laisse du Lancastria à la dune du Collet."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://tourisme-loireatlantique.com/destinations/decouvrez-la-liste-des-plages-autorisees-aux-chiens-en-loire-atlantique/",
+      "titre": "Loire-Atlantique Tourisme : plages autorisées aux chiens",
+      "extrait": "Interdits sur toutes les plages sauf du Lancastria à la dune du Collet."
+    }
+  ],
+  "note": "L'arrêté de 2022 renvoie à l'arrêté permanent du 29/01/1999, non lu. La mairie interdit les plages du Lancastria aux Plantes débarquées (limite de La Bernerie) ; l'office de tourisme dit « toutes les plages » sauf la portion autorisée.",
+  "reluLe": "2026-12-24"
+}

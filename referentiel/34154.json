@@ -1,0 +1,58 @@
+{
+  "insee": "34154",
+  "nom": "Mauguio",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "interdit",
+      "du": "05-01",
+      "au": "10-31",
+      "source": "https://mauguio-carnon.com/mon-quotidien/proprete/nettoyage-des-plages/"
+    },
+    {
+      "statut": "laisse",
+      "du": "11-01",
+      "au": "04-30",
+      "source": "https://mauguio-carnon.com/actualites/un-nouvel-espace-dedie-aux-chiens-a-la-plage/"
+    }
+  ],
+  "zones": [
+    {
+      "nom": "Plage de Carnon, secteur entre les accès 66 et 67",
+      "plages": [
+        "w1545067314"
+      ],
+      "regles": [
+        {
+          "statut": "laisse",
+          "source": "https://mauguio-carnon.com/actualites/un-nouvel-espace-dedie-aux-chiens-a-la-plage/"
+        }
+      ],
+      "note": "Les accès 66 et 67 (OpenStreetMap) encadrent exactement ce tronçon de la carte, en limite de La Grande-Motte. De mai à octobre, l'actualité ne redit pas si la laisse est obligatoire : elle est retenue par prudence."
+    }
+  ],
+  "sources": [
+    {
+      "type": "mairie",
+      "url": "https://mauguio-carnon.com/actualites/un-nouvel-espace-dedie-aux-chiens-a-la-plage/",
+      "titre": "Un nouvel espace dédié aux chiens à la plage",
+      "date": "2026-07-09",
+      "extrait": "En laisse du 1er novembre au 30 avril ; l'été, accès 66 à 67"
+    },
+    {
+      "type": "mairie",
+      "url": "https://mauguio-carnon.com/mon-quotidien/proprete/nettoyage-des-plages/",
+      "titre": "Mairie de Mauguio Carnon : nettoyage des plages",
+      "extrait": "La propreté des plages, c'est « l'interdiction des chiens sur les plages »."
+    },
+    {
+      "type": "mairie",
+      "url": "https://mauguio-carnon.com/actualites/brigade-proprete-2/",
+      "titre": "Mairie de Mauguio Carnon : brigade propreté",
+      "date": "2019-06-04",
+      "extrait": "« les chiens sont interdits sur la plage »"
+    }
+  ],
+  "note": "La page « Nettoyage des plages » (sans date) et une actualité de 2019 posent l'interdiction générale ; l'actualité du 09/07/2026 n'ouvre les plages que du 1er novembre au 30 avril, en laisse, et le secteur des accès 66 à 67 le reste du temps. L'interdiction est donc retenue du 1er mai au 31 octobre. Arrêté non trouvé : reste à confirmer si la laisse vaut aussi l'été entre les accès 66 et 67. L'actualité parle de « l'ensemble des plages de Carnon », sans nommer le Petit Travers."
+}

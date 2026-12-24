@@ -1,0 +1,74 @@
+{
+  "insee": "2A228",
+  "nom": "Pietrosella",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [],
+  "zones": [
+    {
+      "nom": "Cala Medea",
+      "plages": [],
+      "regles": [
+        {
+          "statut": "interdit",
+          "source": "https://www.pietrosella.fr/document.php?id=8"
+        }
+      ]
+    },
+    {
+      "nom": "Sainte Barbe",
+      "plages": [],
+      "regles": [
+        {
+          "statut": "interdit",
+          "source": "https://www.pietrosella.fr/document.php?id=8"
+        }
+      ]
+    },
+    {
+      "nom": "Stagnola",
+      "plages": [
+        "w351216561"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "source": "https://www.pietrosella.fr/document.php?id=8"
+        }
+      ]
+    },
+    {
+      "nom": "Plage du Ruppione",
+      "plages": [
+        "w351248321"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "source": "https://www.pietrosella.fr/document.php?id=8"
+        }
+      ]
+    },
+    {
+      "nom": "Plage de Mare è Sole",
+      "plages": [],
+      "regles": [
+        {
+          "statut": "interdit",
+          "source": "https://www.pietrosella.fr/document.php?id=8"
+        }
+      ],
+      "note": "Interdiction indiquée par le seul pictogramme « chien » barré du panneau."
+    }
+  ],
+  "sources": [
+    {
+      "type": "mairie",
+      "url": "https://www.pietrosella.fr/document.php?id=8",
+      "titre": "Réglementation plage et mouillage organisé (panneaux de la commune de Pietrosella)",
+      "extrait": "Chien interdit même en laisse (panneaux Cala Medea, Sainte Barbe, Stagnola, Ruppione)."
+    }
+  ],
+  "note": "Document « Réglementation des plages » de https://www.pietrosella.fr/reglementations.html, lu en image (5 pages). Aucune date ni période sur les panneaux. Ils ne visent que les cinq plages nommées."
+}

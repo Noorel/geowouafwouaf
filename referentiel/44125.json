@@ -1,0 +1,191 @@
+{
+  "insee": "44125",
+  "nom": "Piriac-sur-Mer",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "interdit",
+      "du": "06-01",
+      "au": "09-30",
+      "de": "08:00",
+      "a": "20:00",
+      "source": "https://www.piriac-sur-mer.fr/medias/2026/03/2026-02-126-PM-REGLEMENTATION-DES-PLAGES.pdf"
+    },
+    {
+      "statut": "autorise",
+      "implicite": true,
+      "source": "https://www.piriac-sur-mer.fr/medias/2026/03/2026-02-126-PM-REGLEMENTATION-DES-PLAGES.pdf"
+    }
+  ],
+  "zones": [
+    {
+      "nom": "Port Georges",
+      "plages": [
+        "w328352289"
+      ],
+      "regles": [
+        {
+          "statut": "autorise",
+          "source": "https://www.piriac-sur-mer.fr/medias/2026/07/Plan-plages-autorisation-chiens.jpg"
+        }
+      ],
+      "note": "Exemptée par l'art. 7 de l'arrêté et marquée « autorisée aux animaux » sur le plan de la mairie."
+    },
+    {
+      "nom": "Poulaire",
+      "plages": [],
+      "regles": [
+        {
+          "statut": "autorise",
+          "implicite": true,
+          "source": "https://www.piriac-sur-mer.fr/medias/2026/03/2026-02-126-PM-REGLEMENTATION-DES-PLAGES.pdf"
+        }
+      ],
+      "note": "Exemptée de l'interdiction par l'art. 7."
+    },
+    {
+      "nom": "Port Boucher",
+      "plages": [
+        "w443093986"
+      ],
+      "regles": [
+        {
+          "statut": "autorise",
+          "implicite": true,
+          "source": "https://www.piriac-sur-mer.fr/medias/2026/03/2026-02-126-PM-REGLEMENTATION-DES-PLAGES.pdf"
+        }
+      ],
+      "note": "Exemptée de l'interdiction par l'art. 7."
+    },
+    {
+      "nom": "Cochéro",
+      "plages": [
+        "w443093985"
+      ],
+      "regles": [
+        {
+          "statut": "autorise",
+          "implicite": true,
+          "source": "https://www.piriac-sur-mer.fr/medias/2026/03/2026-02-126-PM-REGLEMENTATION-DES-PLAGES.pdf"
+        }
+      ],
+      "note": "Exemptée de l'interdiction par l'art. 7."
+    },
+    {
+      "nom": "La Table du Diable",
+      "plages": [],
+      "regles": [
+        {
+          "statut": "autorise",
+          "implicite": true,
+          "source": "https://www.piriac-sur-mer.fr/medias/2026/03/2026-02-126-PM-REGLEMENTATION-DES-PLAGES.pdf"
+        }
+      ],
+      "note": "Exemptée de l'interdiction par l'art. 7."
+    },
+    {
+      "nom": "Baie de Lamballe",
+      "plages": [
+        "w479127625",
+        "w626489956"
+      ],
+      "regles": [
+        {
+          "statut": "autorise",
+          "implicite": true,
+          "source": "https://www.piriac-sur-mer.fr/medias/2026/03/2026-02-126-PM-REGLEMENTATION-DES-PLAGES.pdf"
+        }
+      ],
+      "note": "Exemptée de l'interdiction par l'art. 7."
+    },
+    {
+      "nom": "Île Dumet (tracés d'après leur position)",
+      "plages": [
+        "w132637307",
+        "w514733988",
+        "w514733991",
+        "w627390231",
+        "w627614189",
+        "w627621742"
+      ],
+      "regles": [],
+      "note": "Accès à l'île réglementé ; texte non lu, statut laissé inconnu."
+    },
+    {
+      "nom": "Boudicois",
+      "plages": [],
+      "regles": [
+        {
+          "statut": "autorise",
+          "du": "06-01",
+          "au": "09-30",
+          "de": "08:00",
+          "a": "20:00",
+          "condition": "Autorisée sur le plan de la mairie, mais absente des exceptions de l'arrêté (interdit de 8 h à 20 h du 01/06 au 30/09)",
+          "source": "https://www.piriac-sur-mer.fr/medias/2026/07/Plan-plages-autorisation-chiens.jpg"
+        },
+        {
+          "statut": "autorise",
+          "source": "https://www.piriac-sur-mer.fr/medias/2026/07/Plan-plages-autorisation-chiens.jpg"
+        }
+      ]
+    },
+    {
+      "nom": "Pointes des Caillonis",
+      "plages": [],
+      "regles": [
+        {
+          "statut": "autorise",
+          "du": "06-01",
+          "au": "09-30",
+          "de": "08:00",
+          "a": "20:00",
+          "condition": "Autorisée sur le plan de la mairie, mais absente des exceptions de l'arrêté (interdit de 8 h à 20 h du 01/06 au 30/09)",
+          "source": "https://www.piriac-sur-mer.fr/medias/2026/07/Plan-plages-autorisation-chiens.jpg"
+        },
+        {
+          "statut": "autorise",
+          "source": "https://www.piriac-sur-mer.fr/medias/2026/07/Plan-plages-autorisation-chiens.jpg"
+        }
+      ]
+    },
+    {
+      "nom": "Grotte à Madame",
+      "plages": [],
+      "regles": [
+        {
+          "statut": "autorise",
+          "du": "06-01",
+          "au": "09-30",
+          "de": "08:00",
+          "a": "20:00",
+          "condition": "Autorisée sur le plan de la mairie, mais absente des exceptions de l'arrêté (interdit de 8 h à 20 h du 01/06 au 30/09)",
+          "source": "https://www.piriac-sur-mer.fr/medias/2026/07/Plan-plages-autorisation-chiens.jpg"
+        },
+        {
+          "statut": "autorise",
+          "source": "https://www.piriac-sur-mer.fr/medias/2026/07/Plan-plages-autorisation-chiens.jpg"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "type": "arrete",
+      "url": "https://www.piriac-sur-mer.fr/medias/2026/03/2026-02-126-PM-REGLEMENTATION-DES-PLAGES.pdf",
+      "titre": "Arrêté 2026-02-126-PM, police des plages",
+      "date": "2026-02-24",
+      "extrait": "Art. 7 : du 1er juin au 30 septembre, interdits de 8h à 20h, sauf criques citées."
+    },
+    {
+      "type": "mairie",
+      "url": "https://www.piriac-sur-mer.fr/medias/2026/07/Plan-plages-autorisation-chiens.jpg",
+      "titre": "Plan des plages : autorisations et interdictions animaux",
+      "date": "2026-07",
+      "extrait": "Vert : Boudicois, pointes des Caillonis, Grotte à Madame, Port Georges."
+    }
+  ],
+  "note": "Le plan de la mairie (mis en ligne en juillet 2026) et l'arrêté de février 2026 ne citent pas les mêmes sites : seul Port Georges figure dans les deux. Le plan ne montre pas Port Boucher en vert ; l'arrêté, qui l'exempte, est retenu. La page de l'office de tourisme départemental (15/06-15/09) est dépassée. Seconde lecture : criques rattachées d'après les noms de l'IGN."
+}

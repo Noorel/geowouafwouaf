@@ -1,0 +1,64 @@
+{
+  "insee": "56258",
+  "nom": "La Trinité-sur-Mer",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "interdit",
+      "du": "04-01",
+      "au": "09-30",
+      "source": "https://www.latrinitesurmer.fr/wp-content/uploads/2026/05/2026-155-reglementation-ordre-et-securite-sur-les-plages-plages.pdf"
+    },
+    {
+      "statut": "autorise",
+      "implicite": true,
+      "source": "https://www.latrinitesurmer.fr/wp-content/uploads/2026/05/2026-155-reglementation-ordre-et-securite-sur-les-plages-plages.pdf"
+    }
+  ],
+  "zones": [
+    {
+      "nom": "Zone délimitée de la pointe de la plage de Kervillen à la plage du Poulbert Est",
+      "plages": [],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "04-01",
+          "au": "09-30",
+          "de": "10:00",
+          "a": "19:00",
+          "source": "https://www.latrinitesurmer.fr/wp-content/uploads/2026/05/2026-155-reglementation-ordre-et-securite-sur-les-plages-plages.pdf"
+        },
+        {
+          "statut": "autorise",
+          "du": "04-01",
+          "au": "09-30",
+          "source": "https://www.latrinitesurmer.fr/wp-content/uploads/2026/05/2026-155-reglementation-ordre-et-securite-sur-les-plages-plages.pdf"
+        },
+        {
+          "statut": "autorise",
+          "implicite": true,
+          "source": "https://www.latrinitesurmer.fr/wp-content/uploads/2026/05/2026-155-reglementation-ordre-et-securite-sur-les-plages-plages.pdf"
+        }
+      ],
+      "note": "Deux plages entre le Poulbert et Kervillen, selon la mairie. Matérialisée par des panneaux ; chiens sous la surveillance de leur maître."
+    }
+  ],
+  "sources": [
+    {
+      "type": "arrete",
+      "url": "https://www.latrinitesurmer.fr/wp-content/uploads/2026/05/2026-155-reglementation-ordre-et-securite-sur-les-plages-plages.pdf",
+      "titre": "Arrêté 2026-155 (art. 19)",
+      "date": "2026-05-21",
+      "extrait": "Interdit du 1er avril au 30 septembre ; zone ouverte jusqu'à 10h, dès 19h."
+    },
+    {
+      "type": "mairie",
+      "url": "https://www.latrinitesurmer.fr/%f0%9f%90%95-%f0%9f%8f%96%ef%b8%8f-les-chiens-peuvent-desormais-aussi-profiter-de-la-plage/",
+      "titre": "Mairie de La Trinité-sur-Mer : les chiens peuvent désormais aussi profiter de la plage",
+      "date": "2026-06-01",
+      "extrait": "Deux plages entre le Poulbert et Kervillen, avant 10h et après 19h."
+    }
+  ]
+}

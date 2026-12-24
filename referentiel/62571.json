@@ -1,0 +1,104 @@
+{
+  "insee": "62571",
+  "nom": "Merlimont",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "laisse",
+      "du": "07-01",
+      "au": "08-31",
+      "source": "https://www.destinationmontreuilloisencotedopale.com/wp-content/uploads/2024/01/montreuillois-a-4-pattes-2026-v1.pdf"
+    },
+    {
+      "statut": "laisse",
+      "source": "https://www.merlimont.fr/wp-content/uploads/2019/04/CHIENS-TENUS-EN-LAISSE.pdf"
+    }
+  ],
+  "zones": [
+    {
+      "nom": "Zone de baignade surveillée",
+      "plages": [
+        "w1290674067"
+      ],
+      "partielle": true,
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "07-01",
+          "au": "08-31",
+          "de": "11:00",
+          "a": "19:00",
+          "source": "https://www.merlimont.fr/wp-content/uploads/2016/07/Arrete-permanent-reglement-de-la-police-securite-des-plages-baignades-et-activites-nautiques.pdf"
+        },
+        {
+          "statut": "interdit",
+          "du": "05-01",
+          "au": "06-28",
+          "de": "12:00",
+          "a": "18:00",
+          "condition": "seulement les week-ends et ponts surveillés, dates fixées chaque année ; sinon en laisse",
+          "source": "https://www.merlimont.fr/wp-content/uploads/2016/07/Arrete-permanent-reglement-de-la-police-securite-des-plages-baignades-et-activites-nautiques.pdf"
+        },
+        {
+          "statut": "interdit",
+          "du": "09-05",
+          "au": "09-13",
+          "de": "12:00",
+          "a": "18:00",
+          "condition": "seulement les week-ends surveillés (5-6 et 12-13 septembre en 2026) ; sinon en laisse",
+          "source": "https://www.merlimont.fr/wp-content/uploads/2016/07/Arrete-permanent-reglement-de-la-police-securite-des-plages-baignades-et-activites-nautiques.pdf"
+        },
+        {
+          "statut": "laisse",
+          "du": "07-01",
+          "au": "08-31",
+          "source": "https://www.destinationmontreuilloisencotedopale.com/wp-content/uploads/2024/01/montreuillois-a-4-pattes-2026-v1.pdf"
+        },
+        {
+          "statut": "laisse",
+          "source": "https://www.merlimont.fr/wp-content/uploads/2019/04/CHIENS-TENUS-EN-LAISSE.pdf"
+        }
+      ],
+      "note": "500 m de front de mer, du n° 94 au n° 4 du boulevard de la Manche (art. 4). Interdiction pendant les heures de surveillance ; dates et heures de la saison 2026. Le chef de poste peut réduire la zone ; en 2025, elle ne faisait que 200 m hors juillet-août."
+    }
+  ],
+  "sources": [
+    {
+      "type": "arrete",
+      "url": "https://www.merlimont.fr/wp-content/uploads/2016/07/Arrete-permanent-reglement-de-la-police-securite-des-plages-baignades-et-activites-nautiques.pdf",
+      "titre": "Arrêté permanent, police et sécurité des plages (art. 3 et 4)",
+      "date": "2025-06-30",
+      "extrait": "Durant la surveillance, chiens interdits dans la zone de bains principale ; tolérés en dehors."
+    },
+    {
+      "type": "arrete",
+      "url": "https://www.merlimont.fr/wp-content/uploads/2019/04/CHIENS-TENUS-EN-LAISSE.pdf",
+      "titre": "Arrêté « chiens tenus en laisse » (art. 2)",
+      "date": "2019-03-22",
+      "extrait": "Laisse sur le domaine public, y compris maritime hors des périodes de surveillance des baignades."
+    },
+    {
+      "type": "mairie",
+      "url": "https://www.merlimont.fr/fr/surveillance-des-plages/",
+      "titre": "Surveillance des plages",
+      "extrait": "Chiens interdits dans la zone de bain, en laisse sur la digue."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://www.destinationmontreuilloisencotedopale.com/wp-content/uploads/2024/01/montreuillois-a-4-pattes-2026-v1.pdf",
+      "titre": "Montreuillois à 4 pattes 2026",
+      "date": "2026",
+      "extrait": "Hors zone surveillée, chiens autorisés tenus en laisse (Stella et Merlimont)."
+    },
+    {
+      "type": "mairie",
+      "url": "https://www.merlimont.fr/fr/reprise-de-la-surveillance-des-plages/",
+      "titre": "Reprise de la surveillance des plages",
+      "date": "2026-04-28",
+      "extrait": "1er juillet-31 août, 11 h-19 h ; week-ends de mai, juin et début septembre, 12 h-18 h."
+    }
+  ],
+  "note": "L'arrêté de 2025 tolère les chiens hors de la zone de bains sans parler de laisse ; celui de 2019 l'impose hors des périodes de surveillance, et le guide 2026 de l'office de tourisme la demande aussi en saison. Avec un chien, passer par la digue et les accès situés hors de la zone. Dates de surveillance à revoir chaque printemps.",
+  "reluLe": "2026-12-24"
+}

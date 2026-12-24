@@ -1,0 +1,31 @@
+{
+  "insee": "2A215",
+  "nom": "Pianottoli-Caldarello",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "interdit",
+      "source": "https://www.pianottoli-caldarello.fr/wp-content/uploads/2024/07/arrete-sur-la-divagation-des-chiens.pdf"
+    }
+  ],
+  "zones": [],
+  "sources": [
+    {
+      "type": "arrete",
+      "url": "https://www.pianottoli-caldarello.fr/wp-content/uploads/2024/07/arrete-sur-la-divagation-des-chiens.pdf",
+      "titre": "Arrêté n° 2022-029, circulation et divagation des chiens sur la voie publique et le littoral",
+      "date": "2022-02-18",
+      "extrait": "Art. 2 : « strictement interdite même tenus en laisse sur tout le littoral »."
+    },
+    {
+      "type": "mairie",
+      "url": "https://www.pianottoli-caldarello.fr/actualites/chiens-en-divagation/",
+      "titre": "Chiens : divagation et plages",
+      "date": "2026-08-26",
+      "extrait": "La mairie confirme : chiens interdits sur le littoral, attachés ou non."
+    }
+  ],
+  "note": "Interdiction toute l'année sur tout le littoral communal.",
+  "reluLe": "2026-12-24"
+}

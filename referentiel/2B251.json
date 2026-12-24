@@ -1,0 +1,44 @@
+{
+ "insee": "2B251",
+ "nom": "Prunelli-di-Fiumorbo",
+ "fiabilite": "verifie",
+ "verifieLe": "2026-12-24",
+ "regles": [],
+ "zones": [
+  {
+   "nom": "Plage de Calzarellu",
+   "plages": [
+    "w603397324"
+   ],
+   "regles": [
+    {
+     "statut": "laisse",
+     "source": "https://prunellidifiumorbu.fr/la-plage-de-calzarellu-prend-ses-quartiers-dete-4/"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "type": "mairie",
+   "url": "https://prunellidifiumorbu.fr/la-plage-de-calzarellu-prend-ses-quartiers-dete-4/",
+   "titre": "Mairie de Prunelli-di-Fiumorbu : la plage de Calzarellu prend ses quartiers d'été",
+   "date": "2026-07-01",
+   "extrait": "Chiens bienvenus : les tenir en laisse, éviter les aboiements, ramasser les déjections."
+  },
+  {
+   "type": "mairie",
+   "url": "https://prunellidifiumorbu.fr/plage-de-calzarellu/",
+   "titre": "Mairie de Prunelli-di-Fiumorbu : plage de Calzarellu",
+   "extrait": "Les chiens sont autorisés sur la plage sous certaines conditions : laisse obligatoire, interdiction d'aboyer, déjections interdites"
+  },
+  {
+   "type": "arrete",
+   "url": "https://prunellidifiumorbu.fr/wp-content/uploads/2017/06/ARR070617-arr%C3%AAt%C3%A9-baignade.pdf",
+   "titre": "Arrêté n° ARR070617, sécurité de la plage et de la baignade",
+   "date": "2017-06-07",
+   "extrait": "Art. 4 : animaux, même en laisse, interdits sur la plage du 1er juillet au 31 août."
+  }
+ ],
+ "note": "Contradiction : l'arrêté du 7 juin 2017 interdit les animaux, même en laisse, du 1er juillet au 31 août. Mais la mairie annonce chaque été depuis 2022, et encore le 1er juillet 2026, que les chiens sont admis en laisse : cette règle, la plus récente, est retenue. Aucun arrêté abrogeant celui de 2017 n'a été trouvé : à confirmer en mairie. Vaut pour Calzarellu seulement."
+}

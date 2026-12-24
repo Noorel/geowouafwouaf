@@ -1,0 +1,36 @@
+{
+  "insee": "56193",
+  "nom": "Riantec",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "regles": [],
+  "zones": [
+    {
+      "nom": "Zone de biotope « Fond de la petite mer de Gâvres » : estran, marais du Dreff, île aux Pins",
+      "plages": [],
+      "regles": [
+        {
+          "statut": "interdit",
+          "source": "https://www.bretagne.developpement-durable.gouv.fr/IMG/pdf/fr3800xxx-2.pdf"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "type": "arrete",
+      "url": "https://www.bretagne.developpement-durable.gouv.fr/IMG/pdf/fr3800xxx-2.pdf",
+      "titre": "Arrêté ministériel du 11 octobre 2018, protection de biotope « fond de la petite mer de Gâvres »",
+      "date": "2018-10-11",
+      "extrait": "Introduction de chiens interdite sur l'ensemble du périmètre ; exceptions : chasse, secours, police."
+    },
+    {
+      "type": "mairie",
+      "url": "https://www.riantec.bzh/arrete-de-biotope/",
+      "titre": "Arrêté de biotope, mairie de Riantec",
+      "extrait": "Dans la zone, seront interdits les chiens (zone instituée depuis le 11 octobre 2018)."
+    }
+  ],
+  "note": "Ne vaut que pour la zone de biotope ; aucune règle trouvée pour les plages de Riantec (Côte Rouge comprise). Pages « règles de bon voisinage » et « propreté urbaine » : déjections seulement. L'arrêté ministériel (Journal officiel du 21 octobre 2018) est la source première. Le plan 2019 de l'office de tourisme annonçait les animaux interdits sur toutes les plages en juillet et août ; l'édition 2026-2027 ne le dit plus.",
+  "reluLe": "2026-12-24"
+}

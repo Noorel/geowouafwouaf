@@ -1,0 +1,42 @@
+{
+  "insee": "50085",
+  "nom": "Bricqueville-sur-Mer",
+  "fiabilite": "indicatif",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "interdit",
+      "du": "06-01",
+      "au": "09-30",
+      "source": "https://www.tourisme-granville-terre-mer.com/sejourner/a-faire-sur-place/voyagez-malin-avec-votre-chien/"
+    },
+    {
+      "statut": "autorise",
+      "source": "https://www.tourisme-granville-terre-mer.com/sejourner/a-faire-sur-place/voyagez-malin-avec-votre-chien/"
+    }
+  ],
+  "zones": [
+    {
+      "nom": "Dune",
+      "plages": [],
+      "regles": [
+        {
+          "statut": "laisse",
+          "source": "https://www.tourisme-granville-terre-mer.com/sejourner/a-faire-sur-place/voyagez-malin-avec-votre-chien/"
+        }
+      ],
+      "partielle": true
+    }
+  ],
+  "sources": [
+    {
+      "type": "office-tourisme",
+      "url": "https://www.tourisme-granville-terre-mer.com/sejourner/a-faire-sur-place/voyagez-malin-avec-votre-chien/",
+      "titre": "Voyagez malin avec votre chien (Granville Terre et Mer)",
+      "date": "2026-09-17",
+      "extrait": "Autorisés du 01/10 au 31/05 ; dune toute l'année, en laisse"
+    }
+  ],
+  "note": "Aucun arrêté municipal lu. La source donne la période autorisée ; l'interdiction du reste de l'année en est déduite. Le guide 2025 dit 30/09 au 01/06."
+}

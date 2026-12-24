@@ -1,0 +1,59 @@
+{
+  "insee": "98813",
+  "nom": "La Foa",
+  "fiabilite": "indicatif",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [],
+  "zones": [
+    {
+      "nom": "Réserve naturelle de Ouano : plage de Ouano (jusqu’à la laisse des plus hautes eaux)",
+      "plages": [
+        "w72847321"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "source": "https://policy.asiapacificenergy.org/sites/default/files/Southern%20Province%20Environmental%20Code%20(2019%20Ed.)(FR).pdf"
+        }
+      ],
+      "partielle": true,
+      "note": "De la mise à l'eau vers le sud ; le haut de plage n'est pas couvert."
+    },
+    {
+      "nom": "Réserve naturelle de Ouano : autres plages dans le périmètre",
+      "plages": [
+        "w323384384",
+        "w323384386"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "source": "https://policy.asiapacificenergy.org/sites/default/files/Southern%20Province%20Environmental%20Code%20(2019%20Ed.)(FR).pdf"
+        }
+      ],
+      "note": "Plages situées dans le périmètre de la réserve."
+    },
+    {
+      "nom": "Réserve naturelle intégrale de l'îlot N'Digoro (parties émergées)",
+      "plages": [],
+      "regles": [
+        {
+          "statut": "interdit",
+          "source": "https://policy.asiapacificenergy.org/sites/default/files/Southern%20Province%20Environmental%20Code%20(2019%20Ed.)(FR).pdf"
+        }
+      ],
+      "note": "Accès interdit à toute personne."
+    }
+  ],
+  "sources": [
+    {
+      "type": "autre",
+      "url": "https://policy.asiapacificenergy.org/sites/default/files/Southern%20Province%20Environmental%20Code%20(2019%20Ed.)(FR).pdf",
+      "titre": "Code de l'environnement de la province Sud (édition 2019, copie tierce)",
+      "date": "2019",
+      "extrait": "Art. 211-11 (réserve naturelle) : toute introduction d'espèces, « notamment les chiens », interdite. Art. 211-9 (réserve naturelle intégrale) : introduction d'espèces, « notamment les chiens », interdite."
+    }
+  ],
+  "note": "Recherche web groupée nommant la commune (chiens, plage, arrêté) : aucun arrêté trouvé. Limites des aires protégées tirées de l'édition 2019 du code (copie tierce) : à confirmer sur la version en vigueur. Seconde lecture : l'îlot N'Digoro, à environ 5 km des plages rattachées, est séparé du reste de la réserve."
+}

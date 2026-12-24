@@ -1,0 +1,52 @@
+{
+  "insee": "22194",
+  "nom": "Plestin-les-Grèves",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "interdit",
+      "du": "05-01",
+      "au": "09-30",
+      "source": "https://www.plestinlesgreves.bzh/documents/arrete-municipal-073-2025-baignade-activites-nautiques-et-plages/viewdocument/318"
+    },
+    {
+      "statut": "laisse",
+      "du": "10-01",
+      "au": "04-30",
+      "condition": "uniquement à marée basse",
+      "source": "https://www.plestinlesgreves.bzh/documents/arrete-municipal-073-2025-baignade-activites-nautiques-et-plages/viewdocument/318"
+    }
+  ],
+  "zones": [
+    {
+      "nom": "Zone entre le Yar et le Grand Rocher",
+      "plages": [
+        "w1104426517"
+      ],
+      "regles": [
+        {
+          "statut": "autorise",
+          "source": "https://www.plestinlesgreves.bzh/documents/arrete-municipal-073-2025-baignade-activites-nautiques-et-plages/viewdocument/318"
+        }
+      ],
+      "note": "Sous surveillance du maître, à distance permettant de le maîtriser. La plage rattachée est tout entière entre le Grand Rocher et l'embouchure du Yar (tracé IGN)."
+    }
+  ],
+  "sources": [
+    {
+      "type": "arrete",
+      "url": "https://www.plestinlesgreves.bzh/documents/arrete-municipal-073-2025-baignade-activites-nautiques-et-plages/viewdocument/318",
+      "titre": "Arrêté municipal 073-2025, baignade et plages (art. 13)",
+      "date": "2025-03-21",
+      "extrait": "1er mai-30 septembre : interdits ; 1er octobre-30 avril : en laisse à marée basse."
+    },
+    {
+      "type": "mairie",
+      "url": "https://www.plestinlesgreves.bzh/reglementation/reglement-des-plages-chiens-et-chevaux",
+      "titre": "Règlement des plages (chiens et chevaux)",
+      "extrait": "Exception : zone entre le Yar et le Grand Rocher, toute l'année."
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "insee": "76711",
+  "nom": "Le Tréport",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "laisse",
+      "du": "06-15",
+      "au": "09-15",
+      "source": "https://www.ville-le-treport.fr/wp-content/uploads/2025/09/2025-Arrete-activite-hors-baignade-de-la-plage.pdf"
+    },
+    {
+      "statut": "laisse",
+      "source": "https://www.ville-le-treport.fr/wp-content/uploads/2022/11/DejectionsCanines.pdf"
+    }
+  ],
+  "zones": [
+    {
+      "nom": "Esplanade basse, galets et sable à marée basse, entre la descente côté casino et celle face à la porte Jacques Sorre",
+      "plages": [
+        "w176268730"
+      ],
+      "partielle": true,
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "06-15",
+          "au": "09-15",
+          "source": "https://www.ville-le-treport.fr/wp-content/uploads/2025/09/2025-Arrete-activite-hors-baignade-de-la-plage.pdf"
+        },
+        {
+          "statut": "laisse",
+          "source": "https://www.ville-le-treport.fr/wp-content/uploads/2022/11/DejectionsCanines.pdf"
+        }
+      ],
+      "entre": [
+        [
+          1.36573,
+          50.0614
+        ],
+        [
+          1.36775,
+          50.06299
+        ]
+      ],
+      "repere": "descente face à la porte Jacques Sorre et descente côté casino ; OpenStreetMap et photo aérienne IGN"
+    }
+  ],
+  "sources": [
+    {
+      "type": "arrete",
+      "url": "https://www.ville-le-treport.fr/wp-content/uploads/2025/09/2025-Arrete-activite-hors-baignade-de-la-plage.pdf",
+      "titre": "Arrêté permanent n° 2025/335, plage du Tréport en période estivale",
+      "date": "2025-08-19",
+      "extrait": "animaux interdits, même en laisse, entre les deux descentes, du 15/06 au 15/09"
+    },
+    {
+      "type": "arrete",
+      "url": "https://www.ville-le-treport.fr/wp-content/uploads/2022/11/DejectionsCanines.pdf",
+      "titre": "Arrêté sur la circulation et la divagation d'animaux et les déjections canines, article 14",
+      "date": "2014-07-07",
+      "extrait": "Sur l'ensemble de la plage, les chiens seront obligatoirement tenus en laisse."
+    }
+  ],
+  "note": "Ailleurs (reste de l'esplanade basse, esplanade haute, plage côté phare, côté falaises après la dernière cabine) : tolérés en laisse en saison. Seconde lecture : la laisse hors saison, d'abord notée comme un silence du texte, est imposée par l'arrêté de 2014, toujours publié par la mairie. L'arrêté 2022/284 sur la police de la plage ne dit rien des animaux."
+}

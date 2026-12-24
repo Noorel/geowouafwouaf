@@ -1,0 +1,31 @@
+{
+  "insee": "2B298",
+  "nom": "Saint-Florent",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "laisse",
+      "source": "https://www.mairiedesaintflorent.fr/wp-content/uploads/2026/08/AM-176-2026-INTERDISANT-LA-DIVAGATION-DES-ANIMAUX.pdf"
+    }
+  ],
+  "zones": [],
+  "sources": [
+    {
+      "type": "arrete",
+      "url": "https://www.mairiedesaintflorent.fr/wp-content/uploads/2026/08/AM-176-2026-INTERDISANT-LA-DIVAGATION-DES-ANIMAUX.pdf",
+      "titre": "Arrêté municipal n° 176/2026 interdisant la divagation des animaux",
+      "date": "2026-08-04",
+      "extrait": "Divagation des animaux interdite dans le village « et sur toutes les plages »."
+    },
+    {
+      "type": "autre",
+      "url": "https://www.corsenetinfos.corsica/Sur-quelles-plages-corses-peut-on-promener-son-chien-l-ete_a78523.html",
+      "titre": "Corse Net Infos : sur quelles plages corses peut-on promener son chien l'été ?",
+      "date": "2024-06-29",
+      "extrait": "La mairie maintient l'accès des chiens, plages comprises, et installe des distributeurs de sacs."
+    }
+  ],
+  "note": "L'arrêté n'interdit que la divagation sur les plages : ni interdiction des chiens tenus, ni laisse écrite mot pour mot ; « laisse » est la lecture prudente. Il remplace celui du 20 juillet 2007. En juin 2024, la mairie disait à la presse maintenir l'accès des chiens aux plages. Ramasser les déjections."
+}

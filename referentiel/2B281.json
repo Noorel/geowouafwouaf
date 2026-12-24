@@ -1,0 +1,24 @@
+{
+  "insee": "2B281",
+  "nom": "Sisco",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "laisse",
+      "source": "https://www.mairie-de-sisco.com/wp-content/uploads/sites/1018/2026/06/2026-003.pdf"
+    }
+  ],
+  "zones": [],
+  "sources": [
+    {
+      "type": "arrete",
+      "url": "https://www.mairie-de-sisco.com/wp-content/uploads/sites/1018/2026/06/2026-003.pdf",
+      "titre": "Arrêté permanent n° 2026/003 sur la divagation des chiens et chats",
+      "date": "2026-05-21",
+      "extrait": "sur les plages, les chiens et chats seront tenus en laisse"
+    }
+  ],
+  "note": "Article 4 ; les déjections doivent être ramassées. Liste des arrêtés : https://www.mairie-de-sisco.com/arretes/ (PDF scanné, lu par reconnaissance de caractères)."
+}

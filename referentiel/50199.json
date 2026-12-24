@@ -1,0 +1,30 @@
+{
+  "insee": "50199",
+  "nom": "Genêts",
+  "fiabilite": "indicatif",
+  "verifieLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "autorise",
+      "condition": "en laisse pendant la nidification des oiseaux et dans les zones de pâturage (dates non précisées)",
+      "source": "https://canitourismenormandie.com/les-plages-autorisees-aux-chiens-dans-la-manche/"
+    }
+  ],
+  "zones": [],
+  "sources": [
+    {
+      "type": "autre",
+      "url": "https://canitourismenormandie.com/les-plages-autorisees-aux-chiens-dans-la-manche/",
+      "titre": "Canitourisme Normandie : plages de la Manche (blog, vérifié en 2024)",
+      "date": "2024",
+      "extrait": "Genêts : pas d'arrêté ; autorisés toute l'année, en laisse pendant la nidification et dans les pâturages."
+    },
+    {
+      "type": "autre",
+      "url": "https://emmenetonchien.com/fiches/camping-chien-animaux-acceptes/camping-sandaya-mont-saint-michel/",
+      "titre": "Emmène ton chien : camping à Genêts (guide participatif)",
+      "extrait": "La plage de Genêts, le Bec d'Andaine, accueille les chiens toute l'année et toute la journée."
+    }
+  ],
+  "note": "Deux sources non officielles concordantes sur l'accès ; la laisse saisonnière ne vient que de la première. Site de la mairie (commune-genets.fr) : page des arrêtés municipaux sans document, 29 bulletins (n° 118 à 146) sans règle sur les chiens à la plage. Seconde lecture : accès confirmé dans les deux sources. Doute restant : la laisse en nidification et en pâturage n'a qu'une source, sans dates."
+}

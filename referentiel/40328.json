@@ -1,0 +1,287 @@
+{
+  "insee": "40328",
+  "nom": "Vieux-Boucau-les-Bains",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "autorise",
+      "implicite": true,
+      "source": "https://vieuxboucau.fr/images/arretes-municipaux/2026-018%20Arrete%20leg%202026-018-AP%20Reglementation%20Plages.pdf"
+    }
+  ],
+  "zones": [
+    {
+      "nom": "Grand'Plage",
+      "plages": [
+        "w122113061"
+      ],
+      "regles": [
+        {
+          "statut": "laisse",
+          "du": "04-04",
+          "au": "04-30",
+          "de": "12:30",
+          "a": "18:30",
+          "condition": "les week-ends et jours fériés",
+          "source": "https://vieuxboucau.fr/images/arretes-municipaux/2026-018%20Arrete%20leg%202026-018-AP%20Reglementation%20Plages.pdf"
+        },
+        {
+          "statut": "laisse",
+          "du": "05-01",
+          "au": "06-30",
+          "de": "12:30",
+          "a": "18:30",
+          "source": "https://vieuxboucau.fr/images/arretes-municipaux/2026-018%20Arrete%20leg%202026-018-AP%20Reglementation%20Plages.pdf"
+        },
+        {
+          "statut": "laisse",
+          "du": "07-02",
+          "au": "08-30",
+          "de": "11:00",
+          "a": "19:00",
+          "source": "https://vieuxboucau.fr/images/arretes-municipaux/2026-018%20Arrete%20leg%202026-018-AP%20Reglementation%20Plages.pdf"
+        },
+        {
+          "statut": "laisse",
+          "du": "08-31",
+          "au": "09-27",
+          "de": "12:00",
+          "a": "18:00",
+          "source": "https://vieuxboucau.fr/images/arretes-municipaux/2026-018%20Arrete%20leg%202026-018-AP%20Reglementation%20Plages.pdf"
+        },
+        {
+          "statut": "laisse",
+          "du": "09-28",
+          "au": "10-16",
+          "de": "12:00",
+          "a": "18:00",
+          "condition": "les week-ends",
+          "source": "https://vieuxboucau.fr/images/arretes-municipaux/2026-018%20Arrete%20leg%202026-018-AP%20Reglementation%20Plages.pdf"
+        },
+        {
+          "statut": "laisse",
+          "du": "10-17",
+          "au": "11-01",
+          "de": "12:00",
+          "a": "18:00",
+          "source": "https://vieuxboucau.fr/images/arretes-municipaux/2026-018%20Arrete%20leg%202026-018-AP%20Reglementation%20Plages.pdf"
+        },
+        {
+          "statut": "autorise",
+          "implicite": true,
+          "source": "https://vieuxboucau.fr/images/arretes-municipaux/2026-018%20Arrete%20leg%202026-018-AP%20Reglementation%20Plages.pdf"
+        }
+      ],
+      "note": "La laisse vaut dans la zone réglementée, délimitée par des panneaux à rayures noires et orange. Horaires de surveillance 2026."
+    },
+    {
+      "nom": "Zone de bain surveillée de la Grand'Plage",
+      "plages": [
+        "w122113061"
+      ],
+      "partielle": true,
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "04-04",
+          "au": "04-30",
+          "de": "12:30",
+          "a": "18:30",
+          "condition": "les week-ends et jours fériés",
+          "source": "https://vieuxboucau.fr/images/arretes-municipaux/2026-018%20Arrete%20leg%202026-018-AP%20Reglementation%20Plages.pdf"
+        },
+        {
+          "statut": "interdit",
+          "du": "05-01",
+          "au": "06-30",
+          "de": "12:30",
+          "a": "18:30",
+          "source": "https://vieuxboucau.fr/images/arretes-municipaux/2026-018%20Arrete%20leg%202026-018-AP%20Reglementation%20Plages.pdf"
+        },
+        {
+          "statut": "interdit",
+          "du": "07-02",
+          "au": "08-30",
+          "de": "11:00",
+          "a": "19:00",
+          "source": "https://vieuxboucau.fr/images/arretes-municipaux/2026-018%20Arrete%20leg%202026-018-AP%20Reglementation%20Plages.pdf"
+        },
+        {
+          "statut": "interdit",
+          "du": "08-31",
+          "au": "09-27",
+          "de": "12:00",
+          "a": "18:00",
+          "source": "https://vieuxboucau.fr/images/arretes-municipaux/2026-018%20Arrete%20leg%202026-018-AP%20Reglementation%20Plages.pdf"
+        },
+        {
+          "statut": "interdit",
+          "du": "09-28",
+          "au": "10-16",
+          "de": "12:00",
+          "a": "18:00",
+          "condition": "les week-ends",
+          "source": "https://vieuxboucau.fr/images/arretes-municipaux/2026-018%20Arrete%20leg%202026-018-AP%20Reglementation%20Plages.pdf"
+        },
+        {
+          "statut": "interdit",
+          "du": "10-17",
+          "au": "11-01",
+          "de": "12:00",
+          "a": "18:00",
+          "source": "https://vieuxboucau.fr/images/arretes-municipaux/2026-018%20Arrete%20leg%202026-018-AP%20Reglementation%20Plages.pdf"
+        },
+        {
+          "statut": "autorise",
+          "implicite": true,
+          "source": "https://vieuxboucau.fr/images/arretes-municipaux/2026-018%20Arrete%20leg%202026-018-AP%20Reglementation%20Plages.pdf"
+        }
+      ],
+      "note": "Entre les drapeaux rouge et jaune : emplacement déplacé par le chef de poste selon la mer, donc non situé. Chiens interdits, même en laisse."
+    },
+    {
+      "nom": "Plage Nord (plage des Sablères)",
+      "plages": [
+        "n8344700353",
+        "w923690705"
+      ],
+      "regles": [
+        {
+          "statut": "laisse",
+          "du": "07-02",
+          "au": "08-30",
+          "de": "11:00",
+          "a": "19:00",
+          "source": "https://vieuxboucau.fr/images/arretes-municipaux/2026-018%20Arrete%20leg%202026-018-AP%20Reglementation%20Plages.pdf"
+        },
+        {
+          "statut": "laisse",
+          "du": "08-31",
+          "au": "09-13",
+          "de": "12:00",
+          "a": "18:00",
+          "source": "https://vieuxboucau.fr/images/arretes-municipaux/2026-018%20Arrete%20leg%202026-018-AP%20Reglementation%20Plages.pdf"
+        },
+        {
+          "statut": "autorise",
+          "implicite": true,
+          "source": "https://vieuxboucau.fr/images/arretes-municipaux/2026-018%20Arrete%20leg%202026-018-AP%20Reglementation%20Plages.pdf"
+        }
+      ],
+      "note": "La laisse vaut dans la zone réglementée, délimitée par des panneaux à rayures noires et orange. Horaires de surveillance 2026."
+    },
+    {
+      "nom": "Zone de bain surveillée de la plage Nord",
+      "plages": [
+        "n8344700353",
+        "w923690705"
+      ],
+      "partielle": true,
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "07-02",
+          "au": "08-30",
+          "de": "11:00",
+          "a": "19:00",
+          "source": "https://vieuxboucau.fr/images/arretes-municipaux/2026-018%20Arrete%20leg%202026-018-AP%20Reglementation%20Plages.pdf"
+        },
+        {
+          "statut": "interdit",
+          "du": "08-31",
+          "au": "09-13",
+          "de": "12:00",
+          "a": "18:00",
+          "source": "https://vieuxboucau.fr/images/arretes-municipaux/2026-018%20Arrete%20leg%202026-018-AP%20Reglementation%20Plages.pdf"
+        },
+        {
+          "statut": "autorise",
+          "implicite": true,
+          "source": "https://vieuxboucau.fr/images/arretes-municipaux/2026-018%20Arrete%20leg%202026-018-AP%20Reglementation%20Plages.pdf"
+        }
+      ],
+      "note": "Entre les drapeaux rouge et jaune : emplacement déplacé par le chef de poste selon la mer, donc non situé. Chiens interdits, même en laisse."
+    },
+    {
+      "nom": "Plage du lac de Port d'Albret",
+      "plages": [
+        "w39273695"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "07-02",
+          "au": "08-31",
+          "de": "11:00",
+          "a": "19:00",
+          "source": "https://vieuxboucau.fr/images/arretes-municipaux/2026-024%20Arrete%20leg%202026-024-AP%20reglementation%20des%20activites%20nautiques%20et%20baignades%20LAC.pdf"
+        },
+        {
+          "statut": "autorise",
+          "implicite": true,
+          "source": "https://vieuxboucau.fr/images/arretes-municipaux/2026-024%20Arrete%20leg%202026-024-AP%20reglementation%20des%20activites%20nautiques%20et%20baignades%20LAC.pdf"
+        }
+      ],
+      "note": "Interdits même en laisse dans la zone réglementée, délimitée par des panneaux, pendant la surveillance. Baignade des animaux admise seulement avant 9 h 30."
+    }
+  ],
+  "sources": [
+    {
+      "type": "arrete",
+      "url": "https://vieuxboucau.fr/images/arretes-municipaux/2026-018%20Arrete%20leg%202026-018-AP%20Reglementation%20Plages.pdf",
+      "titre": "Arrêté permanent 2026-018-AP, activités nautiques et sécurité des baignades, art. 3 et 10",
+      "date": "2026-04-03",
+      "extrait": "Zones réglementées : pas de chien sans laisse ; interdits, même en laisse, dans la zone de bain."
+    },
+    {
+      "type": "arrete",
+      "url": "https://vieuxboucau.fr/images/arretes-municipaux/2026-023%20Arrete%20leg%202026-023-AP%20surveillance%20plages%20oceannes.pdf",
+      "titre": "Arrêté 2026-023-AP, surveillance de la Grand'Plage et de la plage Nord",
+      "date": "2026-05-27",
+      "extrait": "Dates et heures où les zones réglementées sont activées en 2026."
+    },
+    {
+      "type": "arrete",
+      "url": "https://vieuxboucau.fr/images/arretes-municipaux/2026-042-AP%20Arrete%20leg%202026-042-AP%20prolongation%20surveillance%20plage%20nord.pdf",
+      "titre": "Arrêté 2026-042-AP, prolongation de la surveillance de la plage Nord",
+      "date": "2026-08-27",
+      "extrait": "Plage Nord surveillée du 31 août au 13 septembre 2026, 12 h-18 h."
+    },
+    {
+      "type": "arrete",
+      "url": "https://vieuxboucau.fr/images/arretes-municipaux/2026-043-AP%20Arrete%20leg%202026-043-AP%20reglementation%20surveillance%20plages%20et%20zones%20de%20baignades.pdf",
+      "titre": "Arrêté 2026-043-AP, surveillance d'automne de la Grand'Plage",
+      "date": "2026-10-16",
+      "extrait": "Grand'Plage surveillée du 17 octobre au 1er novembre 2026, 12 h-18 h."
+    },
+    {
+      "type": "arrete",
+      "url": "https://vieuxboucau.fr/images/arretes-municipaux/2026-024%20Arrete%20leg%202026-024-AP%20reglementation%20des%20activites%20nautiques%20et%20baignades%20LAC.pdf",
+      "titre": "Arrêté 2026-024-AP, plage du lac de Port d'Albret, art. 7",
+      "date": "2026-05-27",
+      "extrait": "Zone réglementée : chiens interdits même en laisse ; baignade des animaux avant 9 h 30 seulement."
+    },
+    {
+      "type": "arrete",
+      "url": "https://vieuxboucau.fr/images/arretes-municipaux/2026-025%20Arrete%20leg%202026-025-AP%20surveillance%20lac.pdf",
+      "titre": "Arrêté 2026-025-AP, surveillance de la plage du lac",
+      "date": "2026-05-27",
+      "extrait": "Zone réglementée activée du 2 juillet au 31 août 2026, 11 h-19 h."
+    },
+    {
+      "type": "mairie",
+      "url": "https://vieuxboucau.fr/index.php?option=com_content&view=article&id=21:surveillance&catid=9&Itemid=158",
+      "titre": "Mairie de Vieux-Boucau : surveillance des plages",
+      "date": "2026",
+      "extrait": "« Animaux non autorisés » sur les trois plages ; horaires de surveillance de la saison 2026."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://www.tourismelandes.com/en/travel-ideas/according-to-your-wishes/with-his-dog-in-the-landes/beaches-in-the-landes-where-dogs-are-allowed/",
+      "titre": "Tourism Landes : beaches where dogs are allowed",
+      "extrait": "Vieux-Boucau : autorisés seulement hors des heures de surveillance."
+    }
+  ],
+  "note": "Contradiction : la page de la mairie sur la surveillance écrit « Animaux non autorisés » pour les trois plages, sans période. L'arrêté permanent d'avril 2026, qui remplace les précédents, demande seulement la laisse sur les plages océanes surveillées, hors zone de bain : il est retenu. Hors surveillance, les arrêtés ne disent rien des chiens ; l'office de tourisme les dit admis. L'arrêté de surveillance omet le 1er juillet à l'océan, alors que la page de la mairie annonce la surveillance ce jour-là (11 h-19 h). Les dates sont celles de 2026 et changent chaque année. Arrêtés scannés, lus par reconnaissance de caractères."
+}

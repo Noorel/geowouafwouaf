@@ -1,0 +1,51 @@
+{
+ "insee": "17337",
+ "nom": "Saint-Georges-d'Oléron",
+ "fiabilite": "verifie",
+ "verifieLe": "2026-12-24",
+ "reluLe": "2026-12-24",
+ "regles": [
+  {
+   "statut": "interdit",
+   "du": "06-15",
+   "au": "09-15",
+   "de": "09:00",
+   "a": "19:00",
+   "source": "https://www.saintgeorgesdoleron.com/_files/ugd/3cdc7a_4453d735ba5e41b6b6f0761264764525.pdf"
+  },
+  {
+   "statut": "laisse",
+   "source": "https://www.saintgeorgesdoleron.com/_files/ugd/3cdc7a_4453d735ba5e41b6b6f0761264764525.pdf"
+  }
+ ],
+ "zones": [],
+ "sources": [
+  {
+   "type": "mairie",
+   "url": "https://www.saintgeorgesdoleron.com/_files/ugd/3cdc7a_4453d735ba5e41b6b6f0761264764525.pdf",
+   "titre": "Mairie de Saint-Georges-d'Oléron, bulletin municipal n° 12, page 30",
+   "date": "2026-06",
+   "extrait": "Arrêté 2022-192 : animaux interdits sur les plages 15/06-15/09, 9h-19h ; autorisés hors période. Arrêté 2013-1 : laisse dans les lieux publics."
+  },
+  {
+   "type": "office-tourisme",
+   "url": "https://www.ile-oleron-marennes.com/preparer-mes-vacances/quoi-faire/activites-nautiques/plages/plage-des-sables-vignier",
+   "titre": "Office de tourisme Île d'Oléron Marennes : plage des Sables Vignier",
+   "extrait": "Animaux non acceptés, se référer à l'arrêté affiché à l'entrée."
+  },
+  {
+   "type": "office-tourisme",
+   "url": "https://www.ile-oleron-marennes.com/commerces-et-services-sites-communaux/parking-plage-de-foulerot",
+   "titre": "Office de tourisme Île d'Oléron Marennes : parking plage de Foulerot",
+   "extrait": "Chiens non autorisés sur la plage de 9h à 19h du 15/06 au 15/09."
+  },
+  {
+   "type": "autre",
+   "url": "https://plan-gestion.parc-marin-gironde-pertuis.fr/drupal/sites/default/files/2022-09/Rapport_facteurs_influence_GCI_PNM_EGMP_LPO_2022.pdf",
+   "titre": "Parc naturel marin / LPO : réglementation communale des chiens (2021)",
+   "date": "2022",
+   "extrait": "Saint-Georges-d'Oléron, arrêté de 2021 : interdiction du 15 juin au 15 septembre ; rien de spécifié hors période."
+  }
+ ],
+ "note": "Le bulletin municipal de juin 2026 résume l'arrêté n° 2022-192-6.1.8 du 23 juin 2022, qui vaut pour toutes les plages : il prime sur l'étude du Parc marin (arrêté de 2021, sans heures) et sur l'office de tourisme, qui dit les animaux « non acceptés » aux Sables Vignier sans donner de période. La laisse vient de l'arrêté n° 2013-1 du 4 octobre 2013, qui l'impose sur la voie publique et dans les lieux publics. Arrêtés eux-mêmes non lus."
+}

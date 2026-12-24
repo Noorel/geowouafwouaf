@@ -1,0 +1,63 @@
+{
+  "insee": "50342",
+  "nom": "Montfarville",
+  "fiabilite": "indicatif",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "laisse",
+      "du": "07-01",
+      "au": "09-30",
+      "source": "https://www.encotentin.fr/loisirs/plages-de-la-pointe-de-landemer/"
+    },
+    {
+      "statut": "laisse",
+      "source": "https://www.encotentin.fr/activites/plages-chiens/"
+    }
+  ],
+  "zones": [
+    {
+      "nom": "Plage de la Sambrière",
+      "plages": ["w417467252"],
+      "regles": [
+        {
+          "statut": "laisse",
+          "du": "06-01",
+          "au": "09-30",
+          "source": "https://www.encotentin.fr/loisirs/plage-de-la-sambriere/"
+        },
+        {
+          "statut": "autorise",
+          "implicite": true,
+          "source": "https://www.encotentin.fr/loisirs/plage-de-la-sambriere/"
+        }
+      ],
+      "note": "Zones de nidification signalées par de la rubalise : la règle les met à part. La liste générale de l'office de tourisme dit « uniquement tenus en laisse », sans période."
+    }
+  ],
+  "sources": [
+    {
+      "type": "office-tourisme",
+      "url": "https://www.encotentin.fr/activites/plages-chiens/",
+      "titre": "Accessibilité aux chiens des plages du Cotentin",
+      "extrait": "Montfarville : autorisée aux chiens uniquement tenus en laisse",
+      "date": "2026-07-02"
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://www.encotentin.fr/loisirs/plages-de-la-pointe-de-landemer/",
+      "titre": "Plages de la Pointe de Landemer",
+      "date": "2026-10-16",
+      "extrait": "Arrêté du 09/06/2009 : du 1er juillet au 30 septembre, animaux tenus en laisse."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://www.encotentin.fr/loisirs/plage-de-la-sambriere/",
+      "titre": "Plage de la Sambrière",
+      "date": "2024-04-16",
+      "extrait": "Laisse impérative ; ne s'applique que du 1er juin au 30 septembre (arrêté 2023/46/MM)."
+    }
+  ],
+  "note": "L'arrêté de 2009 cité par l'office de tourisme n'impose la laisse que du 01/07 au 30/09 ; le reste de l'année, la laisse vient de la liste générale de l'office. Arrêtés non lus directement."
+}

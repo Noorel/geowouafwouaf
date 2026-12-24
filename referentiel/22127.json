@@ -1,0 +1,156 @@
+{
+  "insee": "22127",
+  "nom": "Lézardrieux",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "interdit",
+      "du": "05-01",
+      "au": "10-31",
+      "source": "https://www.mairie-lezardrieux.fr/wp-content/uploads/2025/11/Arrete-chiens-interdits-sur-les-greves-2014.pdf"
+    },
+    {
+      "statut": "autorise",
+      "implicite": true,
+      "source": "https://www.mairie-lezardrieux.fr/wp-content/uploads/2025/11/Arrete-chiens-interdits-sur-les-greves-2014.pdf"
+    }
+  ],
+  "zones": [
+    {
+      "nom": "Plage de Traou Treiz",
+      "plages": [
+        "w447083765"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "05-01",
+          "au": "10-31",
+          "source": "https://www.mairie-lezardrieux.fr/wp-content/uploads/2025/11/Arrete-chiens-interdits-sur-les-greves-2014.pdf"
+        },
+        {
+          "statut": "interdit",
+          "condition": "de novembre à avril, interdiction annoncée par l'office de tourisme seul ; l'arrêté municipal ne vise que mai à octobre",
+          "source": "https://www.cotesdarmor.com/fr/fiche/equipements-de-loisirs/plage-de-traou-treiz-lezardrieux_TFOLOIBRE022V50CEAK/"
+        }
+      ]
+    },
+    {
+      "nom": "Grève de Kermarquer",
+      "plages": [
+        "FRH0122127M022364"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "05-01",
+          "au": "10-31",
+          "source": "https://www.mairie-lezardrieux.fr/wp-content/uploads/2025/11/Arrete-chiens-interdits-sur-les-greves-2014.pdf"
+        },
+        {
+          "statut": "interdit",
+          "condition": "de novembre à avril, interdiction annoncée par l'office de tourisme seul ; l'arrêté municipal ne vise que mai à octobre",
+          "source": "https://www.cotesdarmor.com/fr/fiche/equipements-de-loisirs/greve-de-kermarquer-lezardrieux_TFOLOIBRE022V50CEBW/"
+        }
+      ]
+    },
+    {
+      "nom": "Grève des Craclais",
+      "plages": [
+        "w1128270642"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "05-01",
+          "au": "10-31",
+          "source": "https://www.mairie-lezardrieux.fr/wp-content/uploads/2025/11/Arrete-chiens-interdits-sur-les-greves-2014.pdf"
+        },
+        {
+          "statut": "interdit",
+          "condition": "de novembre à avril, interdiction annoncée par l'office de tourisme seul ; l'arrêté municipal ne vise que mai à octobre",
+          "source": "https://www.cotesdarmor.com/fr/fiche/equipements-de-loisirs/greve-des-craclais-lezardrieux_TFOLOIBRE022V50CEC3/"
+        }
+      ]
+    },
+    {
+      "nom": "Grève des Perdrix",
+      "plages": [
+        "w1128270641"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "05-01",
+          "au": "10-31",
+          "source": "https://www.mairie-lezardrieux.fr/wp-content/uploads/2025/11/Arrete-chiens-interdits-sur-les-greves-2014.pdf"
+        },
+        {
+          "statut": "interdit",
+          "condition": "de novembre à avril, interdiction annoncée par l'office de tourisme seul ; l'arrêté municipal ne vise que mai à octobre",
+          "source": "https://www.cotesdarmor.com/fr/fiche/equipements-de-loisirs/greve-des-perdrix-lezardrieux_TFOLOIBRE022V50CECK/"
+        }
+      ]
+    },
+    {
+      "nom": "Plage de Goas Luguen (Kermouster)",
+      "plages": [],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "05-01",
+          "au": "10-31",
+          "source": "https://www.mairie-lezardrieux.fr/wp-content/uploads/2025/11/Arrete-chiens-interdits-sur-les-greves-2014.pdf"
+        },
+        {
+          "statut": "laisse",
+          "du": "11-01",
+          "au": "04-30",
+          "source": "https://www.cotesdarmor.com/fr/fiche/equipements-de-loisirs/plage-goas-luguen-kermouster-lezardrieux_TFOLOIBRE022V52ADIQ/"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "type": "arrete",
+      "url": "https://www.mairie-lezardrieux.fr/wp-content/uploads/2025/11/Arrete-chiens-interdits-sur-les-greves-2014.pdf",
+      "titre": "Arrêté du 8 juillet 2014, usage des grèves (art. 3)",
+      "date": "2014-07-08",
+      "extrait": "Chiens interdits du 1er mai au 31 octobre sur toutes les grèves où la baignade est autorisée."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://www.cotesdarmor.com/fr/fiche/equipements-de-loisirs/plage-de-traou-treiz-lezardrieux_TFOLOIBRE022V50CEAK/",
+      "titre": "Côtes d'Armor Tourisme, plage de Traou Treiz",
+      "extrait": "Chiens interdits toute l'année."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://www.cotesdarmor.com/fr/fiche/equipements-de-loisirs/greve-de-kermarquer-lezardrieux_TFOLOIBRE022V50CEBW/",
+      "titre": "Côtes d'Armor Tourisme, grève de Kermarquer",
+      "extrait": "Même règle."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://www.cotesdarmor.com/fr/fiche/equipements-de-loisirs/greve-des-craclais-lezardrieux_TFOLOIBRE022V50CEC3/",
+      "titre": "Côtes d'Armor Tourisme, grève des Craclais",
+      "extrait": "Même règle."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://www.cotesdarmor.com/fr/fiche/equipements-de-loisirs/greve-des-perdrix-lezardrieux_TFOLOIBRE022V50CECK/",
+      "titre": "Côtes d'Armor Tourisme, grève des Perdrix",
+      "extrait": "Même règle."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://www.cotesdarmor.com/fr/fiche/equipements-de-loisirs/plage-goas-luguen-kermouster-lezardrieux_TFOLOIBRE022V52ADIQ/",
+      "titre": "Côtes d'Armor Tourisme, plage de Goas Luguen",
+      "extrait": "Chiens en laisse du 1er novembre au 30 avril, interdits du 1er mai au 31 octobre."
+    }
+  ],
+  "note": "PDF scanné lu par OCR ; arrêté toujours publié par la mairie (page Arrêtés), aucun texte plus récent trouvé. Il vise les grèves « où la baignade est autorisée non surveillée », et précise que la baignade est non surveillée sur tout le littoral communal. Côtes d'Armor Tourisme annonce une interdiction toute l'année sur quatre grèves : l'arrêté ne la confirme que de mai à octobre. Laisse à Goas Luguen de novembre à avril : office de tourisme."
+}

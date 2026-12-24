@@ -1,0 +1,57 @@
+{
+  "insee": "17140",
+  "nom": "Dolus-d'Oléron",
+  "fiabilite": "indicatif",
+  "verifieLe": "2026-12-24",
+  "regles": [],
+  "zones": [
+    {
+      "nom": "Plage de la Perroche",
+      "plages": [
+        "w176499349"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "06-15",
+          "au": "09-15",
+          "de": "09:00",
+          "a": "20:30",
+          "source": "https://www.ile-oleron-marennes.com/preparer-mes-vacances/quoi-faire/activites-nautiques/plages/plage-de-la-perroche"
+        },
+        {
+          "statut": "autorise",
+          "source": "https://www.ile-oleron-marennes.com/preparer-mes-vacances/quoi-faire/activites-nautiques/plages/plage-de-la-perroche"
+        }
+      ]
+    },
+    {
+      "nom": "Plage de l'Écuissière",
+      "plages": [
+        "w1494402917"
+      ],
+      "regles": [
+        {
+          "statut": "autorise",
+          "source": "https://www.ile-oleron-marennes.com/preparer-mes-vacances/quoi-faire/activites-nautiques/plages/plage-de-l-ecuissiere"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "type": "office-tourisme",
+      "url": "https://www.ile-oleron-marennes.com/preparer-mes-vacances/quoi-faire/activites-nautiques/plages/plage-de-la-perroche",
+      "titre": "Office de tourisme, plage de la Perroche",
+      "extrait": "Animaux interdits du 15 juin au 15 septembre de 9h à 20h30"
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://www.ile-oleron-marennes.com/preparer-mes-vacances/quoi-faire/activites-nautiques/plages/plage-de-l-ecuissiere",
+      "titre": "Office de tourisme, plage de l'Écuissière",
+      "extrait": "Animaux acceptés : oui"
+    }
+  ],
+  "note": "Aucun arrêté trouvé. Rien de fiable pour la Rémigeasse ni Vert-Bois. Seconde lecture : la fiche de la Perroche indique « Animaux acceptés : Oui » en dehors de l'interdiction.",
+  "reluLe": "2026-12-24"
+}

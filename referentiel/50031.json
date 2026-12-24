@@ -1,0 +1,66 @@
+{
+  "insee": "50031",
+  "nom": "Barneville-Carteret",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "interdit",
+      "du": "07-01",
+      "au": "08-31",
+      "source": "https://barneville-carteret.fr/wp-content/uploads/2026/09/T-172.26P-reprenant-et-annulant-le-T-122.21P-portant-reglementation-generale-des-plages-de-la-commune.pdf"
+    },
+    {
+      "statut": "autorise",
+      "implicite": true,
+      "source": "https://barneville-carteret.fr/wp-content/uploads/2026/09/T-172.26P-reprenant-et-annulant-le-T-122.21P-portant-reglementation-generale-des-plages-de-la-commune.pdf"
+    }
+  ],
+  "zones": [
+    {
+      "nom": "Plage de la Vieille Église",
+      "plages": [
+        "n1723311633",
+        "FRD1250031M050245"
+      ],
+      "regles": [
+        {
+          "statut": "autorise",
+          "du": "07-01",
+          "au": "08-31",
+          "source": "https://barneville-carteret.fr/wp-content/uploads/2026/09/T-172.26P-reprenant-et-annulant-le-T-122.21P-portant-reglementation-generale-des-plages-de-la-commune.pdf"
+        },
+        {
+          "statut": "autorise",
+          "implicite": true,
+          "source": "https://barneville-carteret.fr/wp-content/uploads/2026/09/T-172.26P-reprenant-et-annulant-le-T-122.21P-portant-reglementation-generale-des-plages-de-la-commune.pdf"
+        }
+      ],
+      "note": "Exception écrite aux articles 8 et 18 : chiens autorisés du 1er juillet au 31 août."
+    }
+  ],
+  "sources": [
+    {
+      "type": "arrete",
+      "url": "https://barneville-carteret.fr/wp-content/uploads/2026/09/T-172.26P-reprenant-et-annulant-le-T-122.21P-portant-reglementation-generale-des-plages-de-la-commune.pdf",
+      "titre": "Arrêté T 172.26P, réglementation générale des plages (art. 8 et 18)",
+      "date": "2026-07-22",
+      "extrait": "Du 1er juillet au 31 août, chiens interdits même en laisse, sauf plage de la Vieille Église."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://www.encotentin.fr/activites/plages-chiens/",
+      "titre": "Office de tourisme du Cotentin : les plages et les chiens",
+      "extrait": "Interdits du 1er juillet au 1er septembre entre rue de la Corderie et Moitiers.",
+      "date": "2026-07-02"
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://www.encotentin.fr/loisirs/plage-de-barneville/",
+      "titre": "Office de tourisme du Cotentin : Plage de Barneville",
+      "extrait": "Extrait de l'arrêté permanent 114-2022 : chiens interdits sur la plage, sans période."
+    }
+  ],
+  "note": "L'arrêté de 2026 corrige l'office de tourisme : fin de l'interdiction le 31 août (et non le 1er septembre), et la plage de la Vieille Église en est exceptée. L'article 8 vise tout le littoral de la commune ; l'article 18 cite la Potinière et Barneville-Plage, de la rue de la Corderie à la falaise du cap de Carteret. Rien sur les chiens hors période. L'arrêté 37.17P du 23 mars 2017 sur la circulation des animaux, qu'il cite, n'a pas été trouvé en ligne : la laisse peut y être exigée."
+}

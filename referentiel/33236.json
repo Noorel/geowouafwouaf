@@ -1,0 +1,37 @@
+{
+  "insee": "33236",
+  "nom": "Lège-Cap-Ferret",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "interdit",
+      "source": "https://www.ville-lege-capferret.fr/vivre-a-lege-cap-ferret/environnement-et-cadre-de-vie/patrimoine-naturel/plages-de-presquile/"
+    }
+  ],
+  "zones": [],
+  "sources": [
+    {
+      "type": "mairie",
+      "url": "https://www.ville-lege-capferret.fr/vivre-a-lege-cap-ferret/environnement-et-cadre-de-vie/patrimoine-naturel/plages-de-presquile/",
+      "titre": "Les plages de la Presqu'île",
+      "extrait": "Accès aux plages : sont interdits les chiens, en liberté ou tenus en laisse."
+    },
+    {
+      "type": "arrete",
+      "url": "https://www.ville-lege-capferret.fr/wp-content/uploads/2025/06/Arrete-portant-reglementation-des-activites-nautiques-et-de-la-securite-des-baignades-2025.pdf",
+      "titre": "Arrêté PM 54/2025 : baignades",
+      "date": "2025-03-05",
+      "extrait": "Zones réglementées océanes : animaux interdits même en laisse pendant la surveillance."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://www.arcachon.com/app/uploads/arcachon/2023/06/Vacances-BA-animaux-domestiques-1.pdf",
+      "titre": "SIBA / Gironde Tourisme : vacances sur le Bassin avec son animal",
+      "date": "2023",
+      "extrait": "Chiens interdits sur toutes les plages de la commune (Bassin et océan) toute l'année."
+    }
+  ],
+  "note": "La page de la mairie (bassin et océan) et le SIBA indiquent une interdiction toute l'année. Les arrêtés cités de 1977 et 1988 sur les animaux n'ont pas été lus."
+}

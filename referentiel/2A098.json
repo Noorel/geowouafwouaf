@@ -1,0 +1,24 @@
+{
+  "insee": "2A098",
+  "nom": "Coti-Chiavari",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "laisse",
+      "source": "https://www.coti-chiavari.corsica/wp-content/uploads/2022/07/ARRETE-182001.png"
+    }
+  ],
+  "zones": [],
+  "sources": [
+    {
+      "type": "arrete",
+      "url": "https://www.coti-chiavari.corsica/wp-content/uploads/2022/07/ARRETE-182001.png",
+      "titre": "Arrêté du maire de Coti-Chiavari n° 18/2001",
+      "date": "2001-06-27",
+      "extrait": "Il est interdit de laisser errer les chiens sur les plages de la commune"
+    }
+  ],
+  "note": "L'arrêté n'interdit que la divagation sur les plages : ni interdiction des chiens tenus, ni laisse écrite mot pour mot ; « laisse » est la lecture prudente. Texte ancien, republié par la commune en 2022 : https://www.coti-chiavari.corsica/rappel-sur-la-reglementation-relative-aux-animaux-errants-sur-le-territoire-de-la-commune/ . Aucun arrêté plus récent trouvé."
+}

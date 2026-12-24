@@ -1,0 +1,50 @@
+{
+ "insee": "64189",
+ "nom": "Ciboure",
+ "fiabilite": "indicatif",
+ "verifieLe": "2026-12-24",
+ "reluLe": "2026-12-24",
+ "regles": [
+  {
+   "statut": "interdit",
+   "source": "https://www.en-pays-basque.fr/votre-sejour/le-pays-basque-avec-votre-chien/"
+  }
+ ],
+ "zones": [
+  {
+   "nom": "Plage de Socoa",
+   "plages": [
+    "w190721070"
+   ],
+   "regles": [
+    {
+     "statut": "interdit",
+     "source": "https://www.tourisme64.com/activites/ciboure/LOIAQU064FS000IN-plage-de-socoa/"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "type": "office-tourisme",
+   "url": "https://www.tourisme64.com/activites/ciboure/LOIAQU064FS000IN-plage-de-socoa/",
+   "titre": "Tourisme 64, plage de Socoa",
+   "extrait": "Les chiens ne sont pas autorisés.",
+   "date": "2026"
+  },
+  {
+   "type": "office-tourisme",
+   "url": "https://www.tourisme64.com/en/travelling-with-your-dog-in-the-basque-country-our-dog-friendly-tips/",
+   "titre": "Tourisme 64, voyager avec son chien au Pays basque (version anglaise)",
+   "extrait": "Forbidden all year round in Hendaye, Saint-Jean-de-Luz, Ciboure and Guéthary.",
+   "date": "2026-12-12"
+  },
+  {
+   "type": "office-tourisme",
+   "url": "https://www.en-pays-basque.fr/votre-sejour/le-pays-basque-avec-votre-chien/",
+   "titre": "En Pays Basque, le Pays Basque avec votre chien",
+   "extrait": "Saint-Jean-de-Luz, Ciboure, Guéthary : chiens interdits sur toutes les plages toute l'année."
+  }
+ ],
+ "note": "Aucun arrêté trouvé : les listes d'arrêtés de mairie-ciboure.fr sont vides et la recherche « chien » ou « animaux » du site ne donne aucune règle. À confirmer auprès de la mairie."
+}

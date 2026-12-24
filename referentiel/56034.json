@@ -1,0 +1,23 @@
+{
+  "insee": "56034",
+  "nom": "Carnac",
+  "fiabilite": "indicatif",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "interdit",
+      "source": "https://www.ot-carnac.fr/station-balneaire/plages/"
+    }
+  ],
+  "zones": [],
+  "sources": [
+    {
+      "type": "office-tourisme",
+      "url": "https://www.ot-carnac.fr/station-balneaire/plages/",
+      "titre": "Office de tourisme de Carnac : les plages",
+      "extrait": "Les chiens sont interdits sur toutes les plages de Carnac."
+    }
+  ],
+  "note": "Arrêté non trouvé en ligne."
+}

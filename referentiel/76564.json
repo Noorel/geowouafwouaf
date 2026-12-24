@@ -1,0 +1,36 @@
+{
+  "insee": "76564",
+  "nom": "Saint-Aubin-sur-Mer",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "interdit",
+      "du": "04-01",
+      "au": "10-31",
+      "source": "https://www.saintaubinsurmer76.fr/img/staubin-arretplage/img384/arrete-chiens.pdf"
+    },
+    {
+      "statut": "laisse",
+      "source": "https://www.saintaubinsurmer76.fr/img/staubin-arretplage/img384/arrete-chiens.pdf"
+    }
+  ],
+  "zones": [],
+  "sources": [
+    {
+      "type": "arrete",
+      "url": "https://www.saintaubinsurmer76.fr/img/staubin-arretplage/img384/arrete-chiens.pdf",
+      "titre": "Arrêté A/2012/35, chiens sur le perré et la plage",
+      "date": "2012-06-14",
+      "extrait": "Chiens interdits sur la plage du 1er avril au 31 octobre."
+    },
+    {
+      "type": "mairie",
+      "url": "https://www.saintaubinsurmer76.fr/fr/arretplage.html",
+      "titre": "Mairie de Saint-Aubin-sur-Mer : réglementation de la plage",
+      "extrait": "Ils sont interdits sur la plage du 1er avril au 31 octobre."
+    }
+  ],
+  "note": "Laisse obligatoire sur la voie publique, perré compris."
+}

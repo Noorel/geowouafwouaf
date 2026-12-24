@@ -1,0 +1,62 @@
+{
+  "insee": "14488",
+  "nom": "Ouistreham",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [],
+  "zones": [
+    {
+      "nom": "Zone Riva (Riva-Bella)",
+      "plages": [
+        "r2143503"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "06-15",
+          "au": "09-15",
+          "de": "10:30",
+          "a": "18:30",
+          "source": "https://ouistreham-rivabella.fr/wp-content/uploads/2026/06/ARR2026-188-du-9mars-POLICE-DES-PLAGES.v.finale-pour-consultation.pdf"
+        },
+        {
+          "statut": "laisse",
+          "source": "https://ouistreham-rivabella.fr/wp-content/uploads/2026/06/ARR2026-188-du-9mars-POLICE-DES-PLAGES.v.finale-pour-consultation.pdf"
+        }
+      ],
+      "note": "Été : chiens en laisse seulement avant 10 h 30 et après 18 h 30. Baignade des chiens en liberté avec les mêmes horaires."
+    },
+    {
+      "nom": "Zone Est (du karting à l'enrochement ouest de la gare maritime)",
+      "plages": [],
+      "regles": [
+        {
+          "statut": "laisse",
+          "source": "https://ouistreham-rivabella.fr/wp-content/uploads/2026/06/ARR2026-188-du-9mars-POLICE-DES-PLAGES.v.finale-pour-consultation.pdf"
+        }
+      ]
+    },
+    {
+      "nom": "Zone piétonne (cheminements, digue, allées des cabines)",
+      "plages": [],
+      "partielle": true,
+      "regles": [
+        {
+          "statut": "laisse",
+          "source": "https://ouistreham-rivabella.fr/wp-content/uploads/2026/06/ARR2026-188-du-9mars-POLICE-DES-PLAGES.v.finale-pour-consultation.pdf"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "type": "arrete",
+      "url": "https://ouistreham-rivabella.fr/wp-content/uploads/2026/06/ARR2026-188-du-9mars-POLICE-DES-PLAGES.v.finale-pour-consultation.pdf",
+      "titre": "Arrêté n°ARR2026-188, police générale et sécurité des plages (art. 5.4.6)",
+      "date": "2026-03-09",
+      "extrait": "Zone Riva du 15/06 au 15/09 : avant 10h30 et après 18h30 ; zone Est sans contrainte."
+    }
+  ],
+  "note": "La plage de la Pointe du Siège (w158613027) relève du règlement de police du port de Caen-Ouistreham, non consulté : aucune règle retenue. La plage « Riva-Bella centre » déborde un peu à l'est du karting (début de la zone Est). Le petit banc de sable au nord de la gare maritime (w1280345958) n'est pas rattaché : sa zone n'est pas certaine."
+}

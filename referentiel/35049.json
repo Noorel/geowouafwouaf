@@ -1,0 +1,192 @@
+{
+  "insee": "35049",
+  "nom": "Cancale",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "laisse",
+      "source": "https://www.ville-cancale.fr/images/cadre-vie-images/Arrete%20municipal%202026%20chiens.pdf"
+    }
+  ],
+  "zones": [
+    {
+      "nom": "Plage du Verger",
+      "plages": [
+        "w27825374"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "06-01",
+          "au": "09-30",
+          "de": "10:00",
+          "a": "19:00",
+          "source": "https://www.ville-cancale.fr/images/cadre-vie-images/Arrete%20municipal%202026%20chiens.pdf"
+        },
+        {
+          "statut": "laisse",
+          "source": "https://www.ville-cancale.fr/images/cadre-vie-images/Arrete%20municipal%202026%20chiens.pdf"
+        }
+      ]
+    },
+    {
+      "nom": "Plage du Petit-Port",
+      "plages": [
+        "w27825377"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "06-01",
+          "au": "09-30",
+          "de": "10:00",
+          "a": "19:00",
+          "source": "https://www.ville-cancale.fr/images/cadre-vie-images/Arrete%20municipal%202026%20chiens.pdf"
+        },
+        {
+          "statut": "laisse",
+          "source": "https://www.ville-cancale.fr/images/cadre-vie-images/Arrete%20municipal%202026%20chiens.pdf"
+        }
+      ]
+    },
+    {
+      "nom": "Plage de Port-Mer",
+      "plages": [
+        "w362117930"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "06-01",
+          "au": "09-30",
+          "de": "10:00",
+          "a": "19:00",
+          "source": "https://www.ville-cancale.fr/images/cadre-vie-images/Arrete%20municipal%202026%20chiens.pdf"
+        },
+        {
+          "statut": "laisse",
+          "source": "https://www.ville-cancale.fr/images/cadre-vie-images/Arrete%20municipal%202026%20chiens.pdf"
+        }
+      ]
+    },
+    {
+      "nom": "Plage du Saussaye",
+      "plages": [
+        "w393037759"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "06-01",
+          "au": "09-30",
+          "de": "10:00",
+          "a": "19:00",
+          "source": "https://www.ville-cancale.fr/images/cadre-vie-images/Arrete%20municipal%202026%20chiens.pdf"
+        },
+        {
+          "statut": "laisse",
+          "source": "https://www.ville-cancale.fr/images/cadre-vie-images/Arrete%20municipal%202026%20chiens.pdf"
+        }
+      ]
+    },
+    {
+      "nom": "Plage de Port-Briac",
+      "plages": [
+        "w708815510"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "06-01",
+          "au": "09-30",
+          "de": "10:00",
+          "a": "19:00",
+          "source": "https://www.ville-cancale.fr/images/cadre-vie-images/Arrete%20municipal%202026%20chiens.pdf"
+        },
+        {
+          "statut": "laisse",
+          "source": "https://www.ville-cancale.fr/images/cadre-vie-images/Arrete%20municipal%202026%20chiens.pdf"
+        }
+      ]
+    },
+    {
+      "nom": "Plage de l'Abri des Flots",
+      "plages": [
+        "FRH0335049M035245"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "06-01",
+          "au": "09-30",
+          "de": "10:00",
+          "a": "19:00",
+          "source": "https://www.ville-cancale.fr/images/cadre-vie-images/Arrete%20municipal%202026%20chiens.pdf"
+        },
+        {
+          "statut": "laisse",
+          "source": "https://www.ville-cancale.fr/images/cadre-vie-images/Arrete%20municipal%202026%20chiens.pdf"
+        }
+      ]
+    },
+    {
+      "nom": "Grève du port de la Houle",
+      "plages": [
+        "w5678064"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "06-01",
+          "au": "09-30",
+          "de": "10:00",
+          "a": "19:00",
+          "source": "https://www.ville-cancale.fr/images/cadre-vie-images/Arrete%20municipal%202026%20chiens.pdf"
+        },
+        {
+          "statut": "laisse",
+          "source": "https://www.ville-cancale.fr/images/cadre-vie-images/Arrete%20municipal%202026%20chiens.pdf"
+        }
+      ],
+      "note": "Rattachée par sa position : l'IGN y place la « plage de la Houle »."
+    },
+    {
+      "nom": "Plage de Port Picain",
+      "plages": [
+        "w25877808"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "06-01",
+          "au": "09-30",
+          "de": "10:00",
+          "a": "19:00",
+          "condition": "Interdiction citée par la page de la mairie, absente de l'arrêté du 19/08/2026 : suivre les panneaux.",
+          "source": "https://www.ville-cancale.fr/cadre-de-vie/securite-et-tranquillite-publique/reglementations-locales"
+        },
+        {
+          "statut": "laisse",
+          "source": "https://www.ville-cancale.fr/images/cadre-vie-images/Arrete%20municipal%202026%20chiens.pdf"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "type": "arrete",
+      "url": "https://www.ville-cancale.fr/images/cadre-vie-images/Arrete%20municipal%202026%20chiens.pdf",
+      "titre": "Arrêté n° 61-AR-2026-08-350-DGS, circulation des chiens",
+      "date": "2026-08-19",
+      "extrait": "Art. 12 : plages citées interdites du 1er juin au 30 septembre, 10h-19h ; art. 3 laisse."
+    },
+    {
+      "type": "mairie",
+      "url": "https://www.ville-cancale.fr/cadre-de-vie/securite-et-tranquillite-publique/reglementations-locales",
+      "titre": "Réglementations locales",
+      "extrait": "Chiens interdits sur certaines plages du 1er juin au 30 septembre, 10h-19h."
+    }
+  ],
+  "note": "La page de la mairie cite Port Picain parmi les plages interdites, l'art. 12 de l'arrêté du 19/08/2026 non : cas laissé variable, suivre les panneaux. Espaces naturels et secteurs de nidification : laisse courte."
+}

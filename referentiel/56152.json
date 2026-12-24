@@ -1,0 +1,41 @@
+{
+  "insee": "56152",
+  "nom": "Le Palais",
+  "fiabilite": "indicatif",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "autorise",
+      "du": "05-01",
+      "au": "09-30",
+      "de": "19:00",
+      "a": "11:00",
+      "source": "https://www.belle-ile.com/decouvrir/une-escale-au-top/une-ile-qui-a-du-chien/"
+    },
+    {
+      "statut": "interdit",
+      "du": "05-01",
+      "au": "09-30",
+      "de": "11:00",
+      "a": "19:00",
+      "condition": "l'office de tourisme ne dit les chiens bienvenus qu'avant 11 h et après 19 h, sans écrire d'interdiction",
+      "source": "https://www.belle-ile.com/decouvrir/une-escale-au-top/une-ile-qui-a-du-chien/"
+    },
+    {
+      "statut": "autorise",
+      "implicite": true,
+      "source": "https://www.belle-ile.com/decouvrir/une-escale-au-top/une-ile-qui-a-du-chien/"
+    }
+  ],
+  "zones": [],
+  "sources": [
+    {
+      "type": "office-tourisme",
+      "url": "https://www.belle-ile.com/decouvrir/une-escale-au-top/une-ile-qui-a-du-chien/",
+      "titre": "Office de tourisme de Belle-Île : une île qui a du chien",
+      "extrait": "Du 1er mai au 30 septembre : avant 11h (Palais), 13h (Locmaria, Sauzon), après 19h."
+    }
+  ],
+  "note": "Arrêté communal non trouvé en ligne. L'office de tourisme ne dit rien hors du 1er mai au 30 septembre."
+}

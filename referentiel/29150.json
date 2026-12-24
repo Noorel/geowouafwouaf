@@ -1,0 +1,53 @@
+{
+  "insee": "29150",
+  "nom": "Moëlan-sur-Mer",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "interdit",
+      "du": "06-01",
+      "au": "09-30",
+      "source": "https://www.moelan-sur-mer.bzh/actualites/les-chiens-sont-interdits-sur-les-plages-jusquau-30-septembre/"
+    }
+  ],
+  "zones": [
+    {
+      "nom": "Plages de Kerfany et de Trénez",
+      "plages": [
+        "w32905576",
+        "w179478886"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "06-01",
+          "au": "09-30",
+          "source": "https://www.moelan-sur-mer.bzh/actualites/les-chiens-sont-interdits-sur-les-plages-jusquau-30-septembre/"
+        },
+        {
+          "statut": "interdit",
+          "condition": "Arrêté municipal cité par la mairie sans préciser la période",
+          "source": "https://www.moelan-sur-mer.bzh/decouvrir/decouvrir-2/plages/"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "type": "mairie",
+      "url": "https://www.moelan-sur-mer.bzh/decouvrir/decouvrir-2/plages/",
+      "titre": "Ville de Moëlan-sur-Mer, Les plages",
+      "extrait": "Sur Kerfany et Trénez, les chiens sont interdits par l'arrêté municipal."
+    },
+    {
+      "type": "mairie",
+      "url": "https://www.moelan-sur-mer.bzh/actualites/les-chiens-sont-interdits-sur-les-plages-jusquau-30-septembre/",
+      "titre": "Les chiens et les chevaux sont interdits sur les plages jusqu'au 30 septembre",
+      "extrait": "Du 1er juin au 30 septembre, interdits sur toutes les plages (arrêté préfectoral).",
+      "date": "2026-01-15"
+    }
+  ],
+  "note": "Les deux pages de la mairie diffèrent : l'une cite un arrêté municipal pour Kerfany et Trénez seulement, sans période ; l'autre rappelle l'interdiction préfectorale d'été sur toutes les plages. Arrêté municipal non trouvé."
+}

@@ -1,0 +1,32 @@
+{
+  "insee": "17486",
+  "nom": "La Brée-les-Bains",
+  "fiabilite": "indicatif",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "interdit",
+      "du": "06-15",
+      "au": "09-15",
+      "de": "08:00",
+      "a": "19:00",
+      "source": "https://plan-gestion.parc-marin-gironde-pertuis.fr/drupal/sites/default/files/2022-09/Rapport_facteurs_influence_GCI_PNM_EGMP_LPO_2022.pdf"
+    },
+    {
+      "statut": "laisse",
+      "source": "https://plan-gestion.parc-marin-gironde-pertuis.fr/drupal/sites/default/files/2022-09/Rapport_facteurs_influence_GCI_PNM_EGMP_LPO_2022.pdf"
+    }
+  ],
+  "zones": [],
+  "sources": [
+    {
+      "type": "autre",
+      "url": "https://plan-gestion.parc-marin-gironde-pertuis.fr/drupal/sites/default/files/2022-09/Rapport_facteurs_influence_GCI_PNM_EGMP_LPO_2022.pdf",
+      "titre": "Parc naturel marin / LPO : réglementation communale des chiens (2021)",
+      "date": "2022",
+      "extrait": "Arrêté de 2020 : interdit du 15 juin au 15 septembre, 8h-19h ; laisse sinon."
+    }
+  ],
+  "note": "Arrêté municipal de 2020 non trouvé en ligne."
+}

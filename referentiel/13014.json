@@ -1,0 +1,32 @@
+{
+ "insee": "13014",
+ "nom": "Berre-l'Étang",
+ "fiabilite": "indicatif",
+ "verifieLe": "2026-12-24",
+ "regles": [],
+ "zones": [
+  {
+   "nom": "Plage de Champigny",
+   "plages": [
+    "w1071682915"
+   ],
+   "regles": [
+    {
+     "statut": "interdit",
+     "condition": "période non précisée par la source : vérifier l'affichage sur place",
+     "source": "https://provence-alpes-cotedazur.com/en/things-to-do/leisure-relaxation/all-relaxation-and-leisure-activities/plage-champigny-berre-letang-en-3310435/"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "type": "office-tourisme",
+   "url": "https://provence-alpes-cotedazur.com/en/things-to-do/leisure-relaxation/all-relaxation-and-leisure-activities/plage-champigny-berre-letang-en-3310435/",
+   "titre": "Provence-Alpes-Côte d'Azur Tourisme : plage de Champigny",
+   "extrait": "« Animals not accepted » (animaux non acceptés)."
+  }
+ ],
+ "note": "La base touristique ne donne aucune période pour Champigny. Rien trouvé pour le Passet. Le site de la mairie ne mentionne que la laisse sur la voie publique. Arrêté municipal non trouvé.",
+ "reluLe": "2026-12-24"
+}

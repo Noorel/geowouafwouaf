@@ -1,0 +1,41 @@
+{
+  "insee": "50532",
+  "nom": "Saint-Pair-sur-Mer",
+  "fiabilite": "indicatif",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "interdit",
+      "du": "06-16",
+      "au": "09-14",
+      "source": "https://www.tourisme-granville-terre-mer.com/app/uploads/granville/2025/03/destination-guide-2025.pdf"
+    },
+    {
+      "statut": "autorise",
+      "source": "https://www.tourisme-granville-terre-mer.com/app/uploads/granville/2025/03/destination-guide-2025.pdf"
+    }
+  ],
+  "zones": [
+    {
+      "nom": "Digue haute",
+      "plages": [],
+      "regles": [
+        {
+          "statut": "laisse",
+          "source": "https://www.tourisme-granville-terre-mer.com/app/uploads/granville/2025/03/destination-guide-2025.pdf"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "type": "office-tourisme",
+      "url": "https://www.tourisme-granville-terre-mer.com/app/uploads/granville/2025/03/destination-guide-2025.pdf",
+      "titre": "Granville Terre et Mer, Destination Guide 2025",
+      "date": "2025",
+      "extrait": "Plage et digues basses : autorisés du 15/09 au 15/06 ; digue haute en laisse."
+    }
+  ],
+  "note": "Le guide n'écrit que la période autorisée (15/09 au 15/06) : l'interdiction d'été en est déduite. Seconde lecture : hors saison, l'autorisation est expresse. Aucun arrêté municipal lu."
+}

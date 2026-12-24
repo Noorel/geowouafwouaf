@@ -1,0 +1,48 @@
+{
+  "insee": "34344",
+  "nom": "La Grande-Motte",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "interdit",
+      "source": "https://www.lagrandemotte.fr/gestion-des-chiens/"
+    }
+  ],
+  "zones": [
+    {
+      "nom": "Grand Travers, entre les accès 59 et 60",
+      "plages": [
+        "w26478845"
+      ],
+      "regles": [
+        {
+          "statut": "laisse",
+          "source": "https://www.lagrandemotte.fr/gestion-des-chiens/"
+        }
+      ],
+      "partielle": true,
+      "entre": [
+        [
+          4.037821,
+          43.556663
+        ],
+        [
+          4.039268,
+          43.556774
+        ]
+      ],
+      "repere": "Entre les accès plage 59 et 60 du Grand Travers (accès numérotés, OpenStreetMap)"
+    }
+  ],
+  "sources": [
+    {
+      "type": "mairie",
+      "url": "https://www.lagrandemotte.fr/gestion-des-chiens/",
+      "titre": "Gestion des chiens, La Grande Motte",
+      "extrait": "Chiens non admis sur les plages, sauf entre les accès 59 et 60"
+    }
+  ],
+  "note": "Aucune période indiquée : lu comme valable toute l'année. Laisse obligatoire.",
+  "reluLe": "2026-12-24"
+}

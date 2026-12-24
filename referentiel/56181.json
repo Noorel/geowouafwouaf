@@ -1,0 +1,42 @@
+{
+  "insee": "56181",
+  "nom": "Port-Louis",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "interdit",
+      "source": "https://www.lorientbretagnesudtourisme.fr/fr/experiences/que-faire-avec-mon-chien-a-lorient-bretagne-sud/"
+    }
+  ],
+  "zones": [
+    {
+      "nom": "« La plage » (Grande plage)",
+      "plages": [
+        "r5641004"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "source": "https://www.ville-portlouis.fr/wp-content/uploads/2023/04/Arrete-n°096.pdf"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "type": "arrete",
+      "url": "https://www.ville-portlouis.fr/wp-content/uploads/2023/04/Arrete-n°096.pdf",
+      "titre": "Arrêté n° 096/2023, police et sécurité des plages (art. 3)",
+      "date": "2023-04-17",
+      "extrait": "Accès des chiens sur la plage strictement interdit."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://www.lorientbretagnesudtourisme.fr/fr/experiences/que-faire-avec-mon-chien-a-lorient-bretagne-sud/",
+      "titre": "Lorient Bretagne Sud : que faire avec mon chien",
+      "extrait": "Interdiction d'accès toute l'année à Port-Louis."
+    }
+  ],
+  "note": "L'arrêté dit « la plage » et ne nomme que la Grande plage : la règle des autres plages repose sur l'office de tourisme."
+}

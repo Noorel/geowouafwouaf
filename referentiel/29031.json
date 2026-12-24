@@ -1,0 +1,60 @@
+{
+  "insee": "29031",
+  "nom": "Clohars-Carnoët",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "interdit",
+      "du": "05-01",
+      "au": "09-30",
+      "source": "https://www.clohars-carnoet.fr/wordpress/wp-content/uploads/2021/07/arrete-2020-045.pdf"
+    },
+    {
+      "statut": "autorise",
+      "implicite": true,
+      "source": "https://www.clohars-carnoet.fr/wordpress/wp-content/uploads/2021/07/arrete-2020-045.pdf"
+    }
+  ],
+  "zones": [
+    {
+      "nom": "Plages et anses de la Laïta en aval du pont Saint-Maurice, dont Saint-Julien (boulevard de la Laïta, Bas-Pouldu)",
+      "plages": [
+        "w40198696",
+        "w126422546"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "source": "https://www.finistere.gouv.fr/sites/default/files/contenu/telechargement/76419/568799/file/20261106_AP_ZAES_La%C3%AFta_PP.pdf"
+        }
+      ],
+      "note": "Interdiction toute l'année depuis novembre 2026 ; la plage de la Laïta était jusque-là autorisée. Saint-Julien et Porsmoric rattachées par leur position sur la Laïta, en aval de Saint-Maurice."
+    }
+  ],
+  "sources": [
+    {
+      "type": "arrete",
+      "url": "https://www.clohars-carnoet.fr/wordpress/wp-content/uploads/2021/07/arrete-2020-045.pdf",
+      "titre": "Arrêté permanent n° 2020-045, accès des animaux sur les plages",
+      "extrait": "Interdit du 1er mai au 30 septembre ; plage de la Laïta autorisée toute l'année.",
+      "date": "2020-05-18"
+    },
+    {
+      "type": "prefecture",
+      "url": "https://www.finistere.gouv.fr/sites/default/files/contenu/telechargement/76419/568799/file/20261106_AP_ZAES_La%C3%AFta_PP.pdf",
+      "titre": "Arrêté interpréfectoral n° 29-2026-11-06-00012, zone à enjeu sanitaire de la Laïta (art. 4.6.1)",
+      "date": "2026-11-06",
+      "extrait": "Chiens et chevaux interdits toute l'année sur les plages et anses de la Laïta, aval du pont Saint-Maurice."
+    },
+    {
+      "type": "mairie",
+      "url": "https://www.clohars-carnoet.fr/mise-en-place-dune-zaes-sur-le-bassin-versant-de-la-laita/",
+      "titre": "Mairie de Clohars-Carnoët, mise en place d'une ZAES sur la Laïta",
+      "date": "2026-11-20",
+      "extrait": "Saint-Julien interdite ; les autres plages restent accessibles aux animaux jusqu'au 30 avril."
+    }
+  ],
+  "note": "L'arrêté municipal 2020-045 et la page « Les plages » de la mairie autorisent encore la plage de la Laïta : l'arrêté interpréfectoral du 6 novembre 2026, plus récent, l'emporte. La mairie dit chercher une autre plage ouverte toute l'année : à revérifier."
+}

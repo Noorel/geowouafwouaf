@@ -1,0 +1,64 @@
+{
+  "insee": "62604",
+  "nom": "Neufchâtel-Hardelot",
+  "fiabilite": "indicatif",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "laisse",
+      "source": "https://www.horizonactu.fr/actualite-38122-ces-plages-de-la-cote-d-opale-qui-acceptent-la-presence-des-chiens"
+    }
+  ],
+  "zones": [
+    {
+      "nom": "Zone de baignade surveillée",
+      "plages": [
+        "n1723311510",
+        "w441578280"
+      ],
+      "partielle": true,
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "07-01",
+          "au": "09-15",
+          "source": "https://www.horizonactu.fr/actualite-38122-ces-plages-de-la-cote-d-opale-qui-acceptent-la-presence-des-chiens"
+        },
+        {
+          "statut": "interdit",
+          "du": "06-01",
+          "au": "06-30",
+          "condition": "les sources divergent : interdiction dès le 1er juin ou seulement le 1er juillet",
+          "source": "https://www.cote-dopale.com/tourisme/plages-autorisees-aux-chiens-cote-d-opale"
+        },
+        {
+          "statut": "laisse",
+          "source": "https://www.horizonactu.fr/actualite-38122-ces-plages-de-la-cote-d-opale-qui-acceptent-la-presence-des-chiens"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "type": "autre",
+      "url": "https://www.cote-dopale.com/tourisme/plages-autorisees-aux-chiens-cote-d-opale",
+      "titre": "Plages autorisées aux chiens (guide Côte d'Opale)",
+      "extrait": "Interdits en zone de baignade du 1.06 au 15.09."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://www.visitpasdecalais.com/newsroom/dog-friendly-beaches",
+      "titre": "Dog friendly beaches on the Opal Coast (Pas-de-Calais Tourisme)",
+      "extrait": "Outside supervised swimming areas ; supervised areas closed in season"
+    },
+    {
+      "type": "autre",
+      "url": "https://www.horizonactu.fr/actualite-38122-ces-plages-de-la-cote-d-opale-qui-acceptent-la-presence-des-chiens",
+      "titre": "Horizon Actu : ces plages de la Côte d'Opale qui acceptent les chiens",
+      "date": "2024-07-28",
+      "extrait": "Chiens en laisse tolérés partout ; interdits du 1er juillet au 15 septembre en zone de baignade."
+    }
+  ],
+  "note": "Sources secondaires seulement, aucun arrêté municipal trouvé (le site de la mairie refuse l'accès automatique). Début de l'interdiction : 1er juin selon un guide privé, 1er juillet selon la presse (2024). Site de la ville ouvert dans un navigateur le 24/12/2026 : sa recherche ne donne rien sur les chiens."
+}

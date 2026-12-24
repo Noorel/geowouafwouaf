@@ -1,0 +1,39 @@
+{
+  "insee": "33544",
+  "nom": "Le Verdon-sur-Mer",
+  "fiabilite": "indicatif",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "laisse",
+      "condition": "En été, hors zone surveillée.",
+      "source": "https://www.medocpleinsud.com/plages-ou-les-chiens-sont-acceptes-medoc/"
+    }
+  ],
+  "zones": [
+    {
+      "nom": "Cantines et Saint-Nicolas",
+      "plages": [
+        "w1365387505",
+        "FRI1233544M033010"
+      ],
+      "regles": [
+        {
+          "statut": "laisse",
+          "source": "https://www.medocpleinsud.com/plages-ou-les-chiens-sont-acceptes-medoc/"
+        }
+      ],
+      "note": "Baignade interdite (danger)."
+    }
+  ],
+  "sources": [
+    {
+      "type": "office-tourisme",
+      "url": "https://www.medocpleinsud.com/plages-ou-les-chiens-sont-acceptes-medoc/",
+      "titre": "OT Médoc Plein Sud : plages autorisées aux chiens (informations recueillies auprès des mairies)",
+      "extrait": "Chambrette, Maison de Grave : laisse hors zone surveillée ; Saint-Nicolas : laisse."
+    }
+  ],
+  "note": "L'office de tourisme ne date pas la surveillance d'été ; hors surveillance, laisse sur toutes les plages. Aucun arrêté trouvé."
+}

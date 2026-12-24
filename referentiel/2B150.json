@@ -1,0 +1,69 @@
+{
+  "insee": "2B150",
+  "nom": "Lumio",
+  "fiabilite": "indicatif",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [],
+  "zones": [
+    {
+      "nom": "Plage de l'Arinella (Ondari)",
+      "plages": [
+        "w40323127"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "source": "https://balagne-corsica.com/decouvrir-la-balagne/mer-et-plages/ondari-arinella/"
+        }
+      ],
+      "note": "Aucune période ni horaire indiqués par la source ; arrêté municipal non lu."
+    },
+    {
+      "nom": "Plage de Sainte-Restitude",
+      "plages": [
+        "w173519321"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "source": "https://balagne-corsica.com/decouvrir-la-balagne/mer-et-plages/sainte-restitude/"
+        }
+      ],
+      "note": "Aucune période ni horaire indiqués par la source ; arrêté municipal non lu."
+    },
+    {
+      "nom": "Plage de Sant'Ambroggio",
+      "plages": [
+        "w212501913"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "source": "https://balagne-corsica.com/decouvrir-la-balagne/mer-et-plages/sant-ambroggio-plage/"
+        }
+      ],
+      "note": "Aucune période ni horaire indiqués par la source ; arrêté municipal non lu."
+    }
+  ],
+  "sources": [
+    {
+      "type": "office-tourisme",
+      "url": "https://balagne-corsica.com/decouvrir-la-balagne/mer-et-plages/ondari-arinella/",
+      "titre": "Ondari Arinella (office de tourisme, page non datée)",
+      "extrait": "Les animaux même en laisse sont interdits sur la plage."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://balagne-corsica.com/decouvrir-la-balagne/mer-et-plages/sainte-restitude/",
+      "titre": "Sainte-Restitude (office de tourisme, page non datée)",
+      "extrait": "les animaux, même en laisse, sont interdits sur la plage"
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://balagne-corsica.com/decouvrir-la-balagne/mer-et-plages/sant-ambroggio-plage/",
+      "titre": "Sant'Ambroggio plage (office de tourisme, page non datée)",
+      "extrait": "Les animaux même tenus en laisse sont interdits sur la plage."
+    }
+  ]
+}

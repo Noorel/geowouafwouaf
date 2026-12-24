@@ -1,0 +1,37 @@
+{
+ "insee": "85113",
+ "nom": "L'Île-d'Yeu",
+ "fiabilite": "verifie",
+ "verifieLe": "2026-12-24",
+ "reluLe": "2026-12-24",
+ "regles": [
+  {
+   "statut": "interdit",
+   "du": "06-15",
+   "au": "09-15",
+   "de": "11:00",
+   "a": "20:00",
+   "source": "https://mairie.ile-yeu.fr/wp-content/uploads/2024/07/2405347-AR-baignade-et-plages-chevaux-chiens-chasse-30052024.pdf"
+  },
+  {
+   "statut": "laisse",
+   "source": "https://mairie.ile-yeu.fr/au-quotidien/prevention-securite/reglementation-yeu-au-mieux-tranquilite-publique/"
+  }
+ ],
+ "zones": [],
+ "sources": [
+  {
+   "type": "arrete",
+   "url": "https://mairie.ile-yeu.fr/wp-content/uploads/2024/07/2405347-AR-baignade-et-plages-chevaux-chiens-chasse-30052024.pdf",
+   "titre": "Arrêté 2405347 : plages, dunes, baignade et chiens",
+   "date": "2024-05-30",
+   "extrait": "Art. 10 : du 15 juin au 15 septembre, 11h-20h, plages interdites aux chiens."
+  },
+  {
+   "type": "mairie",
+   "url": "https://mairie.ile-yeu.fr/au-quotidien/prevention-securite/reglementation-yeu-au-mieux-tranquilite-publique/",
+   "titre": "Réglementation / Sécurité, Mairie de l'Île d'Yeu",
+   "extrait": "Sur le domaine public, chiens tenus en laisse."
+  }
+ ]
+}

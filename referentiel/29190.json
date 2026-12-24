@@ -1,0 +1,38 @@
+{
+  "insee": "29190",
+  "nom": "Plougonvelin",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "interdit",
+      "du": "06-01",
+      "au": "09-30",
+      "source": "https://plougonvelin.fr/images/documents/plougonvelin_guide_final-23_3.pdf"
+    },
+    {
+      "statut": "autorise",
+      "implicite": true,
+      "source": "https://plougonvelin.fr/images/documents/plougonvelin_guide_final-23_3.pdf"
+    }
+  ],
+  "zones": [],
+  "sources": [
+    {
+      "type": "mairie",
+      "url": "https://plougonvelin.fr/images/documents/plougonvelin_guide_final-23_3.pdf",
+      "titre": "Guide municipal de Plougonvelin, « Les chiens et les chevaux sur les plages »",
+      "date": "2023",
+      "extrait": "Ils sont interdits sur les plages du 1er juin au 30 septembre (arrêté préfectoral)"
+    },
+    {
+      "type": "arrete",
+      "url": "https://plougonvelin.fr/images/documents/ARRETES/107_2021_reglementation_dacc%C3%A8s_des_chiens_aux_plages_-_saison_estivale.pdf",
+      "titre": "Arrêté municipal n° 107/2021, dérogation au Trez Hir et à Sainte-Anne (été 2021, expiré)",
+      "date": "2021-05-28",
+      "extrait": "Du 1er juin au 30 septembre 2021, autorisés en laisse entre 20 h et 12 h."
+    }
+  ],
+  "note": "Dérogation de l'été 2021 (Trez Hir et Sainte-Anne, de 20 h à 12 h, en laisse) limitée à cette année-là : aucune reconduction trouvée, et le guide municipal de 2023 annonce l'interdiction sans exception. À revérifier chaque printemps."
+}

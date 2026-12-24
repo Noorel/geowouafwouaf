@@ -1,0 +1,64 @@
+{
+  "insee": "50041",
+  "nom": "La Hague",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "laisse",
+      "du": "06-15",
+      "au": "09-30",
+      "source": "https://lahague.fr/wp-content/uploads/2023/08/ARLH2023-05688.pdf"
+    },
+    {
+      "statut": "autorise",
+      "implicite": true,
+      "source": "https://lahague.fr/wp-content/uploads/2023/08/ARLH2023-05688.pdf"
+    }
+  ],
+  "zones": [
+    {
+      "nom": "Plage de Querqueville (commune de Cherbourg-en-Cotentin)",
+      "plages": [
+        "w219863717"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "07-01",
+          "au": "08-31",
+          "source": "https://www.cherbourg.fr/culture-et-loisirs/prendre-lair/les-plages/"
+        },
+        {
+          "statut": "laisse",
+          "source": "https://www.encotentin.fr/activites/plages-chiens/"
+        }
+      ],
+      "note": "Plage rattachée par la carte à La Hague ; l'arrêté de La Hague ne cite pas Querqueville. Hors été : « tolérés en laisse » selon l'office de tourisme, la mairie n'en dit rien."
+    }
+  ],
+  "sources": [
+    {
+      "type": "arrete",
+      "url": "https://lahague.fr/wp-content/uploads/2023/08/ARLH2023-05688.pdf",
+      "titre": "Arrêté AR_LH_2023_05688, chiens et chevaux sur la frange littorale de La Hague",
+      "date": "2023-08-18",
+      "extrait": "Du 15 juin au 30 septembre : divagation défendue, chiens tenus en laisse."
+    },
+    {
+      "type": "mairie",
+      "url": "https://www.cherbourg.fr/culture-et-loisirs/prendre-lair/les-plages/",
+      "titre": "Ville de Cherbourg-en-Cotentin : les plages",
+      "extrait": "Chiens et autres animaux interdits du 1er juillet au 31 août (Querqueville)."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://www.encotentin.fr/activites/plages-chiens/",
+      "titre": "Office de tourisme du Cotentin : les plages et les chiens",
+      "date": "2026-07-02",
+      "extrait": "Querqueville : interdite du 01/07 au 31/08, tolérés en laisse sinon."
+    }
+  ],
+  "note": "L'arrêté 2023 abroge celui de 2022 (interdiction 10h-18h30), encore cité par des fiches de l'office de tourisme. ICI Cotentin (15/06/2026) confirme la laisse."
+}

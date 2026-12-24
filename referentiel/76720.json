@@ -1,0 +1,48 @@
+{
+  "insee": "76720",
+  "nom": "Varengeville-sur-Mer",
+  "fiabilite": "indicatif",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [],
+  "zones": [
+    {
+      "nom": "Plage du Petit Ailly",
+      "plages": [
+        "n1723311788"
+      ],
+      "regles": [
+        {
+          "statut": "laisse",
+          "source": "https://www.tendanceouest.com/actualite-441591-pratique-quelles-sont-les-plages-de-seine-maritime-accessibles-avec-votre-chien"
+        }
+      ]
+    },
+    {
+      "nom": "Plage de Vasterival",
+      "plages": [],
+      "regles": [
+        {
+          "statut": "laisse",
+          "source": "https://uk.dieppetourisme.com/discover/escape-along-the-beaches/vasterival-beach/"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "type": "autre",
+      "url": "https://www.tendanceouest.com/actualite-441591-pratique-quelles-sont-les-plages-de-seine-maritime-accessibles-avec-votre-chien",
+      "titre": "Tendance Ouest : plages de Seine-Maritime accessibles avec votre chien",
+      "date": "2026-08-07",
+      "extrait": "Varengeville (Vasterival et Petit Ailly) : autorisé en laisse toute l'année"
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://uk.dieppetourisme.com/discover/escape-along-the-beaches/vasterival-beach/",
+      "titre": "Dieppe-Maritime Tourisme (version anglaise)",
+      "extrait": "Dogs on a leash are allowed on this beach all year round."
+    }
+  ],
+  "note": "Aucun arrêté retrouvé."
+}

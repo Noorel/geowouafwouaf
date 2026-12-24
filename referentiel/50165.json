@@ -1,0 +1,93 @@
+{
+  "insee": "50165",
+  "nom": "Donville-les-Bains",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "laisse",
+      "condition": "Au nord de la plage du Lude : admis en laisse selon l'office de tourisme, mais un arrêté de 2007 interdit les chiens sur la plage sans période.",
+      "source": "https://en.tourisme-granville-terre-mer.com/offers/plage-de-la-pointe-du-lude-donville-les-bains-en-4310370/"
+    }
+  ],
+  "zones": [
+    {
+      "nom": "Plage entre la cale sud (falaise) et la cale nord",
+      "plages": [
+        "w837616142",
+        "FRD1250165M050400"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "05-01",
+          "au": "09-30",
+          "source": "https://www.donvillelesbains.fr/upload/open_document.php?idD=a3d68b461bd9d3533ee1dd3ce4628ed4"
+        },
+        {
+          "statut": "autorise",
+          "source": "https://www.donvillelesbains.fr/upload/open_document.php?idD=a3d68b461bd9d3533ee1dd3ce4628ed4"
+        }
+      ],
+      "partielle": true,
+      "note": "L'arrêté l'appelle « plage du Lude » ; sa cale nord est en bois. Du 1er octobre au 30 avril, les chiens y sont admis en laisse ou en liberté. La position exacte des cales par rapport aux points de baignade n'est pas connue."
+    },
+    {
+      "nom": "Digue basse",
+      "plages": [],
+      "regles": [
+        {
+          "statut": "laisse",
+          "source": "https://www.donvillelesbains.fr/upload/open_document.php?idD=a3d68b461bd9d3533ee1dd3ce4628ed4"
+        }
+      ]
+    },
+    {
+      "nom": "Digue haute",
+      "plages": [],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "05-01",
+          "au": "09-30",
+          "source": "https://www.donvillelesbains.fr/upload/open_document.php?idD=a3d68b461bd9d3533ee1dd3ce4628ed4"
+        },
+        {
+          "statut": "laisse",
+          "source": "https://www.donvillelesbains.fr/upload/open_document.php?idD=a3d68b461bd9d3533ee1dd3ce4628ed4"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "type": "arrete",
+      "url": "https://www.donvillelesbains.fr/upload/open_document.php?idD=a3d68b461bd9d3533ee1dd3ce4628ed4",
+      "titre": "Arrêté municipal permanent n° 93-2023, sécurité et police des plages (Donville-les-Bains)",
+      "date": "2023-04-21",
+      "extrait": "Art. 12 : du 1er mai au 30 septembre, chiens interdits sur la plage du Lude, même en laisse."
+    },
+    {
+      "type": "arrete",
+      "url": "https://www.donvillelesbains.fr/upload/editeur/dejections.pdf",
+      "titre": "Arrêté n° 28/2007, déjections canines (Donville-les-Bains)",
+      "date": "2007-03-08",
+      "extrait": "Laisse sur le domaine public communal et maritime ; chiens interdits sur la plage."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://en.tourisme-granville-terre-mer.com/offers/plage-de-la-pointe-du-lude-donville-les-bains-en-4310370/",
+      "titre": "Plage de la Pointe du Lude, Donville-les-Bains",
+      "extrait": "Interdits 15/06-15/09 entre les cales sud et nord ; laisse ailleurs.",
+      "date": "2026-12-01"
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://www.tourisme-granville-terre-mer.com/sejourner/a-faire-sur-place/voyagez-malin-avec-votre-chien/",
+      "titre": "Voyagez malin avec votre chien (Granville Terre et Mer)",
+      "date": "2026-09-17",
+      "extrait": "Autorisés sur la digue basse uniquement, en laisse, du 1er/05 au 30/09"
+    }
+  ],
+  "note": "L'arrêté de 2023 fixe la règle (1er mai-30 septembre) et remplace les dates de la page anglaise de l'office de tourisme (15 juin-15 septembre). L'arrêté de 2007, toujours affiché par la mairie, interdit les chiens sur la plage sans période : l'arrêté de 2023, plus récent et plus précis, est retenu pour la plage du Lude. Doute restant : au nord de la plage du Lude, l'arrêté de 2023 ne dit rien des chiens et on ne sait pas si l'interdiction de 2007 s'y applique encore."
+}

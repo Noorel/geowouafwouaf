@@ -1,0 +1,36 @@
+{
+  "insee": "44055",
+  "nom": "La Baule-Escoublac",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "interdit",
+      "du": "06-15",
+      "au": "09-15",
+      "source": "https://www.labaule.fr/app/uploads/sites/5/2025/06/Arrete_permanent_du_maire_avril_2016.pdf"
+    },
+    {
+      "statut": "autorise",
+      "source": "https://www.labaule.fr/app/uploads/sites/5/2025/06/Arrete_permanent_du_maire_avril_2016.pdf"
+    }
+  ],
+  "zones": [],
+  "sources": [
+    {
+      "type": "arrete",
+      "url": "https://www.labaule.fr/app/uploads/sites/5/2025/06/Arrete_permanent_du_maire_avril_2016.pdf",
+      "titre": "Arrêté permanent, police générale de la plage",
+      "date": "2016-04-08",
+      "extrait": "Art. 3.2 : chiens interdits du 15 juin au 15 septembre."
+    },
+    {
+      "type": "mairie",
+      "url": "https://www.labaule.fr/services/cadre-de-vie-et-environnement/plage-animaux-baignade-coquillages/",
+      "titre": "Plage : animaux, baignade et coquillages",
+      "extrait": "Interdits du 15 juin au 15 septembre, tolérés en dehors."
+    }
+  ],
+  "note": "Hors saison : déjections à ramasser, laisse obligatoire pour les chiens n'obéissant pas au rappel.",
+  "reluLe": "2026-12-24"
+}

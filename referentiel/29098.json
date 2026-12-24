@@ -1,0 +1,31 @@
+{
+ "insee": "29098",
+ "nom": "Lampaul-Plouarzel",
+ "fiabilite": "verifie",
+ "verifieLe": "2026-12-24",
+ "reluLe": "2026-12-24",
+ "regles": [
+  {
+   "statut": "interdit",
+   "du": "06-01",
+   "au": "09-30",
+   "source": "https://lampaul-plouarzel.fr/app/uploads/sites/13/2026/12/96853_Bulletin-Decembre.pdf"
+  },
+  {
+   "statut": "autorise",
+   "implicite": true,
+   "source": "https://lampaul-plouarzel.fr/app/uploads/sites/13/2026/12/96853_Bulletin-Decembre.pdf"
+  }
+ ],
+ "zones": [],
+ "sources": [
+  {
+   "type": "mairie",
+   "url": "https://lampaul-plouarzel.fr/app/uploads/sites/13/2026/12/96853_Bulletin-Decembre.pdf",
+   "titre": "Bulletin municipal de Lampaul-Plouarzel, décembre 2026",
+   "date": "2026-12",
+   "extrait": "les chiens et les chevaux sont interdits sur l'ensemble du littoral, du 1er juin au 30 septembre"
+  }
+ ],
+ "note": "Rappel par la commune de l'arrêté préfectoral de 2018 ; même texte dans les bulletins de mai à novembre 2026. Aucune plage nommée, rien sur la période hors saison."
+}

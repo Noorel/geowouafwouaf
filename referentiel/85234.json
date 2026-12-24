@@ -1,0 +1,97 @@
+{
+  "insee": "85234",
+  "nom": "Saint-Jean-de-Monts",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [],
+  "zones": [
+    {
+      "nom": "Plage du Pont d'Yeu, partie sud",
+      "plages": [
+        "r2982130"
+      ],
+      "regles": [
+        {
+          "statut": "laisse",
+          "source": "https://www.saintjeandemonts.fr/medias//images/info_pages/arr-t-2026-688a-r-glementaireplage-tpn-12721.pdf"
+        }
+      ],
+      "partielle": true,
+      "note": "Toute l'année, en laisse.",
+      "entre": [
+        [
+          -2.14327,
+          46.81792
+        ],
+        [
+          -2.13696,
+          46.81388
+        ]
+      ],
+      "repere": "De la limite avec Notre-Dame-de-Monts au bout sud de la plage ; la partie nord relève de Notre-Dame-de-Monts"
+    },
+    {
+      "nom": "Du nord du Golf à la limite de Notre-Dame-de-Monts : plages de la Davière, de la Parée du Jonc, des Tonnelles et de l'Hippodrome",
+      "plages": [
+        "r2982129",
+        "r2982124",
+        "r2982123",
+        "r2982133",
+        "n8003118125"
+      ],
+      "regles": [
+        {
+          "statut": "laisse",
+          "source": "https://www.saintjeandemonts.fr/medias//images/info_pages/arr-t-2026-688a-r-glementaireplage-tpn-12721.pdf"
+        }
+      ]
+    },
+    {
+      "nom": "De la limite de Saint-Hilaire-de-Riez au nord du Golf : plages des Demoiselles, des Oiseaux, de la Baigneuse, de l'Estacade, de la Base nautique et du Golf",
+      "plages": [
+        "r2982135",
+        "r2982121",
+        "w493197593",
+        "w493197592",
+        "w1177991562"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "05-01",
+          "au": "09-30",
+          "source": "https://www.saintjeandemonts.fr/medias//images/info_pages/arr-t-2026-688a-r-glementaireplage-tpn-12721.pdf"
+        },
+        {
+          "statut": "laisse",
+          "source": "https://paysdesaintjeandemonts.fr/app/uploads/2026/03/2026-fr-plages-chiens-autorises-compressed.pdf"
+        }
+      ],
+      "note": "Hors période, la laisse vient de la brochure de l'office de tourisme. L'estacade (jetée) est interdite aux chiens."
+    }
+  ],
+  "sources": [
+    {
+      "type": "arrete",
+      "url": "https://www.saintjeandemonts.fr/medias//images/info_pages/arr-t-2026-688a-r-glementaireplage-tpn-12721.pdf",
+      "titre": "Arrêté 2026_688A réglementant les usages de la plage, art. 4",
+      "date": "2026-07-24",
+      "extrait": "Interdits du 1er mai au 30 septembre de Saint-Hilaire-de-Riez au nord du Golf ; au-delà, en laisse."
+    },
+    {
+      "type": "mairie",
+      "url": "https://www.saintjeandemonts.fr/reglementation-usage-des-plages.html",
+      "titre": "Réglementation et usage des plages, mairie de Saint-Jean-de-Monts",
+      "extrait": "Même règle, plage par plage."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://paysdesaintjeandemonts.fr/app/uploads/2026/03/2026-fr-plages-chiens-autorises-compressed.pdf",
+      "titre": "Plages accessibles pour les chiens, Pays de Saint Jean de Monts (brochure 2026)",
+      "date": "2025-05",
+      "extrait": "Périodes et conditions d'accès plage par plage."
+    }
+  ],
+  "note": "Seconde lecture : arrêté de juillet 2026 trouvé sur le site de la mairie ; il abroge celui de 2022 et confirme la brochure."
+}

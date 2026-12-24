@@ -1,0 +1,31 @@
+{
+ "insee": "97309",
+ "nom": "Remire-Montjoly",
+ "fiabilite": "verifie",
+ "verifieLe": "2026-12-24",
+ "regles": [
+  {
+   "statut": "interdit",
+   "source": "https://remire-montjoly.fr/rappel-lacces-aux-plages-est-strictement-interdit-aux-chiens-meme-tenus-en-laisse/"
+  }
+ ],
+ "zones": [],
+ "sources": [
+  {
+   "type": "mairie",
+   "url": "https://remire-montjoly.fr/rappel-lacces-aux-plages-est-strictement-interdit-aux-chiens-meme-tenus-en-laisse/",
+   "titre": "Mairie de Rémire-Montjoly : rappel citant l'arrêté municipal n° 2016-331/DST/RM du 8 septembre 2016, art. 7",
+   "date": "2020-07-03",
+   "extrait": "L'accès aux plages est strictement interdit aux chiens, même tenus en laisse."
+  },
+  {
+   "type": "autre",
+   "url": "https://kwata.net/wp-content/uploads/2026/02/RapportActivite_Salines2025_VF.pdf",
+   "titre": "Association Kwata (gestionnaire) : rapport d'activité 2025, Salines de Montjoly",
+   "date": "2026-01",
+   "extrait": "Arrêté municipal 2025-396/06/DUDD/RM modifié « pour interdiction des chiens », ensemble du site."
+  }
+ ],
+ "note": "Interdiction toute l'année sur les plages de la commune. Page publiée en 2020, toujours en ligne ; La 1ère Guyane fait encore état de l'interdiction. Salines de Montjoly, en arrière de la plage : le rapport 2025 du gestionnaire (Kwata) cite l'arrêté municipal n° 2025-396/06/DUDD/RM, qui interdit les chiens sur tout le site, par cohérence avec la plage ; texte de l'arrêté non trouvé.",
+ "reluLe": "2026-12-24"
+}

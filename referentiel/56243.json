@@ -1,0 +1,43 @@
+{
+  "insee": "56243",
+  "nom": "Séné",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "interdit",
+      "du": "05-01",
+      "au": "09-30",
+      "source": "https://www.sene.bzh/wp-content/uploads/2017/01/Chien-sur-les-plages.pdf"
+    },
+    {
+      "statut": "laisse",
+      "source": "https://www.sene.bzh/prevention-et-securite/faq/"
+    }
+  ],
+  "zones": [],
+  "sources": [
+    {
+      "type": "arrete",
+      "url": "https://www.sene.bzh/wp-content/uploads/2017/01/Chien-sur-les-plages.pdf",
+      "titre": "Arrêté municipal du 24 juin 1996, chiens sur les plages",
+      "date": "1996-06-24",
+      "extrait": "Toutes les plages interdites aux chiens, même tenus en laisse, du 1er mai au 30 septembre."
+    },
+    {
+      "type": "mairie",
+      "url": "https://www.sene.bzh/prevention-et-securite/faq/",
+      "titre": "Mairie de Séné : foire aux questions",
+      "date": "2026-04-09",
+      "extrait": "Voies et espaces publics : laisse ; plages interdites du 1er mai au 30 septembre."
+    },
+    {
+      "type": "mairie",
+      "url": "https://www.sene.bzh/activites-de-plein-air/les-plages/",
+      "titre": "Mairie de Séné : les plages",
+      "extrait": "Gestion des plages : « interdiction des chiens sur les plages »."
+    }
+  ],
+  "note": "Arrêté de 1996, toujours cité par la mairie. La laisse hors saison vient de la règle générale sur les espaces publics."
+}

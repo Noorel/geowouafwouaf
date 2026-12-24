@@ -1,0 +1,45 @@
+{
+ "insee": "62201",
+ "nom": "Camiers",
+ "fiabilite": "indicatif",
+ "verifieLe": "2026-12-24",
+ "reluLe": "2026-12-24",
+ "regles": [
+  {
+   "statut": "autorise",
+   "source": "https://www.visitpasdecalais.com/newsroom/dog-friendly-beaches"
+  }
+ ],
+ "zones": [
+  {
+   "nom": "Sainte-Cécile, zone de bains surveillée",
+   "plages": [
+    "w268635888"
+   ],
+   "partielle": true,
+   "regles": [
+    {
+     "statut": "interdit",
+     "condition": "dans la zone de bains surveillée ; la source ne donne pas de dates",
+     "source": "https://www.pas-de-calais-tourisme.com/faq/"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "type": "office-tourisme",
+   "url": "https://www.pas-de-calais-tourisme.com/faq/",
+   "titre": "FAQ Pas-de-Calais Tourisme",
+   "extrait": "Tout animal, même en laisse, est interdit dans la zone de bains surveillée."
+  },
+  {
+   "type": "office-tourisme",
+   "url": "https://www.visitpasdecalais.com/newsroom/dog-friendly-beaches",
+   "titre": "Dog friendly beaches on the Opal Coast (Pas-de-Calais Tourisme)",
+   "date": "2026-11-26",
+   "extrait": "Outside the supervised bathing area"
+  }
+ ],
+ "note": "Source secondaire seulement, aucun arrêté municipal trouvé. Aucun texte lu n'impose la laisse pour cette commune, mais Pas-de-Calais Tourisme demande de tenir son chien en laisse sur toutes les plages."
+}

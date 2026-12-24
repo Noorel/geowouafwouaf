@@ -1,0 +1,70 @@
+{
+ "insee": "85288",
+ "nom": "Talmont-Saint-Hilaire",
+ "fiabilite": "indicatif",
+ "verifieLe": "2026-12-24",
+ "reluLe": "2026-12-24",
+ "regles": [],
+ "zones": [
+  {
+   "nom": "Plage du Veillon",
+   "plages": [
+    "n14203434847"
+   ],
+   "regles": [
+    {
+     "statut": "interdit",
+     "du": "04-01",
+     "au": "09-30",
+     "source": "https://www.destination-vendeegrandlittoral.com/inspiration/escapades/escapade-avec-mon-chien-en-vendee-grand-littoral/"
+    },
+    {
+     "statut": "autorise",
+     "implicite": true,
+     "source": "https://talmont-saint-hilaire.fr/decouvrir-talmont/le-veillon/"
+    }
+   ]
+  },
+  {
+   "nom": "Côté chenal du Payré, par le chemin contournant la dune via le bois du Veillon",
+   "plages": [],
+   "regles": [
+    {
+     "statut": "laisse",
+     "source": "https://www.destination-vendeegrandlittoral.com/inspiration/escapades/escapade-avec-mon-chien-en-vendee-grand-littoral/"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "type": "autre",
+   "url": "https://www.vendeegrandlittoral.fr/actualites/vigilance-au-veillon-adoptons-les-bons-gestes/",
+   "titre": "Communauté de communes Vendée Grand Littoral : vigilance au Veillon",
+   "date": "2026-03-31",
+   "extrait": "Depuis le 1er avril, chiens interdits sur la plage du Veillon, même en laisse."
+  },
+  {
+   "type": "office-tourisme",
+   "url": "https://www.destination-vendeegrandlittoral.com/inspiration/escapades/escapade-avec-mon-chien-en-vendee-grand-littoral/",
+   "titre": "Destination Vendée Grand Littoral : escapade avec mon chien",
+   "date": "2026-09-30",
+   "extrait": "« Animaux interdits du 1er avril au 30 septembre : Plage du Veillon » ; en laisse côté chenal du Payré."
+  },
+  {
+   "type": "office-tourisme",
+   "url": "https://www.destination-vendeegrandlittoral.com/pratique/foire-aux-questions/",
+   "titre": "Destination Vendée Grand Littoral : foire aux questions",
+   "extrait": "Veillon interdite aux chiens du 1er avril au 15 octobre.",
+   "date": "2026-08-26"
+  },
+  {
+   "type": "mairie",
+   "url": "https://talmont-saint-hilaire.fr/decouvrir-talmont/le-veillon/",
+   "titre": "Le Veillon, mairie de Talmont-Saint-Hilaire",
+   "extrait": "Chiens autorisés à certaines périodes ; « Du 1er avril au 30 septembre, privilégiez le secteur de l'estuaire ».",
+   "date": "2026-10-13"
+  }
+ ],
+ "note": "Fin de l'interdiction au 30 septembre selon l'office de tourisme (30/09/2026) ; la page de la mairie (13/10/2026) cite la même période, du 1er avril au 30 septembre. La foire aux questions de l'office (26/08/2026) dit 15 octobre : début octobre, regarder le panneau sur place. La communauté de communes cite l'arrêté PM/74/2025 pour la laisse au bois du Veillon ; son texte n'a pas été trouvé."
+}

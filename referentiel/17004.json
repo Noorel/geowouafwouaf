@@ -1,0 +1,81 @@
+{
+  "insee": "17004",
+  "nom": "Île-d'Aix",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "regles": [],
+  "zones": [
+    {
+      "nom": "Anse de la Croix",
+      "plages": [
+        "w105826570"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "06-15",
+          "au": "09-15",
+          "source": "https://www.iledaix.fr/IMG/pdf/2024-02_circulation_des_animaux_domestiques-2.pdf"
+        },
+        {
+          "statut": "laisse",
+          "source": "https://www.iledaix.fr/IMG/pdf/2024-02_circulation_des_animaux_domestiques-2.pdf"
+        }
+      ]
+    },
+    {
+      "nom": "Grande Plage, Baby Plage, Sables d'Or, anse du Saillant",
+      "plages": [
+        "w105826984",
+        "w105826982",
+        "w105780383",
+        "w105826569"
+      ],
+      "regles": [
+        {
+          "statut": "laisse",
+          "du": "06-15",
+          "au": "09-15",
+          "source": "https://www.iledaix.fr/IMG/pdf/2024-02_circulation_des_animaux_domestiques-2.pdf"
+        },
+        {
+          "statut": "laisse",
+          "source": "https://www.iledaix.fr/IMG/pdf/2024-02_circulation_des_animaux_domestiques-2.pdf"
+        }
+      ]
+    },
+    {
+      "nom": "Plage Saint-Eulard",
+      "plages": [],
+      "regles": [
+        {
+          "statut": "laisse",
+          "du": "06-15",
+          "au": "09-15",
+          "source": "https://www.iledaix.fr/IMG/pdf/2024-02_circulation_des_animaux_domestiques-2.pdf"
+        },
+        {
+          "statut": "laisse",
+          "source": "https://www.iledaix.fr/IMG/pdf/2024-02_circulation_des_animaux_domestiques-2.pdf"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "type": "arrete",
+      "url": "https://www.iledaix.fr/IMG/pdf/2024-02_circulation_des_animaux_domestiques-2.pdf",
+      "titre": "Arrêté 2024-02, circulation des animaux domestiques (art. 3 et 4)",
+      "date": "2024",
+      "extrait": "15 juin-15 septembre : laisse sur les plages citées, chiens interdits anse de la Croix"
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://www.rochefort-ocean.com/organiser/activites/bouger/plage-aux-coquillages-ou-anse-du-saillant-111289",
+      "titre": "Plage aux Coquillages ou anse du Saillant",
+      "extrait": "Chiens tenus en laisse"
+    }
+  ],
+  "reluLe": "2026-12-24",
+  "note": "Hors 15 juin - 15 septembre, aucune règle propre aux plages, mais l'art. 6 range « la présence des chiens non tenus en laisse » parmi les infractions sur toute la commune : laisse retenue à la seconde lecture (auparavant noté comme silence du texte)."
+}

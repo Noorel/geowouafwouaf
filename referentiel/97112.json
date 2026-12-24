@@ -1,0 +1,23 @@
+{
+ "insee": "97112",
+ "nom": "Grand-Bourg",
+ "fiabilite": "indicatif",
+ "verifieLe": "2026-12-24",
+ "reluLe": "2026-12-24",
+ "regles": [
+  {
+   "statut": "interdit",
+   "source": "https://www.ot-mariegalante.com/les-plages"
+  }
+ ],
+ "zones": [],
+ "sources": [
+  {
+   "type": "office-tourisme",
+   "url": "https://www.ot-mariegalante.com/les-plages",
+   "titre": "Office de tourisme de Marie-Galante : Les plages",
+   "extrait": "« L'accès aux plages est interdit aux animaux. »"
+  }
+ ],
+ "note": "Interdiction générale énoncée par l'office de tourisme pour les plages de Marie-Galante (il cite notamment Trois Îlets, Folle-Anse), sans arrêté, date ni période. Aucun arrêté municipal trouvé. Recherché : requête groupée Marie-Galante et requête sur l'office de tourisme de l'île. Seconde recherche (24/12/2026) : grand-bourg.fr : recherche du site (« chien », « plage ») : aucune règle sur les chiens à la plage."
+}

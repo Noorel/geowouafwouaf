@@ -1,0 +1,44 @@
+{
+  "insee": "56240",
+  "nom": "Sarzeau",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "interdit",
+      "du": "06-15",
+      "au": "09-15",
+      "source": "https://www.sarzeau.fr/medias/2020/05/2016-06-Arrete-general-de-la-plage.pdf"
+    },
+    {
+      "statut": "laisse",
+      "du": "04-01",
+      "au": "06-14",
+      "condition": "seulement 2 h avant et 2 h après la basse mer (Port-Navalo), à moins de 3 m de l'eau",
+      "source": "https://www.sarzeau.fr/medias/2020/05/2016-06-Arrete-general-de-la-plage.pdf"
+    },
+    {
+      "statut": "laisse",
+      "condition": "seulement 2 h avant et 2 h après la basse mer (Port-Navalo), à moins de 3 m de l'eau (arrêté de 2016)",
+      "source": "https://www.sarzeau.fr/les-plages/"
+    }
+  ],
+  "zones": [],
+  "sources": [
+    {
+      "type": "arrete",
+      "url": "https://www.sarzeau.fr/medias/2020/05/2016-06-Arrete-general-de-la-plage.pdf",
+      "titre": "Arrêté 0006/16-AFM, police générale de la plage (art. 7)",
+      "date": "2016-07-04",
+      "extrait": "Interdiction du 15 juin au 15 septembre ; hors période, horaires de marée."
+    },
+    {
+      "type": "mairie",
+      "url": "https://www.sarzeau.fr/les-plages/",
+      "titre": "Mairie de Sarzeau : les plages",
+      "extrait": "Hors 15/06-15/09 : laisse et ramassage des excréments."
+    }
+  ],
+  "note": "L'arrêté n'impose la laisse que du 1er avril au 15 juin ; la page de la mairie, plus récente, l'impose toute l'année hors interdiction, sans reprendre la condition de marée."
+}

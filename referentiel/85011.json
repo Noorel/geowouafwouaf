@@ -1,0 +1,65 @@
+{
+ "insee": "85011",
+ "nom": "Barbâtre",
+ "fiabilite": "verifie",
+ "verifieLe": "2026-12-24",
+ "reluLe": "2026-12-24",
+ "regles": [
+  {
+   "statut": "interdit",
+   "du": "07-01",
+   "au": "08-31",
+   "source": "https://www.barbatre.fr/media/arrete_reglementant_la_plage_2021.pdf"
+  },
+  {
+   "statut": "laisse",
+   "source": "https://www.barbatre.fr/media/arrete_reglementant_la_plage_2021.pdf"
+  }
+ ],
+ "zones": [
+  {
+   "nom": "Plage de la Pointe de la Fosse",
+   "plages": [
+    "w259229444"
+   ],
+   "regles": [
+    {
+     "statut": "interdit",
+     "source": "https://www.barbatre.fr/media/arrete_reglementant_la_plage_2021.pdf"
+    }
+   ],
+   "note": "Accès interdit aux animaux toute l'année (article 25). Extrémité sud de la plage des Boucholeurs, que l'arrêté étend « à la Pointe de la Fosse incluse ».",
+   "partielle": true
+  }
+ ],
+ "sources": [
+  {
+   "type": "arrete",
+   "url": "https://www.barbatre.fr/media/arrete_reglementant_la_plage_2021.pdf",
+   "titre": "Arrêté du 11 mars 2021 réglementant la plage de Barbâtre",
+   "date": "2021-03-11",
+   "extrait": "Accès interdit aux chiens du 1er juillet au 31 août ; sinon admis en laisse."
+  },
+  {
+   "type": "mairie",
+   "url": "https://www.barbatre.fr/decouvrir-barbatre/les-plages/",
+   "titre": "Les plages de Barbâtre",
+   "extrait": "Même règle, toujours affichée sur le site de la mairie."
+  },
+  {
+   "type": "office-tourisme",
+   "url": "https://www.ile-noirmoutier.com/sites/default/files/uplodaed_files/Guide%202026%20-%20s%C3%A9jour%20chien%20%C3%AEle%20de%20Noirmoutier.pdf",
+   "titre": "L'île de Noirmoutier avec mon chien, guide 2026",
+   "date": "2026",
+   "extrait": "Les plages : périodes et horaires par commune, chiens tenus en laisse."
+  },
+  {
+   "type": "office-tourisme",
+   "url": "https://www.ile-noirmoutier.com/sites/default/files/uplodaed_files/L%C3%A9gislation%20plages%202023%20chiens%20et%20chevaux.pdf",
+   "titre": "Les chiens et chevaux sur les plages de l'île de Noirmoutier : législation 2023",
+   "date": "2023",
+   "extrait": "Détail des plages par commune."
+  }
+ ],
+ "note": "Règle de l'arrêté de 2021, toujours affichée par la mairie. L'office de tourisme (2023 et guide 2026) annonce autre chose : interdiction de 9 h à 19 h du 01/04 au 30/09. Au printemps et en septembre, regarder le panneau à l'entrée de la plage."
+}

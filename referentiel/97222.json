@@ -1,0 +1,32 @@
+{
+ "insee": "97222",
+ "nom": "Le Robert",
+ "fiabilite": "verifie",
+ "verifieLe": "2026-12-24",
+ "regles": [],
+ "zones": [
+  {
+   "nom": "Îlet Madame (arrêté de protection de biotope)",
+   "plages": [
+    "FRY2097222M972270"
+   ],
+   "regles": [
+    {
+     "statut": "interdit",
+     "condition": "La mairie excepte les chiens « dans la zone bâtie », sans dire quels îlets en ont une.",
+     "source": "http://www.ville-robert.fr/urbanisme-environnement/environnement/ecogestes-les-ilets-proteges"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "type": "mairie",
+   "url": "http://www.ville-robert.fr/urbanisme-environnement/environnement/ecogestes-les-ilets-proteges",
+   "titre": "Ville du Robert : les îlets protégés (arrêtés de protection de biotope)",
+   "extrait": "Interdit d'amener des animaux sur ces sites (excepté les chiens dans la zone bâtie)."
+  }
+ ],
+ "note": "La page de la mairie donne la règle pour les îlets protégés du Robert, dont l'îlet Madame ; le texte de l'arrêté de biotope (n° 023046) n'a pas été lu. Rien trouvé pour la pointe Banane et la baie Coco. Autres îlets protégés cités par la mairie : Boisseau, Chancel, la Grotte, Loup Garou, Petite Martinique, Petit Piton, Petit Vincent.",
+ "reluLe": "2026-12-24"
+}

@@ -1,0 +1,162 @@
+{
+ "insee": "85194",
+ "nom": "Les Sables-d'Olonne",
+ "fiabilite": "verifie",
+ "verifieLe": "2026-12-24",
+ "reluLe": "2026-12-24",
+ "regles": [],
+ "zones": [
+  {
+   "nom": "Grande Plage",
+   "plages": [
+    "w175723116"
+   ],
+   "regles": [
+    {
+     "statut": "interdit",
+     "du": "04-01",
+     "au": "09-30",
+     "source": "https://ville.lessablesdolonne.fr/media/lso-dsn-pl-2025-012-arrete-plage-reglementation-2025-signe-tpn.pdf"
+    },
+    {
+     "statut": "laisse",
+     "source": "https://www.lessablesdolonne.fr/plages/la-grande-plage-pnapdl085v50giyy/"
+    }
+   ]
+  },
+  {
+   "nom": "Tanchet et Bassin Dombret",
+   "plages": [
+    "w1163062789",
+    "w266456461"
+   ],
+   "regles": [
+    {
+     "statut": "interdit",
+     "du": "04-01",
+     "au": "09-30",
+     "source": "https://ville.lessablesdolonne.fr/media/lso-dsn-pl-2025-012-arrete-plage-reglementation-2025-signe-tpn.pdf"
+    },
+    {
+     "statut": "laisse",
+     "source": "https://www.vendee-tourisme.com/plages-accessibles-aux-chiens-en-vendee"
+    }
+   ]
+  },
+  {
+   "nom": "Les Présidents",
+   "plages": [
+    "w381195769"
+   ],
+   "regles": [
+    {
+     "statut": "interdit",
+     "du": "04-01",
+     "au": "09-30",
+     "source": "https://ville.lessablesdolonne.fr/media/lso-dsn-pl-2025-012-arrete-plage-reglementation-2025-signe-tpn.pdf"
+    },
+    {
+     "statut": "autorise",
+     "implicite": true,
+     "source": "https://ville.lessablesdolonne.fr/media/lso-dsn-pl-2025-012-arrete-plage-reglementation-2025-signe-tpn.pdf"
+    }
+   ]
+  },
+  {
+   "nom": "Plage de la Paracou",
+   "plages": [
+    "w266632426",
+    "w368289646"
+   ],
+   "regles": [
+    {
+     "statut": "laisse",
+     "source": "https://www.lessablesdolonne.fr/plages/plage-de-la-paracou-pnapdl085v50giz6/"
+    }
+   ],
+   "note": "L'arrêté n'impose la laisse que du 1er avril au 30 septembre, dans la zone réglementée (baignade), où le bain des chiens est interdit ; l'office de tourisme la demande sans période."
+  },
+  {
+   "nom": "Plages de l'Aubraie (les Graviers), de Sauveterre et des Granges",
+   "plages": [
+    "n6670453034",
+    "r5657121",
+    "n9502048528",
+    "w1112019509",
+    "w1112019510"
+   ],
+   "regles": [
+    {
+     "statut": "laisse",
+     "source": "https://www.lessablesdolonne.fr/les-plages/"
+    }
+   ],
+   "note": "L'arrêté n'impose la laisse que du 1er avril au 30 septembre, dans les zones réglementées (baignade), où le bain des chiens est interdit ; l'office de tourisme la demande partout, sans période."
+  },
+  {
+   "nom": "Reste du littoral au nord de la Paracou, dont les Pierres Noires",
+   "plages": [
+    "n4882148409",
+    "r5657120"
+   ],
+   "regles": [
+    {
+     "statut": "laisse",
+     "source": "https://www.lessablesdolonne.fr/les-plages/"
+    }
+   ],
+   "note": "Non cité par l'arrêté ; règle de l'office de tourisme."
+  },
+  {
+   "nom": "Plage naturiste de la Grande Pointe (600 m entre Sauveterre et les Granges)",
+   "plages": [],
+   "regles": [
+    {
+     "statut": "laisse",
+     "source": "https://www.lessablesdolonne.fr/plages/plage-naturiste-pnapdl085v50giza/"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "type": "arrete",
+   "url": "https://ville.lessablesdolonne.fr/media/lso-dsn-pl-2025-012-arrete-plage-reglementation-2025-signe-tpn.pdf",
+   "titre": "Arrêté LSO-DSN-PL-2025-012, réglementation de la plage",
+   "date": "2025-04-09",
+   "extrait": "Art. 39 : chiens interdits du 01/04 au 30/09 sur quatre secteurs, laisse sur quatre autres."
+  },
+  {
+   "type": "office-tourisme",
+   "url": "https://www.lessablesdolonne.fr/les-plages/",
+   "titre": "Office de tourisme des Sables d'Olonne : Les plages",
+   "extrait": "Chiens non admis Grande Plage et Tanchet ; bienvenus en laisse au nord de la Paracou."
+  },
+  {
+   "type": "office-tourisme",
+   "url": "https://www.lessablesdolonne.fr/plages/la-grande-plage-pnapdl085v50giyy/",
+   "titre": "Office de tourisme des Sables d'Olonne : Grande Plage",
+   "extrait": "« Chiens autorisés tenus en laisse du 1er octobre au 31 mars. »"
+  },
+  {
+   "type": "office-tourisme",
+   "url": "https://www.lessablesdolonne.fr/plages/plage-naturiste-pnapdl085v50giza/",
+   "titre": "Office de tourisme des Sables d'Olonne : Plage naturiste",
+   "extrait": "Animaux « tolérés, tenus en laisse »."
+  },
+  {
+   "type": "office-tourisme",
+   "url": "https://www.lessablesdolonne.fr/plages/plage-de-la-paracou-pnapdl085v50giz6/",
+   "titre": "Office de tourisme des Sables d'Olonne : Plage de la Paracou",
+   "extrait": "« Chiens tolérés et tenus en laisse, leurs bains sont interdits en zone surveillée. »"
+  },
+  {
+   "type": "office-tourisme",
+   "url": "https://www.vendee-tourisme.com/plages-accessibles-aux-chiens-en-vendee",
+   "titre": "Vendée Tourisme : Plages accessibles aux chiens en Vendée",
+   "date": "2025-08-07",
+   "extrait": "Du 01/10 au 31/03, en laisse : Grande plage, Tanchet, Paracou, Bassin Dombret."
+  }
+ ],
+ "note": "Interdictions : arrêté 2025 ; aucun texte 2026 trouvé. La laisse hors interdiction vient des offices de tourisme ; rien n'est dit des Présidents hors saison. Les plages non nommées au sud de la Paracou restent non renseignées. Vendée Tourisme ne cite la Paracou que d'octobre à mars ; l'arrêté, qui ne l'interdit pas, et l'office de tourisme de la ville sont retenus."
+}

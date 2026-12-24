@@ -1,0 +1,44 @@
+{
+  "insee": "76349",
+  "nom": "Hautot-sur-Mer",
+  "fiabilite": "indicatif",
+  "verifieLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "interdit",
+      "du": "06-15",
+      "au": "09-15",
+      "source": "https://uk.dieppetourisme.com/discover/escape-along-the-beaches/pourville-beach/"
+    },
+    {
+      "statut": "laisse",
+      "source": "https://uk.dieppetourisme.com/discover/escape-along-the-beaches/pourville-beach/",
+      "condition": "la mairie (guide 2026) dédie aux chiens la promenade Gino Fécamp, en laisse, sans donner de période pour la plage : regarder le panneau"
+    }
+  ],
+  "zones": [],
+  "sources": [
+    {
+      "type": "mairie",
+      "url": "https://www.hautot-sur-mer.fr/fichiers/bulletin_municipal/GUIDE-TOURISTIQUE-2026-site.pdf",
+      "titre": "Mairie de Hautot-sur-Mer : guide touristique 2026, page 16",
+      "date": "2026",
+      "extrait": "« la promenade Gino Fécamp constitue l'espace dédié à l'accueil des chiens » ; plage « préservée »."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://uk.dieppetourisme.com/discover/escape-along-the-beaches/pourville-beach/",
+      "titre": "Dieppe-Maritime Tourisme (version anglaise)",
+      "extrait": "From June 15 to September 15, dogs are not allowed on the beach.",
+      "date": "2024-11-26"
+    },
+    {
+      "type": "autre",
+      "url": "https://www.tendanceouest.com/actualite-441591-pratique-quelles-sont-les-plages-de-seine-maritime-accessibles-avec-votre-chien",
+      "titre": "Tendance Ouest : plages de Seine-Maritime accessibles avec votre chien",
+      "date": "2026-08-07",
+      "extrait": "Pourville : autorisé en laisse toute l'année"
+    }
+  ],
+  "note": "Dates de l'office de tourisme (page mise à jour en novembre 2024). Le guide 2026 de la mairie dédie aux chiens la promenade Gino Fécamp, en laisse, et dit la plage « préservée » pour les usagers, sans période ni interdiction écrite : hors été, la laisse sur la plage reste à confirmer. La presse locale (Tendance Ouest, août 2026) dit les chiens admis en laisse toute l'année. Aucun arrêté retrouvé."
+}

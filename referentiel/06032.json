@@ -1,0 +1,44 @@
+{
+ "insee": "06032",
+ "nom": "Cap-d'Ail",
+ "fiabilite": "verifie",
+ "verifieLe": "2026-12-24",
+ "reluLe": "2026-12-24",
+ "regles": [
+  {
+   "statut": "interdit",
+   "source": "https://www.cap-dail.fr/app/uploads/2026/07/Arrete-permanent-reglementant-la-circulation-des-animaux-et-interdisant-les-dejections-canines-sur-lensemble-du-territoire-communal.pdf"
+  }
+ ],
+ "zones": [
+  {
+   "nom": "Plage aux chiens à l'est de la Pointe des Douaniers",
+   "plages": [
+    "w833249846"
+   ],
+   "regles": [
+    {
+     "statut": "laisse",
+     "source": "https://www.cap-dail.fr/app/uploads/2026/07/Arrete-permanent-reglementant-la-circulation-des-animaux-et-interdisant-les-dejections-canines-sur-lensemble-du-territoire-communal.pdf"
+    }
+   ],
+   "note": "Exceptée de l'interdiction par l'article 3, qui ne dit rien de la laisse sur cette plage ; laisse obligatoire sur la voie publique et les promenades en agglomération (art. 2). La mairie indique un accès à l'ouest de la pointe, l'arrêté situe la plage à l'est."
+  }
+ ],
+ "sources": [
+  {
+   "type": "arrete",
+   "url": "https://www.cap-dail.fr/app/uploads/2026/07/Arrete-permanent-reglementant-la-circulation-des-animaux-et-interdisant-les-dejections-canines-sur-lensemble-du-territoire-communal.pdf",
+   "titre": "Arrêté permanent n° 358/26 du 29 juin 2026 sur la circulation des animaux",
+   "date": "2026-06-29",
+   "extrait": "Plages interdites aux chiens même en laisse, sauf « plage aux chiens » à l'est de la Pointe des Douaniers."
+  },
+  {
+   "type": "mairie",
+   "url": "https://www.cap-dail.fr/vivre-a-cap-dail/bord-de-mer/",
+   "titre": "Bord de mer (Mairie de Cap-d'Ail)",
+   "extrait": "Pointe des Douaniers : « la plage des chiens », les chiens y sont tolérés."
+  }
+ ],
+ "note": "Toute l'année. Catégories 1 et 2 muselées."
+}

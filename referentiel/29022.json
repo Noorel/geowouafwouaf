@@ -1,0 +1,29 @@
+{
+  "insee": "29022",
+  "nom": "Camaret-sur-Mer",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "interdit",
+      "du": "06-01",
+      "au": "09-30",
+      "source": "https://www.camaret-sur-mer.fr/fr/decouvrir/plages"
+    },
+    {
+      "statut": "autorise",
+      "implicite": true,
+      "source": "https://www.camaret-sur-mer.fr/fr/decouvrir/plages"
+    }
+  ],
+  "zones": [],
+  "sources": [
+    {
+      "type": "mairie",
+      "url": "https://www.camaret-sur-mer.fr/fr/decouvrir/plages",
+      "titre": "Les plages (mairie de Camaret-sur-Mer)",
+      "extrait": "accès des chevaux et des chiens aux plages interdit du 1er juin au 30 septembre inclus"
+    }
+  ]
+}

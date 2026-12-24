@@ -1,0 +1,29 @@
+{
+  "insee": "33005",
+  "nom": "Andernos-les-Bains",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "interdit",
+      "source": "https://www.andernoslesbains.fr/medias/2021/05/Charte-Bienvenue-a-Andernos.pdf"
+    }
+  ],
+  "zones": [],
+  "sources": [
+    {
+      "type": "mairie",
+      "url": "https://www.andernoslesbains.fr/civisme/",
+      "titre": "Civisme",
+      "extrait": "Par arrêté municipal, accès à la plage interdit aux chevaux et aux chiens."
+    },
+    {
+      "type": "mairie",
+      "url": "https://www.andernoslesbains.fr/medias/2021/05/Charte-Bienvenue-a-Andernos.pdf",
+      "titre": "Charte Bienvenue à Andernos",
+      "extrait": "Chiens interdits sur les plages, arrêté n°2018/8 du 18/05/2018."
+    }
+  ],
+  "note": "Aucune période n'est mentionnée par la mairie ; l'arrêté 2018/8 lui-même n'a pas été lu."
+}

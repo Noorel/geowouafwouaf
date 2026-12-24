@@ -1,0 +1,107 @@
+{
+  "insee": "33097",
+  "nom": "Carcans",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "laisse",
+      "source": "https://www.carcans.fr/carcans/fichiers/am-chiens.pdf"
+    }
+  ],
+  "zones": [
+    {
+      "nom": "Plage océane : zones réglementées, zones de baignade et leurs abords",
+      "plages": [
+        "n1723311653",
+        "FRI1233097M033045"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "04-01",
+          "au": "09-30",
+          "source": "https://www.carcans.fr/carcans/fichiers/am-chiens.pdf"
+        },
+        {
+          "statut": "laisse",
+          "source": "https://www.carcans.fr/carcans/fichiers/am-chiens.pdf"
+        }
+      ],
+      "partielle": true
+    },
+    {
+      "nom": "Plage lacustre du Montaut / Maubuisson : zones réglementées, baignade et abords",
+      "plages": [
+        "n5322122769",
+        "n5322122770",
+        "w42425663"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "04-01",
+          "au": "09-30",
+          "source": "https://www.carcans.fr/carcans/fichiers/am-chiens.pdf"
+        },
+        {
+          "statut": "laisse",
+          "source": "https://www.carcans.fr/carcans/fichiers/am-chiens.pdf"
+        }
+      ],
+      "partielle": true
+    },
+    {
+      "nom": "Zone de baignade surveillée de Bombannes (plan du lac)",
+      "plages": [
+        "n5322127479",
+        "w89968661"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "04-01",
+          "au": "09-30",
+          "source": "https://www.carcans.fr/carcans/fichiers/plan-du-lac-hourtin-carcans.pdf"
+        },
+        {
+          "statut": "laisse",
+          "source": "https://www.carcans.fr/carcans/fichiers/plan-du-lac-hourtin-carcans.pdf"
+        }
+      ],
+      "partielle": true
+    }
+  ],
+  "sources": [
+    {
+      "type": "arrete",
+      "url": "https://www.carcans.fr/carcans/fichiers/am-chiens.pdf",
+      "titre": "Arrêté sur la circulation et divagation des animaux domestiques",
+      "extrait": "Du 01/04 au 30/09 interdits même en laisse : Montaut/Maubuisson et plage océane, zones de baignade.",
+      "date": "2011-05-16"
+    },
+    {
+      "type": "mairie",
+      "url": "https://www.carcans.fr/carcans/fichiers/plan-du-lac-hourtin-carcans.pdf",
+      "titre": "Plan du lac Hourtin-Carcans",
+      "extrait": "Zones de baignade surveillées : interdits du 01/04 au 30/09. En laisse sur tout le territoire communal.",
+      "date": "2024"
+    },
+    {
+      "type": "arrete",
+      "url": "https://www.carcans.fr/carcans/fichiers/arrete-baignades-ocean-2026.pdf",
+      "titre": "Arrêté n° 42/2026, baignades de la plage océane",
+      "date": "2026-02-05",
+      "extrait": "Zone réglementée, en période de surveillance : circulation des animaux interdite."
+    },
+    {
+      "type": "arrete",
+      "url": "https://www.carcans.fr/carcans/fichiers/arrete-baignades-lac-2026.pdf",
+      "titre": "Arrêté n° 4.1/2026, baignades des plages lacustres (Pôle, Montaut, Bombannes)",
+      "date": "2026-02-05",
+      "extrait": "Zones réglementées : interdit de faire circuler des animaux, même tenus en laisse."
+    }
+  ],
+  "note": "Arrêté du 16 mai 2011, toujours publié. Son article IX vise la plage du Montaut/Maubuisson et la plage océane, « dans les zones réglementées, zones de baignade et leurs abords » : interdiction notée comme portion. Bombannes n'est pas nommée dans l'arrêté ; le plan du lac y situe une zone de baignade surveillée. Les arrêtés de baignade de 2026 confirment l'interdiction dans les zones réglementées de l'océan, du Pôle, du Montaut et de Bombannes, pendant la surveillance (de mai à septembre au plus) ; la période plus longue de l'arrêté de 2011 est gardée."
+}

@@ -1,0 +1,33 @@
+{
+ "insee": "17483",
+ "nom": "Yves",
+ "fiabilite": "verifie",
+ "verifieLe": "2026-12-24",
+ "regles": [],
+ "zones": [
+  {
+   "nom": "Réserve naturelle de la baie et du marais d'Yves (domaine public maritime)",
+   "plages": [
+    "w95807670"
+   ],
+   "regles": [
+    {
+     "statut": "interdit",
+     "source": "https://aida.ineris.fr/node/43278"
+    }
+   ],
+   "note": "Domaine public maritime à l'est de la ligne chemin de l'Oasis (Yves) - rue des Courtineurs (Fouras) ; d'après les coordonnées de l'art. 1er, la plage est à environ 1,5 km à l'est de cette ligne."
+  }
+ ],
+ "sources": [
+  {
+   "type": "prefecture",
+   "url": "https://aida.ineris.fr/node/43278",
+   "titre": "Décret n° 2024-1030 du 14 novembre 2024, réserve naturelle nationale de la baie et du marais d'Yves",
+   "date": "2024-11-14",
+   "extrait": "Art. 4, 3° : interdit « d'introduire dans la réserve des animaux domestiques » (exceptions limitées)."
+  }
+ ],
+ "note": "Les exceptions (chiens en laisse sur les cheminements cyclables, pontons de carrelets hors réserve, chiens d'assistance) ne visent pas la plage. Aucune règle trouvée pour les plages hors réserve (nord de la commune).",
+ "reluLe": "2026-12-24"
+}

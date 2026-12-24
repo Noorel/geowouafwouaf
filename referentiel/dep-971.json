@@ -1,0 +1,21 @@
+{
+ "dep": "971",
+ "verifieLe": "2026-12-24",
+ "regles": [],
+ "sources": [
+  {
+   "type": "prefecture",
+   "url": "https://www.guadeloupe.ars.sante.fr/media/25109/download",
+   "titre": "Règlement sanitaire départemental de la Guadeloupe, art. 98.6 (Animaux)",
+   "extrait": "Chiens en laisse sur la voie publique en zone urbaine ; aucune disposition sur les plages."
+  },
+  {
+   "type": "arrete",
+   "url": "https://ville-petitbourg.fr/wp-content/uploads/2024/11/a.-Decret-delimitation-et-reglementation-PNG.pdf",
+   "titre": "Décret n° 2009-614 du 3 juin 2009 (Parc national de la Guadeloupe), art. 1 et 3",
+   "date": "2009-06-03",
+   "extrait": "Interdit d'introduire des chiens à l'intérieur du cœur du parc national."
+  }
+ ],
+ "note": "Le RSD ne vise pas les plages. Aucun arrêté préfectoral général sur les chiens et les plages trouvé au 24/12/2026. Le décret du Parc national n'interdit les chiens que dans le cœur du parc : d'après la couche IGN, seuls y sont, parmi les sites de la carte, trois lieux de Petit-Bourg, le Bain Jaune (Saint-Claude) et les îlets Pigeon (Bouillante). L'aire d'adhésion n'est pas concernée. Forêt domaniale du littoral : aucun texte sur les chiens trouvé. Arrêté de biotope de Terre-de-Haut : texte non trouvé."
+}

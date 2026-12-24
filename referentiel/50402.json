@@ -1,0 +1,63 @@
+{
+  "insee": "50402",
+  "nom": "Les Pieux",
+  "fiabilite": "indicatif",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [],
+  "zones": [
+    {
+      "nom": "Plage de Sciotot, hors de la portion entre le Fort et la Roquette",
+      "plages": [
+        "FRD1250402M050220"
+      ],
+      "regles": [
+        {
+          "statut": "autorise",
+          "implicite": true,
+          "source": "https://www.encotentin.fr/loisirs/plage-de-sciotot/"
+        }
+      ]
+    },
+    {
+      "nom": "Plage de Sciotot, entre le Fort et la Roquette",
+      "plages": [
+        "FRD1250402M050220"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "07-01",
+          "au": "08-31",
+          "de": "09:00",
+          "a": "19:00",
+          "source": "https://www.encotentin.fr/loisirs/plage-de-sciotot/"
+        },
+        {
+          "statut": "autorise",
+          "implicite": true,
+          "source": "https://www.encotentin.fr/loisirs/plage-de-sciotot/"
+        }
+      ],
+      "partielle": true,
+      "note": "L'arrêté ne vise que cette portion de la plage."
+    }
+  ],
+  "sources": [
+    {
+      "type": "office-tourisme",
+      "url": "https://www.encotentin.fr/loisirs/plage-de-sciotot/",
+      "titre": "Plage de Sciotot",
+      "extrait": "Animaux interdits 1/07-31/08, 9h-19h (arrêté A2022-06-13-001).",
+      "date": "2024-04-16"
+    },
+    {
+      "type": "arrete",
+      "url": "https://lespieux.fr/wp/wp-content/uploads/2020/06/Arrêté_municipal_plage_Sciotot.pdf",
+      "titre": "Arrêté A2020-06-16-002, police et sécurité de la plage de Sciotot, saison 2020",
+      "date": "2020-06-16",
+      "extrait": "Art. 9 : chiens interdits sur la plage du 1er juillet au 31 août (« 2019 »)."
+    }
+  ],
+  "note": "Texte plus récent retenu : l'arrêté A2022-06-13-001, cité par l'office de tourisme mais non trouvé en ligne, limite l'interdiction à une portion et à 9 h-19 h. L'arrêté saisonnier de 2020, encore sur le site de la mairie, interdisait toute la plage en juillet et août, sans horaire. Aucune version de 2023 à 2026 trouvée."
+}

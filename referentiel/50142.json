@@ -1,0 +1,30 @@
+{
+  "insee": "50142",
+  "nom": "Vicq-sur-Mer",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "laisse",
+      "du": "05-01",
+      "au": "09-15",
+      "source": "https://vicq-sur-mer.fr/wp-content/uploads/2025/09/A2017-007-Arrete-chiens-sur-les-plages.pdf"
+    },
+    {
+      "statut": "autorise",
+      "source": "https://vicq-sur-mer.fr/wp-content/uploads/2025/09/A2017-007-Arrete-chiens-sur-les-plages.pdf"
+    }
+  ],
+  "zones": [],
+  "sources": [
+    {
+      "type": "arrete",
+      "url": "https://vicq-sur-mer.fr/wp-content/uploads/2025/09/A2017-007-Arrete-chiens-sur-les-plages.pdf",
+      "titre": "Arrêté A2017-007, accès des chiens sur les plages de Vicq-sur-Mer",
+      "date": "2017-05-22",
+      "extrait": "Du 1er mai au 15 septembre : tolérés sur les plages et dunes, tenus en laisse"
+    }
+  ],
+  "note": "Du 16/09 au 30/04, le texte demande des chiens « tenus en laisse ou tout au moins accompagnés ». Vaut aussi pour les dunes."
+}

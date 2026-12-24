@@ -1,0 +1,39 @@
+{
+  "insee": "35284",
+  "nom": "Saint-Jouan-des-Guérets",
+  "fiabilite": "indicatif",
+  "verifieLe": "2026-12-24",
+  "regles": [],
+  "zones": [
+    {
+      "nom": "Plage du Vallion",
+      "plages": [
+        "n10139284944",
+        "FRH0335284M035605"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "05-01",
+          "au": "09-30",
+          "source": "https://www.tourismebretagne.com/offres/plage-du-vallion-saint-jouan-des-guerets-fr-2016669/"
+        },
+        {
+          "statut": "autorise",
+          "implicite": true,
+          "source": "https://www.tourismebretagne.com/offres/plage-du-vallion-saint-jouan-des-guerets-fr-2016669/"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "type": "office-tourisme",
+      "url": "https://www.tourismebretagne.com/offres/plage-du-vallion-saint-jouan-des-guerets-fr-2016669/",
+      "titre": "Plage du Vallion, Tourisme Bretagne",
+      "extrait": "Interdit aux animaux de mai à septembre."
+    }
+  ],
+  "note": "Arrêté municipal non trouvé.",
+  "reluLe": "2026-12-24"
+}

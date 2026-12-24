@@ -1,0 +1,37 @@
+{
+ "insee": "83123",
+ "nom": "Sanary-sur-Mer",
+ "fiabilite": "verifie",
+ "verifieLe": "2026-12-24",
+ "reluLe": "2026-12-24",
+ "regles": [
+  {
+   "statut": "autorise",
+   "du": "11-01",
+   "au": "03-31",
+   "source": "https://www.sanarysurmer.com/vie-de-la-commune/les-chiens-autorises-sur-les-plages-pendant-la-periode-hivernale/"
+  },
+  {
+   "statut": "interdit",
+   "source": "https://www.sanarysurmer.com/wp-content/uploads/2026/03/260122_ARR_26_236_PL_Police_generale_plages.pdf"
+  }
+ ],
+ "zones": [],
+ "sources": [
+  {
+   "type": "arrete",
+   "url": "https://www.sanarysurmer.com/wp-content/uploads/2026/03/260122_ARR_26_236_PL_Police_generale_plages.pdf",
+   "titre": "Arrêté ARR-26-236-PL, police générale des plages, art. 9",
+   "date": "2026-01-22",
+   "extrait": "Animaux interdits sur la plage, même tenus en laisse."
+  },
+  {
+   "type": "mairie",
+   "url": "https://www.sanarysurmer.com/vie-de-la-commune/les-chiens-autorises-sur-les-plages-pendant-la-periode-hivernale/",
+   "titre": "Les chiens autorisés sur les plages en période hivernale",
+   "date": "2026-11-12",
+   "extrait": "Depuis début novembre jusqu'au 31 mars 2027 (arrêté du 13 octobre 2026)."
+  }
+ ],
+ "note": "Ouverture hivernale 2026-2027 seulement, à revérifier chaque automne ; la mairie écrit « depuis début novembre », codé au 1er novembre. L'hiver, le maître doit pouvoir tenir son chien en laisse à tout moment ; chiens de 1re catégorie interdits ; 2e catégorie de 21 h à 8 h, en laisse et muselés, à plus de 100 m des habitations. Arrêté du 13 octobre 2026 non lu."
+}

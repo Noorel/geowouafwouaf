@@ -1,0 +1,31 @@
+{
+  "insee": "29003",
+  "nom": "Audierne",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "interdit",
+      "du": "06-01",
+      "au": "09-30",
+      "source": "https://www.audierne.bzh/wp-content/uploads/2025/03/P-PM2023-008.pdf"
+    },
+    {
+      "statut": "autorise",
+      "implicite": true,
+      "source": "https://www.audierne.bzh/wp-content/uploads/2025/03/P-PM2023-008.pdf"
+    }
+  ],
+  "zones": [],
+  "sources": [
+    {
+      "type": "arrete",
+      "url": "https://www.audierne.bzh/wp-content/uploads/2025/03/P-PM2023-008.pdf",
+      "titre": "Arrêté du maire d'Audierne n° P-PM2023-008 (accès des chevaux, chiens et animaux domestiques sur les plages)",
+      "date": "2023-06-20",
+      "extrait": "même tenus en laisse, interdit sur les plages de l'ensemble de la commune nouvelle du 1er juin au 30 septembre"
+    }
+  ],
+  "note": "Vaut aussi pour les plages d'Esquibien. Dérogation possible sur autorisation écrite individuelle du maire."
+}

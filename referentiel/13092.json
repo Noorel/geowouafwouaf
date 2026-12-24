@@ -1,0 +1,44 @@
+{
+  "insee": "13092",
+  "nom": "Saint-Chamas",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "regles": [],
+  "zones": [
+    {
+      "nom": "Plage des Cabassons",
+      "plages": [
+        "w1065930147"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "source": "https://www.saint-chamas.com/decouvrir-bouger/culture-et-loisirs/equipements-sportifs/joomlannuaire/fiche/359:plage-des-cabassons/19:equipements-sportifs"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "type": "mairie",
+      "url": "https://www.saint-chamas.com/decouvrir-bouger/culture-et-loisirs/equipements-sportifs/joomlannuaire/fiche/359:plage-des-cabassons/19:equipements-sportifs",
+      "titre": "Plage des Cabassons (Ville de Saint-Chamas)",
+      "extrait": "« Les chiens sont interdits sur la plage. »"
+    },
+    {
+      "type": "autre",
+      "url": "https://www.frequence-sud.fr/loc-3850-plage_des_cabassons_saint-chamas",
+      "titre": "Fréquence Sud : plage des Cabassons",
+      "date": "2024-08-21",
+      "extrait": "Équipements : « Chiens Interdits »."
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://provence-alpes-cotedazur.com/que-faire/detente-et-loisirs/toutes-les-activites-detente-et-loisirs/plage-des-cabassons-saint-chamas-fr-3159225/",
+      "titre": "Plage des Cabassons (base touristique régionale)",
+      "extrait": "« Animaux non acceptés »."
+    }
+  ],
+  "note": "Aucune période indiquée par la mairie ; aucun arrêté trouvé.",
+  "reluLe": "2026-12-24"
+}

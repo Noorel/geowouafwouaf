@@ -1,0 +1,41 @@
+{
+  "insee": "76600",
+  "nom": "Saint-Léonard",
+  "fiabilite": "indicatif",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [],
+  "zones": [
+    {
+      "nom": "Plage de Grainval",
+      "plages": [
+        "w24594653"
+      ],
+      "partielle": true,
+      "regles": [
+        {
+          "statut": "laisse",
+          "source": "https://www.tendanceouest.com/actualite-441591-pratique-quelles-sont-les-plages-de-seine-maritime-accessibles-avec-votre-chien"
+        }
+      ],
+      "note": "Portion au pied de la valleuse de Grainval. Le tracé de la carte va de Criquebeuf-en-Caux à la jetée sud de Fécamp : il englobe la plage de Fécamp, où la règle diffère."
+    }
+  ],
+  "sources": [
+    {
+      "type": "autre",
+      "url": "https://www.tendanceouest.com/actualite-441591-pratique-quelles-sont-les-plages-de-seine-maritime-accessibles-avec-votre-chien",
+      "titre": "Tendance Ouest : plages de Seine-Maritime accessibles avec votre chien",
+      "date": "2026-08-07",
+      "extrait": "Saint-Léonard Grainval : autorisé en laisse toute l'année"
+    },
+    {
+      "type": "office-tourisme",
+      "url": "https://lehavre-etretat-tourisme.com/uploads/2024/07/Plages-autorisees-aux-chiens-saison-2024.pdf",
+      "titre": "Le Havre Étretat Tourisme : plages autorisées aux chiens, saison 2024",
+      "date": "2024",
+      "extrait": "Accessible toute l'année en laisse"
+    }
+  ],
+  "note": "Aucun arrêté retrouvé. Seconde lecture : la règle ne vise que Grainval ; elle n'est plus étendue à tout le tracé."
+}

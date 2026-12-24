@@ -1,0 +1,79 @@
+{
+  "insee": "14754",
+  "nom": "Villers-sur-Mer",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "laisse",
+      "source": "https://www.villers-sur-mer.fr/fiche-information/monde-animal/les-espaces-dedies-aux-chiens/"
+    }
+  ],
+  "zones": [
+    {
+      "nom": "Zone de baignade (de l'épi devant le parking du club nautique, à l'ouest, à la fin de la zone de baignade côté Blonville, à l'est)",
+      "plages": [
+        "w549942307"
+      ],
+      "partielle": true,
+      "regles": [
+        {
+          "statut": "laisse",
+          "du": "06-15",
+          "au": "09-15",
+          "de": "20:00",
+          "a": "09:00",
+          "source": "https://www.villers-sur-mer.fr/fiche-information/monde-animal/les-espaces-dedies-aux-chiens/"
+        },
+        {
+          "statut": "interdit",
+          "du": "06-15",
+          "au": "09-15",
+          "source": "https://www.villers-sur-mer.fr/fiche-information/monde-animal/les-espaces-dedies-aux-chiens/"
+        },
+        {
+          "statut": "laisse",
+          "source": "https://www.villers-sur-mer.fr/fiche-information/monde-animal/les-espaces-dedies-aux-chiens/"
+        }
+      ],
+      "note": "Aux deux extrémités de la plage : admis toute la journée, en laisse."
+    }
+  ],
+  "sources": [
+    {
+      "type": "mairie",
+      "url": "https://www.villers-sur-mer.fr/fiche-information/monde-animal/les-espaces-dedies-aux-chiens/",
+      "titre": "Mairie de Villers-sur-Mer, les espaces dédiés aux chiens",
+      "date": "2025-10-31",
+      "extrait": "« Les chiens doivent être tenus en laisse : […] Sur la plage »"
+    },
+    {
+      "type": "mairie",
+      "url": "https://www.villers-sur-mer.fr/incontournable/la-plage/",
+      "titre": "Mairie de Villers-sur-Mer, la plage",
+      "extrait": "Chien tenu en laisse autorisé sur la plage, sauf zone de baignade du 15/06 au 15/09, hors avant 9h et après 20h."
+    },
+    {
+      "type": "mairie",
+      "url": "https://www.villers-sur-mer.fr/animaux-sur-la-plage/",
+      "titre": "Animaux sur la plage",
+      "date": "2024-07",
+      "extrait": "15/06-15/09 : zone de baignade seulement avant 9h et après 20h, en laisse."
+    },
+    {
+      "type": "mairie",
+      "url": "https://www.villers-sur-mer.fr/animaux-changement-des-horaires-de-promenade/",
+      "titre": "Animaux : changement des horaires de promenade",
+      "date": "2024-06-14"
+    },
+    {
+      "type": "mairie",
+      "url": "https://www.villers-sur-mer.fr/fiche-information/monde-animal/la-legislation-vis-a-vis-des-animaux/",
+      "titre": "Mairie de Villers-sur-Mer, règlementations concernant les animaux",
+      "date": "2025-10-31",
+      "extrait": "Mêmes dates et heures ; ne cite pas la plage parmi les lieux où la laisse est exigée."
+    }
+  ],
+  "note": "Laisse : la page « espaces dédiés aux chiens » l'exige sur la plage toute l'année, et la page « la plage » n'y autorise que les chiens tenus en laisse ; la page de 2024 ne la demandait qu'en saison et la page « règlementations », mise à jour le même jour, ne la mentionne pas pour la plage. La consigne la plus explicite est retenue. Arrêté non trouvé."
+}

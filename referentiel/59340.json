@@ -1,0 +1,63 @@
+{
+  "insee": "59340",
+  "nom": "Leffrinckoucke",
+  "fiabilite": "indicatif",
+  "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-24",
+  "regles": [],
+  "zones": [
+    {
+      "nom": "Plage de Leffrinckoucke",
+      "plages": [
+        "w234115857"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "07-01",
+          "au": "08-31",
+          "source": "https://www.dunkerque-tourisme.fr/app/uploads/dunkerque/2022/11/SPIRIT_OF_DUNKERQUE_CARTE_LITTORAL_CHIENS.pdf"
+        },
+        {
+          "statut": "autorise",
+          "implicite": true,
+          "source": "https://www.dunkerque-tourisme.fr/app/uploads/dunkerque/2022/11/SPIRIT_OF_DUNKERQUE_CARTE_LITTORAL_CHIENS.pdf"
+        }
+      ]
+    },
+    {
+      "nom": "Est de la descente à bateaux, face aux dunes vers Zuydcoote",
+      "plages": [
+        "w234115857"
+      ],
+      "partielle": true,
+      "regles": [
+        {
+          "statut": "laisse",
+          "source": "https://www.dunkerque-tourisme.fr/app/uploads/dunkerque/2022/11/SPIRIT_OF_DUNKERQUE_CARTE_LITTORAL_CHIENS.pdf"
+        }
+      ],
+      "entre": [
+        [
+          2.44051,
+          51.0601
+        ],
+        [
+          2.46614,
+          51.06647
+        ]
+      ],
+      "repere": "Ouest : descente à bateaux au bout est de la digue (photo IGN) ; est : bout de la plage"
+    }
+  ],
+  "sources": [
+    {
+      "type": "office-tourisme",
+      "url": "https://www.dunkerque-tourisme.fr/app/uploads/dunkerque/2022/11/SPIRIT_OF_DUNKERQUE_CARTE_LITTORAL_CHIENS.pdf",
+      "titre": "Plages et espaces accessibles aux chiens (Dunkerque Tourisme)",
+      "date": "2022-11",
+      "extrait": "Interdiction du 1er juillet au 31 août ; est de la descente à bateaux autorisé en laisse."
+    }
+  ],
+  "note": "Source secondaire seulement, aucun arrêté municipal trouvé. Chiens en laisse sur la digue."
+}

@@ -1,0 +1,63 @@
+{
+  "insee": "40133",
+  "nom": "LABENNE",
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-24",
+  "regles": [
+    {
+      "statut": "laisse",
+      "source": "https://ville-labenne.fr/images/VOS_DEMARCHES/PDF-Services/AT_39_Reglementation_animaux_domestiques.pdf"
+    }
+  ],
+  "zones": [
+    {
+      "nom": "Zone réglementée de la plage centrale (de 300 m au sud à 250 m au nord du poste de secours)",
+      "plages": [
+        "FRI1340133M040130"
+      ],
+      "partielle": true,
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "05-14",
+          "au": "09-13",
+          "source": "https://ville-labenne.fr/images/MAIRIE/Actes_administratifs/2026-arretes/ARRETE_67-2026.pdf"
+        },
+        {
+          "statut": "laisse",
+          "source": "https://ville-labenne.fr/images/VOS_DEMARCHES/PDF-Services/AT_39_Reglementation_animaux_domestiques.pdf"
+        }
+      ],
+      "note": "Dates de la saison 2026, fixées chaque année par arrêté.",
+      "entre": [
+        [
+          -1.474916,
+          43.597257
+        ],
+        [
+          -1.472021,
+          43.601736
+        ]
+      ],
+      "repere": "Poste de secours (OpenStreetMap) : 300 m au sud et 250 m au nord selon l'arrêté 67/2026"
+    }
+  ],
+  "sources": [
+    {
+      "type": "arrete",
+      "url": "https://ville-labenne.fr/images/MAIRIE/Actes_administratifs/2026-arretes/ARRETE_67-2026.pdf",
+      "titre": "Arrêté n° 67/2026, police de la plage",
+      "date": "2026-05-07",
+      "extrait": "Art. 6 et 10 : chiens interdits dans la zone réglementée ; laisse sur le littoral."
+    },
+    {
+      "type": "arrete",
+      "url": "https://ville-labenne.fr/images/VOS_DEMARCHES/PDF-Services/AT_39_Reglementation_animaux_domestiques.pdf",
+      "titre": "Arrêté n° 39/21, circulation des animaux domestiques",
+      "date": "2021-03-29",
+      "extrait": "Art. 1 et 2 : chiens tenus en laisse sur le littoral."
+    }
+  ],
+  "note": "Seconde lecture : fiche refaite d'après les arrêtés municipaux, l'office de tourisme ne citait ni la laisse ni les dates.",
+  "reluLe": "2026-12-24"
+}
