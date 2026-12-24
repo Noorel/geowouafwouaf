@@ -242,6 +242,28 @@ test('sur téléphone, le panneau se glisse et la carte garde sa place', async (
   await expect(page.getByRole('list', { name: 'Filtrer par sol' })).toHaveCount(0)
 })
 
+test('« Voir toute la France » ramène au point de départ', async ({ page, zooms }) => {
+  const depart = Math.max(...zooms)
+  await ouvrir(page, 'marinella anglet')
+  await expect.poll(() => Math.max(...zooms)).toBeGreaterThan(depart + 3)
+  await page.waitForTimeout(600) // fin de l'animation de cadrage
+  await page.getByRole('button', { name: 'Voir toute la France' }).click()
+  await expect(page.getByRole('heading', { name: 'Où allez-vous ?' })).toBeVisible()
+  await expect(page).not.toHaveURL(/#/)
+})
+
+test('les boutons de la carte ne bougent pas quand la liste se replie', async ({
+  page,
+  isMobile,
+}) => {
+  test.skip(isMobile, 'sur téléphone, ils suivent le panneau du bas')
+  const bouton = page.getByRole('button', { name: 'Afficher la photo aérienne' })
+  const avant = await bouton.boundingBox()
+  await page.getByRole('button', { name: 'Replier la liste' }).click()
+  expect(await bouton.boundingBox()).toEqual(avant)
+  expect(avant!.x).toBeGreaterThan(page.viewportSize()!.width - 150)
+})
+
 test('le fond photo se choisit, le tableur se télécharge', async ({ page }) => {
   const photo = page.waitForRequest(/ORTHOPHOTOS/)
   await page.getByRole('button', { name: 'Afficher la photo aérienne' }).click()

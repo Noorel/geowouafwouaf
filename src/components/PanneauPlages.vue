@@ -66,7 +66,7 @@ function lacher(e: PointerEvent) {
       :aria-expanded="cran !== 'bas'"
       @click="cran = cran === 'mi' ? 'bas' : 'mi'"
     ></button>
-    <div class="contenu" :class="{ fige: etroit && cran === 'bas' }"><slot /></div>
+    <div class="contenu" :class="{ plie: cran === 'bas' }"><slot /></div>
   </aside>
 </template>
 
@@ -91,6 +91,11 @@ aside {
   margin: 0 -1rem;
   padding: 0.9rem 1rem 0.6rem;
   background: var(--fond);
+}
+/* Replié, il ne reste que l'en-tête. */
+.plie {
+  overflow: hidden;
+  padding-bottom: 0.3rem;
 }
 @media (max-width: 800px) {
   aside {
@@ -127,9 +132,6 @@ aside {
   .contenu :deep(.tete) {
     padding-top: 0;
     touch-action: none;
-  }
-  .fige {
-    overflow: hidden;
   }
 }
 </style>

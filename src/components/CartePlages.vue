@@ -216,6 +216,15 @@ function signaler() {
   emit('visibles', sourcePlages.getFeaturesInExtent([x1, y1!, x2, y2!]))
 }
 
+/** Cadre la France métropolitaine. */
+function franceEntiere(duration = 0) {
+  carte!.getView().fit(transformExtent([-5.2, 41.3, 9.6, 51.2], 'EPSG:4326', 'EPSG:3857'), {
+    padding: marges(),
+    duration,
+  })
+}
+defineExpose({ franceEntiere })
+
 onMounted(() => {
   carte = new OlMap({
     target: cible.value!,
@@ -223,17 +232,14 @@ onMounted(() => {
     // La carte est focalisable au clavier : sans ceci, la molette n'agirait qu'après un clic.
     interactions: interactions({ onFocusOnly: false }),
     layers: [plan, photo, coucheCommunes, couchePlages, couchePortions, coucheEpingle],
-    view: new View({ center: [0, 0], zoom: 6, maxZoom: 19 }),
+    view: new View({ center: [0, 0], zoom: 6, minZoom: 4, maxZoom: 19 }),
   })
   const vue = carte.getView()
   if (position.value) {
     const [x, y, resolution] = position.value as [number, number, number]
     vue.setCenter([x, y])
     vue.setResolution(resolution)
-  } else
-    vue.fit(transformExtent([-5.2, 41.3, 9.6, 51.2], 'EPSG:4326', 'EPSG:3857'), {
-      padding: marges(),
-    })
+  } else franceEntiere()
   carte.on('moveend', () => {
     position.value = [...vue.getCenter()!, vue.getResolution()!]
     signaler()

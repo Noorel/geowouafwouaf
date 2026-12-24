@@ -1,5 +1,14 @@
 <script setup lang="ts">
-import { computed, onBeforeUnmount, onMounted, ref, shallowRef, watch } from 'vue'
+import {
+  computed,
+  nextTick,
+  onBeforeUnmount,
+  onMounted,
+  ref,
+  shallowRef,
+  useTemplateRef,
+  watch,
+} from 'vue'
 import type { FeatureLike } from 'ol/Feature'
 import Feature from 'ol/Feature'
 import GeoJSON from 'ol/format/GeoJSON'
@@ -346,6 +355,15 @@ const couvert = computed(() =>
   etroit.value ? hauteurs.value[cran.value === 'bas' ? 'bas' : 'mi'] : 0,
 )
 
+const carte = useTemplateRef('carte')
+/** Retour au point de départ : la France entière, sans plage ni département choisis. */
+async function accueil() {
+  selection.value = null
+  dep.value = ''
+  await nextTick() // le panneau change de hauteur, donc le cadrage aussi
+  carte.value?.franceEntiere(400)
+}
+
 const titre = computed(() => {
   if (visibles.value && !classer.value) return 'Plages à l’écran'
   return dep.value ? 'Les plus ouvertes aux chiens' : 'Où allez-vous ?'
@@ -361,6 +379,7 @@ const couverture = computed(() => {
 <template>
   <main :style="{ '--bas': `${couvert}px` }">
     <CartePlages
+      ref="carte"
       v-model:vue="vue"
       :plages="tracees"
       :communes="communesTracees"
@@ -379,6 +398,15 @@ const couverture = computed(() => {
       @commune="aller(parCommuneRetenue.get($event) ?? [])"
       @pointerdown="etroit && (panneau = '')"
     />
+    <button
+      type="button"
+      class="accueil"
+      aria-label="Voir toute la France"
+      title="Voir toute la France"
+      @click="accueil"
+    >
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11l8-7 8 7M6 9.5V20h12V9.5" /></svg>
+    </button>
     <button
       type="button"
       class="fond"
@@ -472,6 +500,9 @@ const couverture = computed(() => {
           <h2>{{ titre }}</h2>
           <span v-if="visibles && !classer && proches.length" class="discret">
             {{ proches.length }}
+          </span>
+          <span v-else-if="classer && cran === 'bas'" class="discret">
+            {{ DEPARTEMENTS[dep] }}
           </span>
           <button
             type="button"
@@ -701,10 +732,37 @@ footer {
 .choix {
   min-width: 0;
 }
+.accueil {
+  position: absolute;
+  /* Sous les deux boutons de zoom. */
+  top: 6.75rem;
+  right: 1rem;
+  width: 2.5rem;
+  height: 2.5rem;
+  border: 0;
+  border-radius: 12px;
+  padding: 0;
+  background: var(--fond);
+  box-shadow: var(--ombre);
+}
+.accueil:hover {
+  background: var(--creux);
+}
+.accueil svg {
+  display: block;
+  width: 1.25rem;
+  margin: auto;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2.25;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+/* Tous les réglages de la carte à droite : ils ne bougent pas quand la colonne se replie. */
 .fond {
   position: absolute;
-  bottom: 1rem;
-  left: 26rem;
+  right: 1rem;
+  bottom: 2.25rem;
   display: flex;
   align-items: flex-end;
   width: 5.25rem;
@@ -800,10 +858,17 @@ footer {
     background: var(--fond);
     box-shadow: var(--ombre);
   }
+  .accueil {
+    top: auto;
+    right: 0.5rem;
+    bottom: calc(var(--bas) + 5rem);
+    width: 3rem;
+    height: 3rem;
+    transition: bottom 0.28s cubic-bezier(0.2, 0.8, 0.2, 1);
+  }
   .fond {
     right: 0.5rem;
     bottom: calc(var(--bas) + 1.6rem);
-    left: auto;
     width: 3rem;
     height: 3rem;
     border-width: 2px;

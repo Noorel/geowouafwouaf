@@ -77,16 +77,15 @@ const n = (x: number) => x.toLocaleString('fr-FR')
 </template>
 
 <style scoped>
-/* Au bord de la colonne : le panneau s'ouvre vers le haut, au-dessus de son bouton. */
+/* À gauche de la vignette du fond ; le panneau s'ouvre vers le haut, au-dessus du bouton. */
 .legende {
   position: fixed;
   z-index: 1;
-  bottom: 1rem;
-  /* À droite de la vignette du fond de carte. */
-  left: 32rem;
+  right: 7rem;
+  bottom: 2.25rem;
   display: flex;
   flex-direction: column-reverse;
-  align-items: flex-start;
+  align-items: flex-end;
   gap: 0.5rem;
   width: 23.5rem;
   pointer-events: none;
