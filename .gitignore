@@ -40,3 +40,7 @@ __screenshots__/
 .wrangler
 playwright-report
 test-results
+
+# Réglages propres au poste
+CLAUDE.local.md
+.claude/settings.local.json
