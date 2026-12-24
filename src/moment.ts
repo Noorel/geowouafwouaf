@@ -43,10 +43,11 @@ export function momentValide(v: unknown): v is Moment {
   return dateValide(date) && Number.isInteger(minutes) && minutes! >= 0 && minutes! < 1440 && minutes! % 30 === 0 // prettier-ignore
 }
 
-export const enToutesLettres = (date: string) =>
+/** « mercredi 15 juillet », ou « mer. 15 juil. » là où la place manque. */
+export const enToutesLettres = (date: string, taille: 'long' | 'short' = 'long') =>
   new Date(`${date}T12:00Z`).toLocaleDateString('fr-FR', {
-    weekday: 'long',
+    weekday: taille,
     day: 'numeric',
-    month: 'long',
+    month: taille,
     timeZone: 'UTC',
   })

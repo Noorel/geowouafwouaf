@@ -21,7 +21,8 @@ npm run sources       # signale les arrêtés et pages modifiés ou disparus dep
 - Recherche par commune ou plage, ou plages de mer les plus proches (« Autour de moi », la position reste dans le navigateur).
 - Date et heure au choix, gardées d'une visite à l'autre, comme le fond, le filtre et la dernière plage.
 - Département : classement de ses plages, de la plus ouverte aux chiens à la moins ouverte. Carte zoomée : liste des plages à l'écran.
-- La légende sert de filtre, par règle et par nature du sol.
+- La légende, repliée au départ, sert de filtre par règle et par nature du sol. La liste se replie aussi.
+- Sur téléphone : carte plein écran, panneau à faire glisser (replié, mi-hauteur, plein écran), date et légende sous deux boutons.
 - L'adresse de la page (`#<identifiant>`) mène à la plage ouverte : il suffit de la copier pour la partager.
 
 ## Publier sur Cloudflare

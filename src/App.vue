@@ -5,19 +5,22 @@ import Feature from 'ol/Feature'
 import GeoJSON from 'ol/format/GeoJSON'
 import { getCenter } from 'ol/extent'
 import { fromLonLat } from 'ol/proj'
-import { resumer, STATUTS, versHeure, versJour, versRang } from './affichage'
+import { resumer, versHeure, versJour, versRang } from './affichage'
 import CartePlages from './components/CartePlages.vue'
+import IconeChevron from './components/IconeChevron.vue'
+import LegendeFiltre from './components/LegendeFiltre.vue'
 import ListePlages, { type Entree } from './components/ListePlages.vue'
 import { DEPARTEMENTS } from './departements'
 import { bilan, comparer, type Bilan, type Periode } from './ouverture'
 import FichePlage from './components/FichePlage.vue'
+import PanneauPlages from './components/PanneauPlages.vue'
 import ReglageMoment from './components/ReglageMoment.vue'
+import { etroit, hauteur } from './ecran'
 import { filtreValide, passe, type Filtre } from './filtre'
 import { memoire } from './memoire'
 import { avecJour, maintenant, momentValide, pleinEte, type Moment } from './moment'
 import { chercher, normaliser, plusProches } from './recherche'
 import { decouper } from './portions'
-import { carreau, SOLS, type Sol } from './sol'
 import {
   endroits,
   reglesDePlage,
@@ -25,9 +28,9 @@ import {
   statutCommun,
   statutPlage,
   type Referentiel,
-  type Resultat,
   type Zone,
 } from './regles'
+import type { Cran, Hauteurs } from './tiroir'
 
 /** Moment choisi à la main ; sans choix, la carte suit l'heure réelle. */
 const choisi = memoire<Moment | null>('moment', null, momentValide)
@@ -49,6 +52,8 @@ const instant = computed(() => ({
 }))
 
 const fond = memoire<'plan' | 'photo'>('fond', 'plan', (v) => v === 'plan' || v === 'photo')
+/** La vignette montre le fond qu'un appui affichera. */
+const autreFond = computed(() => (fond.value === 'plan' ? 'photo' : 'plan'))
 /** Centre et résolution de la carte. */
 const vue = memoire<number[] | null>(
   'vue',
@@ -111,10 +116,6 @@ const statut = computed(() => {
 const parCommune = computed(() => Map.groupBy(plages.value, (f) => f.get('insee') as string))
 
 const filtre = memoire<Filtre>('filtre', [], filtreValide)
-const cocher = (k: Filtre[number]) =>
-  (filtre.value = filtre.value.includes(k)
-    ? filtre.value.filter((x) => x !== k)
-    : [...filtre.value, k])
 /** Plages qui passent le filtre au moment choisi. */
 const retenues = computed(() =>
   filtre.value.length
@@ -137,19 +138,6 @@ const communesTracees = computed(() =>
     : communes.value,
 )
 
-/** La légende sert de filtre : clé, nom, puis couleur du statut ou motif du sol. */
-const LEGENDE: Record<string, [Filtre[number], string, string][]> = {
-  'Filtrer par règle': Object.entries(STATUTS).map(([k, s]) => [
-    k as Resultat,
-    s.libelle,
-    s.couleur,
-  ]),
-  'Filtrer par sol': Object.entries(SOLS).map(([k, nom]) => [
-    k as Sol,
-    nom,
-    `url(${carreau(k as Sol, '#e9e4d6').toDataURL()})`,
-  ]),
-}
 /** Portions que leurs repères permettent de tracer. */
 const portions = computed(() =>
   plages.value.flatMap((plage) =>
@@ -336,6 +324,33 @@ const proches = computed<Entree[]>(() =>
     ),
 )
 
+/** Panneau ouvert sur la carte : sur téléphone, un seul à la fois. */
+const panneau = ref<'' | 'moment' | 'legende'>('')
+const basculer = (p: 'moment' | 'legende', ouvert: boolean) => (panneau.value = ouvert ? p : '')
+const cran = ref<Cran>('mi')
+// Une plage choisie doit se voir, même si la liste était repliée.
+watch(selection, (f) => {
+  if (!f) return
+  if (cran.value === 'bas') cran.value = 'mi'
+  if (etroit.value) panneau.value = ''
+})
+const ouvert = computed(() => Math.round(hauteur.value * 0.46))
+const hauteurs = computed<Hauteurs>(() => ({
+  bas: 84,
+  // Vue de loin, sans rien à lister, le panneau laisse la place à la carte.
+  mi: selection.value || visibles.value || dep.value ? ouvert.value : 196,
+  haut: hauteur.value - 116,
+}))
+/** Hauteur de carte couverte par le panneau ; plein écran, on garde le cadrage à mi-hauteur. */
+const couvert = computed(() =>
+  etroit.value ? hauteurs.value[cran.value === 'bas' ? 'bas' : 'mi'] : 0,
+)
+
+const titre = computed(() => {
+  if (visibles.value && !classer.value) return 'Plages à l’écran'
+  return dep.value ? 'Les plus ouvertes aux chiens' : 'Où allez-vous ?'
+})
+
 const couverture = computed(() => {
   const total = new Set(plages.value.filter((f) => f.get('littoral')).map((f) => f.get('insee')))
   const faites = Object.values(referentiel.value.communes).filter((c) => c.fiabilite === 'verifie')
@@ -344,7 +359,7 @@ const couverture = computed(() => {
 </script>
 
 <template>
-  <main>
+  <main :style="{ '--bas': `${couvert}px` }">
     <CartePlages
       v-model:vue="vue"
       :plages="tracees"
@@ -357,15 +372,23 @@ const couverture = computed(() => {
       :cadrer
       :fond
       :survol
+      :bas="couvert"
+      :bas-ouvert="etroit ? ouvert : 0"
       @visibles="visibles = $event"
       @choisir="selection = $event"
       @commune="aller(parCommuneRetenue.get($event) ?? [])"
+      @pointerdown="etroit && (panneau = '')"
     />
-    <fieldset class="fonds">
-      <legend>Fond de carte</legend>
-      <label><input v-model="fond" type="radio" value="plan" />Plan</label>
-      <label><input v-model="fond" type="radio" value="photo" />Photo</label>
-    </fieldset>
+    <button
+      type="button"
+      class="fond"
+      :class="autreFond"
+      :aria-label="autreFond === 'photo' ? 'Afficher la photo aérienne' : 'Afficher le plan'"
+      :title="autreFond === 'photo' ? 'Photo aérienne' : 'Plan'"
+      @click="fond = autreFond"
+    >
+      <span>{{ autreFond === 'photo' ? 'Photo' : 'Plan' }}</span>
+    </button>
   </main>
 
   <div class="colonne">
@@ -385,6 +408,7 @@ const couverture = computed(() => {
           enterkeyhint="search"
           aria-label="Commune ou plage"
           placeholder="Commune ou plage"
+          @focus="etroit && (panneau = '')"
         />
         <div v-if="recherche.trim().length > 1" class="resultats">
           <ul v-if="resultats.length">
@@ -412,9 +436,11 @@ const couverture = computed(() => {
         </svg>
       </button>
       <ReglageMoment
+        :ouvert="panneau === 'moment'"
         :moment
         :direct="!choisi"
         :ete="pleinEte(horloge.date)"
+        @update:ouvert="basculer('moment', $event)"
         @choisir="choisi = $event"
         @maintenant="choisi = null"
       />
@@ -424,37 +450,7 @@ const couverture = computed(() => {
       <p v-if="erreur" role="alert">{{ erreur }}</p>
     </header>
 
-    <aside class="carton" aria-label="Plage choisie et légende">
-      <div class="legende" :class="{ fiche: selection }">
-        <ul
-          v-for="(cles, titre) in LEGENDE"
-          :key="titre"
-          :aria-label="titre"
-          :class="{
-            filtre: cles.some(([k]) => filtre.includes(k)),
-            sols: titre === 'Filtrer par sol',
-          }"
-        >
-          <li v-for="[k, nom, teinte] in cles" :key="k">
-            <button
-              type="button"
-              :aria-pressed="filtre.includes(k)"
-              :style="{ '--teinte': teinte }"
-              @click="cocher(k)"
-            >
-              {{ nom }}
-            </button>
-          </li>
-        </ul>
-        <p v-if="filtre.length" class="bilan">
-          {{ retenues.length.toLocaleString('fr-FR') }} plages sur
-          {{ plages.length.toLocaleString('fr-FR') }}
-          <button type="button" @click="filtre = []">Tout afficher</button>
-        </p>
-        <p v-else-if="!dep && !visibles" class="bilan discret">
-          Touchez une règle ou un sol pour filtrer la carte.
-        </p>
-      </div>
+    <PanneauPlages v-model:cran="cran" :hauteurs>
       <FichePlage
         v-if="selection"
         :id="selection.get('id')"
@@ -472,72 +468,96 @@ const couverture = computed(() => {
         @fermer="selection = null"
       />
       <template v-else>
-        <select v-model="dep" aria-label="Département" @change="choisirDepartement">
-          <option value="">Choisir un département</option>
-          <option v-for="(nom, code) in DEPARTEMENTS" :key="code" :value="code">
-            {{ nom }} ({{ code }})
-          </option>
-        </select>
-        <div v-if="dep && visibles" class="onglets pastilles" role="group" aria-label="Liste">
-          <button type="button" :aria-pressed="classer" @click="choisirDepartement">
-            Classement : {{ DEPARTEMENTS[dep] }}
-          </button>
-          <button type="button" :aria-pressed="!classer" @click="onglet = 'ecran'">
-            À l’écran
+        <div class="tete">
+          <h2>{{ titre }}</h2>
+          <span v-if="visibles && !classer && proches.length" class="discret">
+            {{ proches.length }}
+          </span>
+          <button
+            type="button"
+            class="rond"
+            :aria-label="cran === 'bas' ? 'Déplier la liste' : 'Replier la liste'"
+            :aria-expanded="cran !== 'bas'"
+            aria-controls="liste"
+            @click="cran = cran === 'bas' ? 'mi' : 'bas'"
+          >
+            <IconeChevron :haut="etroit === (cran === 'bas')" />
           </button>
         </div>
-        <section v-if="visibles && !classer">
-          <h2>Plages à l’écran</h2>
-          <p v-if="!proches.length" class="discret">
-            {{
-              filtre.length
-                ? 'Aucune plage ici ne passe le filtre.'
-                : 'Aucune plage ici. Déplacez la carte.'
-            }}
-          </p>
-          <ListePlages :entrees="proches" @choisir="aller" @survoler="survol = $event" />
-        </section>
-        <section v-else-if="dep">
-          <h2>Les plus ouvertes aux chiens</h2>
-          <div class="periode pastilles" role="group" aria-label="Période du classement">
-            <button type="button" :aria-pressed="periode === 'annee'" @click="periode = 'annee'">
-              Toute l’année
-            </button>
-            <button type="button" :aria-pressed="periode === 'ete'" @click="periode = 'ete'">
-              Du 15 juin au 15 sept.
-            </button>
+        <div v-show="cran !== 'bas'" id="liste">
+          <div class="choix">
+            <select v-model="dep" aria-label="Département" @change="choisirDepartement">
+              <option value="">Choisir un département</option>
+              <option v-for="(nom, code) in DEPARTEMENTS" :key="code" :value="code">
+                {{ nom }} ({{ code }})
+              </option>
+            </select>
+            <div v-if="dep && visibles" class="pastilles" role="group" aria-label="Liste">
+              <button type="button" :aria-pressed="classer" @click="choisirDepartement">
+                Classement du département
+              </button>
+              <button type="button" :aria-pressed="!classer" @click="onglet = 'ecran'">
+                À l’écran
+              </button>
+            </div>
           </div>
-          <p class="discret">
-            Part du temps où les chiens sont admis, en laisse ou non, entre 8 h et 20 h.
-            <template v-if="sansRegle">
-              Non classées, faute de règle trouvée : {{ sansRegle }} plages.
-            </template>
+          <template v-if="visibles && !classer">
+            <p v-if="!proches.length" class="discret">
+              {{
+                filtre.length
+                  ? 'Aucune plage ici ne passe le filtre.'
+                  : 'Aucune plage ici. Déplacez la carte.'
+              }}
+            </p>
+            <ListePlages :entrees="proches" @choisir="aller" @survoler="survol = $event" />
+          </template>
+          <template v-else-if="dep">
+            <div class="pastilles" role="group" aria-label="Période du classement">
+              <button type="button" :aria-pressed="periode === 'annee'" @click="periode = 'annee'">
+                Toute l’année
+              </button>
+              <button type="button" :aria-pressed="periode === 'ete'" @click="periode = 'ete'">
+                Du 15 juin au 15 sept.
+              </button>
+            </div>
+            <p class="discret">
+              Part du temps où les chiens sont admis, en laisse ou non, entre 8 h et 20 h.
+              <template v-if="sansRegle">
+                Non classées, faute de règle trouvée : {{ sansRegle }} plages.
+              </template>
+            </p>
+            <p v-if="filtre.length && !classees.length">
+              Aucune plage classée du département ne passe le filtre au moment choisi.
+            </p>
+            <ListePlages
+              :key="dep + periode"
+              :entrees="classees"
+              @choisir="aller"
+              @survoler="survol = $event"
+            />
+          </template>
+          <p v-else class="aide">
+            Touchez une commune sur la carte, cherchez-la, ou choisissez un département.
           </p>
-          <p v-if="filtre.length && !classees.length">
-            Aucune plage classée du département ne passe le filtre au moment choisi.
-          </p>
-          <ListePlages
-            :key="dep + periode"
-            :entrees="classees"
-            @choisir="aller"
-            @survoler="survol = $event"
-          />
-        </section>
+        </div>
       </template>
-      <footer>
-        <p v-if="!selection && !visibles && !dep" class="aide">
-          Touchez une commune, puis une plage, pour voir ses horaires et ses sources.
-        </p>
-        <p class="discret">
-          {{ couverture.faites }} communes littorales sur {{ couverture.total }} vérifiées sur
-          source officielle. L’arrêté affiché sur place fait foi.
-          <a href="/data/regles.csv" download="geowouafwouaf-regles.csv">
-            Toutes les règles et leurs sources (tableur)</a
-          >
-        </p>
+      <footer v-show="selection || cran !== 'bas'" class="discret">
+        {{ couverture.faites }} communes littorales sur {{ couverture.total }} vérifiées sur source
+        officielle. L’arrêté affiché sur place fait foi.
+        <a href="/data/regles.csv" download="geowouafwouaf-regles.csv">
+          Toutes les règles et leurs sources (tableur)</a
+        >
       </footer>
-    </aside>
+    </PanneauPlages>
   </div>
+
+  <LegendeFiltre
+    v-model="filtre"
+    :ouvert="panneau === 'legende'"
+    :retenues="retenues.length"
+    :total="plages.length"
+    @update:ouvert="basculer('legende', $event)"
+  />
 </template>
 
 <style scoped>
@@ -554,12 +574,6 @@ main {
   width: 24rem;
   pointer-events: none;
 }
-.carton {
-  border-radius: 18px;
-  background: var(--fond);
-  box-shadow: var(--ombre);
-  pointer-events: auto;
-}
 header {
   position: relative;
   z-index: 1;
@@ -570,12 +584,6 @@ header {
 }
 header > :not(form, .autour) {
   grid-column: 1 / -1;
-}
-aside {
-  overflow-y: auto;
-  overscroll-behavior: contain;
-  padding: 1rem;
-  scrollbar-width: thin;
 }
 .marque {
   display: flex;
@@ -669,179 +677,111 @@ form input::placeholder {
   text-align: right;
 }
 footer {
-  display: grid;
-  gap: 0.6rem;
-}
-article + footer {
-  margin-top: 1.25rem;
-  border-top: 1px solid var(--trait);
-  padding-top: 1rem;
-}
-aside > select {
-  width: 100%;
-}
-aside > select + footer {
   margin-top: 1rem;
+  border-top: 1px solid var(--trait);
+  padding-top: 0.75rem;
 }
-aside section {
-  margin: 1rem 0;
-}
-aside section h2 {
-  margin-bottom: 0.4rem;
-  font-size: 1.15rem;
-  font-weight: 750;
-}
-.onglets {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.4rem;
-  margin-top: 0.75rem;
-}
-.periode {
-  display: flex;
-  gap: 0.4rem;
-  margin-bottom: 0.5rem;
-}
-.legende {
-  margin-bottom: 0.75rem;
-  font-size: 0.9rem;
-}
-.legende ul {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.15rem;
-}
-.legende button {
-  display: flex;
-  align-items: center;
-  gap: 0.45rem;
-  min-height: 2rem;
-  border: 1px solid transparent;
-  border-radius: 99px;
-  padding: 0 0.5rem;
-  background: none;
-  white-space: nowrap;
-}
-.legende button:hover {
-  background: var(--creux);
-}
-.filtre button[aria-pressed='false'] {
-  color: var(--discret);
-}
-.filtre button[aria-pressed='false']::before {
-  opacity: 0.35;
-}
-.legende button[aria-pressed='true'] {
-  border-color: var(--vert);
-  background: var(--creux);
-  font-weight: 650;
-}
-.legende li button::before {
-  content: '';
-  flex: none;
-  width: 0.85rem;
-  height: 0.85rem;
-  border-radius: 4px;
-  background: var(--teinte);
-}
-.bilan {
+.tete {
   display: flex;
   align-items: center;
   gap: 0.5rem;
-  padding: 0 0.6rem;
 }
-.bilan button {
-  color: var(--vert);
-  font-weight: 650;
-  text-decoration: underline;
+.tete h2 {
+  font-size: 1.15rem;
+  font-weight: 750;
 }
-.sols li button::before {
-  width: 2.25rem;
-  height: 1.25rem;
-  border: 1px solid var(--bord);
-  background-position: 3px 2px;
+.tete .rond {
+  margin-left: auto;
 }
-.fonds {
+.choix,
+#liste {
+  display: grid;
+  gap: 0.6rem;
+}
+.choix {
+  min-width: 0;
+}
+.fond {
   position: absolute;
-  top: 1rem;
-  right: 4.5rem;
+  bottom: 1rem;
+  left: 26rem;
   display: flex;
-  margin: 0;
-  border: 0;
-  border-radius: 12px;
-  padding: 0.25rem;
-  background: var(--fond);
+  align-items: flex-end;
+  width: 5.25rem;
+  height: 5.25rem;
+  overflow: hidden;
+  border: 3px solid var(--fond);
+  border-radius: 16px;
+  padding: 0;
+  background: url('/fond-plan.jpg') center / cover;
   box-shadow: var(--ombre);
+  transition: transform 0.15s;
 }
-.fonds legend,
-.fonds input {
-  position: absolute;
-  opacity: 0;
-  pointer-events: none;
+.fond.photo {
+  background-image: url('/fond-photo.jpg');
 }
-.fonds label {
-  border-radius: 9px;
-  padding: 0.25rem 0.8rem;
-  line-height: 1.5rem;
-  cursor: pointer;
+.fond:hover {
+  transform: scale(1.04);
 }
-.fonds label:has(:checked) {
-  background: var(--vert);
+.fond span {
+  width: 100%;
+  padding: 0.9rem 0 0.2rem;
+  background: linear-gradient(transparent, rgb(255 255 255 / 92%) 55%);
+  font-size: 0.8rem;
+  font-weight: 700;
+  line-height: 1.2;
+}
+.fond.photo span {
+  background: linear-gradient(transparent, rgb(0 0 0 / 65%));
   color: #fff;
 }
-.fonds label:has(:focus-visible) {
-  outline: 3px solid #2f7fc0;
-}
-/* Sur grand écran, la légende reste sur la carte même quand une fiche est ouverte. */
-@media (min-width: 1200px) {
-  .legende {
-    position: fixed;
-    z-index: 1;
-    bottom: 2.25rem;
-    left: 26rem;
-    margin: 0;
-    display: flex;
-    flex-wrap: wrap;
-    align-items: center;
-    max-width: calc(100vw - 27rem);
-    border-radius: 12px;
-    padding: 0.4rem 0.6rem;
-    background: var(--fond);
-    box-shadow: var(--ombre);
-  }
-  .legende ul {
-    display: contents;
-  }
-}
 @media (max-width: 800px) {
-  /* Une ligne par groupe, à faire glisser ; la fiche ouverte dit déjà sa règle et son sol. */
-  .legende.fiche {
-    display: none;
-  }
-  .legende ul {
-    flex-wrap: nowrap;
-    overflow-x: auto;
-    padding-right: 2.5rem;
-    scrollbar-width: none;
-    /* Le fondu montre que la ligne continue. */
-    mask-image: linear-gradient(to right, #000 calc(100% - 3rem), transparent);
-  }
-  main {
-    position: relative;
-    inset: auto;
-  }
   .colonne {
     display: contents;
   }
+  /* La carte passe entre la recherche et les boutons du dessous. */
   header {
     position: fixed;
+    z-index: 2;
     inset: 0.5rem 0.5rem auto;
     grid-template-columns: auto 1fr auto;
-    gap: 0.5rem;
-    padding: 0.5rem;
+    gap: 0.5rem 0.4rem;
+    padding: 0;
+    background: none;
+    box-shadow: none;
+    pointer-events: none;
+  }
+  header::before {
+    content: '';
+    grid-area: 1 / 1 / 2 / -1;
+    border-radius: 16px;
+    background: var(--fond);
+    box-shadow: var(--ombre);
+    pointer-events: auto;
+  }
+  header > * {
+    pointer-events: auto;
   }
   header > .marque {
-    grid-column: auto;
+    grid-area: 1 / 1;
+    margin: 0.3rem 0 0.3rem 0.5rem;
+  }
+  header > form {
+    position: static;
+    grid-area: 1 / 2;
+    align-self: center;
+  }
+  header > .autour {
+    grid-area: 1 / 3;
+    align-self: center;
+    margin-right: 0.3rem;
+  }
+  form input {
+    border-color: transparent;
+    padding-inline: 0.4rem;
+  }
+  .resultats {
+    inset: 3.75rem 0 auto;
   }
   .marque > div {
     position: absolute;
@@ -854,17 +794,25 @@ aside section h2 {
     width: 35px;
     height: 44px;
   }
-  aside {
-    max-height: 50dvh;
-    border-radius: 18px 18px 0 0;
+  header > [role='alert'] {
+    border-radius: 12px;
+    padding: 0.6rem 0.8rem;
+    background: var(--fond);
+    box-shadow: var(--ombre);
   }
-  .aide {
-    display: none;
-  }
-  .fonds {
-    top: auto;
-    bottom: 1.75rem;
+  .fond {
     right: 0.5rem;
+    bottom: calc(var(--bas) + 1.6rem);
+    left: auto;
+    width: 3rem;
+    height: 3rem;
+    border-width: 2px;
+    border-radius: 12px;
+    transition: bottom 0.28s cubic-bezier(0.2, 0.8, 0.2, 1);
+  }
+  .fond span {
+    padding: 0.5rem 0 0.1rem;
+    font-size: 0.65rem;
   }
 }
 </style>

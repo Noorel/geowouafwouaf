@@ -66,6 +66,11 @@ select {
   font-variant-numeric: tabular-nums;
   cursor: pointer;
 }
+.pastilles {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
 .pastilles button {
   min-height: 2rem;
   border: 0;
@@ -83,11 +88,54 @@ select {
   background: var(--vert);
   color: #fff;
 }
-/* Sur téléphone : la carte au-dessus, la fiche dessous, rien ne se recouvre. */
-@media (max-width: 800px) {
-  #app {
-    display: grid;
-    grid-template-rows: minmax(0, 1fr) auto;
-    height: 100dvh;
+.carton {
+  border-radius: 18px;
+  background: var(--fond);
+  box-shadow: var(--ombre);
+  pointer-events: auto;
+}
+/* Bouton posé sur la carte, qui ouvre un panneau. */
+.puce {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  min-height: 2.5rem;
+  border: 0;
+  border-radius: 99px;
+  padding: 0 0.9rem;
+  background: var(--fond);
+  box-shadow: var(--ombre);
+  font-size: 0.875rem;
+  font-weight: 650;
+  white-space: nowrap;
+}
+.puce:hover {
+  background: var(--creux);
+}
+.rond {
+  display: grid;
+  flex: none;
+  place-items: center;
+  width: 2.25rem;
+  height: 2.25rem;
+  border: 0;
+  border-radius: 50%;
+  padding: 0;
+  background: var(--creux);
+}
+.rond:hover {
+  background: var(--trait);
+}
+/* Dit seulement par les lecteurs d'écran. */
+.lu {
+  position: absolute;
+  clip-path: inset(50%);
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+}
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition: none !important;
   }
 }

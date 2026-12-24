@@ -1,6 +1,8 @@
 <script setup lang="ts">
 import { heure, versHeure } from '../affichage'
+import { etroit } from '../ecran'
 import { dateValide, decaler, enToutesLettres, type Moment } from '../moment'
+import IconeChevron from './IconeChevron.vue'
 
 const props = defineProps<{
   moment: Moment
@@ -8,6 +10,8 @@ const props = defineProps<{
   direct: boolean
   ete: Moment
 }>()
+/** Sur téléphone, les réglages se déplient sous un bouton qui dit le moment choisi. */
+const ouvert = defineModel<boolean>('ouvert', { required: true })
 const emit = defineEmits<{ choisir: [m: Moment]; maintenant: [] }>()
 
 const HEURES = Array.from({ length: 48 }, (_, i) => i * 30)
@@ -23,72 +27,88 @@ function retablir(e: Event) {
 </script>
 
 <template>
-  <section aria-label="Moment de la visite">
-    <p class="lecture">
-      {{ enToutesLettres(moment.date) }}, {{ heure(versHeure(moment.minutes)) }}
-    </p>
-    <div class="champs">
-      <div class="jour">
+  <section aria-label="Moment de la visite" @keydown.esc="ouvert = false">
+    <component
+      :is="etroit ? 'button' : 'p'"
+      class="lecture"
+      :class="{ puce: etroit }"
+      v-bind="etroit ? { type: 'button', 'aria-expanded': ouvert, 'aria-controls': 'moment' } : {}"
+      @click="ouvert = etroit && !ouvert"
+    >
+      <span
+        >{{ enToutesLettres(moment.date, etroit ? 'short' : 'long') }},
+        {{ heure(versHeure(moment.minutes)) }}</span
+      >
+      <IconeChevron v-if="etroit" :haut="ouvert" />
+    </component>
+    <div v-show="!etroit || ouvert" id="moment" :class="{ carton: etroit }">
+      <div class="champs">
+        <div class="jour">
+          <button
+            type="button"
+            aria-label="Jour précédent"
+            @click="emit('choisir', { ...moment, date: decaler(moment.date, -1) })"
+          >
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" /></svg>
+          </button>
+          <input
+            type="date"
+            aria-label="Date"
+            min="2000-01-01"
+            max="2099-12-31"
+            required
+            :value="moment.date"
+            @change="choisirDate"
+            @blur="retablir"
+          />
+          <button
+            type="button"
+            aria-label="Jour suivant"
+            @click="emit('choisir', { ...moment, date: decaler(moment.date, 1) })"
+          >
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" /></svg>
+          </button>
+        </div>
+        <select
+          aria-label="Heure"
+          :value="moment.minutes"
+          @change="
+            emit('choisir', {
+              ...moment,
+              minutes: Number(($event.target as HTMLSelectElement).value),
+            })
+          "
+        >
+          <option v-for="m in HEURES" :key="m" :value="m">{{ heure(versHeure(m)) }}</option>
+        </select>
+      </div>
+      <div class="pastilles">
+        <button type="button" :aria-pressed="direct" @click="emit('maintenant')">Maintenant</button>
         <button
           type="button"
-          aria-label="Jour précédent"
-          @click="emit('choisir', { ...moment, date: decaler(moment.date, -1) })"
+          :aria-pressed="!direct && moment.date === ete.date && moment.minutes === ete.minutes"
+          @click="emit('choisir', ete)"
         >
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" /></svg>
-        </button>
-        <input
-          type="date"
-          aria-label="Date"
-          min="2000-01-01"
-          max="2099-12-31"
-          required
-          :value="moment.date"
-          @change="choisirDate"
-          @blur="retablir"
-        />
-        <button
-          type="button"
-          aria-label="Jour suivant"
-          @click="emit('choisir', { ...moment, date: decaler(moment.date, 1) })"
-        >
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" /></svg>
+          En plein été
         </button>
       </div>
-      <select
-        aria-label="Heure"
-        :value="moment.minutes"
-        @change="
-          emit('choisir', {
-            ...moment,
-            minutes: Number(($event.target as HTMLSelectElement).value),
-          })
-        "
-      >
-        <option v-for="m in HEURES" :key="m" :value="m">{{ heure(versHeure(m)) }}</option>
-      </select>
-    </div>
-    <div class="raccourcis pastilles">
-      <button type="button" :aria-pressed="direct" @click="emit('maintenant')">Maintenant</button>
-      <button
-        type="button"
-        :aria-pressed="!direct && moment.date === ete.date && moment.minutes === ete.minutes"
-        @click="emit('choisir', ete)"
-      >
-        En plein été
-      </button>
     </div>
   </section>
 </template>
 
 <style scoped>
-section {
+section,
+#moment {
   display: grid;
   gap: 0.6rem;
 }
 .lecture {
   font-weight: 700;
 }
-.lecture::first-letter {
+.lecture span {
+  display: inline-block;
+}
+.lecture span::first-letter {
   text-transform: uppercase;
 }
 .champs {
@@ -139,26 +159,19 @@ input {
   text-align: center;
   font-variant-numeric: tabular-nums;
 }
-.raccourcis {
-  display: flex;
-  gap: 0.4rem;
-}
 @media (max-width: 800px) {
   section {
-    grid-template-columns: 1fr auto;
-    gap: 0.4rem 0.5rem;
-    align-items: center;
+    justify-items: start;
+    /* La puce de la légende occupe la fin de la ligne. */
+    pointer-events: none !important;
   }
-  .champs {
-    grid-column: 1 / -1;
-    grid-row: 1;
+  .lecture,
+  #moment {
+    pointer-events: auto;
   }
-  .lecture {
-    font-size: 0.875rem;
-  }
-  .raccourcis button {
-    padding: 0 0.7rem;
-    font-size: 0.8rem;
+  #moment {
+    width: 100%;
+    padding: 0.9rem;
   }
 }
 </style>

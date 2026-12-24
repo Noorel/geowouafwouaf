@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { onBeforeUnmount, onMounted, useTemplateRef, watch } from 'vue'
+import { nextTick, onBeforeUnmount, onMounted, useTemplateRef, watch } from 'vue'
 import OlMap from 'ol/Map'
 import View from 'ol/View'
 import type { FeatureLike } from 'ol/Feature'
@@ -34,6 +34,9 @@ const props = defineProps<{
   cadrer: { plages: Feature[]; entier?: boolean }
   /** Plages à mettre en avant, survolées dans la liste. */
   survol: Feature[]
+  /** Pixels couverts en bas par le panneau, maintenant et une fois ouvert. */
+  bas: number
+  basOuvert: number
 }>()
 const emit = defineEmits<{
   choisir: [f: Feature | null]
@@ -186,12 +189,21 @@ watch(
 )
 
 /** Place prise par les panneaux posés sur la carte : haut, droite, bas, gauche. */
-const marges = () => {
-  const l = window.innerWidth
-  return l >= 1200 ? [40, 60, 130, 420] : l > 800 ? [40, 60, 40, 420] : [170, 30, 30, 30]
-}
+const marges = (bas = props.bas) =>
+  window.innerWidth > 800 ? [40, 60, 80, 420] : [120, 30, bas + 30, 30]
 
 let carte: OlMap | undefined
+
+/** Remonte la carte si le panneau qui s'ouvre vient couvrir le point touché. */
+function degager([x, y]: [number, number]) {
+  const [largeur, hauteur] = carte!.getSize()!
+  const libre = hauteur! - props.bas
+  if (y < libre - 40) return
+  const centre = carte!.getCoordinateFromPixel([largeur! / 2, hauteur! / 2 + y - libre / 2 - 60])
+  carte!
+    .getView()
+    .animate({ center: [carte!.getCoordinateFromPixel([x, y])[0]!, centre[1]!], duration: 300 })
+}
 
 function signaler() {
   const [vue, taille] = [carte?.getView(), carte?.getSize()]
@@ -229,7 +241,11 @@ onMounted(() => {
   carte.on('click', (e) => {
     const f = carte!.forEachFeatureAtPixel(e.pixel, (f) => f as Feature, { hitTolerance: 6 })
     if (f && sourceCommunes.hasFeature(f)) emit('commune', f.get('insee'))
-    else emit('choisir', f?.get('plage') ?? f ?? null)
+    else {
+      const plage: Feature | null = f?.get('plage') ?? f ?? null
+      emit('choisir', plage)
+      if (plage) nextTick(() => degager(e.pixel as [number, number]))
+    }
   })
   carte.on('pointermove', (e) => {
     if (!e.dragging)
@@ -267,17 +283,17 @@ watch([() => props.statut, () => props.selection, () => props.survol], () => {
   coucheCommunes.changed()
   couchePortions.changed()
 })
+// Le panneau replié découvre des plages : la liste suit.
+watch(() => props.bas, signaler, { flush: 'post' })
 watch(
   () => props.cadrer,
   ({ plages: p, entier }) => {
     const vue = carte?.getView()
     if (!p.length || !vue) return
-    // Sur téléphone, la fiche qui s'ouvre vient de réduire la carte.
-    carte!.updateSize()
     const e = createEmpty()
     for (const f of p) extend(e, f.getGeometry()!.getExtent())
     if (entier || vue.getResolutionForExtent(e) < SEUIL * 0.8)
-      return vue.fit(e, { padding: marges(), maxZoom: 16, duration: 400 })
+      return vue.fit(e, { padding: marges(props.basOuvert), maxZoom: 16, duration: 400 })
     // Commune trop étendue pour montrer ses plages d'un coup : on va à la plus centrale.
     const [x, y] = getCenter(e) as [number, number]
     const ecart = (c: number[]) => Math.hypot(c[0]! - x, c[1]! - y)
@@ -337,6 +353,12 @@ watch(
   font-size: 0.7rem;
 }
 @media (max-width: 800px) {
+  .carte :deep(.ol-attribution) {
+    bottom: var(--bas);
+    font-size: min(0.65rem, 2.6vw);
+    white-space: nowrap;
+    transition: bottom 0.28s cubic-bezier(0.2, 0.8, 0.2, 1);
+  }
   /* On zoome avec les doigts : les boutons prendraient la place de la carte. */
   .carte :deep(.ol-zoom) {
     display: none;

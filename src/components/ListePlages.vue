@@ -36,14 +36,13 @@ const visibles = ref(LOT)
         @blur="emit('survoler', [])"
       >
         <span class="nom">{{ e.nom }}</span>
-        <span
-          class="statut"
-          :class="{ long: e.libelle.length > 24 }"
-          :style="{ '--teinte': STATUTS[e.statut].couleur }"
-        >
+        <span v-if="e.bilan" class="discret detail">
+          {{ e.detail }}{{ e.aConfirmer ? ', à confirmer' : '' }}
+        </span>
+        <span class="statut" :style="{ '--teinte': STATUTS[e.statut].couleur }">
           {{ e.libelle }}
         </span>
-        <span class="discret detail">
+        <span v-if="!e.bilan" class="discret">
           {{ e.detail }}{{ e.aConfirmer ? ', à confirmer' : '' }}
         </span>
         <template v-if="e.bilan">
@@ -77,9 +76,10 @@ li + li {
   border-top: 1px solid var(--trait);
 }
 li button {
-  display: grid;
-  grid-template-columns: 1fr auto;
-  gap: 0.1rem 0.75rem;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.1rem 0.6rem;
   width: 100%;
   border: 0;
   border-radius: 8px;
@@ -93,12 +93,15 @@ li button:hover {
 li button:focus-visible {
   outline-offset: -3px;
 }
+.nom,
+.detail {
+  flex: 1 0 100%;
+}
 .nom {
   font-weight: 650;
 }
-/* Sous le nom quand il est long, plutôt que serré à côté. */
-.statut.long {
-  grid-column: 1 / -1;
+.statut {
+  flex: 1 0 auto;
 }
 .statut {
   display: flex;
@@ -113,12 +116,9 @@ li button:focus-visible {
   border-radius: 4px;
   background: var(--teinte);
 }
-.part {
-  text-align: right;
-}
 .barre {
   display: flex;
-  grid-column: 1 / -1;
+  flex-basis: 100%;
   gap: 1px;
   height: 6px;
   margin-top: 0.25rem;

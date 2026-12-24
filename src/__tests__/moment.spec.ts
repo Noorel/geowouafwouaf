@@ -27,6 +27,7 @@ test('le jour se décale et se remplace, 29 février compris', () => {
   expect(avecJour('2028-05-04', '02-29')).toBe('2028-02-29')
   expect(avecJour('2026-05-04', '02-29')).toBe('2026-03-01')
   expect(enToutesLettres('2026-07-15')).toBe('mercredi 15 juillet')
+  expect(enToutesLettres('2026-07-15', 'short')).toBe('mer. 15 juil.')
 })
 
 test('les dates impossibles sont refusées', () => {

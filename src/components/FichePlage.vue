@@ -62,17 +62,15 @@ const couverte = computed(() => zones.value.some((z) => !z.partielle))
 
 <template>
   <article>
-    <button class="fermer" type="button" aria-label="Fermer la fiche" @click="$emit('fermer')">
-      ×
-    </button>
-    <h2>{{ nom }}</h2>
-    <p class="discret">{{ nomCommune }}</p>
-    <p v-if="sol && solDe" class="discret">
-      {{ SOLS[sol] }}, d’après
-      <a :href="sourceSol(solDe).url" target="_blank" rel="noopener noreferrer">{{
-        sourceSol(solDe).nom
-      }}</a>
-    </p>
+    <div class="tete">
+      <div>
+        <h2>{{ nom }}</h2>
+        <p class="discret">{{ nomCommune }}</p>
+      </div>
+      <button class="rond" type="button" aria-label="Fermer la fiche" @click="$emit('fermer')">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" /></svg>
+      </button>
+    </div>
     <p class="statut" role="status" :class="resultat" :style="{ background: statut.couleur }">
       {{ resumer(lieux) }}
       <span v-if="documentee && suite">{{ suite }}</span>
@@ -88,12 +86,12 @@ const couverte = computed(() => zones.value.some((z) => !z.partielle))
           l.zone?.nom ?? (lieux.length > 1 ? 'Reste de la plage' : 'Toute la plage')
         }}</span>
         <span v-if="l.condition" class="discret">Condition : {{ l.condition }}</span>
-        <span v-if="l.zone" class="discret">
-          {{
-            l.zone.entre
-              ? `Tracé sur la carte d’après : ${l.zone.repere}`
-              : 'Limites non situées sur la carte, suivre les panneaux'
-          }}
+        <details v-if="l.zone?.entre" class="discret">
+          <summary>Comment cette zone est tracée</summary>
+          Tracé sur la carte d’après : {{ l.zone.repere }}
+        </details>
+        <span v-else-if="l.zone" class="discret">
+          Limites non situées sur la carte, suivre les panneaux
         </span>
       </li>
     </ul>
@@ -101,6 +99,12 @@ const couverte = computed(() => zones.value.some((z) => !z.partielle))
       <h3>Le {{ jour(instant.jour) }}</h3>
       <FriseJour :tranches="journee" :repere="instant.heure" />
     </template>
+    <p v-if="sol && solDe" class="discret">
+      {{ SOLS[sol] }}, d’après
+      <a :href="sourceSol(solDe).url" target="_blank" rel="noopener noreferrer">{{
+        sourceSol(solDe).nom
+      }}</a>
+    </p>
     <p v-if="approchee" class="discret">Emprise approximative sur la carte.</p>
 
     <p v-if="!commune" class="discret">
@@ -150,11 +154,13 @@ const couverte = computed(() => zones.value.some((z) => !z.partielle))
 </template>
 
 <style scoped>
-article {
-  position: relative;
+.tete {
+  display: flex;
+  justify-content: space-between;
+  gap: 0.75rem;
 }
 h2 {
-  font-size: 1.5rem;
+  font-size: 1.35rem;
   font-weight: 750;
   line-height: 1.15;
 }
@@ -165,22 +171,18 @@ h3 {
 p + p {
   margin-top: 0.4rem;
 }
-.fermer {
-  position: sticky;
-  z-index: 1;
-  top: 0;
-  float: right;
-  margin-left: 0.75rem;
-  width: 2.25rem;
-  height: 2.25rem;
-  border: 0;
-  border-radius: 50%;
-  background: var(--creux);
-  font-size: 1.3rem;
-  line-height: 1;
+summary {
+  cursor: pointer;
+}
+.rond svg {
+  width: 1.1rem;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2.5;
+  stroke-linecap: round;
 }
 .statut {
-  margin: 0.9rem 0;
+  margin: 0.2rem 0 0.9rem;
   border-radius: 12px;
   padding: 0.7rem 1rem;
   color: #fff;
@@ -223,9 +225,8 @@ p + p {
 .fiabilite.indicatif {
   border-color: #f0a202;
 }
-summary {
+article > details > summary {
   margin-top: 1.1rem;
   font-weight: 600;
-  cursor: pointer;
 }
 </style>

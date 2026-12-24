@@ -47,6 +47,13 @@ const test = base.extend<{ zooms: number[] }>({
   ],
 })
 
+/** La légende est repliée par défaut. */
+const legende = (page: Page) => page.getByRole('button', { name: /^Légende/ }).click()
+/** Sur téléphone, la date et l'heure se déplient sous le moment choisi. */
+async function moment(page: Page, isMobile: boolean) {
+  if (isMobile) await page.getByRole('button', { name: /, \d+ h/ }).click()
+}
+
 async function ouvrir(page: Page, saisie: string) {
   await page.getByRole('searchbox').fill(saisie)
   await page.getByRole('search').getByRole('button').first().click()
@@ -75,6 +82,8 @@ test('une plage montre son statut, la fin du créneau et sa source', async ({ pa
 test('la fiche dit la nature du sol et sa source, la légende explique les motifs', async ({
   page,
 }) => {
+  await expect(page.getByRole('list', { name: 'Filtrer par sol' })).toHaveCount(0)
+  await legende(page)
   await expect(page.getByRole('list', { name: 'Filtrer par sol' })).toContainText(
     'Galets ou graviers',
   )
@@ -102,28 +111,31 @@ test('une plage en partie interdite dit où, et trace la portion située', async
   await expect(lieux).toContainText(/Tenu en laisse\s*Reste de la plage/)
 })
 
-test('changer l’heure puis le jour change le statut', async ({ page }) => {
+test('changer l’heure puis le jour change le statut', async ({ page, isMobile }) => {
   await ouvrir(page, 'marinella anglet')
+  await moment(page, isMobile)
   await page.getByRole('combobox', { name: 'Heure' }).selectOption('20 h')
   await expect(page.getByRole('status')).toHaveText(/Tenu en laisse/)
   await page.getByLabel('Date', { exact: true }).fill('2027-01-11')
   await expect(page.getByRole('status')).toHaveText(/Pas d’interdiction connue/)
 })
 
-test('le moment, la plage et le fond survivent au rechargement', async ({ page }) => {
+test('le moment, la plage et le fond survivent au rechargement', async ({ page, isMobile }) => {
   await ouvrir(page, 'marinella anglet')
+  await moment(page, isMobile)
   await page.getByLabel('Date', { exact: true }).fill('2027-08-03')
   await page.getByRole('button', { name: 'Jour suivant' }).click()
   await page.getByRole('combobox', { name: 'Heure' }).selectOption('8 h 30')
-  await page.getByText('Photo', { exact: true }).click()
+  await page.getByRole('button', { name: 'Afficher la photo aérienne' }).click()
   await page.reload()
-  await expect(page.getByText('mercredi 4 août, 8 h 30')).toBeVisible()
+  await expect(page.getByText(/^mer(credi|\.) 4 août, 8 h 30$/)).toBeVisible()
   await expect(page.getByRole('heading', { level: 2 })).toHaveText(/marinella/i)
-  await expect(page.getByRole('radio', { name: 'Photo' })).toBeChecked()
+  await expect(page.getByRole('button', { name: 'Afficher le plan' })).toBeVisible()
+  await moment(page, isMobile)
 
   await page.getByRole('button', { name: 'Maintenant' }).click()
   await page.reload()
-  await expect(page.getByText('mercredi 15 juillet, 14 h', { exact: true })).toBeVisible()
+  await expect(page.getByText(/^mer(credi|\.) 15 juil(let|\.), 14 h$/)).toBeVisible()
 })
 
 test('une commune sans fiche reste non vérifiée', async ({ page }) => {
@@ -141,7 +153,7 @@ test('toucher une plage sur la carte ouvre sa fiche', async ({ page }) => {
   await page.waitForTimeout(600) // le panneau change de hauteur, puis la carte
   // Le cadrage laisse la plage au centre de l'espace libre entre les panneaux.
   const b = (await page.getByRole('application').boundingBox())!
-  const centre = b.width > 800 ? [(420 + b.width - 60) / 2, (40 + b.height - 130) / 2] : [b.width / 2, (170 + b.height - 30) / 2] // prettier-ignore
+  const centre = b.width > 800 ? [(420 + b.width - 60) / 2, (40 + b.height - 80) / 2] : [b.width / 2, (120 + b.height * 0.54 - 30) / 2] // prettier-ignore
   await page.getByRole('application').click({ position: { x: centre[0]!, y: centre[1]! } })
   await expect(page.getByRole('heading', { level: 2 })).toHaveText(/ilbarritz/i)
 })
@@ -163,16 +175,17 @@ test('un département se choisit, se classe, puis la liste suit la carte zoomée
     .click()
   await expect(page.getByRole('status')).toHaveText(/Interdit/)
   await page.getByRole('button', { name: 'Fermer la fiche' }).click()
-  await page.getByRole('button', { name: 'Classement : Pyrénées-Atlantiques' }).click()
+  await page.getByRole('button', { name: 'Classement du département' }).click()
   await expect(page.getByRole('heading', { name: 'Les plus ouvertes aux chiens' })).toBeVisible()
 })
 
 test('la légende filtre la carte et la liste, et le filtre se garde', async ({ page }) => {
   await ouvrir(page, 'anglet')
   const interdit = page.getByRole('button', { name: 'Interdit', exact: true })
-  const liste = page.getByRole('heading', { name: 'Plages à l’écran' }).locator('..')
+  const liste = page.getByRole('complementary')
   await expect(liste.getByRole('button', { name: /Marinella/ })).toBeVisible()
 
+  await legende(page)
   await page.getByRole('button', { name: 'Tenu en laisse', exact: true }).click()
   await expect(liste).toContainText('Aucune plage ici ne passe le filtre.')
   await interdit.click()
@@ -180,14 +193,58 @@ test('la légende filtre la carte et la liste, et le filtre se garde', async ({ 
   await expect(liste.getByRole('button', { name: /Marinella/ })).toBeVisible()
 
   await page.reload()
+  await expect(page.getByRole('button', { name: /^Légende/ })).toContainText('3 filtres actifs')
+  await legende(page)
   await expect(interdit).toHaveAttribute('aria-pressed', 'true')
   await page.getByRole('button', { name: 'Tout afficher' }).click()
   await expect(interdit).toHaveAttribute('aria-pressed', 'false')
 })
 
+test('la liste est dépliée au départ, se replie, et une plage choisie rouvre le panneau', async ({
+  page,
+}) => {
+  await ouvrir(page, 'anglet')
+  const marinella = page.getByRole('complementary').getByRole('button', { name: /Marinella/ })
+  await expect(marinella).toBeVisible()
+  await page.getByRole('button', { name: 'Replier la liste' }).click()
+  await expect(marinella).toBeHidden()
+  await ouvrir(page, 'marinella anglet')
+  await expect(page.getByRole('status')).toBeVisible()
+})
+
+test('sur téléphone, le panneau se glisse et la carte garde sa place', async ({
+  page,
+  isMobile,
+}) => {
+  test.skip(!isMobile, 'panneau glissant propre au téléphone')
+  await ouvrir(page, 'marinella anglet')
+  const panneau = page.getByRole('complementary')
+  const haut = async () => (await panneau.boundingBox())!.y
+  const glisser = async (dy: number) => {
+    await page.waitForTimeout(400) // fin du mouvement précédent
+    const y = (await haut()) + 12
+    await page.mouse.move(200, y)
+    await page.mouse.down()
+    await page.mouse.move(200, y + dy, { steps: 5 })
+    await page.mouse.up()
+  }
+  const ecran = page.viewportSize()!.height
+  await glisser(-250)
+  await expect.poll(haut).toBeLessThan(ecran * 0.2)
+  await glisser(900)
+  await expect.poll(haut).toBeGreaterThan(ecran * 0.85)
+  await expect(page.getByRole('heading', { name: /marinella/i })).toBeInViewport()
+  await page.getByRole('button', { name: 'Déplier le panneau' }).click()
+  await expect.poll(haut).toBeLessThan(ecran * 0.6)
+  // Légende et date ne s'ouvrent pas l'une sur l'autre.
+  await legende(page)
+  await moment(page, isMobile)
+  await expect(page.getByRole('list', { name: 'Filtrer par sol' })).toHaveCount(0)
+})
+
 test('le fond photo se choisit, le tableur se télécharge', async ({ page }) => {
   const photo = page.waitForRequest(/ORTHOPHOTOS/)
-  await page.getByText('Photo', { exact: true }).click()
+  await page.getByRole('button', { name: 'Afficher la photo aérienne' }).click()
   await photo
   const lien = page.getByRole('link', { name: /Toutes les règles et leurs sources/ })
   const csv = await page.request.get((await lien.getAttribute('href'))!)
