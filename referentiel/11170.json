@@ -1,32 +1,49 @@
 {
   "insee": "11170",
   "nom": "Gruissan",
-  "fiabilite": "indicatif",
+  "fiabilite": "verifie",
   "verifieLe": "2026-12-24",
-  "reluLe": "2026-12-24",
   "regles": [
     {
       "statut": "interdit",
-      "source": "https://www.gruissan-mediterranee.com/pratique/infos-pratiques/faq/"
+      "source": "https://ville-gruissan.fr/wp-content/uploads/2022/07/Arrete-1006-Reglement-Police-des-plage_compressed.pdf"
     }
   ],
   "zones": [
     {
-      "nom": "Plage du Grazel : secteur au nord, proche du quartier de Mateille",
+      "nom": "Plage du Grazel : partie non surveillée, du droit de la résidence Les Maldives à la digue",
       "plages": [
         "w49248027"
       ],
       "regles": [
         {
           "statut": "laisse",
-          "source": "https://www.gruissan-mediterranee.com/equipement-loisir-gruissan/plage-du-grazel-poste-de-secours-n6/"
+          "source": "https://ville-gruissan.fr/wp-content/uploads/2022/07/Arrete-1006-Reglement-Police-des-plage_compressed.pdf"
         }
       ],
       "partielle": true,
-      "note": "Secteur signalé par des panneaux."
+      "note": "Toute l'année, en laisse, déjections à ramasser. Des panneaux signalent l'entrée et la sortie de la zone.",
+      "entre": [
+        [
+          3.11373,
+          43.114
+        ],
+        [
+          3.11692,
+          43.1137
+        ]
+      ],
+      "repere": "Plan annexé à l'arrêté, recalé sur la photo aérienne IGN : à l'ouest, décrochement du chemin devant la résidence ; à l'est, digue du chenal"
     }
   ],
   "sources": [
+    {
+      "type": "arrete",
+      "url": "https://ville-gruissan.fr/wp-content/uploads/2022/07/Arrete-1006-Reglement-Police-des-plage_compressed.pdf",
+      "titre": "Arrêté municipal n° 2022-1006, règlement de police des plages, art. 20",
+      "date": "2022-07-06",
+      "extrait": "Animaux domestiques interdits sur les plages, même en laisse ; partie du Grazel autorisée en laisse."
+    },
     {
       "type": "office-tourisme",
       "url": "https://www.gruissan-mediterranee.com/equipement-loisir-gruissan/plage-du-grazel-poste-de-secours-n6/",
@@ -46,5 +63,5 @@
       "extrait": "Plages interdites toute l'année ; un secteur accessible plage du Grazel."
     }
   ],
-  "note": "Arrêté n° 1006 « Règlement de police des plages » (2022) publié par la mairie, non lu : https://ville-gruissan.fr/wp-content/uploads/2022/07/Arrete-1006-Reglement-Police-des-plage_compressed.pdf (le site refuse la lecture automatisée). L'application aux étangs (Mateille, Ayguades) n'est pas précisée par la source."
+  "note": "Arrêté lu dans un navigateur le 24/12/2026 ; l'office de tourisme dit la même chose. L'interdiction vise « les plages de la commune » sans citer les étangs (Mateille, Ayguades)."
 }
