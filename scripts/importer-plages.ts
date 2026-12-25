@@ -493,17 +493,21 @@ for (const { p, c } of plages) {
 }
 
 // --- Écriture ------------------------------------------------------------------------------------
-const features = plages.map(({ p, g }) => {
-  const s = g instanceof Point ? g : g.simplify(5)
-  const vide = extend([Infinity, Infinity, -Infinity, -Infinity], s.getExtent()).some(
-    (n) => !Number.isFinite(n),
-  )
-  return {
-    type: 'Feature',
-    properties: p,
-    geometry: fmt.writeGeometryObject(vide ? g : s, { decimals: 5 }),
-  }
-})
+/** Tracés d'OpenStreetMap qui ne sont pas des plages, vérifiés un par un. */
+const PAS_DES_PLAGES = new Set(['r14058183']) // Hyères : dans l'étang des Pesquiers
+const features = plages
+  .filter(({ p }) => !PAS_DES_PLAGES.has(p.id))
+  .map(({ p, g }) => {
+    const s = g instanceof Point ? g : g.simplify(5)
+    const vide = extend([Infinity, Infinity, -Infinity, -Infinity], s.getExtent()).some(
+      (n) => !Number.isFinite(n),
+    )
+    return {
+      type: 'Feature',
+      properties: p,
+      geometry: fmt.writeGeometryObject(vide ? g : s, { decimals: 5 }),
+    }
+  })
 writeFileSync(join(sortie, 'plages.json'), JSON.stringify({ type: 'FeatureCollection', features }))
 
 const avecPlage = new Set(plages.map((x) => x.p.insee))

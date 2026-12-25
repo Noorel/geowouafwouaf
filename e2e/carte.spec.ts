@@ -325,17 +325,25 @@ test('l’adresse de la page mène à la plage ouverte', async ({ page, browser,
   await expect(page).not.toHaveURL(/#/)
 })
 
-test('le classement de l’été mène à la fiche, puis on y revient', async ({ page }) => {
-  await page.getByRole('button', { name: /^Top 1 de l’été/ }).click()
-  await expect(page.getByRole('heading', { name: 'Top 1 de l’été' })).toBeVisible()
-  const ligne = page.getByRole('complementary').getByRole('button', { name: /Marinella/ })
-  await expect(ligne).toContainText('Avant 10 h et après 19 h')
-  await expect(ligne).toContainText('Boulangerie à 140 m, glacier à 90 m')
-  await ligne.click()
+test('le classement regroupe les plages par ville, mène à la fiche, puis on y revient', async ({
+  page,
+  zooms,
+}) => {
+  const depart = Math.max(...zooms)
+  await page.getByRole('button', { name: /^Top 1 des villes/ }).click()
+  const panneau = page.getByRole('complementary')
+  const ville = panneau.getByRole('button', { name: /1\. Anglet/ })
+  await expect(ville).toContainText('Boulangerie à 140 m, glacier à 90 m')
+  await expect(panneau.getByRole('list', { name: /^Plages :/ })).toHaveCount(0)
+  await ville.click()
+  await expect.poll(() => Math.max(...zooms)).toBeGreaterThan(depart + 3)
+  const plage = panneau.getByRole('list', { name: /^Plages :/ }).getByRole('button')
+  await expect(plage).toContainText('Avant 10 h et après 19 h')
+  await plage.click()
   await expect(page.getByRole('status')).toHaveText(/Interdit/)
   await expect(page.getByRole('link', { name: 'Au Bon Pain' })).toHaveAttribute('href', 'https://www.openstreetmap.org/node/1') // prettier-ignore
   await page.getByRole('button', { name: 'Fermer la fiche' }).click()
-  await expect(ligne).toBeVisible()
+  await expect(plage).toBeVisible()
   await page.getByRole('button', { name: 'Retour aux plages' }).click()
   await expect(page.getByRole('heading', { name: 'Plages à l’écran' })).toBeVisible()
 })

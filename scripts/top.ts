@@ -1,6 +1,6 @@
 /**
  * Classe les plages ouvertes aux chiens les soirs d'été par proximité, à pied, d'une boulangerie et
- * d'un glacier : deux au plus par commune, dans public/data/top.json.
+ * d'un glacier : 50 villes et leurs plages, dans public/data/top.json.
  *   npm run top
  * Commerces : complements/commerces.json (OpenStreetMap). Trajets : itinéraires de l'IGN, gardés dans
  * complements/trajets.json ; seuls les trajets nouveaux sont demandés, un par un.
@@ -16,6 +16,7 @@ import { toLonLat } from 'ol/proj.js'
 import { getDistance } from 'ol/sphere.js'
 import { partiesEte, zonesPartielles, type Classee, type Partie } from '../src/ete.ts'
 import { decouper } from '../src/portions.ts'
+import { normaliser } from '../src/recherche.ts'
 import type { Referentiel } from '../src/regles.ts'
 
 type XY = [number, number]
@@ -26,8 +27,9 @@ interface Magasin {
   boulangerie?: true
   glacier?: true
 }
-const TOTAL = 50
-const PAR_COMMUNE = 2
+const VILLES = 50
+/** Plages mesurées par ville, les plus proches des commerces à vol d'oiseau. */
+const PAR_VILLE = 6
 /** Plages où deux textes officiels se contredisent : elles restent classées, avec un avertissement. */
 const LA_TRANCHE =
   'La mairie se contredit : son arrêté admet les chiens en laisse, sa page Pavillon Bleu les dit interdits. Suivre le panneau à l’entrée.'
@@ -39,7 +41,9 @@ const DOUTE: Record<string, string> = {
 /** Un trajet qui prend un bateau ne compte pas ; l'IGN nomme ces liaisons « Étel : le Magouër ». */
 const BATEAU = 99_999
 /** À vol d'oiseau, en mètres. Au-delà de 900 m, un commerce plus proche peut manquer à la liste. */
-const PORTEE = 1200
+const PORTEE = 1000
+/** À pied, en mètres : au-delà, un commerce n'est plus proche. */
+const MARCHE = 1000
 const TRAJETS = 'complements/trajets.json'
 
 const lire = (f: string) => JSON.parse(readFileSync(f, 'utf8'))
@@ -145,24 +149,34 @@ const fiche = ({ c, m }: { c: Magasin; m: number }) => ({ nom: c.nom, osm: c.osm
 
 interface Mesuree {
   insee: string
-  loin: number
   nom: string | null
+  /** Vrai si les deux commerces sont proches. */
+  deux: boolean
+  /** Trajet vers le plus loin des commerces proches. */
+  loin: number
   classee: Classee
 }
 const candidats = departs
   .map((d) => ({ ...d, b: proches(d, 'boulangerie'), g: proches(d, 'glacier') }))
-  .filter((d) => d.b.length && d.g.length)
+  .filter((d) => d.b.length || d.g.length)
 const communes = [...Map.groupBy(candidats, (d) => d.insee).values()]
 const mesurees: Mesuree[] = []
 
 async function mesurer() {
   for (let ds = communes.pop(); ds; ds = communes.pop()) {
-    const vol = (d: (typeof ds)[number]) => Math.max(d.b[0]!.vol, d.g[0]!.vol)
-    for (const d of ds.sort((a, b) => vol(a) - vol(b)).slice(0, PAR_COMMUNE + 2)) {
-      const [b, g] = [await meilleur(d.b), await meilleur(d.g)]
-      const classee = { id: d.id, zone: d.partie.zone?.nom, boulangerie: fiche(b), glacier: fiche(g), doute: DOUTE[d.id] } // prettier-ignore
-      if (Math.max(b.m, g.m) < BATEAU)
-        mesurees.push({ insee: d.insee, nom: d.nom, loin: Math.max(b.m, g.m), classee })
+    // Celles qui ont les deux d'abord, puis la plus proche des commerces.
+    const vol = (d: (typeof ds)[number]) =>
+      Math.max(d.b[0]?.vol ?? 0, d.g[0]?.vol ?? 0) + (d.b.length && d.g.length ? 0 : PORTEE)
+    for (const d of ds.sort((a, b) => vol(a) - vol(b)).slice(0, PAR_VILLE)) {
+      const pres = async (liste: Proche[]) => {
+        const x = liste.length ? await meilleur(liste) : undefined
+        return x && x.m <= MARCHE ? fiche(x) : undefined
+      }
+      const [boulangerie, glacier] = [await pres(d.b), await pres(d.g)]
+      if (!boulangerie && !glacier) continue
+      const classee = { id: d.id, zone: d.partie.zone?.nom, boulangerie, glacier, doute: DOUTE[d.id] } // prettier-ignore
+      const loin = Math.max(boulangerie?.m ?? 0, glacier?.m ?? 0)
+      mesurees.push({ insee: d.insee, nom: d.nom, deux: !!boulangerie && !!glacier, loin, classee })
     }
   }
 }
@@ -172,24 +186,32 @@ await Promise.all([mesurer(), mesurer()])
 // À égalité, la plage qui a un nom passe devant un tracé voisin qui n'en a pas.
 mesurees.sort(
   (a, b) =>
-    a.loin - b.loin || Number(!a.nom) - Number(!b.nom) || a.classee.id.localeCompare(b.classee.id),
+    Number(b.deux) - Number(a.deux) ||
+    a.loin - b.loin ||
+    Number(!a.nom) - Number(!b.nom) ||
+    a.classee.id.localeCompare(b.classee.id),
 )
-const parCommune = new Map<string, number>()
-const vus = new Set<string>()
-const retenues = mesurees.filter(({ insee, classee: { id, boulangerie, glacier } }) => {
-  // Mêmes commerces, ou deux parties d'une même plage : le même endroit, à ne compter qu'une fois.
-  const endroit = `${boulangerie.osm} ${glacier.osm}`
-  const n = parCommune.get(insee) ?? 0
-  if (n >= PAR_COMMUNE || vus.has(endroit) || vus.has(id)) return false
-  parCommune.set(insee, n + 1)
-  vus.add(endroit).add(id)
-  return true
-})
-const plages = retenues.slice(0, TOTAL).map((r) => r.classee)
+const parVille = new Map<string, Mesuree[]>()
+const endroits = new Map<string, string>()
+for (const m of mesurees) {
+  const { insee, nom, classee } = m
+  const ville = parVille.get(insee) ?? []
+  // Une plage à cheval sur deux villes, ou un tracé qui en double un autre, ne compte qu'une fois.
+  const endroit = `${classee.boulangerie?.osm} ${classee.glacier?.osm}`
+  const deja = endroits.get(endroit)
+  const double = ville.some(
+    (x) => x.classee.id === classee.id || (nom && normaliser(x.nom ?? '') === normaliser(nom)),
+  )
+  if ((deja && (deja !== insee || !nom)) || double) continue
+  endroits.set(endroit, insee)
+  parVille.set(insee, [...ville, m])
+}
+const retenues = [...parVille.values()].slice(0, VILLES)
+const plages = retenues.flat().map((m) => m.classee)
 writeFileSync('public/data/top.json', JSON.stringify({ commercesLe: magasins.extraitLe, plages }, null, 1) + '\n') // prettier-ignore
 retenues.forEach(
-  ({ insee, classee: c }, i) =>
-  console.log(i + 1, ref.communes[insee]!.nom, c.id, c.zone ?? '', c.boulangerie.m, c.boulangerie.nom, '|', c.glacier.m, c.glacier.nom), // prettier-ignore
+  (ms, i) =>
+  console.log(i + 1, ref.communes[ms[0]!.insee]!.nom, ms[0]!.deux ? 'les deux' : ms[0]!.classee.glacier ? 'glacier' : 'boulangerie', ms[0]!.loin, ms.map((m) => `${m.nom ?? m.classee.id} ${m.loin}`)), // prettier-ignore
 )
 console.log(`${ecartees.size} plages écartées, faute de situer une zone à autre règle :`)
 console.log([...ecartees].join(', '))

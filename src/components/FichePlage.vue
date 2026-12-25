@@ -71,6 +71,12 @@ const zones = computed(() => props.commune?.zones.filter((z) => z.plages.include
 const autres = computed(
   () => props.commune?.zones.filter((z) => !z.plages.includes(props.id)) ?? [],
 )
+const commerces = computed(() =>
+  (['boulangerie', 'glacier'] as const).flatMap((genre) => {
+    const c = props.classee?.[genre]
+    return c ? [{ genre, ...c }] : []
+  }),
+)
 const siteDuNom = computed(() => props.nomDe && new URL(props.nomDe).hostname.replace(/^www\./, ''))
 const couverte = computed(() => zones.value.some((z) => !z.partielle))
 </script>
@@ -118,8 +124,8 @@ const couverte = computed(() => zones.value.some((z) => !z.partielle))
     <p v-if="classee?.doute">{{ classee.doute }}</p>
     <p v-if="classee" class="discret">
       À pied :
-      <template v-for="(c, i) in [classee.boulangerie, classee.glacier]" :key="i">
-        {{ i ? ', glacier' : 'boulangerie' }}
+      <template v-for="(c, i) in commerces" :key="c.genre"
+        >{{ i ? ', ' : '' }}{{ c.genre }}
         <a
           :href="`https://www.openstreetmap.org/${c.osm}`"
           target="_blank"

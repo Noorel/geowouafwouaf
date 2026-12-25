@@ -27,6 +27,40 @@
    "doute": "La mairie se contredit : son arrêté admet les chiens en laisse, sa page Pavillon Bleu les dit interdits. Suivre le panneau à l’entrée."
   },
   {
+   "id": "w293201983",
+   "boulangerie": {
+    "nom": "Bonnin Frères",
+    "osm": "node/8257335423",
+    "m": 675
+   },
+   "glacier": {
+    "osm": "node/8983316127",
+    "m": 252
+   }
+  },
+  {
+   "id": "w107576526",
+   "boulangerie": {
+    "nom": "Frères Bonnin",
+    "osm": "node/3039395467",
+    "m": 836
+   },
+   "glacier": {
+    "nom": "Sea Ice",
+    "osm": "node/3039395480",
+    "m": 836
+   }
+  },
+  {
+   "id": "w293201993",
+   "boulangerie": {
+    "nom": "Roger Sicard",
+    "osm": "node/9039777176",
+    "m": 748
+   },
+   "doute": "La mairie se contredit : son arrêté admet les chiens en laisse, sa page Pavillon Bleu les dit interdits. Suivre le panneau à l’entrée."
+  },
+  {
    "id": "r10626833",
    "zone": "Plage le long de la digue (toute sa longueur)",
    "boulangerie": {
@@ -94,6 +128,14 @@
    }
   },
   {
+   "id": "w1300192673",
+   "glacier": {
+    "nom": "Le cornet d'amour",
+    "osm": "node/14079258308",
+    "m": 606
+   }
+  },
+  {
    "id": "r11199900",
    "boulangerie": {
     "nom": "L'Épi d'Or",
@@ -120,6 +162,45 @@
    }
   },
   {
+   "id": "w442766530",
+   "boulangerie": {
+    "nom": "Au Four et au Moulin",
+    "osm": "node/5241374053",
+    "m": 373
+   },
+   "glacier": {
+    "nom": "Maison Saly",
+    "osm": "node/1618055500",
+    "m": 306
+   }
+  },
+  {
+   "id": "w601584532",
+   "boulangerie": {
+    "nom": "Au Four et au Moulin",
+    "osm": "node/5241374053",
+    "m": 517
+   },
+   "glacier": {
+    "nom": "Maison Saly",
+    "osm": "node/1618055500",
+    "m": 545
+   }
+  },
+  {
+   "id": "w601584540",
+   "boulangerie": {
+    "nom": "Au Four et au Moulin",
+    "osm": "node/5241374053",
+    "m": 617
+   },
+   "glacier": {
+    "nom": "Maison Saly",
+    "osm": "node/1618055500",
+    "m": 653
+   }
+  },
+  {
    "id": "w119944348",
    "boulangerie": {
     "nom": "Lou Pan d'Aqui",
@@ -130,6 +211,32 @@
     "nom": "Chez Coco",
     "osm": "node/7316000888",
     "m": 252
+   }
+  },
+  {
+   "id": "w894331124",
+   "boulangerie": {
+    "nom": "Lou Pan d'Aqui",
+    "osm": "node/1423018865",
+    "m": 401
+   },
+   "glacier": {
+    "nom": "Chez Coco",
+    "osm": "node/7316000888",
+    "m": 255
+   }
+  },
+  {
+   "id": "w894331125",
+   "boulangerie": {
+    "nom": "Lou Pan d'Aqui",
+    "osm": "node/1423018865",
+    "m": 833
+   },
+   "glacier": {
+    "nom": "L'Igloo du Sud",
+    "osm": "node/7315975774",
+    "m": 825
    }
   },
   {
@@ -160,6 +267,20 @@
    }
   },
   {
+   "id": "w25661666",
+   "zone": "Plage du Littoral : 50 m de chaque côté du chemin d'accès principal",
+   "boulangerie": {
+    "nom": "Holidays' Bread",
+    "osm": "node/1418997157",
+    "m": 682
+   },
+   "glacier": {
+    "nom": "L'Age de Glaces",
+    "osm": "node/4938356351",
+    "m": 777
+   }
+  },
+  {
    "id": "r4828953",
    "boulangerie": {
     "nom": "Mousnier",
@@ -173,6 +294,61 @@
    }
   },
   {
+   "id": "r4828954",
+   "boulangerie": {
+    "nom": "Mousnier",
+    "osm": "node/9489944802",
+    "m": 512
+   },
+   "glacier": {
+    "nom": "Tatie Bichon",
+    "osm": "node/1883053263",
+    "m": 647
+   }
+  },
+  {
+   "id": "r10986593",
+   "boulangerie": {
+    "nom": "Au Feu de d'Yeu",
+    "osm": "node/13051994131",
+    "m": 546
+   },
+   "glacier": {
+    "nom": "Tatie Bichon",
+    "osm": "node/1883053263",
+    "m": 692
+   }
+  },
+  {
+   "id": "r6322578",
+   "boulangerie": {
+    "nom": "Au Feu de d'Yeu",
+    "osm": "node/13051994131",
+    "m": 705
+   },
+   "glacier": {
+    "nom": "Tatie Bichon",
+    "osm": "node/1883053263",
+    "m": 850
+   }
+  },
+  {
+   "id": "r4828952",
+   "boulangerie": {
+    "nom": "Mousnier",
+    "osm": "node/9489944802",
+    "m": 904
+   }
+  },
+  {
+   "id": "r4805387",
+   "boulangerie": {
+    "nom": "Au Feu de d'Yeu",
+    "osm": "node/13051994131",
+    "m": 950
+   }
+  },
+  {
    "id": "w210669778",
    "boulangerie": {
     "nom": "U Nebbiusellu",
@@ -183,6 +359,19 @@
     "nom": "Chez Gaston",
     "osm": "node/13443031901",
     "m": 444
+   }
+  },
+  {
+   "id": "w803552233",
+   "boulangerie": {
+    "nom": "Les Galets",
+    "osm": "node/8959009653",
+    "m": 69
+   },
+   "glacier": {
+    "nom": "Maison SALGE",
+    "osm": "node/8869474304",
+    "m": 535
    }
   },
   {
@@ -212,6 +401,18 @@
    }
   },
   {
+   "id": "w1290671785",
+   "boulangerie": {
+    "osm": "node/12050680473",
+    "m": 599
+   },
+   "glacier": {
+    "nom": "La Gourmandine",
+    "osm": "node/6666353022",
+    "m": 371
+   }
+  },
+  {
    "id": "w589462329",
    "boulangerie": {
     "nom": "La Gourmandise",
@@ -222,6 +423,19 @@
     "nom": "Rafaello",
     "osm": "node/8149370735",
     "m": 472
+   }
+  },
+  {
+   "id": "w589457055",
+   "boulangerie": {
+    "nom": "La Gourmandise",
+    "osm": "node/2352048611",
+    "m": 486
+   },
+   "glacier": {
+    "nom": "Rafaello",
+    "osm": "node/8149370735",
+    "m": 488
    }
   },
   {
@@ -251,6 +465,39 @@
    }
   },
   {
+   "id": "w176268730",
+   "boulangerie": {
+    "nom": "Boulanger pâtissier",
+    "osm": "node/5777079703",
+    "m": 369
+   },
+   "glacier": {
+    "nom": "Aux Délices",
+    "osm": "node/5777079757",
+    "m": 558
+   }
+  },
+  {
+   "id": "w176268735-76711",
+   "boulangerie": {
+    "nom": "Place des Délices",
+    "osm": "node/9664275017",
+    "m": 574
+   },
+   "glacier": {
+    "nom": "O'Délices",
+    "osm": "node/6095014486",
+    "m": 272
+   }
+  },
+  {
+   "id": "w266393238",
+   "glacier": {
+    "osm": "node/6080589732",
+    "m": 827
+   }
+  },
+  {
    "id": "r2143503",
    "boulangerie": {
     "nom": "L'Épi d'Or",
@@ -264,19 +511,6 @@
    }
   },
   {
-   "id": "w803552233",
-   "boulangerie": {
-    "nom": "Les Galets",
-    "osm": "node/8959009653",
-    "m": 69
-   },
-   "glacier": {
-    "nom": "Maison SALGE",
-    "osm": "node/8869474304",
-    "m": 535
-   }
-  },
-  {
    "id": "w5678064",
    "boulangerie": {
     "nom": "Au palais breton",
@@ -287,19 +521,6 @@
     "nom": "Glaces Moustache",
     "osm": "node/11752243970",
     "m": 117
-   }
-  },
-  {
-   "id": "w176268730",
-   "boulangerie": {
-    "nom": "Boulanger pâtissier",
-    "osm": "node/5777079703",
-    "m": 369
-   },
-   "glacier": {
-    "nom": "Aux Délices",
-    "osm": "node/5777079757",
-    "m": 558
    }
   },
   {
@@ -329,18 +550,6 @@
    }
   },
   {
-   "id": "w1290671785",
-   "boulangerie": {
-    "osm": "node/12050680473",
-    "m": 599
-   },
-   "glacier": {
-    "nom": "La Gourmandine",
-    "osm": "node/6666353022",
-    "m": 371
-   }
-  },
-  {
    "id": "w549942307-14024",
    "boulangerie": {
     "nom": "Le Petit Pétrin de Villers",
@@ -367,31 +576,6 @@
    }
   },
   {
-   "id": "w293201983",
-   "boulangerie": {
-    "nom": "Bonnin Frères",
-    "osm": "node/8257335423",
-    "m": 675
-   },
-   "glacier": {
-    "osm": "node/8983316127",
-    "m": 252
-   }
-  },
-  {
-   "id": "r10986593",
-   "boulangerie": {
-    "nom": "Au Feu de d'Yeu",
-    "osm": "node/13051994131",
-    "m": 546
-   },
-   "glacier": {
-    "nom": "Tatie Bichon",
-    "osm": "node/1883053263",
-    "m": 692
-   }
-  },
-  {
    "id": "w35269077",
    "boulangerie": {
     "nom": "Jean le Boulanger",
@@ -414,20 +598,6 @@
     "nom": "Di Zùccaru",
     "osm": "node/4388936231",
     "m": 766
-   }
-  },
-  {
-   "id": "w25661666",
-   "zone": "Plage du Littoral : 50 m de chaque côté du chemin d'accès principal",
-   "boulangerie": {
-    "nom": "Holidays' Bread",
-    "osm": "node/1418997157",
-    "m": 682
-   },
-   "glacier": {
-    "nom": "L'Age de Glaces",
-    "osm": "node/4938356351",
-    "m": 777
    }
   },
   {
@@ -457,16 +627,35 @@
    }
   },
   {
-   "id": "w894331125",
+   "id": "w300037537",
    "boulangerie": {
-    "nom": "Lou Pan d'Aqui",
-    "osm": "node/1423018865",
-    "m": 833
-   },
-   "glacier": {
-    "nom": "L'Igloo du Sud",
-    "osm": "node/7315975774",
-    "m": 825
+    "nom": "Du pain sur la planche",
+    "osm": "way/111334593",
+    "m": 312
+   }
+  },
+  {
+   "id": "w298811215",
+   "boulangerie": {
+    "nom": "La Baguette d’Autrefois",
+    "osm": "node/7823824304",
+    "m": 866
+   }
+  },
+  {
+   "id": "w721114843",
+   "boulangerie": {
+    "nom": "Du pain sur la planche",
+    "osm": "way/111334593",
+    "m": 909
+   }
+  },
+  {
+   "id": "w298811213",
+   "boulangerie": {
+    "nom": "Aux Gourmandises d'Isa et Nico",
+    "osm": "node/3676237671",
+    "m": 922
    }
   },
   {
@@ -480,6 +669,14 @@
     "nom": "La Gourmandise du Fort",
     "osm": "node/4908859323",
     "m": 61
+   }
+  },
+  {
+   "id": "w965231693",
+   "glacier": {
+    "nom": "La Gourmandise du Fort",
+    "osm": "node/4908859323",
+    "m": 528
    }
   },
   {
@@ -522,25 +719,31 @@
    }
   },
   {
-   "id": "w1009902031",
+   "id": "w130705514",
    "boulangerie": {
-    "nom": "La petite boulangère",
-    "osm": "node/7887231370",
+    "nom": "Carlotti",
+    "osm": "node/4764367680",
     "m": 990
-   },
+   }
+  },
+  {
+   "id": "w88861411",
    "glacier": {
-    "nom": "Fiorelli",
-    "osm": "node/4975472464",
-    "m": 1015
+    "nom": "Fior di Latte",
+    "osm": "node/13395435286",
+    "m": 17
+   }
+  },
+  {
+   "id": "w552158217",
+   "glacier": {
+    "nom": "Parad'Ice",
+    "osm": "node/5619366922",
+    "m": 96
    }
   },
   {
    "id": "FRI1340133M040130",
-   "boulangerie": {
-    "nom": "Le Four de Laben' Océan",
-    "osm": "node/4889438722",
-    "m": 1027
-   },
    "glacier": {
     "nom": "La Casita",
     "osm": "way/1299541300",
@@ -548,56 +751,157 @@
    }
   },
   {
-   "id": "w1066905434",
-   "boulangerie": {
-    "nom": "Les Délices du Port",
-    "osm": "node/5398826537",
-    "m": 364
-   },
-   "glacier": {
-    "nom": "Le Glacier",
-    "osm": "node/8777574060",
-    "m": 1030
-   }
-  },
-  {
-   "id": "w110606668",
-   "boulangerie": {
-    "nom": "Maison Florent",
-    "osm": "node/8541875319",
-    "m": 1031
-   },
-   "glacier": {
-    "nom": "Aux Délices d'Autrefois",
-    "osm": "way/254353691",
-    "m": 792
-   }
-  },
-  {
-   "id": "w832879617",
-   "boulangerie": {
-    "nom": "Marheor",
-    "osm": "node/5022637421",
-    "m": 1044
-   },
-   "glacier": {
-    "nom": "Le Tropic",
-    "osm": "node/9863937360",
-    "m": 814
-   }
-  },
-  {
    "id": "w234116167",
    "zone": "Entre la limite est du chenal de mise à l'eau et la limite communale avec Bray-Dunes",
-   "boulangerie": {
-    "nom": "La boulangerie du village",
-    "osm": "node/3622084295",
-    "m": 1051
-   },
    "glacier": {
     "nom": "Glace et gaufres",
     "osm": "node/9873161128",
     "m": 128
+   }
+  },
+  {
+   "id": "w1097969685",
+   "boulangerie": {
+    "nom": "Au Fournil de la Ria",
+    "osm": "node/8422624342",
+    "m": 135
+   }
+  },
+  {
+   "id": "w1497408059",
+   "boulangerie": {
+    "nom": "Chez Nina",
+    "osm": "node/12255155001",
+    "m": 140
+   }
+  },
+  {
+   "id": "w971140146",
+   "boulangerie": {
+    "osm": "node/6484299449",
+    "m": 140
+   }
+  },
+  {
+   "id": "w474377988",
+   "boulangerie": {
+    "nom": "L'evidence",
+    "osm": "node/4756249063",
+    "m": 170
+   }
+  },
+  {
+   "id": "r8634169",
+   "boulangerie": {
+    "nom": "M & S Moreau",
+    "osm": "node/11102514048",
+    "m": 926
+   }
+  },
+  {
+   "id": "r8634167",
+   "boulangerie": {
+    "nom": "M & S Moreau",
+    "osm": "node/11102514048",
+    "m": 946
+   }
+  },
+  {
+   "id": "w114992339",
+   "boulangerie": {
+    "nom": "Le Fournil",
+    "osm": "node/9947726821",
+    "m": 175
+   }
+  },
+  {
+   "id": "w224937775",
+   "boulangerie": {
+    "nom": "Artisan Boulanger",
+    "osm": "node/2337832262",
+    "m": 180
+   }
+  },
+  {
+   "id": "w282945204",
+   "boulangerie": {
+    "nom": "Artisan Boulanger",
+    "osm": "node/2337832262",
+    "m": 584
+   }
+  },
+  {
+   "id": "r17712878",
+   "boulangerie": {
+    "nom": "Aux Petits Délices",
+    "osm": "node/2393810542",
+    "m": 189
+   }
+  },
+  {
+   "id": "w610823001",
+   "boulangerie": {
+    "nom": "Aux Petits Délices",
+    "osm": "node/2393810542",
+    "m": 335
+   }
+  },
+  {
+   "id": "w623381490",
+   "zone": "Cordons coquilliers et hauts de plage (périmètre de protection du gravelot)",
+   "boulangerie": {
+    "nom": "Boulanger Patissier",
+    "osm": "node/2839167767",
+    "m": 199
+   }
+  },
+  {
+   "id": "w186316065",
+   "zone": "Caniplage de Bonnegrâce, extrémité sud de la plage, côté esplanade du Rayon de Soleil (50 mètres)",
+   "boulangerie": {
+    "nom": "Paul",
+    "osm": "way/897874746",
+    "m": 201
+   }
+  },
+  {
+   "id": "FRD1250143M050390",
+   "boulangerie": {
+    "nom": "L'Épi Doré",
+    "osm": "node/9893976679",
+    "m": 206
+   }
+  },
+  {
+   "id": "w35786344",
+   "boulangerie": {
+    "nom": "Le Fournil d'Emy",
+    "osm": "node/5883772385",
+    "m": 254
+   }
+  },
+  {
+   "id": "w1038723818",
+   "boulangerie": {
+    "nom": "Aux Gourmandises de Pépette",
+    "osm": "node/9043512452",
+    "m": 270
+   }
+  },
+  {
+   "id": "w202965913",
+   "boulangerie": {
+    "nom": "Aux Gourmandises de Pépette",
+    "osm": "node/9043512452",
+    "m": 299
+   }
+  },
+  {
+   "id": "w303968640",
+   "glacier": {
+    "nom": "La Cabane du Métro",
+    "osm": "node/12696333470",
+    "m": 305
    }
   },
   {
@@ -606,49 +910,6 @@
     "nom": "Les 2 M",
     "osm": "node/12090181328",
     "m": 341
-   },
-   "glacier": {
-    "nom": "Sweet Dreams",
-    "osm": "node/12294230791",
-    "m": 1063
-   }
-  },
-  {
-   "id": "w965231693",
-   "boulangerie": {
-    "osm": "way/245074128",
-    "m": 1071
-   },
-   "glacier": {
-    "nom": "La Gourmandise du Fort",
-    "osm": "node/4908859323",
-    "m": 528
-   }
-  },
-  {
-   "id": "r2957564",
-   "boulangerie": {
-    "nom": "Memere et Compagnie - Glacier",
-    "osm": "node/9026034485",
-    "m": 1115
-   },
-   "glacier": {
-    "nom": "Memere et Compagnie - Glacier",
-    "osm": "node/9026034485",
-    "m": 1115
-   }
-  },
-  {
-   "id": "r11020189-14338",
-   "boulangerie": {
-    "nom": "Maison Florent",
-    "osm": "node/8541875319",
-    "m": 1230
-   },
-   "glacier": {
-    "nom": "Aux Saveurs Gourmandes",
-    "osm": "node/13204703246",
-    "m": 1173
    }
   }
  ]

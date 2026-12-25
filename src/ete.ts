@@ -87,10 +87,21 @@ export interface Classee {
   id: string
   /** Nom de la zone d'où part le trajet ; absent pour le reste de la plage. */
   zone?: string
-  boulangerie: Commerce
-  glacier: Commerce
+  /** Commerces à moins d'un kilomètre à pied ; au moins un des deux. */
+  boulangerie?: Commerce
+  glacier?: Commerce
   /** Avertissement, si deux textes officiels se contredisent. */
   doute?: string
+}
+
+/** « Boulangerie à 140 m, glacier à 90 m ». */
+export function direCommerces({ boulangerie, glacier }: Classee): string {
+  const dits = [
+    boulangerie && `boulangerie à ${boulangerie.m} m`,
+    glacier && `glacier à ${glacier.m} m`,
+  ]
+  const texte = dits.filter(Boolean).join(', ')
+  return texte[0]!.toUpperCase() + texte.slice(1)
 }
 
 /** Partie d'où part le trajet, avec ses heures d'aujourd'hui ; absente si la règle a changé. */

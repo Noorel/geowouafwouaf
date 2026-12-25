@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { creneauEte, direPartie, partiesEte } from '../ete'
+import { creneauEte, direCommerces, direPartie, partiesEte } from '../ete'
 import type { Commune, Regle, Zone } from '../regles'
 
 const SOIR: Regle[] = [
@@ -47,4 +47,10 @@ describe('parties ouvertes', () => {
     const zone = { nom: 'Nord', partielle: true, entre, regles: SOIR }
     expect(partiesEte(commune(ferme, [zone]), 'p').map((p) => p.zone?.nom)).toEqual(['Nord'])
   })
+})
+
+it('ne cite que les commerces proches', () => {
+  const [boulangerie, glacier] = [{ osm: 'node/1', m: 140 }, { osm: 'node/2', m: 90 }] // prettier-ignore
+  expect(direCommerces({ id: 'p', boulangerie, glacier })).toBe('Boulangerie à 140 m, glacier à 90 m') // prettier-ignore
+  expect(direCommerces({ id: 'p', glacier })).toBe('Glacier à 90 m')
 })

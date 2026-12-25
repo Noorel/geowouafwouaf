@@ -20,6 +20,7 @@ import CartePlages from './components/CartePlages.vue'
 import IconeChevron from './components/IconeChevron.vue'
 import LegendeFiltre from './components/LegendeFiltre.vue'
 import ListePlages, { type Entree } from './components/ListePlages.vue'
+import TopVilles, { type Ville } from './components/TopVilles.vue'
 import { DEPARTEMENTS } from './departements'
 import { direPartie, partieClassee, type Classee } from './ete'
 import { bilan, comparer, type Bilan, type Periode } from './ouverture'
@@ -399,20 +400,20 @@ const meilleures = computed(() => {
     return plage && partie ? [{ classee, plage, partie }] : []
   })
 })
-const entreesTop = computed<Entree[]>(() =>
-  meilleures.value.map(({ classee: { boulangerie, glacier, doute }, plage: f, partie }) => ({
-    cle: f.get('id'),
-    nom: nomDe(f),
-    detail: `${f.get('commune')} (${f.get('dep')})${partie.zone ? `, ${partie.zone.nom}` : ''}`,
-    statut: statut.value(f),
-    libelle: libelle(f),
-    ete: direPartie(partie),
-    commerces: `Boulangerie à ${boulangerie.m} m, glacier à ${glacier.m} m`,
-    doute,
-    aConfirmer: false,
-    plages: [f],
+/** Ces plages par ville ; le fichier les donne déjà de la mieux placée à la moins bien placée. */
+const villes = computed<Ville[]>(() =>
+  [...Map.groupBy(meilleures.value, (x) => x.plage.get('insee') as string)].map(([insee, xs]) => ({
+    insee,
+    nom: `${xs[0]!.plage.get('commune')} (${xs[0]!.plage.get('dep')})`,
+    plages: xs.map(({ classee, plage, partie }) => ({
+      plage,
+      nom: nomDe(plage),
+      ete: direPartie(partie),
+      classee,
+    })),
   })),
 )
+const villeOuverte = ref('')
 const classeeDe = (f: Feature) => meilleures.value.find((x) => x.plage === f)
 
 const RANG = ['autorise', 'implicite', 'laisse', 'variable', 'interdit', 'inconnu']
@@ -466,7 +467,7 @@ async function accueil() {
 }
 
 const titre = computed(() => {
-  if (top.value) return `Top ${entreesTop.value.length} de l’été`
+  if (top.value) return `Top ${villes.value.length} des villes`
   if (visibles.value && !classer.value) return 'Plages à l’écran'
   return dep.value ? 'Les plus ouvertes aux chiens' : 'Où allez-vous ?'
 })
@@ -628,10 +629,9 @@ const couverture = computed(() => {
             <button type="button" @click="top = false">Retour aux plages</button>
           </div>
           <p class="discret">
-            Deux plages au plus par commune, où un texte officiel admet le chien chaque soir de
-            juillet et août, au plus tard à partir de 20 h. Classées par trajet à pied vers la
-            boulangerie et le glacier, le plus loin des deux comptant. Les dernières sont à plus
-            d’un kilomètre ; à cette distance, un commerce plus proche peut manquer. Horaires des
+            Villes où un texte officiel admet le chien sur une plage chaque soir de juillet et août,
+            au plus tard à partir de 20 h. D’abord celles qui ont une boulangerie et un glacier à
+            moins d’un kilomètre à pied, puis celles qui n’ont que l’un des deux. Horaires des
             commerces non vérifiés. Commerces ©
             <a
               href="https://www.openstreetmap.org/copyright"
@@ -640,16 +640,18 @@ const couverture = computed(() => {
               >OpenStreetMap</a
             >, trajets IGN.
           </p>
-          <ListePlages
-            :entrees="entreesTop"
-            @choisir="aller($event, true)"
+          <TopVilles
+            v-model:ouverte="villeOuverte"
+            :villes
+            @deplier="cadrer = { plages: $event.plages.map((p) => p.plage), entier: true }"
+            @choisir="aller([$event], true)"
             @survoler="survol = $event"
           />
         </div>
         <div v-else v-show="cran !== 'bas'" id="liste">
           <div class="choix">
-            <button v-if="entreesTop.length" type="button" class="top" @click="top = true">
-              Top {{ entreesTop.length }} de l’été, près des glaces
+            <button v-if="villes.length" type="button" class="top" @click="top = true">
+              Top {{ villes.length }} des villes où passer l’été
             </button>
             <select v-model="dep" aria-label="Département" @change="choisirDepartement">
               <option value="">Choisir un département</option>
