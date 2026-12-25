@@ -8,9 +8,7 @@
   "zones": [
     {
       "nom": "Plage du Drehen ou « Grande Plage »",
-      "plages": [
-        "w167159857"
-      ],
+      "plages": ["w167159857"],
       "regles": [
         {
           "statut": "interdit",
@@ -20,9 +18,7 @@
     },
     {
       "nom": "Plage de Port-Miquel",
-      "plages": [
-        "w414770176"
-      ],
+      "plages": ["w414770176"],
       "regles": [
         {
           "statut": "interdit",
@@ -46,5 +42,5 @@
       "extrait": "Plages du Drehen et de Port-Miquel « totalement interdites » aux chiens ; laisse sur la voie publique."
     }
   ],
-  "note": "Interdiction toute l'année : la mairie ne donne aucune période, et sa Gazette de décembre 2024 dit ces deux plages « totalement interdites », même si une certaine tolérance est appliquée hors saison. L'arrêté municipal lui-même n'a pas été lu. Pour les autres rivages, non aménagés, la mairie ne dit rien des plages ; elle demande la laisse sur la voie publique."
+  "note": "Interdiction toute l'année : la mairie ne donne aucune période, et sa Gazette de décembre 2024 dit ces deux plages « totalement interdites », même si une certaine tolérance est appliquée hors saison. L'arrêté municipal lui-même n'a pas été lu. Pour les autres rivages, non aménagés, la mairie ne dit rien des plages ; elle demande la laisse sur la voie publique. Île de Creïzic : débarquement interdit à tout le monde du 15 avril au 31 août, selon le guide de la mer 2025 du Parc naturel régional du Golfe du Morbihan (arrêté de 1982 non trouvé)."
 }

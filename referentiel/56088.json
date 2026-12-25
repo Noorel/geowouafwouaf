@@ -2,15 +2,12 @@
   "insee": "56088",
   "nom": "Île-d'Arz",
   "fiabilite": "indicatif",
-  "verifieLe": "2026-12-24",
-  "reluLe": "2026-12-24",
+  "verifieLe": "2026-12-25",
   "regles": [],
   "zones": [
     {
       "nom": "La Falaise",
-      "plages": [
-        "FRH0456088M056385"
-      ],
+      "plages": ["FRH0456088M056385"],
       "regles": [
         {
           "statut": "interdit",
@@ -28,10 +25,7 @@
     },
     {
       "nom": "Ruidevent-Bilhervé",
-      "plages": [
-        "w633948371",
-        "w633948369"
-      ],
+      "plages": ["w633948371", "w633948369"],
       "regles": [
         {
           "statut": "interdit",
@@ -49,9 +43,7 @@
     },
     {
       "nom": "Pénéra-Kerrollan",
-      "plages": [
-        "w633948374"
-      ],
+      "plages": ["w633948374"],
       "regles": [
         {
           "statut": "interdit",
@@ -69,9 +61,7 @@
     },
     {
       "nom": "Brouel",
-      "plages": [
-        "w481426410"
-      ],
+      "plages": ["w481426410"],
       "regles": [
         {
           "statut": "interdit",
@@ -105,6 +95,17 @@
         }
       ],
       "note": "Plage non située sur la carte."
+    },
+    {
+      "nom": "Île d'Ilur",
+      "plages": ["w41377268", "w41377763", "w635931108"],
+      "regles": [
+        {
+          "statut": "interdit",
+          "source": "https://www.parc-golfe-morbihan.bzh/medias/2025/07/GUIDE-MER-2025_BD_avec_carte.pdf"
+        }
+      ],
+      "note": "Chiens interdits même en laisse et même sur les plages, selon le Parc naturel régional, gestionnaire de l'île. Ne vaut pas pour l'île voisine d'Iluric."
     }
   ],
   "sources": [
@@ -119,6 +120,13 @@
       "url": "https://www.iles-du-ponant.com/iles/ile-darz/",
       "titre": "Les Îles du Ponant : Île-d'Arz",
       "extrait": "Les chiens doivent être tenus en laisse (consigne pour l'île entière)."
+    },
+    {
+      "type": "autre",
+      "url": "https://www.parc-golfe-morbihan.bzh/medias/2025/07/GUIDE-MER-2025_BD_avec_carte.pdf",
+      "titre": "Parc naturel régional du Golfe du Morbihan, gestionnaire de l'île, Guide de la mer 2025 (p. 7)",
+      "date": "2025",
+      "extrait": "les chiens (même en laisse), la cueillette et tous types de feux ou de bivouacs sont strictement interdits, mêmes sur les plages"
     }
   ],
   "note": "L'office de tourisme donne la période d'accès et précise que les plages ne sont pas accessibles aux chiens en dehors ; il signale que sa liste peut varier. La laisse vient de la consigne générale des Îles du Ponant, qui ne cite pas les plages. Aucun arrêté ni page de mairie trouvé (mairie-iledarz.fr : recherche interne et arrêtés de mai 2020, rien sur les chiens)."

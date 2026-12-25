@@ -3,6 +3,7 @@
   "nom": "Sète",
   "fiabilite": "verifie",
   "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-25",
   "regles": [
     {
       "statut": "laisse",
@@ -26,7 +27,7 @@
         }
       ],
       "partielle": true,
-      "note": "Page de la mairie : entrées 73 et 74 ; article de la mairie mis à jour en 2023 et office de tourisme : entrées 72 et 73. Hérault Tourisme indique un accueil de 6 h à 18 h, que la mairie ne mentionne pas.",
+      "note": "Page de la mairie : entrées 73 et 74 ; article de la mairie mis à jour en 2023 et office de tourisme : entrées 72 et 73. Hérault Tourisme indique un accueil de 6 h à 18 h, que la mairie ne mentionne pas. La mairie ne dit pas si la laisse est obligatoire sur cette portion.",
       "entre": [
         [3.574088, 43.333054],
         [3.572449, 43.331634]
@@ -80,7 +81,15 @@
       "type": "mairie",
       "url": "https://www.sete.fr/vie-quotidienne/infos-pratiques/animaux/",
       "titre": "Les animaux de compagnie, Ville de Sète",
-      "extrait": "Vassal autorisé toute l'année ; ailleurs en laisse du 1er octobre au 31 mai"
+      "extrait": "Vassal autorisé toute l'année ; ailleurs en laisse du 1er octobre au 31 mai",
+      "date": "2026-07-07"
+    },
+    {
+      "type": "mairie",
+      "url": "https://www.sete.fr/article/une-plage-desormais-destinee-aux-chiens-sur-le-domaine-de-vassal/",
+      "titre": "Une plage désormais destinée aux chiens sur le domaine de Vassal, Ville de Sète",
+      "date": "2023-06-29",
+      "extrait": "Depuis 2022 aux entrées 72 et 73, sur une longueur de 250 m environ"
     },
     {
       "type": "office-tourisme",

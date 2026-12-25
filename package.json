@@ -18,6 +18,7 @@
     "referentiel": "node scripts/referentiel.ts",
     "deploy": "npm run referentiel && npm run build && npx wrangler deploy",
     "sources": "node scripts/sources.ts",
+    "top": "node scripts/top.ts",
     "test:e2e": "playwright test",
     "format:check": "prettier --check src scripts e2e *.ts",
     "lint:check": "oxlint . && eslint .",

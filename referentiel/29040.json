@@ -2,8 +2,7 @@
   "insee": "29040",
   "nom": "Le Conquet",
   "fiabilite": "verifie",
-  "verifieLe": "2026-12-24",
-  "reluLe": "2026-12-24",
+  "verifieLe": "2026-12-25",
   "regles": [
     {
       "statut": "interdit",
@@ -17,7 +16,69 @@
       "source": "https://www.leconquet.bzh/actualites/les-chiens-et-la-plage/"
     }
   ],
-  "zones": [],
+  "zones": [
+    {
+      "nom": "Réserve naturelle d'Iroise : Béniguet, Bannec, Balanec, Trielen, Litiri, Morgol et îlots voisins",
+      "plages": [
+        "w1393563273",
+        "w1393563274",
+        "w1393563300",
+        "w1393563301",
+        "w1393563309",
+        "w1393563310",
+        "w1393563311",
+        "w1393563312",
+        "w1393563313",
+        "w627028854",
+        "w627028870",
+        "w627028864",
+        "w1393632080",
+        "w1393632081",
+        "w1393632084",
+        "w302969231",
+        "w302969235",
+        "w302969243",
+        "w302969253",
+        "r8724838",
+        "r8724839",
+        "r8724840",
+        "r8724841",
+        "r8724842",
+        "r8724843",
+        "r8724844",
+        "w1393664187",
+        "w1393664188",
+        "w1393664190",
+        "w1393664191",
+        "w1393664192",
+        "w1393664193",
+        "w1393664194",
+        "w1393664195",
+        "r19231846",
+        "w1393573076",
+        "w1393573077",
+        "w1393573078"
+      ],
+      "regles": [
+        {
+          "statut": "interdit",
+          "source": "https://aida.ineris.fr/reglementation/decret-ndeg-2021-1149-040921-portant-extension-perimetre-modification-reglementation"
+        }
+      ],
+      "note": "Chiens interdits toute l'année, même en laisse, rivage compris. Une partie des îles est aussi fermée au public ; l'arrêté préfectoral du 10 mars 2022 sur l'accès au rivage n'a pas été lu."
+    },
+    {
+      "nom": "Rivage de l'île de Quéménès (réserve naturelle d'Iroise)",
+      "plages": ["w1393573061", "w1393573062", "w1393573063", "w1393573064", "w1393573066"],
+      "regles": [
+        {
+          "statut": "interdit",
+          "source": "https://aida.ineris.fr/reglementation/decret-ndeg-2021-1149-040921-portant-extension-perimetre-modification-reglementation"
+        }
+      ],
+      "note": "Le décret couvre le rivage de Quéménès, pas la partie terrestre de l'île."
+    }
+  ],
   "sources": [
     {
       "type": "mairie",
@@ -25,7 +86,14 @@
       "titre": "Les chiens et la plage (mairie du Conquet)",
       "date": "2024-06-08",
       "extrait": "les chiens même tenus en laisse sont interdits sur les plages du 1er juin au 30 septembre"
+    },
+    {
+      "type": "arrete",
+      "url": "https://aida.ineris.fr/reglementation/decret-ndeg-2021-1149-040921-portant-extension-perimetre-modification-reglementation",
+      "titre": "Décret n° 2021-1149 du 4 septembre 2021, réserve naturelle nationale d'Iroise (art. 1, 2, 4-II, 11)",
+      "date": "2021-09-04",
+      "extrait": "Il est interdit d'introduire à l'intérieur de la réserve des animaux d'espèces domestiques même tenus en laisse."
     }
   ],
-  "note": "Les nombreuses plages des îlots de l'archipel de Molène rattachées au Conquet héritent de la règle ; des arrêtés de protection de biotope ou de réserve peuvent en restreindre l'accès (non vérifié)."
+  "note": "Les îles de la réserve naturelle d'Iroise ont leur propre règle, vérifiée par le périmètre officiel de la réserve. Les autres plages d'îlots rattachées au Conquet suivent la règle de la commune."
 }

@@ -11,9 +11,10 @@
       "regles": [
         {
           "statut": "interdit",
-          "source": "https://www.tendanceouest.com/actualite-441591-pratique-quelles-sont-les-plages-de-seine-maritime-accessibles-avec-votre-chien"
+          "source": "https://lehavre-etretat-tourisme.com/uploads/2024/07/Plages-autorisees-aux-chiens-saison-2024.pdf"
         }
-      ]
+      ],
+      "note": "En laisse sur la promenade, pas sur la plage (office de tourisme, saison 2024). Hors de la zone au droit de la digue promenade, la plage est fermée à tout le monde (arrêté n° 180/2025)."
     },
     {
       "nom": "Criques au pied des falaises, hors de la digue promenade",
@@ -57,5 +58,5 @@
       "extrait": "Chiens tenus en laisse sur le domaine public ; rien sur la plage."
     }
   ],
-  "note": "Grande plage : aucun texte officiel d'interdiction aux chiens retrouvé. Criques sous les falaises : accès interdit au public par arrêté."
+  "note": "Grande plage : aucun texte municipal d'interdiction aux chiens retrouvé. L'interdiction vient de l'office de tourisme (2024). L'arrêté n° 242/2026 du 16 juillet 2026, plus récent, impose la laisse dans les lieux ouverts au public sans nommer la plage : à confirmer en mairie. L'article de Tendance Ouest n'a pas été relu, son site refuse les robots. Criques sous les falaises : accès interdit au public par arrêté."
 }

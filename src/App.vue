@@ -21,6 +21,7 @@ import IconeChevron from './components/IconeChevron.vue'
 import LegendeFiltre from './components/LegendeFiltre.vue'
 import ListePlages, { type Entree } from './components/ListePlages.vue'
 import { DEPARTEMENTS } from './departements'
+import { direPartie, partieClassee, type Classee } from './ete'
 import { bilan, comparer, type Bilan, type Periode } from './ouverture'
 import FichePlage from './components/FichePlage.vue'
 import PanneauPlages from './components/PanneauPlages.vue'
@@ -77,6 +78,7 @@ const derniere = memoire<string | null>('plage', null, (v) => typeof v === 'stri
 const plages = shallowRef<Feature[]>([])
 const communes = shallowRef<Feature[]>([])
 const referentiel = shallowRef<Referentiel>({ communes: {}, departements: {} })
+const classeesTop = shallowRef<Classee[]>([])
 const selection = shallowRef<Feature | null>(null)
 const cadrer = shallowRef<{ plages: Feature[]; entier?: boolean }>({ plages: [] })
 const survol = shallowRef<Feature[]>([])
@@ -98,8 +100,8 @@ async function charger(nom: string) {
 
 onMounted(async () => {
   try {
-    const [geo, contours, regles] = await Promise.all(
-      ['plages.json', 'communes.json', 'regles.json'].map(charger),
+    const [geo, contours, regles, top] = await Promise.all(
+      ['plages.json', 'communes.json', 'regles.json', 'top.json'].map(charger),
     )
     const format = new GeoJSON({ featureProjection: 'EPSG:3857' })
     referentiel.value = regles
@@ -108,6 +110,7 @@ onMounted(async () => {
     )
     plages.value = gardees
     communes.value = format.readFeatures(contours)
+    classeesTop.value = top.plages
     const trouver = (id: string | null) =>
       plages.value.find((f) => f.get('id') === id) ?? remplacants.get(id ?? '')
     // Un lien reçu passe avant la dernière plage consultée.
@@ -287,7 +290,8 @@ function nomDe(f: Feature): string {
   return nom ?? (pres ? `Plage sans nom, près de « ${pres} »` : 'Plage sans nom')
 }
 
-function aller(fs: Feature[]) {
+function aller(fs: Feature[], depuisTop = false) {
+  top.value = depuisTop
   cadrer.value = { plages: fs }
   survol.value = []
   onglet.value = 'ecran'
@@ -327,6 +331,7 @@ const onglet = ref<'classement' | 'ecran'>('classement')
 const classer = computed(() => !!dep.value && (onglet.value === 'classement' || !visibles.value))
 
 function choisirDepartement() {
+  top.value = false
   onglet.value = 'classement'
   selection.value = null
   const cotieres = duDepartement.value.filter((f) => f.get('littoral'))
@@ -382,6 +387,34 @@ const sansRegle = computed(() =>
   classement.value.reduce((n, g) => n + (connu(g.bilan) ? 0 : g.plages.length), 0),
 )
 
+/** Classement national : ouvert les soirs d'été, près d'une boulangerie et d'un glacier. */
+const top = ref(false)
+const parId = computed(() => new Map(plages.value.map((f) => [f.get('id') as string, f])))
+const meilleures = computed(() => {
+  const { communes, departements } = referentiel.value
+  return classeesTop.value.flatMap((classee) => {
+    const plage = parId.value.get(classee.id)
+    // Une règle changée depuis le classement retire la plage.
+    const partie = plage && partieClassee(classee, communes[plage.get('insee')], departements[plage.get('dep')]) // prettier-ignore
+    return plage && partie ? [{ classee, plage, partie }] : []
+  })
+})
+const entreesTop = computed<Entree[]>(() =>
+  meilleures.value.map(({ classee: { boulangerie, glacier, doute }, plage: f, partie }) => ({
+    cle: f.get('id'),
+    nom: nomDe(f),
+    detail: `${f.get('commune')} (${f.get('dep')})${partie.zone ? `, ${partie.zone.nom}` : ''}`,
+    statut: statut.value(f),
+    libelle: libelle(f),
+    ete: direPartie(partie),
+    commerces: `Boulangerie à ${boulangerie.m} m, glacier à ${glacier.m} m`,
+    doute,
+    aConfirmer: false,
+    plages: [f],
+  })),
+)
+const classeeDe = (f: Feature) => meilleures.value.find((x) => x.plage === f)
+
 const RANG = ['autorise', 'implicite', 'laisse', 'variable', 'interdit', 'inconnu']
 /** Plages à l'écran, les plus ouvertes au moment choisi d'abord. */
 const proches = computed<Entree[]>(() =>
@@ -414,7 +447,7 @@ const ouvert = computed(() => Math.round(hauteur.value * 0.46))
 const hauteurs = computed<Hauteurs>(() => ({
   bas: 84,
   // Vue de loin, sans rien à lister, le panneau laisse la place à la carte.
-  mi: selection.value || visibles.value || dep.value ? ouvert.value : 196,
+  mi: selection.value || visibles.value || dep.value || top.value ? ouvert.value : 244,
   haut: hauteur.value - 116,
 }))
 /** Hauteur de carte couverte par le panneau ; plein écran, on garde le cadrage à mi-hauteur. */
@@ -426,12 +459,14 @@ const carte = useTemplateRef('carte')
 /** Retour au point de départ : la France entière, sans plage ni département choisis. */
 async function accueil() {
   selection.value = null
+  top.value = false
   dep.value = ''
   await nextTick() // le panneau change de hauteur, donc le cadrage aussi
   carte.value?.franceEntiere(400)
 }
 
 const titre = computed(() => {
+  if (top.value) return `Top ${entreesTop.value.length} de l’été`
   if (visibles.value && !classer.value) return 'Plages à l’écran'
   return dep.value ? 'Les plus ouvertes aux chiens' : 'Où allez-vous ?'
 })
@@ -564,15 +599,17 @@ const couverture = computed(() => {
         :sol="selection.get('sol')"
         :sol-de="selection.get('solDe')"
         :instant
+        :classee="classeeDe(selection)?.classee"
+        :en-ete="classeeDe(selection)?.partie"
         @fermer="selection = null"
       />
       <template v-else>
         <div class="tete">
           <h2>{{ titre }}</h2>
-          <span v-if="visibles && !classer && proches.length" class="discret">
+          <span v-if="!top && visibles && !classer && proches.length" class="discret">
             {{ proches.length }}
           </span>
-          <span v-else-if="classer && cran === 'bas'" class="discret">
+          <span v-else-if="!top && classer && cran === 'bas'" class="discret">
             {{ DEPARTEMENTS[dep] }}
           </span>
           <button
@@ -586,8 +623,34 @@ const couverture = computed(() => {
             <IconeChevron :haut="etroit === (cran === 'bas')" />
           </button>
         </div>
-        <div v-show="cran !== 'bas'" id="liste">
+        <div v-if="top" v-show="cran !== 'bas'" id="liste">
+          <div class="pastilles">
+            <button type="button" @click="top = false">Retour aux plages</button>
+          </div>
+          <p class="discret">
+            Deux plages au plus par commune, où un texte officiel admet le chien chaque soir de
+            juillet et août, au plus tard à partir de 20 h. Classées par trajet à pied vers la
+            boulangerie et le glacier, le plus loin des deux comptant. Les dernières sont à plus
+            d’un kilomètre ; à cette distance, un commerce plus proche peut manquer. Horaires des
+            commerces non vérifiés. Commerces ©
+            <a
+              href="https://www.openstreetmap.org/copyright"
+              target="_blank"
+              rel="noopener noreferrer"
+              >OpenStreetMap</a
+            >, trajets IGN.
+          </p>
+          <ListePlages
+            :entrees="entreesTop"
+            @choisir="aller($event, true)"
+            @survoler="survol = $event"
+          />
+        </div>
+        <div v-else v-show="cran !== 'bas'" id="liste">
           <div class="choix">
+            <button v-if="entreesTop.length" type="button" class="top" @click="top = true">
+              Top {{ entreesTop.length }} de l’été, près des glaces
+            </button>
             <select v-model="dep" aria-label="Département" @change="choisirDepartement">
               <option value="">Choisir un département</option>
               <option v-for="(nom, code) in DEPARTEMENTS" :key="code" :value="code">
@@ -802,6 +865,17 @@ footer {
 }
 .choix {
   min-width: 0;
+}
+/* La couleur du sable : la seule invitation du panneau. */
+.top {
+  min-height: 2.5rem;
+  border: 0;
+  border-radius: 12px;
+  background: var(--sable);
+  font-weight: 650;
+}
+.top:hover {
+  filter: brightness(0.96);
 }
 .accueil {
   position: absolute;

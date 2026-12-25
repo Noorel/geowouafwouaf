@@ -3,16 +3,17 @@
   "nom": "Frontignan",
   "fiabilite": "verifie",
   "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-25",
   "regles": [
     {
       "statut": "interdit",
       "du": "04-01",
       "au": "09-30",
-      "source": "https://www.frontignan.fr/nos-animaux-aussi-peuvent-profiter-de-notre-littoral-toute-lannee/"
+      "source": "https://www.registre-dematerialise.fr/7854/download/component/168535/ar-2023-622-plage-animaux"
     },
     {
       "statut": "laisse",
-      "source": "https://www.frontignan.fr/nos-animaux-aussi-peuvent-profiter-de-notre-littoral-toute-lannee/"
+      "source": "https://www.registre-dematerialise.fr/7854/download/component/168535/ar-2023-622-plage-animaux"
     }
   ],
   "zones": [
@@ -51,24 +52,24 @@
       "url": "https://www.registre-dematerialise.fr/7854/download/component/168535/ar-2023-622-plage-animaux",
       "titre": "Arrêté n° 622-2023 sur les chiens et les chevaux",
       "date": "2023-04-27",
-      "extrait": "de l'accès 34 vers l'Est de la plage […] pour les autres plages de la commune, les chiens sont interdits"
+      "extrait": "chiens tenus en laisse autorisés « sur le bord du rivage de l'accès 34 vers l'Est » ; interdits ailleurs"
     },
     {
       "type": "mairie",
       "url": "https://www.frontignan.fr/la-plage-des-aresquiers-reste-accessible-a-nos-amis-les-chiens/",
       "titre": "La plage des Aresquiers reste accessible à nos amis les chiens",
       "date": "2026-03-26",
-      "extrait": "Du 1er avril au 30 septembre, seuls les accès 34 à 40 accueillent les chiens"
+      "extrait": "seule la plage des Aresquiers accueille les chiens, tenus en laisse, entre les accès 34 et 40"
     },
     {
       "type": "mairie",
       "url": "https://www.frontignan.fr/nos-animaux-aussi-peuvent-profiter-de-notre-littoral-toute-lannee/",
       "titre": "Nos animaux aussi peuvent profiter de notre littoral toute l'année",
       "date": "2025-04-29",
-      "extrait": "En hiver, chiens autorisés en laisse sur les plages"
+      "extrait": "Du 1er avril au 30 septembre, chiens (sauf accès 34 à 40) […] demeurent interdits"
     }
   ],
-  "note": "La numérotation des accès diffère de celle des postes de secours (arrêté 2025) : se fier au repère du parking Saint-Eugène. L'arrêté de 2023 et le plan viennent du dossier d'enquête publique, close le 28 décembre 2026 : ces deux liens peuvent disparaître ensuite. Les pages de la Ville donnent la même règle.",
+  "note": "Du 1er avril au 30 septembre, l'arrêté limite l'autorisation au bord du rivage, à partir de l'accès 34 vers l'est ; l'accès 40 comme fin de zone vient de la Ville et de son plan. Les numéros d'accès diffèrent des numéros de plage de l'arrêté de sécurité de 2025 : se fier au repère du parking Saint-Eugène. L'arrêté de 2023 et le plan viennent du dossier d'enquête publique, close le 28 décembre 2026 : ces deux liens peuvent disparaître ensuite. Les pages de la Ville donnent la même règle.",
   "acces": [
     {
       "nom": "16",

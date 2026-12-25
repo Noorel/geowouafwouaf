@@ -3,6 +3,7 @@
   "nom": "Portiragnes",
   "fiabilite": "verifie",
   "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-25",
   "regles": [
     {
       "statut": "interdit",
@@ -65,5 +66,5 @@
       "extrait": "Animaux interdits du 1er mai au 30 septembre, sauf après l'école de voile"
     }
   ],
-  "note": "Dans la zone du Grau, du 1er mai au 30 septembre, l'arrêté n'impose pas la laisse. Il abroge l'arrêté 2025/70."
+  "note": "Dans la zone du Grau, du 1er mai au 30 septembre, l'arrêté ne parle pas de laisse. Il vaut pour la saison 2026 et abroge l'arrêté 2025/70. Il vise aussi, sans l'abroger, un arrêté permanent de 2019 (n° 2019/65) interdisant les chiens, dont le texte n'a pas été trouvé ; la règle de 2026, plus récente et plus précise, est retenue."
 }

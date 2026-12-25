@@ -1,6 +1,7 @@
 <script setup lang="ts">
 import { computed } from 'vue'
 import { FIABILITE, heure, jour, resumer, STATUTS } from '../affichage'
+import { direPartie, type Classee, type Partie } from '../ete'
 import { bornes, tranches } from '../horaires'
 import {
   endroits,
@@ -27,6 +28,10 @@ const props = defineProps<{
   sol?: Sol
   solDe?: string
   instant: Instant
+  /** Commerces proches, si la plage est au classement de l'été. */
+  classee?: Classee
+  /** Partie classée, pour dire ses heures d'été. */
+  enEte?: Partie
 }>()
 const rang = defineModel<number>('rang', { required: true })
 const minutes = defineModel<number>('minutes', { required: true })
@@ -109,6 +114,21 @@ const couverte = computed(() => zones.value.some((z) => !z.partielle))
       <h3>Le {{ jour(instant.jour) }}</h3>
       <FriseJour :tranches="journee" :repere="instant.heure" />
     </template>
+    <p v-if="enEte"><strong>En juillet et août :</strong> {{ direPartie(enEte) }}</p>
+    <p v-if="classee?.doute">{{ classee.doute }}</p>
+    <p v-if="classee" class="discret">
+      À pied :
+      <template v-for="(c, i) in [classee.boulangerie, classee.glacier]" :key="i">
+        {{ i ? ', glacier' : 'boulangerie' }}
+        <a
+          :href="`https://www.openstreetmap.org/${c.osm}`"
+          target="_blank"
+          rel="noopener noreferrer"
+          >{{ c.nom ?? 'sans nom' }}</a
+        >
+        à {{ c.m }} m</template
+      >. Commerces d’après OpenStreetMap, trajets IGN.
+    </p>
     <p v-if="sol && solDe" class="discret">
       {{ SOLS[sol] }}, d’après
       <a :href="sourceSol(solDe).url" target="_blank" rel="noopener noreferrer">{{
@@ -120,8 +140,8 @@ const couverte = computed(() => zones.value.some((z) => !z.partielle))
       <a :href="nomDe" target="_blank" rel="noopener noreferrer">{{ siteDuNom }}</a>
     </p>
     <p v-if="sansChemin" class="discret">
-      Aucun chemin connu à moins de 120 m, d’après OpenStreetMap : accès peut-être difficile, ou par
-      la mer.
+      Aucun chemin à moins de 120 m sur les cartes d’OpenStreetMap et de l’IGN : accès peut-être
+      difficile, ou par la mer.
     </p>
     <p v-if="approchee" class="discret">Emprise approximative sur la carte.</p>
 

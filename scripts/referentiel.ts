@@ -9,6 +9,7 @@ import GeoJSON from 'ol/format/GeoJSON.js'
 import type Geometry from 'ol/geom/Geometry.js'
 import { fromLonLat } from 'ol/proj.js'
 import { getDistance } from 'ol/sphere.js'
+import { partieClassee, type Classee } from '../src/ete.ts'
 import { decouper } from '../src/portions.ts'
 import type { Commune, Departement, Referentiel, Regle, Source } from '../src/regles.ts'
 
@@ -174,6 +175,12 @@ for (const { properties: p } of carte.features) {
 for (const id of Object.keys(complements))
   if (!emprises.has(id)) erreurs.push(`complements : plage ${id} inconnue`)
 
+// Une règle corrigée peut fermer une plage classée : le classement est alors à refaire.
+const horsTop = (lire('public/data/top.json').plages as Classee[]).filter((c) => {
+  const p = plages.find((p) => p.id === c.id)
+  return !p || !partieClassee(c, ref.communes[p.insee], ref.departements[p.dep])
+})
+
 if (erreurs.length) {
   console.error(erreurs.join('\n'))
   process.exit(1)
@@ -211,3 +218,9 @@ console.log(
     `${compte('verifie')} vérifiées, ${compte('indicatif')} indicatives, ${compte('introuvable')} introuvables, ${Object.values(ref.communes).filter((c) => c.reluLe).length} relues ; ` +
     `${Object.keys(ref.departements).length} départements`,
 )
+if (horsTop.length) {
+  console.error(
+    `Classement de l'été à refaire (npm run top) : ${horsTop.map((c) => c.id).join(', ')}`,
+  )
+  process.exit(1)
+}

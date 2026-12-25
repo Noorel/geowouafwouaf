@@ -1,10 +1,32 @@
 {
   "insee": "56205",
   "nom": "Saint-Armel",
-  "fiabilite": "introuvable",
-  "verifieLe": "2026-12-24",
+  "fiabilite": "indicatif",
+  "verifieLe": "2026-12-25",
   "regles": [],
-  "zones": [],
-  "sources": [],
-  "note": "Deux recherches : aucun texte sur les chiens sur les plages. Recherche complémentaire (24/12/2026) : saint-armel56.fr : la page « Se promener » impose la laisse sur le sentier côtier, rien sur les plages."
+  "zones": [
+    {
+      "nom": "Île Pladic",
+      "plages": ["r8752200"],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "04-15",
+          "au": "08-31",
+          "source": "https://www.parc-golfe-morbihan.bzh/medias/2025/07/GUIDE-MER-2025_BD_avec_carte.pdf"
+        }
+      ],
+      "note": "Interdiction de débarquer, pour tout le monde, du 15 avril au 31 août (protection des oiseaux). Règle lue dans le guide du Parc naturel régional, source secondaire : l'arrêté de 1982 n'a pas été trouvé. Le reste de l'année, aucune règle trouvée."
+    }
+  ],
+  "sources": [
+    {
+      "type": "autre",
+      "url": "https://www.parc-golfe-morbihan.bzh/medias/2025/07/GUIDE-MER-2025_BD_avec_carte.pdf",
+      "titre": "Parc naturel régional du Golfe du Morbihan, Guide de la mer 2025 (légende de la carte des usages en mer, p. 23)",
+      "date": "2025",
+      "extrait": "Arrêté préfectoral de protection de biotope (débarquement interdit entre le 15 avril et le 31 août)"
+    }
+  ],
+  "note": "Seule règle trouvée : l'îlot Pladic. Les îlots d'Énézy, de la Dervenn et du Cohty sont aussi interdits au débarquement du 15 avril au 31 août selon le même guide, mais les plages de la carte débordent du périmètre : rien n'est affirmé pour elles. Deux recherches : aucun texte sur les chiens sur les plages. Recherche complémentaire (24/12/2026) : saint-armel56.fr : la page « Se promener » impose la laisse sur le sentier côtier, rien sur les plages."
 }

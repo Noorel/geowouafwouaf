@@ -18,6 +18,8 @@ Commandes, sources des plages et publication : [README.md](README.md). Preuve et
 - `src/regles.ts` : types et calcul du statut. La première règle applicable gagne ; `implicite` = silence du texte ;
   une condition ou une portion donne « variable ».
 - `src/doublons.ts` : retire au chargement les points que répète un polygone de mêmes règles.
+- `src/ete.ts` + `scripts/top.ts` : classement de l'été. Le site recalcule les heures et masque une plage dont la règle a fermé ;
+  `npm run referentiel` échoue alors, lancer `npm run top`.
 - `src/portions.ts` : découpe une plage entre les deux points `entre`.
 - `src/App.vue` : état et assemblage. `CartePlages.vue` : OpenLayers seul, sans règle métier.
 - `PanneauPlages.vue` + `src/tiroir.ts` : colonne sur ordinateur, panneau à trois crans sur téléphone.

@@ -3,6 +3,7 @@
   "nom": "Saint-Jean-de-Monts",
   "fiabilite": "verifie",
   "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-25",
   "regles": [],
   "zones": [
     {
@@ -24,7 +25,8 @@
           "statut": "laisse",
           "source": "https://www.saintjeandemonts.fr/medias//images/info_pages/arr-t-2026-688a-r-glementaireplage-tpn-12721.pdf"
         }
-      ]
+      ],
+      "note": "L'accès des chiens à la plage se fait par le sentier dunaire à proximité du Golf. La plage de l'Hippodrome n'est pas nommée par les textes : elle est rattachée par sa position, entre les Tonnelles et le Pont d'Yeu."
     },
     {
       "nom": "De la limite de Saint-Hilaire-de-Riez au nord du Golf : plages des Demoiselles, des Oiseaux, de la Baigneuse, de l'Estacade, de la Base nautique et du Golf",
@@ -41,7 +43,7 @@
           "source": "https://paysdesaintjeandemonts.fr/app/uploads/2026/03/2026-fr-plages-chiens-autorises-compressed.pdf"
         }
       ],
-      "note": "Hors période, la laisse vient de la brochure de l'office de tourisme. L'estacade (jetée) est interdite aux chiens."
+      "note": "Du 1er octobre au 30 avril, l'arrêté ne dit rien : la laisse vient de la brochure de l'office de tourisme (mai 2025). La mairie cite aussi la plage de Saint-Hilaire parmi les plages interdites en saison. L'estacade (jetée) est interdite du 1er mai au 30 septembre par l'arrêté, sans période selon la brochure."
     }
   ],
   "sources": [

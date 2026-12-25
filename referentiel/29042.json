@@ -3,6 +3,7 @@
   "nom": "Crozon",
   "fiabilite": "verifie",
   "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-25",
   "regles": [
     {
       "statut": "interdit",
@@ -50,6 +51,24 @@
         }
       ],
       "note": "L'accès est interdit à tout le monde, par la terre et par la mer : falaises instables."
+    },
+    {
+      "nom": "Grève de Porzh an Dour, dite de l'Île Vierge",
+      "plages": [],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "06-01",
+          "au": "09-30",
+          "source": "https://www.crozon.bzh/plage-et-greve/securite-et-reglementation/"
+        },
+        {
+          "statut": "interdit",
+          "condition": "Accès par la terre interdit à tout le monde ; l'arrêté ne dit rien de l'accès par la mer.",
+          "source": "https://www.crozon.bzh/wpfd_file/ar305-2021-interdiction-ile-vierge/"
+        }
+      ],
+      "note": "Même arrêté que Porzh Pesk (n° 305-2021, art. 1). Plage non située sur la carte."
     }
   ],
   "sources": [
@@ -88,5 +107,5 @@
       "extrait": "l'accès par voie terrestre aux grèves de Porzh Pesk et de Porzh an Dour, dites de l'Ile Vierge, est interdit"
     }
   ],
-  "note": "Hors saison, la laisse vient de l'arrêté n° 297/2023, qui vise la voie publique sans citer les plages. Morgat : un arrêté peut avancer l'interdiction au printemps."
+  "note": "Hors saison, la laisse vient de l'arrêté n° 297/2023, qui vise la voie publique sans citer les plages. Morgat : un arrêté peut avancer l'interdiction au printemps. Seconde lecture : grève de Porzh an Dour ajoutée, citée par l'arrêté n° 305-2021."
 }

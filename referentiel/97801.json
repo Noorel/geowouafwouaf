@@ -3,6 +3,7 @@
  "nom": "Saint-Martin",
  "fiabilite": "verifie",
  "verifieLe": "2026-12-24",
+ "reluLe": "2026-12-25",
  "regles": [],
  "zones": [
   {
@@ -14,7 +15,7 @@
    "regles": [
     {
      "statut": "interdit",
-     "source": "https://aida.ineris.fr/node/34576/printable/pdf"
+     "source": "https://aida.ineris.fr/reglementation/decret-ndeg-98-802-030998-portant-creation-reserve-naturelle-saint-martin-guadeloupe"
     }
    ],
    "note": "Animaux domestiques à garder à bord au mouillage et interdits au bivouac (gestionnaire) ; introduction d'animaux interdite sauf autorisation préfectorale (décret, art. 5)."
@@ -28,7 +29,7 @@
    "regles": [
     {
      "statut": "interdit",
-     "source": "https://aida.ineris.fr/node/34576/printable/pdf"
+     "source": "https://aida.ineris.fr/reglementation/decret-ndeg-98-802-030998-portant-creation-reserve-naturelle-saint-martin-guadeloupe"
     }
    ],
    "note": "La zone d'accueil de la plage est exclue de la réserve par le décret. Périmètre contrôlé sur la couche IGN des réserves naturelles."
@@ -41,7 +42,7 @@
    "regles": [
     {
      "statut": "interdit",
-     "source": "https://aida.ineris.fr/node/34576/printable/pdf"
+     "source": "https://aida.ineris.fr/reglementation/decret-ndeg-98-802-030998-portant-creation-reserve-naturelle-saint-martin-guadeloupe"
     }
    ],
    "note": "Périmètre contrôlé sur la couche IGN des réserves naturelles."
@@ -55,7 +56,7 @@
    "regles": [
     {
      "statut": "interdit",
-     "source": "https://aida.ineris.fr/node/34576/printable/pdf"
+     "source": "https://aida.ineris.fr/reglementation/decret-ndeg-98-802-030998-portant-creation-reserve-naturelle-saint-martin-guadeloupe"
     }
    ],
    "note": "La zone d'accueil de la plage est exclue de la réserve par le décret. Périmètre contrôlé sur la couche IGN des réserves naturelles."
@@ -69,7 +70,7 @@
    "regles": [
     {
      "statut": "interdit",
-     "source": "https://aida.ineris.fr/node/34576/printable/pdf"
+     "source": "https://aida.ineris.fr/reglementation/decret-ndeg-98-802-030998-portant-creation-reserve-naturelle-saint-martin-guadeloupe"
     }
    ],
    "note": "Périmètre contrôlé sur la couche IGN des réserves naturelles."
@@ -84,7 +85,7 @@
    "regles": [
     {
      "statut": "interdit",
-     "source": "https://aida.ineris.fr/node/34576/printable/pdf"
+     "source": "https://aida.ineris.fr/reglementation/decret-ndeg-98-802-030998-portant-creation-reserve-naturelle-saint-martin-guadeloupe"
     }
    ],
    "note": "Périmètre contrôlé sur la couche IGN des réserves naturelles."
@@ -97,20 +98,20 @@
    "regles": [
     {
      "statut": "interdit",
-     "source": "https://aida.ineris.fr/node/34576/printable/pdf"
+     "source": "https://aida.ineris.fr/reglementation/decret-ndeg-98-802-030998-portant-creation-reserve-naturelle-saint-martin-guadeloupe"
     }
    ],
    "note": "Périmètre contrôlé sur la couche IGN des réserves naturelles. Position sur l'îlet vérifiée dans OpenStreetMap."
   },
   {
-   "nom": "Bell Point : partie de Bell Beach située dans la réserve",
+   "nom": "Bell Point : Bell Beach (réserve naturelle)",
    "plages": [
     "w246514384"
    ],
    "regles": [
     {
      "statut": "interdit",
-     "source": "https://aida.ineris.fr/node/34576/printable/pdf"
+     "source": "https://aida.ineris.fr/reglementation/decret-ndeg-98-802-030998-portant-creation-reserve-naturelle-saint-martin-guadeloupe"
     }
    ],
    "note": "Périmètre contrôlé sur la couche IGN des réserves naturelles. Toute la longueur de la plage : parcelles AT 13 et AT 14 citées par le décret, situées au cadastre (IGN)."
@@ -124,7 +125,7 @@
    "regles": [
     {
      "statut": "interdit",
-     "source": "https://aida.ineris.fr/node/34576/printable/pdf"
+     "source": "https://aida.ineris.fr/reglementation/decret-ndeg-98-802-030998-portant-creation-reserve-naturelle-saint-martin-guadeloupe"
     }
    ],
    "note": "Périmètre contrôlé sur la couche IGN des réserves naturelles.",
@@ -144,7 +145,7 @@
  "sources": [
   {
    "type": "arrete",
-   "url": "https://aida.ineris.fr/node/34576/printable/pdf",
+   "url": "https://aida.ineris.fr/reglementation/decret-ndeg-98-802-030998-portant-creation-reserve-naturelle-saint-martin-guadeloupe",
    "titre": "Décret n° 98-802 du 3 septembre 1998 portant création de la réserve naturelle de Saint-Martin, art. 1 et 5",
    "date": "1998-09-03",
    "extrait": "Il est interdit d'introduire à l'intérieur de la réserve des animaux, sauf autorisation préfectorale."
@@ -170,5 +171,5 @@
    "extrait": "Interdits toute l'année : « l'élevage, le pâturage, et la divagation des animaux domestiques »."
   }
  ],
- "note": "Aucune règle de la Collectivité visant les chiens sur les plages trouvée : les autres plages restent sans statut. Baie Rouge, Baie aux Prunes et Baie Longue : l'arrêté préfectoral n° 2022/013 (biotope des tortues marines, art. 4, lu) y interdit toute l'année la divagation des animaux domestiques. Un chien ne doit donc pas y être laissé sans surveillance ; le texte ne dit rien du chien tenu en laisse ou accompagné, d'où l'absence de statut (https://www.tortues-marines-antilles.org/_files/ugd/891b35_b2bc225ddae0454bbc220c6fbda94d58.pdf). L'arrêté préfectoral n° 2020-142 (usages dans la réserve, lu par OCR) ne mentionne pas les chiens. Texte de l'arrêté 033-2014 non consulté. Seconde lecture : plages de la réserve rattachées d'après la carte IGN de son périmètre. Recherche du site de la mairie (24/12/2026) : site officiel com-saint-martin.fr : page sur la réglementation des animaux lue, rien sur les plages ; lecture automatique du reste partielle."
+ "note": "Aucune règle de la Collectivité visant les chiens sur les plages trouvée : les autres plages restent sans statut. Baie Rouge, Baie aux Prunes et Baie Longue : l'arrêté préfectoral n° 2022/013 (biotope des tortues marines, art. 4, lu le 24/12/2026, non relu depuis) y interdit toute l'année la divagation des animaux domestiques. Un chien ne doit donc pas y être laissé sans surveillance ; le texte ne dit rien du chien tenu en laisse ou accompagné, d'où l'absence de statut (https://www.tortues-marines-antilles.org/_files/ugd/891b35_b2bc225ddae0454bbc220c6fbda94d58.pdf). L'arrêté préfectoral n° 2020-142 (usages dans la réserve, lu par OCR) ne mentionne pas les chiens. Texte de l'arrêté 033-2014 non consulté. Seconde lecture : plages de la réserve rattachées d'après la carte IGN de son périmètre. Recherche du site de la mairie (24/12/2026) : site officiel com-saint-martin.fr : page sur la réglementation des animaux lue, rien sur les plages ; lecture automatique du reste partielle. Seconde lecture du 25/12/2026 : décret relu (art. 1 et 5) et comparé à la carte IGN et au cadastre ; la petite plage ouest de Caye Verte reste sans statut, car son tracé est hors de la couche IGN et à cheval sur le bord de la parcelle AW 24. Le communiqué de 2021 n'a pas été relu ; aucune règle ne s'appuie sur lui."
 }

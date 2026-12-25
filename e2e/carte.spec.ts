@@ -22,6 +22,10 @@ const REGLES: Referentiel = {
     },
   },
 }
+const commerce = (nom: string, m: number) => ({ nom, osm: 'node/1', m })
+const top = (id: string) => ({ id, boulangerie: commerce('Au Bon Pain', 140), glacier: commerce('Le Cornet', 90) }) // prettier-ignore
+/** Marinella, puis une plage inconnue, qui ne doit pas compter. */
+const TOP = { plages: [top('w183134275'), top('absente')] }
 const TUILE = Buffer.from(
   'iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg==',
   'base64',
@@ -34,6 +38,7 @@ const test = base.extend<{ zooms: number[] }>({
       const zooms: number[] = []
       await page.clock.install({ time: new Date('2026-07-15T14:00:00+02:00') })
       await page.route('**/data/regles.json', (r) => r.fulfill({ json: REGLES }))
+      await page.route('**/data/top.json', (r) => r.fulfill({ json: TOP }))
       await page.route('https://data.geopf.fr/**', (r) => {
         zooms.push(Number(new URL(r.request().url()).searchParams.get('TILEMATRIX')))
         return r.fulfill({ body: TUILE, contentType: 'image/png' })
@@ -318,4 +323,19 @@ test('l’adresse de la page mène à la plage ouverte', async ({ page, browser,
   await expect(ami.getByRole('heading', { level: 2 })).toHaveText(/marinella/i)
   await page.getByRole('button', { name: 'Fermer la fiche' }).click()
   await expect(page).not.toHaveURL(/#/)
+})
+
+test('le classement de l’été mène à la fiche, puis on y revient', async ({ page }) => {
+  await page.getByRole('button', { name: /^Top 1 de l’été/ }).click()
+  await expect(page.getByRole('heading', { name: 'Top 1 de l’été' })).toBeVisible()
+  const ligne = page.getByRole('complementary').getByRole('button', { name: /Marinella/ })
+  await expect(ligne).toContainText('Avant 10 h et après 19 h')
+  await expect(ligne).toContainText('Boulangerie à 140 m, glacier à 90 m')
+  await ligne.click()
+  await expect(page.getByRole('status')).toHaveText(/Interdit/)
+  await expect(page.getByRole('link', { name: 'Au Bon Pain' })).toHaveAttribute('href', 'https://www.openstreetmap.org/node/1') // prettier-ignore
+  await page.getByRole('button', { name: 'Fermer la fiche' }).click()
+  await expect(ligne).toBeVisible()
+  await page.getByRole('button', { name: 'Retour aux plages' }).click()
+  await expect(page.getByRole('heading', { name: 'Plages à l’écran' })).toBeVisible()
 })

@@ -26,13 +26,32 @@
           "statut": "interdit",
           "du": "06-01",
           "au": "09-30",
-          "source": "https://www.mairie-lancieux.fr/fichiers/arrete-municipal-chiens-sur-plages-lanciieux-1-.pdf"
+          "source": "https://www.mairie-lancieux.fr/cadre-de-vie-c128.html"
         },
         {
           "statut": "autorise",
           "source": "https://www.tourismebretagne.com/offres/plage-de-saint-sieu-lancieux-fr-2014723/"
         }
       ]
+    },
+    {
+      "nom": "Plage des Briantais",
+      "plages": ["w126278586"],
+      "regles": [
+        {
+          "statut": "interdit",
+          "du": "06-01",
+          "au": "09-30",
+          "de": "10:00",
+          "a": "18:00",
+          "source": "https://www.mairie-lancieux.fr/cadre-de-vie-c128.html"
+        },
+        {
+          "statut": "autorise",
+          "source": "https://www.dinardemeraudetourisme.com/experiences/en-amoureux/plages-autorisees-aux-chiens-sur-la-cote-demeraude/"
+        }
+      ],
+      "note": "Sources en désaccord : la mairie admet les chiens avant 10 h et après 18 h sur toutes les plages sauf Saint-Sieu, mais l'office de tourisme dit les Briantais non autorisés aux animaux en été. À vérifier sur le panneau avant d'y aller."
     },
     {
       "nom": "Plage de la Roche Morin",
@@ -58,16 +77,10 @@
   ],
   "sources": [
     {
-      "type": "arrete",
-      "url": "https://www.mairie-lancieux.fr/fichiers/arrete-municipal-chiens-sur-plages-lanciieux-1-.pdf",
-      "titre": "Arrêté n° 2026/017, chiens sur les plages (affiche)",
-      "date": "2026",
-      "extrait": "Saint-Sieu interdit 1/06-30/09 ; autres plages avant 10h et après 18h, hors Roche Morin et Rieul sud."
-    },
-    {
       "type": "mairie",
       "url": "https://www.mairie-lancieux.fr/cadre-de-vie-c128.html",
-      "titre": "Mairie de Lancieux, cadre de vie"
+      "titre": "Mairie de Lancieux, cadre de vie (arrêté n° 2026/017)",
+      "extrait": "Saint-Sieu interdite 1/06-30/09 ; autres plages avant 10 h et après 18 h, hors Roche Morin et Rieul sud."
     },
     {
       "type": "office-tourisme",
@@ -94,5 +107,5 @@
       "extrait": "Animaux autorisés du 1er octobre au 31 mai"
     }
   ],
-  "note": "L'affiche de l'arrêté ne date pas la restriction « avant 10 h et après 18 h » ; Dinard Émeraude Tourisme la situe du 1er juin au 30 septembre (Islet, Cerisaie, Buglais, Rocher). Il dit la plage des Briantais non autorisée en été, alors que l'arrêté l'admet avant 10 h et après 18 h comme les autres. Roche Morin et partie sud du Rieul : admis toute l'année, en laisse selon l'office. Ramassage obligatoire."
+  "note": "L'arrêté 2026/017 n'a pas pu être relu (le site de la mairie ferme ses fichiers aux robots) : les règles viennent de la page de la mairie et des offices de tourisme. La mairie ne date pas la règle « avant 10 h et après 18 h » ; Dinard Émeraude Tourisme la situe du 1er juin au 30 septembre pour l'Islet, la Cerisaie, la Buglais et le Rocher, et dit l'accès sans restriction d'horaires le reste de l'année. Sintelette, Caducet, Corps de Garde et le nord du Rieul ne sont nommés nulle part : ils suivent la règle des « autres plages ». Fin de la saison libre : 30 mai ou 31 mai selon les pages. Roche Morin et partie sud du Rieul : admis toute l'année, en laisse selon l'office. Ramassage obligatoire."
 }

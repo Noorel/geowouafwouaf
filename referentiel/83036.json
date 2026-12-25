@@ -2,7 +2,7 @@
  "insee": "83036",
  "nom": "Cavalaire-sur-Mer",
  "fiabilite": "indicatif",
- "verifieLe": "2026-12-24",
+ "verifieLe": "2026-12-25",
  "regles": [
   {
    "statut": "laisse",
@@ -15,7 +15,21 @@
    "source": "https://www.cavalairesurmer.fr/wp-content/uploads/2026/06/Guide-Nautique-2026-2027.pdf"
   }
  ],
- "zones": [],
+ "zones": [
+  {
+   "nom": "Calanque de la Cron",
+   "plages": [
+    "w968196097"
+   ],
+   "regles": [
+    {
+     "statut": "interdit",
+     "source": "https://www.cavalairesurmer.fr/en/the-ingredients-for-happiness/waves-of-relaxation/the-beaches/"
+    }
+   ],
+   "note": "Accès interdit à tout le monde pour raison de sécurité, selon l'office de tourisme, sans date de fin. L'arrêté lui-même n'a pas été trouvé."
+  }
+ ],
  "sources": [
   {
    "type": "office-tourisme",
@@ -36,6 +50,12 @@
    "url": "https://www.cavalairesurmer.fr/les-ingredients-du-bonheur/vagues-de-detente/les-plages/",
    "titre": "Les plages (Office de tourisme de Cavalaire)",
    "extrait": "Interdits même en laisse : avril-octobre de 6 h à 22 h, novembre-mars de 10 h à 17 h."
+  },
+  {
+   "type": "office-tourisme",
+   "url": "https://www.cavalairesurmer.fr/en/the-ingredients-for-happiness/waves-of-relaxation/the-beaches/",
+   "titre": "Office de tourisme de Cavalaire, The beaches",
+   "extrait": "an order has been issued prohibiting access to the Calanque de la Cron"
   }
  ],
  "note": "Horaires à vérifier sur place : l'office de tourisme en publie deux. Ses documents de 2026 disent interdit de 6 h à 21 h toute l'année, règle retenue ici. Sa page « Les plages », sans date, dit 6 h-22 h d'avril à octobre et 10 h-17 h de novembre à mars. Arrêté non lu."

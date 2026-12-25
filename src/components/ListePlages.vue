@@ -13,6 +13,10 @@ export interface Entree {
   statut: Resultat
   libelle: string
   bilan?: Bilan
+  /** Classement de l'été : heures d'ouverture au chien et commerces, à la place du statut. */
+  ete?: string
+  commerces?: string
+  doute?: string
   /** Vrai si la règle ne vient pas d'un texte officiel. */
   aConfirmer: boolean
   plages: Feature[]
@@ -26,7 +30,7 @@ const visibles = ref(LOT)
 
 <template>
   <ol>
-    <li v-for="e in entrees.slice(0, visibles)" :key="e.cle">
+    <li v-for="(e, i) in entrees.slice(0, visibles)" :key="e.cle">
       <button
         type="button"
         @click="emit('choisir', e.plages)"
@@ -35,14 +39,20 @@ const visibles = ref(LOT)
         @focus="emit('survoler', e.plages)"
         @blur="emit('survoler', [])"
       >
-        <span class="nom">{{ e.nom }}</span>
+        <span class="nom">{{ e.ete ? `${i + 1}. ` : '' }}{{ e.nom }}</span>
         <span v-if="e.bilan" class="discret detail">
           {{ e.detail }}{{ e.aConfirmer ? ', à confirmer' : '' }}
         </span>
-        <span class="statut" :style="{ '--teinte': STATUTS[e.statut].couleur }">
+        <template v-if="e.ete">
+          <span class="discret detail">{{ e.detail }}</span>
+          <span class="detail ete">{{ e.ete }}</span>
+          <span class="discret detail">{{ e.commerces }}</span>
+          <span v-if="e.doute" class="detail ete">{{ e.doute }}</span>
+        </template>
+        <span v-if="!e.ete" class="statut" :style="{ '--teinte': STATUTS[e.statut].couleur }">
           {{ e.libelle }}
         </span>
-        <span v-if="!e.bilan" class="discret">
+        <span v-if="!e.bilan && !e.ete" class="discret">
           {{ e.detail }}{{ e.aConfirmer ? ', à confirmer' : '' }}
         </span>
         <template v-if="e.bilan">
@@ -96,6 +106,9 @@ li button:focus-visible {
 .nom,
 .detail {
   flex: 1 0 100%;
+}
+.ete {
+  font-size: 0.875rem;
 }
 .nom {
   font-weight: 650;

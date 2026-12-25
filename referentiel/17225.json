@@ -3,11 +3,18 @@
   "nom": "Les Mathes",
   "fiabilite": "verifie",
   "verifieLe": "2026-12-24",
+  "reluLe": "2026-12-25",
   "regles": [],
   "zones": [
     {
       "nom": "De la limite de Saint-Palais-sur-Mer au chemin des Corsaires",
-      "plages": ["r3188493", "FRI3217225M017136", "w237026815"],
+      "plages": [
+        "r3188493",
+        "FRI3217225M017136",
+        "w237026815",
+        "r2953279-17225",
+        "w692593386-17225"
+      ],
       "regles": [
         {
           "statut": "interdit",
@@ -48,7 +55,19 @@
           "source": "https://mairie-lesmatheslapalmyre.com/wp-content/uploads/2026/06/reg-2026-143_001-plages-et-abords.pdf"
         }
       ],
-      "note": "Du débouché du chemin des Corsaires au bout sud-est de la plage : tout le tracé est côté interdit."
+      "note": "Le tracé de la carte va du débouché du chemin des Corsaires vers le sud-est : il est tout entier du côté interdit. L'office de tourisme appelle aussi Bonne Anse la rive à l'ouest du chemin, jusqu'au phare de la Coubre, où les chiens sont admis en laisse."
+    },
+    {
+      "nom": "Flèche de sable de la Coubre, du côté de La Tremblade",
+      "plages": ["w222718095-17225"],
+      "partielle": true,
+      "regles": [
+        {
+          "statut": "laisse",
+          "source": "https://mairie-lesmatheslapalmyre.com/wp-content/uploads/2026/06/reg-2026-143_001-plages-et-abords.pdf"
+        }
+      ],
+      "note": "Le plan annexé met la flèche de sable du côté autorisé. Le tracé de la carte, grossier, déborde à l'est jusqu'à La Palmyre, où les chiens sont interdits en saison."
     }
   ],
   "sources": [
@@ -69,10 +88,11 @@
     {
       "type": "mairie",
       "url": "https://mairie-lesmatheslapalmyre.com/cadre-de-vie/reglementation-2/chiens/",
-      "titre": "Mairie des Mathes, réglementation chiens"
+      "titre": "Mairie des Mathes, réglementation chiens",
+      "extrait": "Mêmes règles ; la page cite encore l'arrêté de 2024, abrogé."
     }
   ],
-  "note": "Rattachement des plages fait d'après leur position par rapport au chemin des Corsaires (plan annexé et géocodage IGN). La plage de Bonne Anse de la carte est à cheval sur les deux secteurs. Chiens de catégories 1 et 2 muselés.",
+  "note": "Rattachement des plages fait d'après leur position par rapport au chemin des Corsaires (plan annexé et tracé IGN du chemin). Chiens de catégories 1 et 2 muselés. Du 1er octobre au 31 mars, l'arrêté ne dit rien du secteur entre Saint-Palais et le chemin des Corsaires. Seconde lecture : la fin de plage en limite de Saint-Palais et la flèche de la Coubre ont été rattachées.",
   "plans": [
     {
       "titre": "Plan des secteurs pour chiens (2026)",
