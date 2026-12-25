@@ -7,11 +7,7 @@
   "zones": [
     {
       "nom": "De la limite de Saint-Palais-sur-Mer au chemin des Corsaires",
-      "plages": [
-        "r3188493",
-        "FRI3217225M017136",
-        "w237026815"
-      ],
+      "plages": ["r3188493", "FRI3217225M017136", "w237026815"],
       "regles": [
         {
           "statut": "interdit",
@@ -28,11 +24,7 @@
     },
     {
       "nom": "Du chemin des Corsaires à la limite de La Tremblade (baie de Bonne Anse, phare de la Coubre)",
-      "plages": [
-        "w1009902031",
-        "w1009902032",
-        "n9667753936"
-      ],
+      "plages": ["w1009902031", "w1009902032", "n9667753936"],
       "regles": [
         {
           "statut": "laisse",
@@ -42,9 +34,7 @@
     },
     {
       "nom": "Plage de Bonne Anse, près du chemin des Corsaires : secteur interdit en saison selon le plan",
-      "plages": [
-        "r2953870"
-      ],
+      "plages": ["r2953870"],
       "regles": [
         {
           "statut": "interdit",
@@ -58,18 +48,7 @@
           "source": "https://mairie-lesmatheslapalmyre.com/wp-content/uploads/2026/06/reg-2026-143_001-plages-et-abords.pdf"
         }
       ],
-      "partielle": true,
-      "entre": [
-        [
-          -1.19085,
-          45.68846
-        ],
-        [
-          -1.18681,
-          45.68536
-        ]
-      ],
-      "repere": "Du débouché du chemin des Corsaires au bout sud-est de la plage : tout le tracé est côté interdit"
+      "note": "Du débouché du chemin des Corsaires au bout sud-est de la plage : tout le tracé est côté interdit."
     }
   ],
   "sources": [
@@ -94,5 +73,10 @@
     }
   ],
   "note": "Rattachement des plages fait d'après leur position par rapport au chemin des Corsaires (plan annexé et géocodage IGN). La plage de Bonne Anse de la carte est à cheval sur les deux secteurs. Chiens de catégories 1 et 2 muselés.",
-  "reluLe": "2026-12-24"
+  "plans": [
+    {
+      "titre": "Plan des secteurs pour chiens (2026)",
+      "url": "https://mairie-lesmatheslapalmyre.com/wp-content/uploads/2026/06/Plan-annexe-n%C2%B02-chiens_REG_2026_143.pdf"
+    }
+  ]
 }

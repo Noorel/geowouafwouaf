@@ -19,7 +19,9 @@ function ouvert(robots: string, url: string, qui: RegExp): boolean {
   let agents: string[] = []
   let entete = false
   let retenue = { longueur: -1, ok: true }
-  for (const ligne of robots.split('\n')) {
+  // Certains sites écrivent tout sur une ligne : « User-agent: * Disallow: / ».
+  const lignes = robots.replace(/^(user-agent:.*?)\s+(?=(dis)?allow:)/gim, '$1\n').split('\n')
+  for (const ligne of lignes) {
     const [, cle = '', valeur = ''] = /^\s*([\w-]+)\s*:\s*([^#]*?)\s*(#.*)?$/.exec(ligne) ?? []
     const nom = cle.toLowerCase()
     if (nom === 'user-agent') {

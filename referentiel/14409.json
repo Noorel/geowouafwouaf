@@ -13,9 +13,7 @@
   "zones": [
     {
       "nom": "Entre l'extrémité ouest de la zone de baignade du poste n°3 (dunes) et l'extrémité est de celle du poste n°2 (camping)",
-      "plages": [
-        "FRD1114409M014100"
-      ],
+      "plages": ["FRD1114409M014100"],
       "partielle": true,
       "regles": [
         {
@@ -32,14 +30,8 @@
         }
       ],
       "entre": [
-        [
-          -0.2133,
-          49.28716
-        ],
-        [
-          -0.19274,
-          49.28642
-        ]
+        [-0.2133, 49.28716],
+        [-0.19274, 49.28642]
       ],
       "repere": "D'environ 75 m à l'ouest du poste des Dunes (n° 3) au mât à l'est du poste du Camping (n° 2) ; à 30 m près"
     }
@@ -56,6 +48,12 @@
       "type": "mairie",
       "url": "https://merville-franceville.fr/plage/",
       "titre": "Page « Plage » de la mairie (Les chiens et notre plage)"
+    }
+  ],
+  "plans": [
+    {
+      "titre": "Plan de la réglementation de la plage, juillet-août",
+      "url": "https://merville-franceville.fr/wp-content/uploads/2023/06/Plan-Reglementation-Plage-MFP-Juillet-Aout.pdf"
     }
   ]
 }

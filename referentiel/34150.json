@@ -8,9 +8,7 @@
   "zones": [
     {
       "nom": "Plage du Littoral : 50 m de chaque côté du chemin d'accès principal",
-      "plages": [
-        "w25661666"
-      ],
+      "plages": ["w25661666"],
       "regles": [
         {
           "statut": "laisse",
@@ -26,22 +24,14 @@
       ],
       "partielle": true,
       "entre": [
-        [
-          3.542361,
-          43.305192
-        ],
-        [
-          3.543083,
-          43.305922
-        ]
+        [3.542361, 43.305192],
+        [3.543083, 43.305922]
       ],
       "repere": "50 m de chaque côté du débouché du chemin du Littoral, près du poste de secours Littoral (mairie, OpenStreetMap)"
     },
     {
       "nom": "Plage du Pous : bande de 50 m côté est depuis le chemin du Pous",
-      "plages": [
-        "w81639396"
-      ],
+      "plages": ["w81639396"],
       "regles": [
         {
           "statut": "laisse",
@@ -57,22 +47,14 @@
       ],
       "partielle": true,
       "entre": [
-        [
-          3.548999,
-          43.311326
-        ],
-        [
-          3.549376,
-          43.311682
-        ]
+        [3.548999, 43.311326],
+        [3.549376, 43.311682]
       ],
       "repere": "Du débouché du chemin du Pous sur la plage à 50 m plus à l'est (mairie, OpenStreetMap)"
     },
     {
       "nom": "Plage de Robinson : 50 m à partir de la mise à l'eau",
-      "plages": [
-        "n5780241012"
-      ],
+      "plages": ["n5780241012"],
       "regles": [
         {
           "statut": "laisse",
@@ -106,16 +88,11 @@
       ],
       "partielle": true,
       "entre": [
-        [
-          3.566001,
-          43.326386
-        ],
-        [
-          3.564682,
-          43.325439
-        ]
+        [3.566001, 43.326386],
+        [3.564682, 43.325439]
       ],
-      "repere": "De la limite communale avec Sète à 150 m vers Marseillan-Plage, accès 79 et 80 (mairie, IGN, OpenStreetMap)"
+      "repere": "De la limite communale avec Sète à 150 m vers Marseillan-Plage, accès 79 et 80 (mairie, IGN, OpenStreetMap)",
+      "acces": ["79", "80"]
     }
   ],
   "sources": [
@@ -127,5 +104,21 @@
       "date": "2026-06-12"
     }
   ],
-  "note": "La page de la mairie n'écrit pas que les chiens sont interdits ailleurs en juillet-août, même si elle le laisse entendre : la règle générale déduite a été retirée. Rien n'est dit hors saison. La page « Plages » de la mairie situe la zone du Littoral de part et d'autre du « chemin du Pous » ; l'actualité parle du chemin d'accès principal. Arrêté non trouvé."
+  "note": "La page de la mairie n'écrit pas que les chiens sont interdits ailleurs en juillet-août, même si elle le laisse entendre : la règle générale déduite a été retirée. Rien n'est dit hors saison. La page « Plages » de la mairie situe la zone du Littoral de part et d'autre du « chemin du Pous » ; l'actualité parle du chemin d'accès principal. Arrêté non trouvé.",
+  "acces": [
+    {
+      "nom": "79",
+      "point": [3.56517, 43.32653]
+    },
+    {
+      "nom": "80",
+      "point": [3.56432, 43.32619]
+    }
+  ],
+  "accesDe": [
+    {
+      "titre": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/copyright"
+    }
+  ]
 }

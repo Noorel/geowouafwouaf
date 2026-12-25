@@ -107,25 +107,13 @@
    "plages": [
     "w246514384"
    ],
-   "partielle": true,
    "regles": [
     {
      "statut": "interdit",
      "source": "https://aida.ineris.fr/node/34576/printable/pdf"
     }
    ],
-   "note": "Périmètre contrôlé sur la couche IGN des réserves naturelles.",
-   "entre": [
-    [
-     -63.04664,
-     18.11638
-    ],
-    [
-     -63.04552,
-     18.11608
-    ]
-   ],
-   "repere": "Toute la longueur de la plage : parcelles AT 13 et AT 14 citées par le décret, situées au cadastre (IGN)"
+   "note": "Périmètre contrôlé sur la couche IGN des réserves naturelles. Toute la longueur de la plage : parcelles AT 13 et AT 14 citées par le décret, situées au cadastre (IGN)."
   },
   {
    "nom": "Coconut Grove : partie de la plage au sud du Galion située dans la réserve",
@@ -182,6 +170,5 @@
    "extrait": "Interdits toute l'année : « l'élevage, le pâturage, et la divagation des animaux domestiques »."
   }
  ],
- "note": "Aucune règle de la Collectivité visant les chiens sur les plages trouvée : les autres plages restent sans statut. Baie Rouge, Baie aux Prunes et Baie Longue : l'arrêté préfectoral n° 2022/013 (biotope des tortues marines, art. 4, lu) y interdit toute l'année la divagation des animaux domestiques. Un chien ne doit donc pas y être laissé sans surveillance ; le texte ne dit rien du chien tenu en laisse ou accompagné, d'où l'absence de statut (https://www.tortues-marines-antilles.org/_files/ugd/891b35_b2bc225ddae0454bbc220c6fbda94d58.pdf). L'arrêté préfectoral n° 2020-142 (usages dans la réserve, lu par OCR) ne mentionne pas les chiens. Texte de l'arrêté 033-2014 non consulté. Seconde lecture : plages de la réserve rattachées d'après la carte IGN de son périmètre. Recherche du site de la mairie (24/12/2026) : site officiel com-saint-martin.fr : page sur la réglementation des animaux lue, rien sur les plages ; lecture automatique du reste partielle.",
- "reluLe": "2026-12-24"
+ "note": "Aucune règle de la Collectivité visant les chiens sur les plages trouvée : les autres plages restent sans statut. Baie Rouge, Baie aux Prunes et Baie Longue : l'arrêté préfectoral n° 2022/013 (biotope des tortues marines, art. 4, lu) y interdit toute l'année la divagation des animaux domestiques. Un chien ne doit donc pas y être laissé sans surveillance ; le texte ne dit rien du chien tenu en laisse ou accompagné, d'où l'absence de statut (https://www.tortues-marines-antilles.org/_files/ugd/891b35_b2bc225ddae0454bbc220c6fbda94d58.pdf). L'arrêté préfectoral n° 2020-142 (usages dans la réserve, lu par OCR) ne mentionne pas les chiens. Texte de l'arrêté 033-2014 non consulté. Seconde lecture : plages de la réserve rattachées d'après la carte IGN de son périmètre. Recherche du site de la mairie (24/12/2026) : site officiel com-saint-martin.fr : page sur la réglementation des animaux lue, rien sur les plages ; lecture automatique du reste partielle."
 }

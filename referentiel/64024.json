@@ -2,8 +2,7 @@
   "insee": "64024",
   "nom": "Anglet",
   "fiabilite": "verifie",
-  "verifieLe": "2026-12-24",
-  "reluLe": "2026-12-24",
+  "verifieLe": "2026-12-25",
   "regles": [
     {
       "statut": "interdit",
@@ -27,9 +26,7 @@
   "zones": [
     {
       "nom": "N°5 Marinella",
-      "plages": [
-        "w183134275"
-      ],
+      "plages": ["w183134275"],
       "regles": [
         {
           "statut": "interdit",
@@ -52,9 +49,7 @@
     },
     {
       "nom": "N°7 Petite Chambre d'Amour",
-      "plages": [
-        "w23635506"
-      ],
+      "plages": ["w23635506"],
       "regles": [
         {
           "statut": "interdit",
@@ -84,9 +79,7 @@
     },
     {
       "nom": "N°6 Sables d'Or",
-      "plages": [
-        "w183134272"
-      ],
+      "plages": ["w183134272"],
       "regles": [
         {
           "statut": "interdit",
@@ -116,9 +109,7 @@
     },
     {
       "nom": "N°3 Madrague",
-      "plages": [
-        "w741058698"
-      ],
+      "plages": ["w741058698"],
       "regles": [
         {
           "statut": "interdit",
@@ -148,9 +139,7 @@
     },
     {
       "nom": "N°2 Cavaliers",
-      "plages": [
-        "w741058699"
-      ],
+      "plages": ["w741058699"],
       "regles": [
         {
           "statut": "interdit",
@@ -180,9 +169,7 @@
     },
     {
       "nom": "N°4 Corsaires",
-      "plages": [
-        "w741058701"
-      ],
+      "plages": ["w741058701"],
       "regles": [
         {
           "statut": "interdit",
@@ -212,9 +199,7 @@
     },
     {
       "nom": "N°8 Océan",
-      "plages": [
-        "w183134274"
-      ],
+      "plages": ["w183134274"],
       "regles": [
         {
           "statut": "interdit",
@@ -244,9 +229,7 @@
     },
     {
       "nom": "N°1 La Barre",
-      "plages": [
-        "w183134276"
-      ],
+      "plages": ["w183134276"],
       "regles": [
         {
           "statut": "interdit",
@@ -276,9 +259,7 @@
     },
     {
       "nom": "Secteur nord de la plage des Petits Cavaliers, à gauche de l'épi (zone chiens d'environ 200 m)",
-      "plages": [
-        "w741058699"
-      ],
+      "plages": ["w741058699"],
       "partielle": true,
       "regles": [
         {
@@ -293,13 +274,29 @@
           "statut": "laisse",
           "du": "06-13",
           "au": "09-13",
-          "source": "https://www.anglet-tourisme.com/wp-content/uploads/2026/06/reglementation-generale-du-littoral-et-police-bains-de-mer-2026-1530-abroge-n%C2%B02026_622.pdf"
+          "source": "https://www.anglet-tourisme.com/wp-content/uploads/2026/06/reglementation-generale-du-littoral-et-police-bains-de-mer-2026-1530-abroge-n%C2%B02026_622.pdf",
+          "condition": "Essai de la saison 2026 : reconduction à vérifier au printemps 2027"
+        },
+        {
+          "statut": "interdit",
+          "du": "05-01",
+          "au": "11-01",
+          "de": "10:00",
+          "a": "19:00",
+          "source": "https://a.anglet.fr/ca-se-passe-en-ville/enfin-une-plage-sur-laquelle-les-chiens-peuvent-se-baigner/"
+        },
+        {
+          "statut": "laisse",
+          "du": "05-01",
+          "au": "11-01",
+          "source": "https://a.anglet.fr/ca-se-passe-en-ville/enfin-une-plage-sur-laquelle-les-chiens-peuvent-se-baigner/",
+          "condition": "Essai de la saison 2026 : reconduction à vérifier au printemps 2027"
         },
         {
           "statut": "interdit",
           "du": "04-04",
-          "au": "11-01",
-          "condition": "hors des dates du poste de cette plage : l'arrêté ne vise que la période de surveillance, mais la FAQ de la Ville n'annonce l'accès libre que du 1er novembre au 1er avril",
+          "au": "04-30",
+          "condition": "avant le début de l'essai (1er mai) : l'arrêté ne vise que la période de surveillance, mais la FAQ de la Ville n'annonce l'accès libre que du 1er novembre au 1er avril",
           "source": "https://www.anglet-tourisme.com/wp-content/uploads/2026/06/reglementation-generale-du-littoral-et-police-bains-de-mer-2026-1530-abroge-n%C2%B02026_622.pdf"
         },
         {
@@ -314,16 +311,10 @@
           "source": "https://www.anglet-tourisme.com/wp-content/uploads/2026/06/reglementation-generale-du-littoral-et-police-bains-de-mer-2026-1530-abroge-n%C2%B02026_622.pdf"
         }
       ],
-      "note": "Zone délimitée par panneaux : chiens en laisse jusqu'à 10 h et après 19 h (art. 16). La communication de la Ville annonce une expérimentation du 1er mai au 1er novembre, chiens de catégorie 3 sans laisse, catégorie 2 en laisse et muselés, catégorie 1 interdits : l'arrêté prime.",
+      "note": "Zone délimitée par panneaux. L'arrêté admet les chiens en laisse avant 10 h et après 19 h pendant la surveillance, du 13 juin au 13 septembre pour les Cavaliers (art. 16) ; la Ville ouvre l'essai du 1er mai au 1er novembre, aux mêmes heures. Elle admet les chiens de catégorie 3 sans laisse : par prudence, la laisse de l'arrêté est retenue pour tout l'essai. Catégorie 2 en laisse et muselée, catégorie 1 interdite.",
       "entre": [
-        [
-          -1.52551,
-          43.5243
-        ],
-        [
-          -1.52601,
-          43.52253
-        ]
+        [-1.52551, 43.5243],
+        [-1.52601, 43.52253]
       ],
       "repere": "de l'épi au nord des Cavaliers à 200 m environ vers le sud ; des panneaux font foi sur place"
     }
@@ -355,7 +346,15 @@
       "titre": "Le calendrier de surveillance de la baignade",
       "date": "2026",
       "extrait": "Dates par plage ; Club, Petite Madrague et Dunes ne sont pas surveillées."
+    },
+    {
+      "type": "mairie",
+      "url": "https://a.anglet.fr/ca-se-passe-en-ville/enfin-une-plage-sur-laquelle-les-chiens-peuvent-se-baigner/",
+      "titre": "Ville d'Anglet : enfin une plage sur laquelle les chiens peuvent se baigner",
+      "date": "2026-07-03",
+      "extrait": "Espace chiens aux Cavaliers, du 1er mai au 1er novembre, de 19 h à 10 h."
     }
   ],
-  "note": "Dates de la saison 2026, à revoir au printemps 2027 ; elles sont confirmées par le calendrier de la Ville. L'interdiction est lue comme valable toute la journée pendant les dates de surveillance (sinon la zone ouverte avant 10 h et après 19 h serait sans objet). L'article 10 renvoie aux dates de chaque plage. Hors saison l'arrêté est muet : l'accès sans laisse du 1er novembre au 1er avril vient de la FAQ de la Ville, non datée (chiens de catégories 1 et 2 exclus). Plages du Club, de la Petite Madrague et des Dunes : non surveillées ; Petite Barre : non citée ; statut à confirmer sur place."
+  "note": "Dates de la saison 2026, à revoir au printemps 2027 ; elles sont confirmées par le calendrier de la Ville. L'interdiction est lue comme valable toute la journée pendant les dates de surveillance (sinon la zone ouverte avant 10 h et après 19 h serait sans objet). L'article 10 renvoie aux dates de chaque plage. Hors saison l'arrêté est muet : l'accès sans laisse du 1er novembre au 1er avril vient de la FAQ de la Ville, non datée (chiens de catégories 1 et 2 exclus). Plages du Club, de la Petite Madrague et des Dunes : non surveillées ; Petite Barre : non citée ; statut à confirmer sur place.",
+  "reluLe": "2026-12-25"
 }

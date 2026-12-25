@@ -13,9 +13,7 @@
   "zones": [
     {
       "nom": "Plage le long de la digue (toute sa longueur)",
-      "plages": [
-        "r10626833"
-      ],
+      "plages": ["r10626833"],
       "partielle": true,
       "regles": [
         {
@@ -33,14 +31,8 @@
         }
       ],
       "entre": [
-        [
-          2.50661,
-          51.07758
-        ],
-        [
-          2.5246,
-          51.08297
-        ]
+        [2.50661, 51.07758],
+        [2.5246, 51.08297]
       ],
       "repere": "D'un bout à l'autre du mur de la digue de mer (IGN)"
     }
@@ -61,5 +53,11 @@
       "extrait": "Interdiction 1/04-30/09, 9h-20h, mercredis, week-ends, vacances ; extrémités autorisées en laisse."
     }
   ],
-  "note": "La carte de l'office de tourisme (2022) arrête la période au 30/09 : le bulletin municipal, plus récent, est retenu. Dune Marchand interdite aux animaux, dune du Perroquet en laisse."
+  "note": "La carte de l'office de tourisme (2022) arrête la période au 30/09 : le bulletin municipal, plus récent, est retenu. Dune Marchand interdite aux animaux, dune du Perroquet en laisse.",
+  "plans": [
+    {
+      "titre": "Carte des plages accessibles aux chiens",
+      "url": "https://www.dunkerque-tourisme.fr/app/uploads/dunkerque/2022/11/SPIRIT_OF_DUNKERQUE_CARTE_LITTORAL_CHIENS.pdf"
+    }
+  ]
 }

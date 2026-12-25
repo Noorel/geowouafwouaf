@@ -93,13 +93,13 @@ test('la fiche dit la nature du sol et sa source, la légende explique les motif
 })
 
 test('une plage en partie interdite dit où, et trace la portion située', async ({ page }) => {
-  const portion = { nom: 'Zone de baignade', partielle: true, plages: ['ID'], repere: 'poste de secours', entre: [[0, 0], [1, 1]], regles: [{ statut: 'interdit' }] } // prettier-ignore
+  const portion = { nom: 'Zone de baignade', partielle: true, plages: ['ID'], repere: 'poste de secours', entre: [[0, 0], [1, 1]], acces: ['66'], regles: [{ statut: 'interdit' }] } // prettier-ignore
   await page.route('**/data/regles.json', async (r) => {
     const plages = await (await page.request.get('/data/plages.json')).json()
     const f = plages.features.find((f: { properties: { insee: string; nom: string | null } }) => f.properties.insee === '64024' && /marinella/i.test(f.properties.nom ?? '')) // prettier-ignore
     const anneau = f.geometry.coordinates.flat(f.geometry.type === 'Polygon' ? 1 : 2)
     const zone = { ...portion, plages: [f.properties.id], entre: [anneau[0], anneau[anneau.length >> 1]] } // prettier-ignore
-    const anglet = { ...REGLES.communes['64024'], regles: [{ statut: 'laisse' }], zones: [zone] }
+    const anglet = { ...REGLES.communes['64024'], regles: [{ statut: 'laisse' }], zones: [zone], acces: [{ nom: '66', point: anneau[0] }], accesDe: [{ titre: 'Plan de la ville', url: 'https://mairie.example/plan' }] } // prettier-ignore
     await r.fulfill({ json: { departements: {}, communes: { '64024': anglet } } })
   })
   await page.reload()
@@ -109,6 +109,13 @@ test('une plage en partie interdite dit où, et trace la portion située', async
   await expect(lieux).toContainText(/Interdit\s*Zone de baignade/)
   await expect(lieux).toContainText('d’après : poste de secours')
   await expect(lieux).toContainText(/Tenu en laisse\s*Reste de la plage/)
+  await expect(page.getByText(/Accès 66 : à repérer sur la carte/)).toBeVisible()
+  await expect(page.getByRole('link', { name: 'Plan de la ville' })).toBeVisible()
+
+  // Une plage passe le filtre par une seule de ses portions.
+  await legende(page)
+  await page.getByRole('button', { name: 'Interdit', exact: true }).click()
+  await expect(page.getByText(/^1 plages? sur/)).toBeVisible()
 })
 
 test('changer l’heure puis le jour change le statut', async ({ page, isMobile }) => {

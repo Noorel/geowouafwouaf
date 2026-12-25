@@ -3,7 +3,6 @@
   "nom": "Frontignan",
   "fiabilite": "verifie",
   "verifieLe": "2026-12-24",
-  "reluLe": "2026-12-24",
   "regles": [
     {
       "statut": "interdit",
@@ -18,27 +17,42 @@
   ],
   "zones": [
     {
-      "nom": "Plage des Aresquiers, accès 34 à 40 (du parking Saint-Eugène vers Vic-la-Gardiole)",
-      "plages": [
-        "w389802478",
-        "w1415828865",
-        "w1416452809"
-      ],
+      "nom": "Plage des Aresquiers, de l'accès 34 vers l'est",
+      "plages": ["w389802478", "w1415828865"],
+      "acces": ["35", "36", "37", "38", "39", "40"],
       "regles": [
         {
           "statut": "laisse",
-          "du": "04-01",
-          "au": "09-30",
-          "source": "https://www.frontignan.fr/la-plage-des-aresquiers-reste-accessible-a-nos-amis-les-chiens/"
-        },
+          "source": "https://www.registre-dematerialise.fr/7854/download/component/168535/ar-2023-622-plage-animaux"
+        }
+      ]
+    },
+    {
+      "nom": "Plage des Aresquiers, à l'est de l'accès 34",
+      "plages": ["w1416452809"],
+      "partielle": true,
+      "entre": [
+        [3.81375, 43.45485],
+        [3.81788, 43.45803]
+      ],
+      "repere": "De l'accès 34, à l'est du parking Saint-Eugène, au bout est de la plage dessinée ; la zone continue sur la plage suivante",
+      "acces": ["34"],
+      "regles": [
         {
           "statut": "laisse",
-          "source": "https://www.frontignan.fr/nos-animaux-aussi-peuvent-profiter-de-notre-littoral-toute-lannee/"
+          "source": "https://www.registre-dematerialise.fr/7854/download/component/168535/ar-2023-622-plage-animaux"
         }
       ]
     }
   ],
   "sources": [
+    {
+      "type": "arrete",
+      "url": "https://www.registre-dematerialise.fr/7854/download/component/168535/ar-2023-622-plage-animaux",
+      "titre": "Arrêté n° 622-2023 sur les chiens et les chevaux",
+      "date": "2023-04-27",
+      "extrait": "de l'accès 34 vers l'Est de la plage […] pour les autres plages de la commune, les chiens sont interdits"
+    },
     {
       "type": "mairie",
       "url": "https://www.frontignan.fr/la-plage-des-aresquiers-reste-accessible-a-nos-amis-les-chiens/",
@@ -54,5 +68,107 @@
       "extrait": "En hiver, chiens autorisés en laisse sur les plages"
     }
   ],
-  "note": "La numérotation des accès diffère de celle des postes de secours (arrêté 2025) : se fier au repère du parking Saint-Eugène."
+  "note": "La numérotation des accès diffère de celle des postes de secours (arrêté 2025) : se fier au repère du parking Saint-Eugène. L'arrêté de 2023 et le plan viennent du dossier d'enquête publique, close le 28 décembre 2026 : ces deux liens peuvent disparaître ensuite. Les pages de la Ville donnent la même règle.",
+  "acces": [
+    {
+      "nom": "16",
+      "point": [3.78312, 43.43489]
+    },
+    {
+      "nom": "21",
+      "point": [3.79813, 43.44226]
+    },
+    {
+      "nom": "22",
+      "point": [3.79879, 43.44272]
+    },
+    {
+      "nom": "23",
+      "point": [3.80112, 43.44403]
+    },
+    {
+      "nom": "24",
+      "point": [3.80196, 43.44498]
+    },
+    {
+      "nom": "25",
+      "point": [3.80393, 43.44646]
+    },
+    {
+      "nom": "26",
+      "point": [3.80439, 43.44696]
+    },
+    {
+      "nom": "27",
+      "point": [3.8093, 43.4512]
+    },
+    {
+      "nom": "28",
+      "point": [3.81028, 43.45215]
+    },
+    {
+      "nom": "29",
+      "point": [3.81109, 43.45283]
+    },
+    {
+      "nom": "30",
+      "point": [3.8119, 43.45341]
+    },
+    {
+      "nom": "31",
+      "point": [3.81247, 43.45387]
+    },
+    {
+      "nom": "32",
+      "point": [3.81296, 43.45427]
+    },
+    {
+      "nom": "33",
+      "point": [3.81341, 43.45461]
+    },
+    {
+      "nom": "34",
+      "point": [3.81375, 43.45485]
+    },
+    {
+      "nom": "35",
+      "point": [3.81467, 43.45552]
+    },
+    {
+      "nom": "36",
+      "point": [3.81682, 43.45726]
+    },
+    {
+      "nom": "37",
+      "point": [3.81806, 43.45872]
+    },
+    {
+      "nom": "38",
+      "point": [3.81885, 43.45964]
+    },
+    {
+      "nom": "39",
+      "point": [3.81982, 43.46068]
+    },
+    {
+      "nom": "40",
+      "point": [3.821, 43.46182]
+    }
+  ],
+  "accesDe": [
+    {
+      "titre": "plan de concession des plages 2026",
+      "url": "https://www.registre-dematerialise.fr/7854/download/component/168517/concession-plage-plan-d-ensemble-07-09-2026"
+    },
+    {
+      "titre": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/copyright"
+    }
+  ],
+  "plans": [
+    {
+      "titre": "Plan officiel des plages, accès 1 à 40 et zone pour chiens (2026)",
+      "url": "https://www.registre-dematerialise.fr/7854/download/component/168517/concession-plage-plan-d-ensemble-07-09-2026"
+    }
+  ]
 }

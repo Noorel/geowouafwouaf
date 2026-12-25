@@ -10,6 +10,7 @@ test('robots.txt : jokers, groupe « * » seul, règle la plus longue', () => {
   expect(
     permis('User-agent: *\nAllow: /\n\nUser-agent: ClaudeBot\nDisallow: /', 'https://a.fr/x'),
   ).toBe(false)
+  expect(permis('User-agent: * Disallow: /', 'https://a.fr/x')).toBe(false)
   expect(permis('', 'https://a.fr/')).toBe(true)
   expect(permis('User-agent: *\nDisallow:', 'https://a.fr/')).toBe(true)
 })

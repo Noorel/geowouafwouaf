@@ -27,5 +27,11 @@
       "extrait": "Plages de Houat et Hoëdic : chiens obligatoirement tenus en laisse, pour protéger les oiseaux."
     }
   ],
-  "note": "BreizhGo (2025) cite les plages ; la carte de l'office de tourisme donne la même consigne pour toute l'île. Aucun arrêté municipal lu. Date de la carte : celle du dossier de mise en ligne."
+  "note": "BreizhGo (2025) cite les plages ; la carte de l'office de tourisme donne la même consigne pour toute l'île. Aucun arrêté municipal lu. Date de la carte : celle du dossier de mise en ligne.",
+  "plans": [
+    {
+      "titre": "Carte de l’île d’Houat",
+      "url": "https://www.baiedequiberon.bzh/sites/default/files/2023-06/CARTE%20HOUAT_WEB.pdf"
+    }
+  ]
 }

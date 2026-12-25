@@ -20,16 +20,15 @@
   "zones": [
     {
       "nom": "Plage de Carnon, secteur entre les accès 66 et 67",
-      "plages": [
-        "w1545067314"
-      ],
+      "plages": ["w1545067314"],
       "regles": [
         {
           "statut": "laisse",
           "source": "https://mauguio-carnon.com/actualites/un-nouvel-espace-dedie-aux-chiens-a-la-plage/"
         }
       ],
-      "note": "Les accès 66 et 67 (OpenStreetMap) encadrent exactement ce tronçon de la carte, en limite de La Grande-Motte. De mai à octobre, l'actualité ne redit pas si la laisse est obligatoire : elle est retenue par prudence."
+      "note": "Les accès 66 et 67 (OpenStreetMap) encadrent exactement ce tronçon de la carte, en limite de La Grande-Motte. De mai à octobre, l'actualité ne redit pas si la laisse est obligatoire : elle est retenue par prudence.",
+      "acces": ["66", "67"]
     }
   ],
   "sources": [
@@ -54,5 +53,61 @@
       "extrait": "« les chiens sont interdits sur la plage »"
     }
   ],
-  "note": "La page « Nettoyage des plages » (sans date) et une actualité de 2019 posent l'interdiction générale ; l'actualité du 09/07/2026 n'ouvre les plages que du 1er novembre au 30 avril, en laisse, et le secteur des accès 66 à 67 le reste du temps. L'interdiction est donc retenue du 1er mai au 31 octobre. Arrêté non trouvé : reste à confirmer si la laisse vaut aussi l'été entre les accès 66 et 67. L'actualité parle de « l'ensemble des plages de Carnon », sans nommer le Petit Travers."
+  "note": "La page « Nettoyage des plages » (sans date) et une actualité de 2019 posent l'interdiction générale ; l'actualité du 09/07/2026 n'ouvre les plages que du 1er novembre au 30 avril, en laisse, et le secteur des accès 66 à 67 le reste du temps. L'interdiction est donc retenue du 1er mai au 31 octobre. Arrêté non trouvé : reste à confirmer si la laisse vaut aussi l'été entre les accès 66 et 67. L'actualité parle de « l'ensemble des plages de Carnon », sans nommer le Petit Travers.",
+  "acces": [
+    {
+      "nom": "66",
+      "point": [4.03708, 43.5567]
+    },
+    {
+      "nom": "67",
+      "point": [4.0352, 43.55652]
+    },
+    {
+      "nom": "68",
+      "point": [4.03363, 43.55646]
+    },
+    {
+      "nom": "70",
+      "point": [4.02983, 43.55596]
+    },
+    {
+      "nom": "71",
+      "point": [4.02779, 43.55568]
+    },
+    {
+      "nom": "72",
+      "point": [4.02539, 43.55541]
+    },
+    {
+      "nom": "73",
+      "point": [4.02269, 43.55486]
+    },
+    {
+      "nom": "74",
+      "point": [4.02026, 43.55453]
+    },
+    {
+      "nom": "75",
+      "point": [4.018, 43.55412]
+    },
+    {
+      "nom": "77",
+      "point": [4.01316, 43.55349]
+    },
+    {
+      "nom": "78",
+      "point": [4.01069, 43.55297]
+    },
+    {
+      "nom": "80",
+      "point": [4.00702, 43.55218]
+    }
+  ],
+  "accesDe": [
+    {
+      "titre": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/copyright"
+    }
+  ]
 }

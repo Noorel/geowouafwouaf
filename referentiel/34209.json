@@ -3,7 +3,6 @@
   "nom": "Portiragnes",
   "fiabilite": "verifie",
   "verifieLe": "2026-12-24",
-  "reluLe": "2026-12-24",
   "regles": [
     {
       "statut": "interdit",
@@ -18,12 +17,25 @@
   ],
   "zones": [
     {
-      "nom": "Côté Grau de la Riviérette, après l'école de voile, jusqu'à la limite de Sérignan",
-      "plages": [
-        "w832879617",
-        "w92089487",
-        "n1723311672"
+      "nom": "Plage canine : côté Grau de la Riviérette, après l'école de voile, jusqu'à la limite de Sérignan",
+      "plages": ["w832879617"],
+      "regles": [
+        {
+          "statut": "autorise",
+          "du": "05-01",
+          "au": "09-30",
+          "source": "https://www.ville-portiragnes.fr/wp-content/uploads/2026/05/BP-55C26_20260522_100158.pdf"
+        },
+        {
+          "statut": "laisse",
+          "source": "https://www.ville-portiragnes.fr/wp-content/uploads/2026/05/BP-55C26_20260522_100158.pdf"
+        }
       ],
+      "note": "De la plage canine d'OpenStreetMap, qui commence juste après l'école de voile, à la limite de Sérignan (IGN)."
+    },
+    {
+      "nom": "Côté Grau de la Riviérette, après l'école de voile, jusqu'à la limite de Sérignan",
+      "plages": ["w92089487", "n1723311672"],
       "regles": [
         {
           "statut": "autorise",
@@ -38,14 +50,8 @@
       ],
       "partielle": true,
       "entre": [
-        [
-          3.344593,
-          43.269934
-        ],
-        [
-          3.350915,
-          43.27234
-        ]
+        [3.344593, 43.269934],
+        [3.350915, 43.27234]
       ],
       "repere": "De la plage canine d'OpenStreetMap, qui commence juste après l'école de voile, à la limite de Sérignan (IGN)"
     }

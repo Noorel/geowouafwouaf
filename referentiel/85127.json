@@ -3,7 +3,6 @@
   "nom": "Longeville-sur-Mer",
   "fiabilite": "verifie",
   "verifieLe": "2026-12-24",
-  "reluLe": "2026-12-24",
   "regles": [
     {
       "statut": "interdit",
@@ -18,11 +17,8 @@
   ],
   "zones": [
     {
-      "nom": "Entre les accès LONGE 14 et LONGE 18 (plage des Conches et au sud, jusqu'à La Tranche)",
-      "plages": [
-        "w112382995",
-        "w109224592"
-      ],
+      "nom": "Plage des Conches, au sud de l'accès LONGE 14",
+      "plages": ["w112382995"],
       "regles": [
         {
           "statut": "laisse",
@@ -31,22 +27,27 @@
       ],
       "partielle": true,
       "entre": [
-        [
-          -1.49257,
-          46.38583
-        ],
-        [
-          -1.48197,
-          46.37144
-        ]
+        [-1.49171, 46.38612],
+        [-1.48174, 46.37138]
       ],
-      "repere": "De l'accès 14 (plage des Pignons) à l'accès 18 (plage de la Passerelle), en limite de La Tranche-sur-Mer"
+      "repere": "De l'accès 14 (plage des Pignons) au bout sud de la plage des Conches ; l'arrêté va jusqu'à l'accès 18",
+      "acces": ["14", "15", "16"]
+    },
+    {
+      "nom": "Entre la plage des Conches et l'accès LONGE 18, en limite de La Tranche",
+      "plages": ["w109224592", "w499904646-85127"],
+      "regles": [
+        {
+          "statut": "laisse",
+          "source": "https://www.mairie-longevillesurmer.fr/medias/2026/04/2026-152-Reglementation-baignades-et-securite-des-plages-Legalise.pdf"
+        }
+      ],
+      "acces": ["17", "18"],
+      "note": "Entièrement comprise entre les accès LONGE 14 et LONGE 18, où l'arrêté admet les chiens en laisse toute l'année."
     },
     {
       "nom": "Plage du Bouil, entre les accès LONGE 01 et LONGE 06",
-      "plages": [
-        "r21473162"
-      ],
+      "plages": ["r21473162", "FRG0585278M085343-85127"],
       "regles": [
         {
           "statut": "laisse",
@@ -55,16 +56,11 @@
       ],
       "partielle": true,
       "entre": [
-        [
-          -1.54303,
-          46.40885
-        ],
-        [
-          -1.52244,
-          46.40512
-        ]
+        [-1.54303, 46.40885],
+        [-1.52231, 46.40541]
       ],
-      "repere": "De l'accès 1 (plage du Goulet), en limite de Saint-Vincent-sur-Jard, à l'accès 6 (plage de Rampillon)"
+      "repere": "De l'accès 1 (plage du Goulet), en limite de Saint-Vincent-sur-Jard, à l'accès 6 (plage de Rampillon)",
+      "acces": ["1", "2", "3", "4", "5", "6"]
     }
   ],
   "sources": [
@@ -89,5 +85,89 @@
       "extrait": "Périodes et plages par commune."
     }
   ],
-  "note": "Seconde lecture : arrêté 2026 trouvé sur le site de la mairie ; il confirme l'office de tourisme. L'accès LONGE 18 est à la limite de La Tranche-sur-Mer."
+  "note": "Seconde lecture : arrêté 2026 trouvé sur le site de la mairie ; il confirme l'office de tourisme. L'accès LONGE 18 est à la limite de La Tranche-sur-Mer. Position des accès : les numéros 12 à 16 sont inscrits dans OpenStreetMap ; les autres sont déduits de l'ordre des 18 plages nommées par l'IGN, qui concorde avec les secteurs de l'arrêté. L'accès 2 est le moins sûr : il est placé au seul chemin connu entre le 1 et le 3.",
+  "acces": [
+    {
+      "nom": "1",
+      "point": [-1.54368, 46.4088]
+    },
+    {
+      "nom": "2",
+      "point": [-1.53716, 46.4094]
+    },
+    {
+      "nom": "3",
+      "point": [-1.53268, 46.40878]
+    },
+    {
+      "nom": "4",
+      "point": [-1.53097, 46.40816]
+    },
+    {
+      "nom": "5",
+      "point": [-1.52797, 46.40695]
+    },
+    {
+      "nom": "6",
+      "point": [-1.52231, 46.40541]
+    },
+    {
+      "nom": "7",
+      "point": [-1.51284, 46.40356]
+    },
+    {
+      "nom": "8",
+      "point": [-1.51023, 46.40214]
+    },
+    {
+      "nom": "9",
+      "point": [-1.50666, 46.40072]
+    },
+    {
+      "nom": "10",
+      "point": [-1.50397, 46.39926]
+    },
+    {
+      "nom": "11",
+      "point": [-1.50103, 46.39695]
+    },
+    {
+      "nom": "12",
+      "point": [-1.4952, 46.39058]
+    },
+    {
+      "nom": "13",
+      "point": [-1.4942, 46.38912]
+    },
+    {
+      "nom": "14",
+      "point": [-1.49171, 46.38612]
+    },
+    {
+      "nom": "15",
+      "point": [-1.49033, 46.38439]
+    },
+    {
+      "nom": "16",
+      "point": [-1.48979, 46.38384]
+    },
+    {
+      "nom": "17",
+      "point": [-1.4851, 46.37722]
+    },
+    {
+      "nom": "18",
+      "point": [-1.48174, 46.37138]
+    }
+  ],
+  "accesDe": [
+    {
+      "titre": "plages nommées par l’IGN",
+      "url": "https://geoservices.ign.fr/bdtopo"
+    },
+    {
+      "titre": "OpenStreetMap, accès 12 à 16",
+      "url": "https://www.openstreetmap.org/way/114206537"
+    }
+  ]
 }

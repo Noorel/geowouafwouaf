@@ -41,6 +41,10 @@ Les types exacts sont dans [src/regles.ts](src/regles.ts).
   viennent (« poste de secours, OpenStreetMap ; 150 m de chaque côté selon l'arrêté »). La carte coupe la plage entre les
   deux. Un bout sans repère vérifiable : pas de `entre`, la fiche dit que les limites ne sont pas situées.
 
+- Accès numérotés : `acces` (commune) situe chaque numéro au débouché d'un vrai chemin, `accesDe` dit d'après quoi, et
+  `acces` (zone) liste ceux que cite la règle. Numéro contredit ou introuvable : ne pas l'afficher, le dire dans `note`.
+- `plans` : plans des plages publiés par la ville ou l'office de tourisme, ouverts et regardés avant d'être ajoutés.
+
 ## Seconde lecture
 
 Chaque fiche est relue par une personne ou un agent qui n'a pas fait la première recherche.

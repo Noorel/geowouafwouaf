@@ -8,9 +8,7 @@
   "zones": [
     {
       "nom": "Plage de Zuydcoote",
-      "plages": [
-        "w234116167"
-      ],
+      "plages": ["w234116167"],
       "regles": [
         {
           "statut": "interdit",
@@ -26,9 +24,7 @@
     },
     {
       "nom": "Entre la limite est du chenal de mise à l'eau et la limite communale avec Bray-Dunes",
-      "plages": [
-        "w234116167"
-      ],
+      "plages": ["w234116167"],
       "partielle": true,
       "regles": [
         {
@@ -43,14 +39,8 @@
         }
       ],
       "entre": [
-        [
-          2.48766,
-          51.07236
-        ],
-        [
-          2.49386,
-          51.07364
-        ]
+        [2.48766, 51.07236],
+        [2.49386, 51.07364]
       ],
       "repere": "Ouest : axe de la descente à bateaux (IGN), largeur du chenal non publiée ; est : limite de Bray-Dunes"
     }
@@ -71,5 +61,11 @@
       "extrait": "Interdiction du 1er mai au 30 septembre ; est de la plage autorisé en laisse."
     }
   ],
-  "note": "Seconde lecture : arrêté trouvé sur le site de la mairie, qui le cite toujours ; il impose la laisse hors période. Il excepte la portion est de l'interdiction d'été ; la laisse y est alors indiquée par la carte de l'office de tourisme."
+  "note": "Seconde lecture : arrêté trouvé sur le site de la mairie, qui le cite toujours ; il impose la laisse hors période. Il excepte la portion est de l'interdiction d'été ; la laisse y est alors indiquée par la carte de l'office de tourisme.",
+  "plans": [
+    {
+      "titre": "Carte des plages accessibles aux chiens",
+      "url": "https://www.dunkerque-tourisme.fr/app/uploads/dunkerque/2022/11/SPIRIT_OF_DUNKERQUE_CARTE_LITTORAL_CHIENS.pdf"
+    }
+  ]
 }

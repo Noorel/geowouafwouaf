@@ -24,18 +24,19 @@ export function sourceSol(de: string): { nom: string; url: string } {
   return { nom: 'OpenStreetMap', url: `https://www.openstreetmap.org/${type}/${de.slice(1)}` }
 }
 
-/** OpenLayers recale les motifs tous les 512 px : le côté doit en être un diviseur. */
+/** Côté en pixels CSS. OpenLayers recale les motifs tous les 512 px : il doit en être un diviseur. */
 const COTE = 64
 
 /** Carreau répétable : la couleur du statut, et par-dessus des grains, des galets ou des rochers. */
-export function carreau(sol: Sol, fond: string): HTMLCanvasElement {
+export function carreau(sol: Sol, fond: string, densite = 1): HTMLCanvasElement {
   const toile = document.createElement('canvas')
-  toile.width = toile.height = COTE
+  toile.width = toile.height = COTE * densite
   const c = toile.getContext('2d')!
+  c.scale(densite, densite)
   c.fillStyle = fond
   c.fillRect(0, 0, COTE, COTE)
-  c.strokeStyle = c.fillStyle = 'rgb(18 48 42 / 0.6)'
-  c.lineWidth = 1.2
+  c.strokeStyle = c.fillStyle = 'rgb(18 48 42 / 0.75)'
+  c.lineWidth = 1.4
 
   // Hasard figé : le dessin est le même d'une plage à l'autre.
   let graine = 7
@@ -52,7 +53,7 @@ export function carreau(sol: Sol, fond: string): HTMLCanvasElement {
   }
   const grain = () => (x: number, y: number) => {
     c.beginPath()
-    c.arc(x, y, 1, 0, 7)
+    c.arc(x, y, 1.1, 0, 7)
     c.fill()
   }
   const galet = () => {

@@ -4,9 +4,10 @@
  *   npm run referentiel -- a-faire 44   liste en JSON les communes littorales du 44 sans fiche
  */
 import { readdirSync, readFileSync, writeFileSync, writeSync } from 'node:fs'
-import { getCenter } from 'ol/extent.js'
+import { buffer, containsCoordinate, createEmpty, extend, getCenter } from 'ol/extent.js'
 import GeoJSON from 'ol/format/GeoJSON.js'
 import type Geometry from 'ol/geom/Geometry.js'
+import { fromLonLat } from 'ol/proj.js'
 import { getDistance } from 'ol/sphere.js'
 import { decouper } from '../src/portions.ts'
 import type { Commune, Departement, Referentiel, Regle, Source } from '../src/regles.ts'
@@ -100,9 +101,23 @@ for (const f of fichiers) {
     erreurs.push(`${f} : fiabilite`)
   verifierRegles(f, d.regles)
   verifierSources(f, d.sources, d.fiabilite === 'verifie')
+  const accesConnus = new Map((d.acces ?? []).map((a) => [a.nom, a.point]))
+  if (accesConnus.size !== (d.acces?.length ?? 0)) erreurs.push(`${f} : accès en double`)
+  if (accesConnus.size && !d.accesDe?.length) erreurs.push(`${f} : accès sans « accesDe »`)
+  for (const s of [...(d.accesDe ?? []), ...(d.plans ?? [])])
+    if (!s.titre || !URL.canParse(s.url) || !/^https?:/.test(s.url))
+      erreurs.push(`${f} : lien « ${s.url} »`)
+  const emprise = createEmpty()
+  for (const id of ids) extend(emprise, emprises.get(id)!.getExtent())
+  // À 1 km environ au plus des plages de la commune : au-delà, le numéro vient d'une autre série.
+  for (const [nom, point] of accesConnus)
+    if (!containsCoordinate(buffer(emprise, 1500), fromLonLat(point)))
+      erreurs.push(`${f} : accès « ${nom} » loin des plages`)
   const entieres = new Set<string>()
   for (const z of d.zones ?? []) {
     verifierRegles(`${f} « ${z.nom} »`, z.regles)
+    for (const a of z.acces ?? [])
+      if (!accesConnus.has(a)) erreurs.push(`${f} « ${z.nom} » : accès « ${a} » non situé`)
     if (z.entre) {
       const ko = (m: string) => erreurs.push(`${f} « ${z.nom} » : ${m}`)
       if (!z.partielle || !z.repere) ko('« entre » demande partielle et repere')
@@ -138,11 +153,33 @@ for (const [k, c] of Object.entries(ref.communes))
 for (const [k, d] of Object.entries(ref.departements))
   rattacher(`dep-${k}`, d.regles, d.sources, false)
 
+/** Ce que l'import ne sait pas : noms lus sur les plans des villes, plages sans chemin connu. */
+interface Complement {
+  nom?: string
+  /** Document où le nom est écrit. */
+  nomDe?: string
+  sansChemin?: true
+}
+const complements: Record<string, Complement> = lire('complements/plages.json')
+const carte = lire('public/data/plages.json')
+for (const { properties: p } of carte.features) {
+  const c = complements[p.id]
+  delete p.sansChemin
+  if (!c) continue
+  if (!c.nom !== !c.nomDe || (c.nomDe && !URL.canParse(c.nomDe)))
+    erreurs.push(`complements : ${p.id}, nom et nomDe vont ensemble`)
+  Object.assign(p, c)
+  if (c.nom) delete p.pres
+}
+for (const id of Object.keys(complements))
+  if (!emprises.has(id)) erreurs.push(`complements : plage ${id} inconnue`)
+
 if (erreurs.length) {
   console.error(erreurs.join('\n'))
   process.exit(1)
 }
 writeFileSync('public/data/regles.json', JSON.stringify(ref))
+writeFileSync('public/data/plages.json', JSON.stringify(carte))
 
 // Une ligne par règle, à ouvrir dans un tableur pour contrôler chaque donnée à sa source.
 const cellule = (v: unknown) => {

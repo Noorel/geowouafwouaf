@@ -1,50 +1,42 @@
 {
  "insee": "83071",
  "nom": "La Londe-les-Maures",
- "fiabilite": "indicatif",
- "verifieLe": "2026-12-24",
- "reluLe": "2026-12-24",
- "regles": [],
+ "fiabilite": "verifie",
+ "verifieLe": "2026-12-25",
+ "regles": [
+  {
+   "statut": "autorise",
+   "du": "10-01",
+   "au": "03-31",
+   "source": "https://www.ville-lalondelesmaures.fr/images/actes_municipaux/deliberations_arretes/2026/AR-030-plages-rgmnt-police.pdf"
+  },
+  {
+   "statut": "interdit",
+   "source": "https://www.ville-lalondelesmaures.fr/images/actes_municipaux/deliberations_arretes/2026/AR-030-plages-rgmnt-police.pdf"
+  }
+ ],
  "zones": [
   {
-   "nom": "Plage Miramar",
-   "plages": [
-    "w659789251"
-   ],
-   "regles": [
-    {
-     "statut": "interdit",
-     "condition": "Mention « animaux non acceptés », sans période",
-     "source": "https://cotedazurfrance.fr/offres/plage-miramar-la-londe-les-maures-fr-3008731/"
-    }
-   ]
-  },
-  {
-   "nom": "Plage de Tamaris",
-   "plages": [
-    "FRL0583071M083332"
-   ],
-   "regles": [
-    {
-     "statut": "interdit",
-     "source": "https://cotedazurfrance.fr/offres/plage-de-tamaris-la-londe-les-maures-fr-3009392/"
-    }
-   ]
-  },
-  {
-   "nom": "Partie du littoral à l'est de la plage de Tamaris (tolérance)",
+   "nom": "Portion au droit de l'ex-usine DCNS (usine de torpilles des Bormettes), entre Tamaris et l'Argentière",
    "plages": [],
    "partielle": true,
    "regles": [
     {
      "statut": "autorise",
-     "source": "https://cotedazurfrance.fr/offres/plage-de-tamaris-la-londe-les-maures-fr-3009392/"
+     "source": "https://www.ville-lalondelesmaures.fr/images/actes_municipaux/deliberations_arretes/2026/AR-030-plages-rgmnt-police.pdf"
     }
    ],
-   "note": "Limites non précisées."
+   "note": "Tolérance toute l'année, sans horaire dans l'arrêté. Bande étroite entre Tamaris et l'Argentière, devant l'ancienne usine : aucune plage de la carte ne la couvre. Limites exactes non publiées : suivre les panneaux."
   }
  ],
  "sources": [
+  {
+   "type": "arrete",
+   "url": "https://www.ville-lalondelesmaures.fr/images/actes_municipaux/deliberations_arretes/2026/AR-030-plages-rgmnt-police.pdf",
+   "titre": "Arrêté n° 30/2025, règlement de police des plages, art. 1.8",
+   "date": "2025-06-12",
+   "extrait": "Chiens autorisés du 1er octobre au 31 mars ; au droit de l'ex-usine DCNS, toute l'année."
+  },
   {
    "type": "office-tourisme",
    "url": "https://cotedazurfrance.fr/offres/plage-de-tamaris-la-londe-les-maures-fr-3009392/",
@@ -60,5 +52,6 @@
    "date": "2025-09-05"
   }
  ],
- "note": "Fiches de l'office de tourisme : mention « animaux non acceptés » sans période, aussi à l'Argentière et au Pellegrin (non codées). Arrêté non trouvé."
+ "note": "L'arrêté prime sur les fiches Côte d'Azur France (« animaux non acceptés », sans période). En saison, il permet seulement de longer la mer en laisse, par le haut de la plage. Il ne dit pas si la laisse est obligatoire d'octobre à mars. L'arrêté vise les plages concédées (Miramar, Tamaris, Argentière) ; Pansard et le Pellegrin n'y sont pas nommées.",
+ "reluLe": "2026-12-25"
 }

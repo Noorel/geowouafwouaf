@@ -67,8 +67,11 @@ const n = (x: number) => x.toLocaleString('fr-FR')
           </li>
         </ul>
       </template>
+      <p class="discret repere-acces">
+        <b aria-hidden="true">66</b> Numéro d’accès à la plage, visible en zoomant
+      </p>
       <p v-if="filtre.length" class="bilan">
-        {{ n(retenues) }} plages sur {{ n(total) }}
+        {{ n(retenues) }} plage{{ retenues > 1 ? 's' : '' }} sur {{ n(total) }}
         <button type="button" @click="filtre = []">Tout afficher</button>
       </p>
       <p v-else class="discret bilan">Touchez une règle ou un sol pour filtrer la carte.</p>
@@ -115,6 +118,17 @@ const n = (x: number) => x.toLocaleString('fr-FR')
   font-size: 0.8rem;
   line-height: 1.35rem;
   text-align: center;
+}
+.repere-acces {
+  margin: 0.75rem 0 0.6rem;
+}
+.repere-acces b {
+  margin-right: 0.35rem;
+  border: 1.5px solid var(--encre);
+  padding: 0.05rem 0.3rem;
+  background: #fff;
+  color: var(--encre);
+  font-size: 0.75rem;
 }
 h2 {
   font-size: 0.875rem;

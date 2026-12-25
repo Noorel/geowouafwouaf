@@ -13,10 +13,7 @@
   "zones": [
     {
       "nom": "Zone de baignade surveillée, Plage de la Terrière (secteur mobile, entre les drapeaux)",
-      "plages": [
-        "n1723311736",
-        "w499904646"
-      ],
+      "plages": ["n1723311736", "w499904646"],
       "partielle": true,
       "regles": [
         {
@@ -31,7 +28,8 @@
           "source": "https://www.latranchesurmer.fr/medias/2025/12/188-P-DG-Reglementation-des-activites-de-plages-de-surveillance-de-canotage-et-dusages-nautiques-et-commerciaux.pdf"
         }
       ],
-      "note": "L'arrêté ne donne pas de dates ; la mairie annonce des postes ouverts de début juillet à fin août."
+      "note": "L'arrêté ne donne pas de dates ; la mairie annonce des postes ouverts de début juillet à fin août.",
+      "acces": ["2"]
     },
     {
       "nom": "Zone de baignade surveillée, Plage du Corps de Garde (secteur mobile, entre les drapeaux)",
@@ -50,7 +48,8 @@
           "source": "https://www.latranchesurmer.fr/medias/2025/12/188-P-DG-Reglementation-des-activites-de-plages-de-surveillance-de-canotage-et-dusages-nautiques-et-commerciaux.pdf"
         }
       ],
-      "note": "L'arrêté ne donne pas de dates ; la mairie annonce des postes ouverts de début juillet à fin août."
+      "note": "L'arrêté ne donne pas de dates ; la mairie annonce des postes ouverts de début juillet à fin août.",
+      "acces": ["5"]
     },
     {
       "nom": "Zone de baignade surveillée, Plage de la Marine (160 m)",
@@ -73,9 +72,7 @@
     },
     {
       "nom": "Zone de baignade surveillée, Plage des Générelles (240 m)",
-      "plages": [
-        "w107576524"
-      ],
+      "plages": ["w107576524"],
       "partielle": true,
       "regles": [
         {
@@ -90,13 +87,12 @@
           "source": "https://www.latranchesurmer.fr/medias/2025/12/188-P-DG-Reglementation-des-activites-de-plages-de-surveillance-de-canotage-et-dusages-nautiques-et-commerciaux.pdf"
         }
       ],
-      "note": "L'arrêté ne donne pas de dates ; la mairie annonce des postes ouverts de début juillet à fin août."
+      "note": "L'arrêté ne donne pas de dates ; la mairie annonce des postes ouverts de début juillet à fin août.",
+      "acces": ["15"]
     },
     {
       "nom": "Zone de baignade surveillée, Plage Centrale (300 m)",
-      "plages": [
-        "w40297783"
-      ],
+      "plages": ["w40297783"],
       "partielle": true,
       "regles": [
         {
@@ -113,23 +109,15 @@
       ],
       "note": "L'arrêté ne donne pas de dates ; la mairie annonce des postes ouverts de début juillet à fin août.",
       "entre": [
-        [
-          -1.43617,
-          46.34101
-        ],
-        [
-          -1.43315,
-          46.34271
-        ]
+        [-1.43617, 46.34101],
+        [-1.43315, 46.34271]
       ],
-      "repere": "300 m de côte selon l'arrêté, centrés par hypothèse sur le poste de secours (BD TOPO IGN)"
+      "repere": "300 m de côte selon l'arrêté, centrés par hypothèse sur le poste de secours (BD TOPO IGN)",
+      "acces": ["21"]
     },
     {
       "nom": "Zone de baignade surveillée, Plage Flandre-Dunkerque (120 m)",
-      "plages": [
-        "n8963734357",
-        "w111550691"
-      ],
+      "plages": ["n8963734357", "w111550691"],
       "partielle": true,
       "regles": [
         {
@@ -146,24 +134,15 @@
       ],
       "note": "L'arrêté ne donne pas de dates ; la mairie annonce des postes ouverts de début juillet à fin août.",
       "entre": [
-        [
-          -1.42232,
-          46.34734
-        ],
-        [
-          -1.42076,
-          46.34714
-        ]
+        [-1.42232, 46.34734],
+        [-1.42076, 46.34714]
       ],
-      "repere": "120 m de côte selon l'arrêté, centrés par hypothèse sur le poste de secours (BD TOPO IGN)"
+      "repere": "120 m de côte selon l'arrêté, centrés par hypothèse sur le poste de secours (BD TOPO IGN)",
+      "acces": ["28"]
     },
     {
       "nom": "Zone de baignade surveillée, Plage Clémenceau (240 m)",
-      "plages": [
-        "n8983316130",
-        "w293201983",
-        "w111550691"
-      ],
+      "plages": ["n8983316130", "w293201983", "w111550691"],
       "partielle": true,
       "regles": [
         {
@@ -180,22 +159,15 @@
       ],
       "note": "L'arrêté ne donne pas de dates ; la mairie annonce des postes ouverts de début juillet à fin août.",
       "entre": [
-        [
-          -1.41415,
-          46.34548
-        ],
-        [
-          -1.41135,
-          46.34451
-        ]
+        [-1.41415, 46.34548],
+        [-1.41135, 46.34451]
       ],
-      "repere": "240 m de côte selon l'arrêté, centrés par hypothèse sur le poste de secours (BD TOPO IGN)"
+      "repere": "240 m de côte selon l'arrêté, centrés par hypothèse sur le poste de secours (BD TOPO IGN)",
+      "acces": ["31"]
     },
     {
       "nom": "Zone de baignade surveillée, Plage Sainte-Anne (180 m)",
-      "plages": [
-        "w293201990"
-      ],
+      "plages": ["w293201990"],
       "partielle": true,
       "regles": [
         {
@@ -210,13 +182,12 @@
           "source": "https://www.latranchesurmer.fr/medias/2025/12/188-P-DG-Reglementation-des-activites-de-plages-de-surveillance-de-canotage-et-dusages-nautiques-et-commerciaux.pdf"
         }
       ],
-      "note": "L'arrêté ne donne pas de dates ; la mairie annonce des postes ouverts de début juillet à fin août."
+      "note": "L'arrêté ne donne pas de dates ; la mairie annonce des postes ouverts de début juillet à fin août.",
+      "acces": ["44"]
     },
     {
       "nom": "Zone de baignade surveillée, Plage de la Porte des Îles (200 m)",
-      "plages": [
-        "w293201993"
-      ],
+      "plages": ["w293201993"],
       "partielle": true,
       "regles": [
         {
@@ -233,22 +204,15 @@
       ],
       "note": "Une partie relève de la réserve naturelle de la Belle Henriette. En 2025, le préfet y interdisait les chiens sur la zone de baignade du 29 juin au 1er septembre, de 13 h à 19 h : vérifier l'arrêté de l'année.",
       "entre": [
-        [
-          -1.38531,
-          46.34079
-        ],
-        [
-          -1.38284,
-          46.34138
-        ]
+        [-1.38531, 46.34079],
+        [-1.38284, 46.34138]
       ],
-      "repere": "200 m de côte selon l'arrêté, centrés par hypothèse sur le poste de secours (BD TOPO IGN)"
+      "repere": "200 m de côte selon l'arrêté, centrés par hypothèse sur le poste de secours (BD TOPO IGN)",
+      "acces": ["50"]
     },
     {
       "nom": "Plage de la Grière",
-      "plages": [
-        "w111550691"
-      ],
+      "plages": ["w111550691"],
       "regles": [
         {
           "statut": "interdit",
@@ -287,5 +251,71 @@
       "extrait": "« les chiens sont interdits sur ces plages » (plages labellisées), sans dates"
     }
   ],
-  "note": "La mairie se contredit. L'arrêté de décembre 2025 admet les chiens en laisse hors des zones surveillées ; sa page Pavillon Bleu (modifiée en août 2026) les dit interdits sur les plages labellisées : Terrière, Corps de Garde, Générelles, Grande Plage, Flandre-Dunkerque, Grière, Sainte-Anne, Porte des Îles. L'arrêté est retenu ; l'été, suivre le panneau à l'entrée. Date de l'arrêté : celle du fichier publié par la mairie. L'arrêté ne dit pas si l'interdiction tombe hors des heures de surveillance. Des guides indiquent une surveillance plus longue à la Terrière (de la Pentecôte à mi-septembre)."
+  "note": "La mairie se contredit. L'arrêté de décembre 2025 admet les chiens en laisse hors des zones surveillées ; sa page Pavillon Bleu (modifiée en août 2026) les dit interdits sur les plages labellisées : Terrière, Corps de Garde, Générelles, Grande Plage, Flandre-Dunkerque, Grière, Sainte-Anne, Porte des Îles. L'arrêté est retenu ; l'été, suivre le panneau à l'entrée. Date de l'arrêté : celle du fichier publié par la mairie. L'arrêté ne dit pas si l'interdiction tombe hors des heures de surveillance. Des guides indiquent une surveillance plus longue à la Terrière (de la Pentecôte à mi-septembre). Position des accès : le plan donne le numéro d'accès de chaque plage surveillée ; il est placé au débouché de chemin le plus proche du poste.",
+  "acces": [
+    {
+      "nom": "2",
+      "point": [-1.47452, 46.35577]
+    },
+    {
+      "nom": "5",
+      "point": [-1.4703, 46.34516]
+    },
+    {
+      "nom": "14",
+      "point": [-1.44662, 46.3411]
+    },
+    {
+      "nom": "15",
+      "point": [-1.44467, 46.34103]
+    },
+    {
+      "nom": "21",
+      "point": [-1.4352, 46.34238]
+    },
+    {
+      "nom": "28",
+      "point": [-1.42218, 46.34763]
+    },
+    {
+      "nom": "31",
+      "point": [-1.41268, 46.34526]
+    },
+    {
+      "nom": "39",
+      "point": [-1.40355, 46.34139]
+    },
+    {
+      "nom": "40",
+      "point": [-1.40186, 46.34167]
+    },
+    {
+      "nom": "41",
+      "point": [-1.40041, 46.3411]
+    },
+    {
+      "nom": "44",
+      "point": [-1.39279, 46.34141]
+    },
+    {
+      "nom": "50",
+      "point": [-1.38443, 46.34166]
+    }
+  ],
+  "accesDe": [
+    {
+      "titre": "plan des plages 2026",
+      "url": "https://www.calameo.com/read/005376900b071a16d5f5e"
+    },
+    {
+      "titre": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/copyright"
+    }
+  ],
+  "plans": [
+    {
+      "titre": "Plan des plages et marées de La Tranche (2026)",
+      "url": "https://www.calameo.com/read/005376900b071a16d5f5e"
+    }
+  ]
 }

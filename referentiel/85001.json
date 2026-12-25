@@ -39,7 +39,15 @@
      "source": "https://www.laiguillonlapresquile.fr/wp-content/uploads/2026/06/20260611_DG_024_Arrete_permanent_plages.pdf"
     }
    ],
-   "note": "Le plan touristique 2026 conseille les accès n°8, 10, 11, 13, 14 et 16. Les réserves naturelles (Belle Henriette, Pointe d'Arçay) peuvent avoir leurs propres règles."
+   "note": "Le plan touristique 2026 conseille les accès n°8, 10, 11, 13, 14 et 16. Les réserves naturelles (Belle Henriette, Pointe d'Arçay) peuvent avoir leurs propres règles.",
+   "acces": [
+    "8",
+    "10",
+    "11",
+    "13",
+    "14",
+    "16"
+   ]
   },
   {
    "nom": "Zone de baignade surveillée (environ 300 m), Grand'Plage, accès n°7",
@@ -59,7 +67,10 @@
      "source": "https://www.laiguillonlapresquile.fr/wp-content/uploads/2026/06/20260611_DG_024_Arrete_permanent_plages.pdf"
     }
    ],
-   "note": "L'ouverture des postes peut varier de quelques jours ; le plan touristique annonce le 1er juillet. Interdiction liée à la zone balisée, sans horaire dans l'arrêté."
+   "note": "L'ouverture des postes peut varier de quelques jours ; le plan touristique annonce le 1er juillet. Interdiction liée à la zone balisée, sans horaire dans l'arrêté.",
+   "acces": [
+    "7"
+   ]
   },
   {
    "nom": "Zone de baignade surveillée (environ 300 m), plage des Bélugas, accès n°9",
@@ -86,7 +97,10 @@
      "source": "https://www.laiguillonlapresquile.fr/wp-content/uploads/2026/06/20260611_DG_024_Arrete_permanent_plages.pdf"
     }
    ],
-   "note": "L'ouverture des postes peut varier de quelques jours ; le plan touristique annonce le 1er juillet. Interdiction liée à la zone balisée, sans horaire dans l'arrêté."
+   "note": "L'ouverture des postes peut varier de quelques jours ; le plan touristique annonce le 1er juillet. Interdiction liée à la zone balisée, sans horaire dans l'arrêté.",
+   "acces": [
+    "9"
+   ]
   },
   {
    "nom": "Zone de baignade surveillée (environ 300 m), plage des Chardons, accès n°12",
@@ -106,7 +120,10 @@
      "source": "https://www.laiguillonlapresquile.fr/wp-content/uploads/2026/06/20260611_DG_024_Arrete_permanent_plages.pdf"
     }
    ],
-   "note": "L'ouverture des postes peut varier de quelques jours ; le plan touristique annonce le 1er juillet. Interdiction liée à la zone balisée, sans horaire dans l'arrêté."
+   "note": "L'ouverture des postes peut varier de quelques jours ; le plan touristique annonce le 1er juillet. Interdiction liée à la zone balisée, sans horaire dans l'arrêté.",
+   "acces": [
+    "12"
+   ]
   },
   {
    "nom": "Zone de baignade surveillée (environ 300 m), plage de la Barrique, accès n°15",
@@ -126,7 +143,10 @@
      "source": "https://www.laiguillonlapresquile.fr/wp-content/uploads/2026/06/20260611_DG_024_Arrete_permanent_plages.pdf"
     }
    ],
-   "note": "L'ouverture des postes peut varier de quelques jours ; le plan touristique annonce le 1er juillet. Interdiction liée à la zone balisée, sans horaire dans l'arrêté."
+   "note": "L'ouverture des postes peut varier de quelques jours ; le plan touristique annonce le 1er juillet. Interdiction liée à la zone balisée, sans horaire dans l'arrêté.",
+   "acces": [
+    "15"
+   ]
   },
   {
    "nom": "Zone de baignade surveillée (environ 300 m), plage des Amourettes, accès n°17",
@@ -146,7 +166,10 @@
      "source": "https://www.laiguillonlapresquile.fr/wp-content/uploads/2026/06/20260611_DG_024_Arrete_permanent_plages.pdf"
     }
    ],
-   "note": "L'ouverture des postes peut varier de quelques jours ; le plan touristique annonce le 1er juillet. Interdiction liée à la zone balisée, sans horaire dans l'arrêté."
+   "note": "L'ouverture des postes peut varier de quelques jours ; le plan touristique annonce le 1er juillet. Interdiction liée à la zone balisée, sans horaire dans l'arrêté.",
+   "acces": [
+    "17"
+   ]
   }
  ],
  "sources": [
@@ -165,5 +188,100 @@
    "extrait": "La Faute : laisse aux accès 8, 10, 11, 13, 14, 16 ; L'Aiguillon : interdit."
   }
  ],
- "note": "Seconde lecture : l'arrêté permanent de juin 2026, trouvé sur le site de la mairie, remplace le plan touristique comme base."
+ "note": "Seconde lecture : l'arrêté permanent de juin 2026, trouvé sur le site de la mairie, remplace le plan touristique comme base. Position des accès : numéros du plan touristique 2026, calés sur les chemins ; OpenStreetMap porte pour les accès 7 et 9 une ancienne numérotation (06 et 07). L'accès 11 est attribué au seul chemin connu entre le 10 et le 12.",
+ "acces": [
+  {
+   "nom": "7",
+   "point": [
+    -1.3325,
+    46.33065
+   ]
+  },
+  {
+   "nom": "8",
+   "point": [
+    -1.33054,
+    46.32915
+   ]
+  },
+  {
+   "nom": "9",
+   "point": [
+    -1.32879,
+    46.32829
+   ]
+  },
+  {
+   "nom": "10",
+   "point": [
+    -1.32736,
+    46.32723
+   ]
+  },
+  {
+   "nom": "11",
+   "point": [
+    -1.32517,
+    46.32439
+   ]
+  },
+  {
+   "nom": "12",
+   "point": [
+    -1.32339,
+    46.32295
+   ]
+  },
+  {
+   "nom": "13",
+   "point": [
+    -1.32241,
+    46.32139
+   ]
+  },
+  {
+   "nom": "14",
+   "point": [
+    -1.32088,
+    46.31966
+   ]
+  },
+  {
+   "nom": "15",
+   "point": [
+    -1.31961,
+    46.31776
+   ]
+  },
+  {
+   "nom": "16",
+   "point": [
+    -1.31779,
+    46.31492
+   ]
+  },
+  {
+   "nom": "17",
+   "point": [
+    -1.3159,
+    46.3124
+   ]
+  }
+ ],
+ "accesDe": [
+  {
+   "titre": "plan touristique 2026",
+   "url": "https://www.vendeedusud.com/wp-content/uploads/2026/06/Plan-touristique-LAiguillon-la-Presquile-2026_1.pdf"
+  },
+  {
+   "titre": "OpenStreetMap",
+   "url": "https://www.openstreetmap.org/copyright"
+  }
+ ],
+ "plans": [
+  {
+   "titre": "Plan de La Faute et L’Aiguillon, accès numérotés (2026)",
+   "url": "https://www.vendeedusud.com/wp-content/uploads/2026/06/Plan-touristique-LAiguillon-la-Presquile-2026_1.pdf"
+  }
+ ]
 }

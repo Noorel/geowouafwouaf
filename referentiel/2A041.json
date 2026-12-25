@@ -70,5 +70,11 @@
     }
   ],
   "note": "Aucun arrêté municipal trouvé. Plages non rattachées : règle inconnue. Seconde lecture : îles Piana, Ratino, Poraggia et Perduto ajoutées (décret, art. 1.2).",
-  "reluLe": "2026-12-24"
+  "reluLe": "2026-12-24",
+  "plans": [
+    {
+      "titre": "Plan touristique de Bonifacio (2026)",
+      "url": "https://bonifacio.fr/app/uploads/bonifacio/2026/05/plan-bonifacio-2026-francais.pdf"
+    }
+  ]
 }

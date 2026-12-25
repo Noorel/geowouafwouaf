@@ -2,8 +2,7 @@
   "insee": "50129",
   "nom": "Cherbourg-en-Cotentin",
   "fiabilite": "verifie",
-  "verifieLe": "2026-12-24",
-  "reluLe": "2026-12-24",
+  "verifieLe": "2026-12-25",
   "regles": [],
   "zones": [
     {
@@ -17,11 +16,11 @@
           "source": "https://www.cherbourg.fr/culture-et-loisirs/prendre-lair/les-plages/"
         },
         {
-          "statut": "autorise",
-          "source": "https://www.encotentin.fr/activites/plages-chiens/"
+          "statut": "laisse",
+          "source": "https://www.cherbourg.fr/fileadmin/user_upload/Recueil_mars_avril_2020.pdf"
         }
       ],
-      "note": "Hors été : « tolérés » selon l'office de tourisme ; la page de la mairie n'en dit rien."
+      "note": "Hors été : « tolérés » selon l'office de tourisme ; la page de la mairie n'en dit rien. Laisse : arrêté général de 2020 sur les lieux publics, qui ne nomme pas les plages. Aucune abrogation trouvée au 25 décembre 2026, maintien en vigueur non confirmé."
     },
     {
       "nom": "Plage de Querqueville",
@@ -45,11 +44,11 @@
       "plages": ["n9286974856"],
       "regles": [
         {
-          "statut": "autorise",
-          "source": "https://www.encotentin.fr/activites/plages-chiens/"
+          "statut": "laisse",
+          "source": "https://www.cherbourg.fr/fileadmin/user_upload/Recueil_mars_avril_2020.pdf"
         }
       ],
-      "note": "Source secondaire seulement : office de tourisme (« autorisée aux chiens »)."
+      "note": "Source secondaire seulement : office de tourisme (« autorisée aux chiens »). Laisse : arrêté général de 2020 sur les lieux publics, qui ne nomme pas les plages. Aucune abrogation trouvée au 25 décembre 2026, maintien en vigueur non confirmé."
     }
   ],
   "sources": [
@@ -65,7 +64,14 @@
       "titre": "Office de tourisme du Cotentin : les plages et les chiens",
       "extrait": "Hors été : Collignon tolérés, Querqueville tolérés en laisse. Saline autorisée aux chiens.",
       "date": "2026-07-02"
+    },
+    {
+      "type": "arrete",
+      "url": "https://www.cherbourg.fr/fileadmin/user_upload/Recueil_mars_avril_2020.pdf",
+      "titre": "Arrêté permanent AR_2020_0983_CC, chiens en divagation, art. 2",
+      "date": "2020",
+      "extrait": "Laisse obligatoire sur la voie publique et dans les lieux publics."
     }
   ],
-  "note": "Aucune règle trouvée pour les autres plages de la commune (dont Tourlaville rue des Dauphins)."
+  "note": "Aucune règle trouvée pour les autres plages de la commune (dont Tourlaville rue des Dauphins). La plage sans nom qui prolonge Collignon n'est pas citée : sa règle reste à confirmer."
 }

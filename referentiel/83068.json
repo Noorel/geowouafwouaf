@@ -2,26 +2,35 @@
  "insee": "83068",
  "nom": "Grimaud",
  "fiabilite": "indicatif",
- "verifieLe": "2026-12-24",
- "reluLe": "2026-12-24",
+ "verifieLe": "2026-12-25",
  "regles": [
   {
-   "statut": "autorise",
+   "statut": "laisse",
    "du": "06-01",
    "au": "09-15",
    "de": "21:00",
    "a": "06:00",
-   "source": "https://cotedazurfrance.fr/offres/plage-de-beauvallon-grimaud-fr-3008465/"
+   "source": "https://www.grimaud-provence.com/inspirez-vous/vacances-avec-mon-chien-grimaud-golfe-de-saint-tropez/plage-grimaud-chien-golfe-saint-tropez/"
   },
   {
-   "statut": "autorise",
-   "du": "09-16",
-   "au": "05-31",
-   "source": "https://cotedazurfrance.fr/offres/plage-de-beauvallon-grimaud-fr-3008465/"
+   "statut": "interdit",
+   "du": "06-01",
+   "au": "09-15",
+   "source": "https://www.grimaud-provence.com/inspirez-vous/vacances-avec-mon-chien-grimaud-golfe-de-saint-tropez/plage-grimaud-chien-golfe-saint-tropez/"
+  },
+  {
+   "statut": "laisse",
+   "source": "https://www.grimaud-provence.com/inspirez-vous/vacances-avec-mon-chien-grimaud-golfe-de-saint-tropez/plage-grimaud-chien-golfe-saint-tropez/"
   }
  ],
  "zones": [],
  "sources": [
+  {
+   "type": "office-tourisme",
+   "url": "https://www.grimaud-provence.com/inspirez-vous/vacances-avec-mon-chien-grimaud-golfe-de-saint-tropez/plage-grimaud-chien-golfe-saint-tropez/",
+   "titre": "Office de tourisme de Grimaud : mon chien à la plage",
+   "extrait": "Du 1er juin au 15 septembre, de 21h à 6h ; « toutou doit être tenu en laisse »."
+  },
   {
    "type": "office-tourisme",
    "url": "https://cotedazurfrance.fr/offres/plage-de-beauvallon-grimaud-fr-3008465/",
@@ -37,5 +46,6 @@
    "extrait": "Du 1er juin au 15 septembre : de 21 h à 6 h ; du 16 septembre au 31 mai : 24 h/24."
   }
  ],
- "note": "Même texte sur les fiches 2026 des autres plages de Grimaud. En été, les textes ne donnent que les heures permises (la journée est citée pour les seuls chiens guides), sans écrire d'interdiction : la journée n'est pas codée. Baignade des chiens interdite. Arrêté non trouvé."
+ "note": "La page de l'office de tourisme de Grimaud résume un arrêté municipal, non trouvé : fiche indicative. Elle réserve la journée aux baigneurs en saison et demande la laisse sur les plages. Baignade des chiens : hors des zones de baignade selon cette page, interdite selon les fiches Côte d'Azur France.",
+ "reluLe": "2026-12-25"
 }

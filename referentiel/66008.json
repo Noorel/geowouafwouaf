@@ -1,20 +1,22 @@
 {
   "insee": "66008",
   "nom": "Argelès-sur-Mer",
-  "fiabilite": "indicatif",
-  "verifieLe": "2026-12-24",
-  "reluLe": "2026-12-24",
-  "regles": [],
+  "fiabilite": "verifie",
+  "verifieLe": "2026-12-25",
+  "regles": [
+    {
+      "statut": "interdit",
+      "source": "https://www.ville-argelessurmer.fr/system/files_force/documents/ar10-2026sport0001.pdf?download=1"
+    }
+  ],
   "zones": [
     {
       "nom": "Au sud de la digue, parking des pêcheurs, entre le port et le Racou",
-      "plages": [
-        "w80445334"
-      ],
+      "plages": ["w80445334", "n13081960620"],
       "regles": [
         {
           "statut": "laisse",
-          "source": "https://www.argeles-sur-mer.com/app/uploads/argeles-v2/2026/02/Guide-argelessurmer-2026-EN-1.pdf"
+          "source": "https://www.ville-argelessurmer.fr/system/files_force/documents/ar10-2026sport0001.pdf?download=1"
         }
       ],
       "partielle": true,
@@ -22,50 +24,41 @@
     },
     {
       "nom": "Au nord du poste de secours n° 1, réserve naturelle du Mas Larrieu",
-      "plages": [
-        "w10066088"
-      ],
+      "plages": ["w10066088", "w1389766894"],
       "regles": [
         {
           "statut": "laisse",
-          "source": "https://www.argeles-sur-mer.com/app/uploads/argeles-v2/2026/02/Guide-argelessurmer-2026-EN-1.pdf"
+          "source": "https://www.ville-argelessurmer.fr/system/files_force/documents/ar10-2026sport0001.pdf?download=1"
         }
       ],
       "partielle": true,
       "note": "Baignade et dressage des chiens interdits de 9 h 30 à 19 h.",
       "entre": [
-        [
-          3.04556,
-          42.5758
-        ],
-        [
-          3.045,
-          42.5888
-        ]
+        [3.04556, 42.5758],
+        [3.045, 42.5888]
       ],
-      "repere": "de la Riberette, limite sud de la réserve du Mas Larrieu, au bout nord de la plage (INPN, IGN)"
+      "repere": "de la Riberette, limite sud de la réserve du Mas Larrieu, au bout nord de la plage (INPN, IGN) ; l'arrêté dit « au nord du P1 », un peu plus au sud : limite prudente, d'après le plan 2026 de la station"
     },
     {
-      "nom": "Plages du Racou, Sud, Centre, des Pins, du Tamariguer et de la Marenda",
-      "plages": [
-        "w80445334",
-        "w297892646",
-        "w1389754750",
-        "w1389757724",
-        "w1389758219",
-        "w1389766894",
-        "w10066088"
-      ],
+      "nom": "Bout nord de la plage, jusqu'au Tech (au nord du poste n° 1)",
+      "plages": ["w72147216-66008", "n11869774631"],
       "regles": [
         {
-          "statut": "interdit",
-          "source": "https://www.argeles-sur-mer.com/app/uploads/argeles-v2/2026/02/Guide-argelessurmer-2026-EN-1.pdf"
+          "statut": "laisse",
+          "source": "https://www.ville-argelessurmer.fr/system/files_force/documents/ar10-2026sport0001.pdf?download=1"
         }
       ],
-      "note": "Pictogramme « chiens non admis » sur chacune de ces plages."
+      "note": "Entièrement au nord du poste n° 1, donc dans le secteur autorisé. Baignade et dressage des chiens interdits de 9 h 30 à 19 h."
     }
   ],
   "sources": [
+    {
+      "type": "arrete",
+      "url": "https://www.ville-argelessurmer.fr/system/files_force/documents/ar10-2026sport0001.pdf?download=1",
+      "titre": "Arrêté municipal 2026, baignades et police des plages, art. 12",
+      "date": "2026-04-15",
+      "extrait": "Chiens interdits sur toute la plage, sauf deux secteurs, en laisse."
+    },
     {
       "type": "office-tourisme",
       "url": "https://www.tourisme-pyrenees-mediterranee.com/vacances-avec-son-chien/",
@@ -80,5 +73,12 @@
       "extrait": "Plan : chiens non admis sur les six plages ; en laisse aux deux secteurs autorisés."
     }
   ],
-  "note": "Arrêté municipal non trouvé, période non précisée. La plage de l'Ouille n'est pas sur le plan : aucune règle lue."
+  "note": "Aucune période dans l'arrêté : la règle vaut toute l'année. Il vise « la totalité de la plage d'Argelès-sur-Mer » ; l'Ouille, crique à part, n'y est pas nommée. Le règlement propre de la réserve naturelle, peut-être plus strict, n'a pas été lu.",
+  "reluLe": "2026-12-25",
+  "plans": [
+    {
+      "titre": "Plan des plages avec secteurs pour chiens, page 22 du guide 2026 (anglais)",
+      "url": "https://www.argeles-sur-mer.com/app/uploads/argeles-v2/2026/02/Guide-argelessurmer-2026-EN-1.pdf"
+    }
+  ]
 }

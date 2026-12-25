@@ -3,23 +3,38 @@
   "nom": "Étretat",
   "fiabilite": "indicatif",
   "verifieLe": "2026-12-24",
-  "reluLe": "2026-12-24",
   "regles": [],
   "zones": [
     {
       "nom": "Plage d'Étretat",
-      "plages": [
-        "r12029990"
-      ],
+      "plages": ["r12029990"],
       "regles": [
         {
           "statut": "interdit",
           "source": "https://www.tendanceouest.com/actualite-441591-pratique-quelles-sont-les-plages-de-seine-maritime-accessibles-avec-votre-chien"
         }
       ]
+    },
+    {
+      "nom": "Criques au pied des falaises, hors de la digue promenade",
+      "plages": ["w692956592", "w706234959", "w692956593", "w692956597", "w692956598"],
+      "regles": [
+        {
+          "statut": "interdit",
+          "source": "https://etretat.fr/download/2418/"
+        }
+      ],
+      "note": "L'accès est interdit à tout le monde, à cause des chutes de falaise."
     }
   ],
   "sources": [
+    {
+      "type": "arrete",
+      "url": "https://etretat.fr/download/2418/",
+      "titre": "Arrêté n° 180/2025 sur la promenade sur le littoral",
+      "date": "2025-04-28",
+      "extrait": "Les accès aux plages en pleine largeur, sur tout le linéaire communal, à l'exception de la zone au droit de la digue promenade sont strictement interdits."
+    },
     {
       "type": "autre",
       "url": "https://www.tendanceouest.com/actualite-441591-pratique-quelles-sont-les-plages-de-seine-maritime-accessibles-avec-votre-chien",
@@ -42,5 +57,5 @@
       "extrait": "Chiens tenus en laisse sur le domaine public ; rien sur la plage."
     }
   ],
-  "note": "Aucun texte officiel d'interdiction sur la plage retrouvé. Les criques au sud-ouest ne sont pas rattachées."
+  "note": "Grande plage : aucun texte officiel d'interdiction aux chiens retrouvé. Criques sous les falaises : accès interdit au public par arrêté."
 }

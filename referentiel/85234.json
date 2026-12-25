@@ -3,43 +3,22 @@
   "nom": "Saint-Jean-de-Monts",
   "fiabilite": "verifie",
   "verifieLe": "2026-12-24",
-  "reluLe": "2026-12-24",
   "regles": [],
   "zones": [
     {
       "nom": "Plage du Pont d'Yeu, partie sud",
-      "plages": [
-        "r2982130"
-      ],
+      "plages": ["r2982130"],
       "regles": [
         {
           "statut": "laisse",
           "source": "https://www.saintjeandemonts.fr/medias//images/info_pages/arr-t-2026-688a-r-glementaireplage-tpn-12721.pdf"
         }
       ],
-      "partielle": true,
-      "note": "Toute l'année, en laisse.",
-      "entre": [
-        [
-          -2.14327,
-          46.81792
-        ],
-        [
-          -2.13696,
-          46.81388
-        ]
-      ],
-      "repere": "De la limite avec Notre-Dame-de-Monts au bout sud de la plage ; la partie nord relève de Notre-Dame-de-Monts"
+      "note": "Toute l'année, en laisse. De la limite avec Notre-Dame-de-Monts au bout sud de la plage ; la partie nord relève de Notre-Dame-de-Monts."
     },
     {
       "nom": "Du nord du Golf à la limite de Notre-Dame-de-Monts : plages de la Davière, de la Parée du Jonc, des Tonnelles et de l'Hippodrome",
-      "plages": [
-        "r2982129",
-        "r2982124",
-        "r2982123",
-        "r2982133",
-        "n8003118125"
-      ],
+      "plages": ["r2982129", "r2982124", "r2982123", "r2982133", "n8003118125"],
       "regles": [
         {
           "statut": "laisse",
@@ -49,13 +28,7 @@
     },
     {
       "nom": "De la limite de Saint-Hilaire-de-Riez au nord du Golf : plages des Demoiselles, des Oiseaux, de la Baigneuse, de l'Estacade, de la Base nautique et du Golf",
-      "plages": [
-        "r2982135",
-        "r2982121",
-        "w493197593",
-        "w493197592",
-        "w1177991562"
-      ],
+      "plages": ["r2982135", "r2982121", "w493197593", "w493197592", "w1177991562"],
       "regles": [
         {
           "statut": "interdit",

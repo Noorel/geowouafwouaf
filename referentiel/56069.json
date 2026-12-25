@@ -40,5 +40,11 @@
       "extrait": "Chiens et chevaux interdits sur les plages."
     }
   ],
-  "note": "L'office de tourisme se contredit : son plan 2026-2027 et sa page des plages interdisent les chiens sans période, sa page « avec mon chien » ne les interdit que du 15 juin au 15 septembre, de 9 h à 20 h. Un blog local, qui cite Le Télégramme de mai 2023, donne encore d'autres dates (interdits du 1er juillet au 30 septembre, en laisse le reste de l'année). Ouest-France semble citer un arrêté municipal, dans un article qui n'a pas pu être ouvert. Texte de l'arrêté non trouvé : à confirmer en mairie."
+  "note": "L'office de tourisme se contredit : son plan 2026-2027 et sa page des plages interdisent les chiens sans période, sa page « avec mon chien » ne les interdit que du 15 juin au 15 septembre, de 9 h à 20 h. Un blog local, qui cite Le Télégramme de mai 2023, donne encore d'autres dates (interdits du 1er juillet au 30 septembre, en laisse le reste de l'année). Ouest-France semble citer un arrêté municipal, dans un article qui n'a pas pu être ouvert. Texte de l'arrêté non trouvé : à confirmer en mairie.",
+  "plans": [
+    {
+      "titre": "Plan de l’île de Groix (2026-2027)",
+      "url": "https://www.lorientbretagnesudtourisme.fr/uploads/2020/07/carte-plain-ile-de-groix-lorient-bretagne-sud-tourisme-izatis-2026-2027.pdf"
+    }
+  ]
 }

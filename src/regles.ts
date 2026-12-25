@@ -43,7 +43,20 @@ export interface Zone {
   entre?: [[number, number], [number, number]]
   /** D'où viennent ces repères : « poste de secours (OpenStreetMap), 150 m de chaque côté ». */
   repere?: string
+  /** `nom` des accès de la commune que cite la règle : ils ressortent sur la carte. */
+  acces?: string[]
 }
+
+/** Accès de plage ou poste de secours numéroté. Chaque commune a sa propre numérotation. */
+export interface Acces {
+  /** Tel qu'affiché sur place : « 66 », « LONGE 14 », « Poste 1 ». */
+  nom: string
+  /** [longitude, latitude] du débouché sur la plage. */
+  point: [number, number]
+}
+
+/** « Accès 66 », mais « Poste 1 » reste tel quel. */
+export const nomAcces = (nom: string) => (/^\d/.test(nom) ? `Accès ${nom}` : nom)
 
 export interface Commune {
   insee: string
@@ -58,6 +71,11 @@ export interface Commune {
   zones: Zone[]
   sources: Source[]
   note?: string
+  /** Plans des plages publiés par la ville ou l'office de tourisme. */
+  plans?: { titre: string; url: string }[]
+  acces?: Acces[]
+  /** D'où viennent les positions des accès : plan de la ville, OpenStreetMap… */
+  accesDe?: { titre: string; url: string }[]
 }
 
 /** Règle préfectorale ou règlement sanitaire départemental : vaut là où la commune ne dit rien. */

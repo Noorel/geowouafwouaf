@@ -20,9 +20,7 @@
   "zones": [
     {
       "nom": "Plage Saint-Sieu",
-      "plages": [
-        "w385324966"
-      ],
+      "plages": ["w385324966"],
       "regles": [
         {
           "statut": "interdit",
@@ -38,9 +36,7 @@
     },
     {
       "nom": "Plage de la Roche Morin",
-      "plages": [
-        "w385638384"
-      ],
+      "plages": ["w385638384"],
       "regles": [
         {
           "statut": "laisse",
@@ -50,27 +46,14 @@
     },
     {
       "nom": "Plage du Rieul, partie sud (à droite de la rue du Rieul jusqu'à la digue de Rochegoude)",
-      "plages": [
-        "w682537711"
-      ],
+      "plages": ["w682537711"],
       "regles": [
         {
           "statut": "laisse",
           "source": "https://www.dinardemeraudetourisme.com/experiences/en-amoureux/plages-autorisees-aux-chiens-sur-la-cote-demeraude/"
         }
       ],
-      "partielle": true,
-      "entre": [
-        [
-          -2.142645,
-          48.61186
-        ],
-        [
-          -2.13494,
-          48.60868
-        ]
-      ],
-      "repere": "Du bout de la rue du Rieul à la fin du sable, vers le sud ; la digue de Rochegoude est plus loin, 800 m en amont"
+      "note": "Du bout de la rue du Rieul à la fin du sable, vers le sud ; la digue de Rochegoude est plus loin, 800 m en amont."
     }
   ],
   "sources": [
@@ -111,6 +94,5 @@
       "extrait": "Animaux autorisés du 1er octobre au 31 mai"
     }
   ],
-  "note": "L'affiche de l'arrêté ne date pas la restriction « avant 10 h et après 18 h » ; Dinard Émeraude Tourisme la situe du 1er juin au 30 septembre (Islet, Cerisaie, Buglais, Rocher). Il dit la plage des Briantais non autorisée en été, alors que l'arrêté l'admet avant 10 h et après 18 h comme les autres. Roche Morin et partie sud du Rieul : admis toute l'année, en laisse selon l'office. Ramassage obligatoire.",
-  "reluLe": "2026-12-24"
+  "note": "L'affiche de l'arrêté ne date pas la restriction « avant 10 h et après 18 h » ; Dinard Émeraude Tourisme la situe du 1er juin au 30 septembre (Islet, Cerisaie, Buglais, Rocher). Il dit la plage des Briantais non autorisée en été, alors que l'arrêté l'admet avant 10 h et après 18 h comme les autres. Roche Morin et partie sud du Rieul : admis toute l'année, en laisse selon l'office. Ramassage obligatoire."
 }

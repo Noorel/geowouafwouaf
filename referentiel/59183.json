@@ -8,9 +8,7 @@
   "zones": [
     {
       "nom": "Plage de Malo-les-Bains",
-      "plages": [
-        "w520745148"
-      ],
+      "plages": ["w520745148"],
       "regles": [
         {
           "statut": "interdit",
@@ -26,9 +24,7 @@
     },
     {
       "nom": "Digue du Vent : extrémité est, après le poste de secours du Grand Pavois, face au parc du Vent",
-      "plages": [
-        "w520745148"
-      ],
+      "plages": ["w520745148"],
       "partielle": true,
       "regles": [
         {
@@ -37,14 +33,8 @@
         }
       ],
       "entre": [
-        [
-          2.41319,
-          51.0542
-        ],
-        [
-          2.42363,
-          51.05617
-        ]
+        [2.41319, 51.0542],
+        [2.42363, 51.05617]
       ],
       "repere": "Ouest : poste de secours du Grand Pavois (OpenStreetMap) ; est : bout de la digue du Vent (plan de la ville)"
     }
@@ -58,5 +48,11 @@
       "extrait": "Malo : interdit du 1er avril au 31 octobre ; lieux autorisés en laisse."
     }
   ],
-  "note": "Source secondaire seulement, aucun arrêté municipal trouvé. La seconde plage de la carte, à l'ouest, n'est pas identifiée. Seconde lecture : hors saison, la légende de la carte impose la laisse."
+  "note": "Source secondaire seulement, aucun arrêté municipal trouvé. La seconde plage de la carte, à l'ouest, n'est pas identifiée. Seconde lecture : hors saison, la légende de la carte impose la laisse.",
+  "plans": [
+    {
+      "titre": "Carte des plages accessibles aux chiens",
+      "url": "https://www.dunkerque-tourisme.fr/app/uploads/dunkerque/2022/11/SPIRIT_OF_DUNKERQUE_CARTE_LITTORAL_CHIENS.pdf"
+    }
+  ]
 }

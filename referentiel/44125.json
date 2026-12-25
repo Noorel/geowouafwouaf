@@ -22,9 +22,7 @@
   "zones": [
     {
       "nom": "Port Georges",
-      "plages": [
-        "w328352289"
-      ],
+      "plages": ["w328352289"],
       "regles": [
         {
           "statut": "autorise",
@@ -47,9 +45,7 @@
     },
     {
       "nom": "Port Boucher",
-      "plages": [
-        "w443093986"
-      ],
+      "plages": ["w443093986"],
       "regles": [
         {
           "statut": "autorise",
@@ -61,9 +57,7 @@
     },
     {
       "nom": "Cochéro",
-      "plages": [
-        "w443093985"
-      ],
+      "plages": ["w443093985"],
       "regles": [
         {
           "statut": "autorise",
@@ -87,10 +81,7 @@
     },
     {
       "nom": "Baie de Lamballe",
-      "plages": [
-        "w479127625",
-        "w626489956"
-      ],
+      "plages": ["w479127625", "w626489956"],
       "regles": [
         {
           "statut": "autorise",
@@ -187,5 +178,11 @@
       "extrait": "Vert : Boudicois, pointes des Caillonis, Grotte à Madame, Port Georges."
     }
   ],
-  "note": "Le plan de la mairie (mis en ligne en juillet 2026) et l'arrêté de février 2026 ne citent pas les mêmes sites : seul Port Georges figure dans les deux. Le plan ne montre pas Port Boucher en vert ; l'arrêté, qui l'exempte, est retenu. La page de l'office de tourisme départemental (15/06-15/09) est dépassée. Seconde lecture : criques rattachées d'après les noms de l'IGN."
+  "note": "Le plan de la mairie (mis en ligne en juillet 2026) et l'arrêté de février 2026 ne citent pas les mêmes sites : seul Port Georges figure dans les deux. Le plan ne montre pas Port Boucher en vert ; l'arrêté, qui l'exempte, est retenu. La page de l'office de tourisme départemental (15/06-15/09) est dépassée. Seconde lecture : criques rattachées d'après les noms de l'IGN.",
+  "plans": [
+    {
+      "titre": "Plan des plages autorisées aux animaux (2026)",
+      "url": "https://www.piriac-sur-mer.fr/medias/2026/07/Plan-plages-autorisation-chiens.jpg"
+    }
+  ]
 }

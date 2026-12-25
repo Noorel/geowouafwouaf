@@ -3,7 +3,6 @@
   "nom": "Crozon",
   "fiabilite": "verifie",
   "verifieLe": "2026-12-24",
-  "reluLe": "2026-12-24",
   "regles": [
     {
       "statut": "interdit",
@@ -19,9 +18,7 @@
   "zones": [
     {
       "nom": "Plage de Morgat",
-      "plages": [
-        "w25590397"
-      ],
+      "plages": ["w25590397"],
       "regles": [
         {
           "statut": "interdit",
@@ -42,6 +39,17 @@
         }
       ],
       "note": "De la pointe de Rulianec au port de plaisance. 2025 : interdits du 15 avril au 30 septembre (arrêté n° 309-2025). 2023 : dès le 8 avril (arrêté n° 271-2023, cité par le site de la mairie)."
+    },
+    {
+      "nom": "Grève de Porzh Pesk, dite de l'Île Vierge",
+      "plages": ["w303504880"],
+      "regles": [
+        {
+          "statut": "interdit",
+          "source": "https://www.crozon.bzh/wpfd_file/ar305-2021-interdiction-ile-vierge/"
+        }
+      ],
+      "note": "L'accès est interdit à tout le monde, par la terre et par la mer : falaises instables."
     }
   ],
   "sources": [
@@ -71,6 +79,13 @@
       "titre": "Arrêté municipal permanent n° 297/2023, divagation des chiens",
       "date": "2023-04-14",
       "extrait": "Tout chien circulant sur la voie publique doit être constamment tenu en laisse"
+    },
+    {
+      "type": "arrete",
+      "url": "https://www.crozon.bzh/wpfd_file/ar305-2021-interdiction-ile-vierge/",
+      "titre": "Arrêté n° 305-2021 portant interdiction d'accès aux grèves dites de l'Île Vierge",
+      "date": "2021-05-10",
+      "extrait": "l'accès par voie terrestre aux grèves de Porzh Pesk et de Porzh an Dour, dites de l'Ile Vierge, est interdit"
     }
   ],
   "note": "Hors saison, la laisse vient de l'arrêté n° 297/2023, qui vise la voie publique sans citer les plages. Morgat : un arrêté peut avancer l'interdiction au printemps."

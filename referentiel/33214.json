@@ -13,13 +13,7 @@
   "zones": [
     {
       "nom": "Plages océanes entre la limite nord du poste Nord et la limite sud du poste Super Sud",
-      "plages": [
-        "FRI1233214M033048",
-        "w373864007",
-        "w373825572",
-        "w697650793",
-        "w697650794"
-      ],
+      "plages": ["FRI1233214M033048", "w373864007", "w373825572", "w697650793", "w697650794"],
       "regles": [
         {
           "statut": "interdit",
@@ -35,9 +29,7 @@
     },
     {
       "nom": "Plage ensablée du Moutchic",
-      "plages": [
-        "w62061700"
-      ],
+      "plages": ["w62061700"],
       "regles": [
         {
           "statut": "interdit",
@@ -53,9 +45,7 @@
     },
     {
       "nom": "Plage de la Grande Escoure",
-      "plages": [
-        "w341061425"
-      ],
+      "plages": ["w341061425"],
       "regles": [
         {
           "statut": "interdit",
@@ -71,9 +61,7 @@
     },
     {
       "nom": "Zone réglementée de la plage Centrale (230 m au nord, 200 m au sud du poste)",
-      "plages": [
-        "w373825572"
-      ],
+      "plages": ["w373825572"],
       "partielle": true,
       "regles": [
         {
@@ -121,14 +109,8 @@
       ],
       "note": "Avant mai et en octobre : dates et heures de surveillance 2026.",
       "entre": [
-        [
-          -1.20228,
-          45.00369
-        ],
-        [
-          -1.20276,
-          44.99984
-        ]
+        [-1.20228, 45.00369],
+        [-1.20276, 44.99984]
       ],
       "repere": "Poste Lestonnat (OpenStreetMap) ; 230 m au nord (380 m du 4/07 au 30/08/2026) et 200 m au sud selon l'arrêté"
     }
@@ -149,5 +131,11 @@
       "extrait": "Zones réglementées, aux heures des postes : chiens interdits même tenus en laisse."
     }
   ],
-  "note": "Les panneaux joints à l'arrêté de 2020 mentionnent les périodes de surveillance ; les dates du corps de l'arrêté sont retenues. L'arrêté du lac AR2026-0342 (Moutchic 30/05-31/08, Grande Escoure 04/07-30/08) tient dans ces dates. La plage du Lion, au sud de la zone hachurée du plan, suit la règle générale (laisse). L'office de tourisme dit les chiens tolérés hors zones surveillées : l'arrêté, plus strict, est retenu."
+  "note": "Les panneaux joints à l'arrêté de 2020 mentionnent les périodes de surveillance ; les dates du corps de l'arrêté sont retenues. L'arrêté du lac AR2026-0342 (Moutchic 30/05-31/08, Grande Escoure 04/07-30/08) tient dans ces dates. La plage du Lion, au sud de la zone hachurée du plan, suit la règle générale (laisse). L'office de tourisme dit les chiens tolérés hors zones surveillées : l'arrêté, plus strict, est retenu.",
+  "plans": [
+    {
+      "titre": "Arrêté avec plans des zones interdites",
+      "url": "https://www.lacanau.fr/wp-content/uploads/2020/12/arrete-chiens-avec-plans-1.pdf"
+    }
+  ]
 }

@@ -13,9 +13,7 @@
   "zones": [
     {
       "nom": "Boucanet, accès 17 : portion devant l'Aquarama, jusqu'à 20 mètres après l'accès 17 vers La Grande-Motte",
-      "plages": [
-        "w66097905"
-      ],
+      "plages": ["w66097905"],
       "regles": [
         {
           "statut": "laisse",
@@ -26,22 +24,15 @@
       "partielle": true,
       "note": "Portion délimitée par des panneaux.",
       "entre": [
-        [
-          4.130476,
-          43.541086
-        ],
-        [
-          4.131586,
-          43.539931
-        ]
+        [4.130476, 43.541086],
+        [4.131586, 43.539931]
       ],
-      "repere": "De 20 m après l'accès 17, vers La Grande-Motte, au bout sud de l'Aquarama, avant l'accès 18"
+      "repere": "De 20 m après l'accès 17, vers La Grande-Motte, au bout sud de l'Aquarama, avant l'accès 18",
+      "acces": ["17"]
     },
     {
       "nom": "Espiguette : accès 66 et 65, à droite du poste de secours",
-      "plages": [
-        "r6435143"
-      ],
+      "plages": ["r6435143"],
       "regles": [
         {
           "statut": "laisse",
@@ -50,7 +41,8 @@
         }
       ],
       "partielle": true,
-      "note": "Portion délimitée par des panneaux, près du camping de l'Espiguette ; pas de divagation dans les zones naturelles sensibles."
+      "note": "Portion délimitée par des panneaux, près du camping de l'Espiguette ; pas de divagation dans les zones naturelles sensibles.",
+      "acces": ["65", "66"]
     }
   ],
   "sources": [
@@ -83,5 +75,201 @@
       "extrait": "Chien en laisse sur ces plages « ouvertes 24 heures sur 24 et toute l'année »."
     }
   ],
-  "note": "À la relecture, l'arrêté du 2 juillet 2026, qui remplace celui du 23 avril 2024, a été ajouté : il fixe les limites des deux portions et la durée de l'autorisation."
+  "note": "À la relecture, l'arrêté du 2 juillet 2026, qui remplace celui du 23 avril 2024, a été ajouté : il fixe les limites des deux portions et la durée de l'autorisation. Accès : la Ville a renuméroté ses accès après 2018 et aucun plan de la nouvelle numérotation n'a été trouvé. Le 66 est lu sur la photo d'un panneau de septembre 2026 ; la position du 65 est déduite. Les accès 44 à 63, renumérotés en 2026 et incertains dans OpenStreetMap, ne sont pas affichés. Les points 65 et 66 marquent les chemins, à environ 800 m de la mer, et non les limites de la portion.",
+  "acces": [
+    {
+      "nom": "1",
+      "point": [4.1019, 43.55466]
+    },
+    {
+      "nom": "2",
+      "point": [4.11153, 43.55137]
+    },
+    {
+      "nom": "3",
+      "point": [4.11448, 43.55033]
+    },
+    {
+      "nom": "4",
+      "point": [4.12086, 43.54782]
+    },
+    {
+      "nom": "5",
+      "point": [4.12359, 43.54638]
+    },
+    {
+      "nom": "6",
+      "point": [4.12442, 43.54618]
+    },
+    {
+      "nom": "7",
+      "point": [4.12421, 43.54595]
+    },
+    {
+      "nom": "8",
+      "point": [4.12516, 43.54541]
+    },
+    {
+      "nom": "9",
+      "point": [4.1258, 43.54498]
+    },
+    {
+      "nom": "10",
+      "point": [4.1263, 43.54468]
+    },
+    {
+      "nom": "11",
+      "point": [4.12676, 43.54438]
+    },
+    {
+      "nom": "12",
+      "point": [4.12751, 43.54391]
+    },
+    {
+      "nom": "13",
+      "point": [4.12836, 43.54337]
+    },
+    {
+      "nom": "14",
+      "point": [4.12927, 43.54257]
+    },
+    {
+      "nom": "15",
+      "point": [4.12996, 43.54196]
+    },
+    {
+      "nom": "16",
+      "point": [4.13047, 43.54149]
+    },
+    {
+      "nom": "17",
+      "point": [4.13095, 43.54111]
+    },
+    {
+      "nom": "18",
+      "point": [4.13207, 43.53994]
+    },
+    {
+      "nom": "19",
+      "point": [4.13268, 43.53967]
+    },
+    {
+      "nom": "20",
+      "point": [4.1327, 43.5392]
+    },
+    {
+      "nom": "21",
+      "point": [4.13325, 43.53865]
+    },
+    {
+      "nom": "22",
+      "point": [4.13343, 43.53827]
+    },
+    {
+      "nom": "23",
+      "point": [4.13356, 43.53804]
+    },
+    {
+      "nom": "24",
+      "point": [4.13378, 43.53765]
+    },
+    {
+      "nom": "25",
+      "point": [4.13398, 43.53746]
+    },
+    {
+      "nom": "26",
+      "point": [4.13412, 43.53699]
+    },
+    {
+      "nom": "27",
+      "point": [4.13467, 43.5353]
+    },
+    {
+      "nom": "28",
+      "point": [4.13532, 43.53529]
+    },
+    {
+      "nom": "29",
+      "point": [4.13581, 43.53502]
+    },
+    {
+      "nom": "30",
+      "point": [4.13636, 43.53449]
+    },
+    {
+      "nom": "31",
+      "point": [4.13674, 43.53418]
+    },
+    {
+      "nom": "32",
+      "point": [4.13693, 43.53402]
+    },
+    {
+      "nom": "33",
+      "point": [4.13734, 43.53366]
+    },
+    {
+      "nom": "34",
+      "point": [4.13836, 43.5328]
+    },
+    {
+      "nom": "35",
+      "point": [4.1393, 43.53209]
+    },
+    {
+      "nom": "36",
+      "point": [4.13962, 43.5317]
+    },
+    {
+      "nom": "37",
+      "point": [4.13987, 43.5312]
+    },
+    {
+      "nom": "38",
+      "point": [4.13974, 43.53034]
+    },
+    {
+      "nom": "39",
+      "point": [4.1396, 43.52949]
+    },
+    {
+      "nom": "40",
+      "point": [4.13977, 43.52876]
+    },
+    {
+      "nom": "41",
+      "point": [4.13982, 43.52839]
+    },
+    {
+      "nom": "42",
+      "point": [4.1392, 43.52764]
+    },
+    {
+      "nom": "43",
+      "point": [4.13891, 43.52677]
+    },
+    {
+      "nom": "64",
+      "point": [4.12219, 43.51075]
+    },
+    {
+      "nom": "65",
+      "point": [4.12316, 43.50336]
+    },
+    {
+      "nom": "66",
+      "point": [4.12286, 43.50148]
+    }
+  ],
+  "accesDe": [
+    {
+      "titre": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "titre": "photo du panneau 66, Panoramax",
+      "url": "https://api.panoramax.xyz/?focus=pic&pic=e7898ff5-2f32-4bb3-8462-c13f5c6e2027"
+    }
+  ]
 }

@@ -12,9 +12,7 @@
   "zones": [
     {
       "nom": "Grand Travers, entre les accès 59 et 60",
-      "plages": [
-        "w26478845"
-      ],
+      "plages": ["w26478845"],
       "regles": [
         {
           "statut": "laisse",
@@ -23,16 +21,11 @@
       ],
       "partielle": true,
       "entre": [
-        [
-          4.037821,
-          43.556663
-        ],
-        [
-          4.039268,
-          43.556774
-        ]
+        [4.037821, 43.556663],
+        [4.039268, 43.556774]
       ],
-      "repere": "Entre les accès plage 59 et 60 du Grand Travers (accès numérotés, OpenStreetMap)"
+      "repere": "Entre les accès plage 59 et 60 du Grand Travers (accès numérotés, OpenStreetMap)",
+      "acces": ["59", "60"]
     }
   ],
   "sources": [
@@ -43,6 +36,248 @@
       "extrait": "Chiens non admis sur les plages, sauf entre les accès 59 et 60"
     }
   ],
-  "note": "Aucune période indiquée : lu comme valable toute l'année. Laisse obligatoire.",
-  "reluLe": "2026-12-24"
+  "note": "Aucune période indiquée : lu comme valable toute l'année. Laisse obligatoire. La carte de la Ville (2023) dessine la même zone de plage, un peu plus à l'ouest, et n'y impose pas la laisse, alors que sa page web l'impose : la règle la plus stricte est retenue.",
+  "reluLe": "2026-12-24",
+  "acces": [
+    {
+      "nom": "1",
+      "point": [4.09952, 43.55481]
+    },
+    {
+      "nom": "2",
+      "point": [4.09905, 43.55474]
+    },
+    {
+      "nom": "3",
+      "point": [4.09849, 43.55508]
+    },
+    {
+      "nom": "4",
+      "point": [4.09778, 43.55491]
+    },
+    {
+      "nom": "5",
+      "point": [4.09728, 43.55498]
+    },
+    {
+      "nom": "6",
+      "point": [4.09631, 43.55518]
+    },
+    {
+      "nom": "7",
+      "point": [4.09586, 43.55525]
+    },
+    {
+      "nom": "8",
+      "point": [4.09519, 43.55529]
+    },
+    {
+      "nom": "9",
+      "point": [4.09445, 43.55542]
+    },
+    {
+      "nom": "10",
+      "point": [4.0939, 43.5554]
+    },
+    {
+      "nom": "11",
+      "point": [4.0935, 43.55576]
+    },
+    {
+      "nom": "12",
+      "point": [4.09289, 43.55591]
+    },
+    {
+      "nom": "13 bis",
+      "point": [4.09212, 43.556]
+    },
+    {
+      "nom": "15",
+      "point": [4.07792, 43.5567]
+    },
+    {
+      "nom": "16",
+      "point": [4.07741, 43.55719]
+    },
+    {
+      "nom": "17",
+      "point": [4.07652, 43.55718]
+    },
+    {
+      "nom": "18",
+      "point": [4.07458, 43.55733]
+    },
+    {
+      "nom": "19",
+      "point": [4.07392, 43.55741]
+    },
+    {
+      "nom": "20",
+      "point": [4.07326, 43.55747]
+    },
+    {
+      "nom": "21",
+      "point": [4.07291, 43.55748]
+    },
+    {
+      "nom": "22",
+      "point": [4.07176, 43.55755]
+    },
+    {
+      "nom": "23",
+      "point": [4.07126, 43.55768]
+    },
+    {
+      "nom": "24",
+      "point": [4.070356, 43.55784]
+    },
+    {
+      "nom": "26",
+      "point": [4.06879, 43.55782]
+    },
+    {
+      "nom": "27",
+      "point": [4.06795, 43.55774]
+    },
+    {
+      "nom": "28",
+      "point": [4.06668, 43.55775]
+    },
+    {
+      "nom": "29",
+      "point": [4.0663, 43.55778]
+    },
+    {
+      "nom": "30",
+      "point": [4.06535, 43.55779]
+    },
+    {
+      "nom": "31",
+      "point": [4.06462, 43.55784]
+    },
+    {
+      "nom": "32",
+      "point": [4.06421, 43.55787]
+    },
+    {
+      "nom": "33",
+      "point": [4.06329, 43.55792]
+    },
+    {
+      "nom": "34",
+      "point": [4.06316, 43.55804]
+    },
+    {
+      "nom": "36",
+      "point": [4.06155, 43.55797]
+    },
+    {
+      "nom": "37",
+      "point": [4.06095, 43.55796]
+    },
+    {
+      "nom": "38",
+      "point": [4.06015, 43.55792]
+    },
+    {
+      "nom": "40",
+      "point": [4.0588, 43.55793]
+    },
+    {
+      "nom": "41",
+      "point": [4.05812, 43.55795]
+    },
+    {
+      "nom": "42",
+      "point": [4.05709, 43.55795]
+    },
+    {
+      "nom": "43",
+      "point": [4.0565, 43.55797]
+    },
+    {
+      "nom": "44",
+      "point": [4.05624, 43.55796]
+    },
+    {
+      "nom": "45",
+      "point": [4.05572, 43.55796]
+    },
+    {
+      "nom": "46",
+      "point": [4.05473, 43.55793]
+    },
+    {
+      "nom": "47",
+      "point": [4.05402, 43.5579]
+    },
+    {
+      "nom": "48",
+      "point": [4.05301, 43.55788]
+    },
+    {
+      "nom": "49",
+      "point": [4.05215, 43.55788]
+    },
+    {
+      "nom": "50",
+      "point": [4.05116, 43.55784]
+    },
+    {
+      "nom": "51",
+      "point": [4.05024, 43.55778]
+    },
+    {
+      "nom": "52",
+      "point": [4.04965, 43.55773]
+    },
+    {
+      "nom": "53",
+      "point": [4.04837, 43.55764]
+    },
+    {
+      "nom": "54",
+      "point": [4.04668, 43.55753]
+    },
+    {
+      "nom": "55",
+      "point": [4.04472, 43.55737]
+    },
+    {
+      "nom": "56",
+      "point": [4.04385, 43.55729]
+    },
+    {
+      "nom": "57",
+      "point": [4.04219, 43.55717]
+    },
+    {
+      "nom": "58",
+      "point": [4.04007, 43.55696]
+    },
+    {
+      "nom": "59",
+      "point": [4.03924, 43.55694]
+    },
+    {
+      "nom": "60",
+      "point": [4.03779, 43.5568]
+    }
+  ],
+  "accesDe": [
+    {
+      "titre": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "titre": "Hérault Tourisme 2026",
+      "url": "https://www.herault-tourisme.com/uploads/2026/05/1-journee-a-la-plage-grde-motte2026-1-10.pdf"
+    }
+  ],
+  "plans": [
+    {
+      "titre": "Carte des zones pour chiens de la Ville (2023)",
+      "url": "https://www.lagrandemotte.fr/wp-content/uploads/2023/08/Zones-chiens-en-laisse.jpg"
+    }
+  ]
 }

@@ -8,9 +8,7 @@
   "zones": [
     {
       "nom": "Plage de Petit-Fort-Philippe",
-      "plages": [
-        "w610168882"
-      ],
+      "plages": ["w610168882"],
       "regles": [
         {
           "statut": "interdit",
@@ -26,9 +24,7 @@
     },
     {
       "nom": "Zone de bain et de surveillance",
-      "plages": [
-        "w610168882"
-      ],
+      "plages": ["w610168882"],
       "partielle": true,
       "regles": [
         {
@@ -71,5 +67,11 @@
       "extrait": "Petit-Fort-Philippe : interdiction permanente sur la plage ; digue en laisse."
     }
   ],
-  "note": "Seconde lecture : l'arrêté 2024 interdit la zone de bain en été et ne tolère les chiens en laisse que sur la digue. Hors saison, l'interdiction de la plage ne repose que sur la carte de l'office de tourisme (2022), d'où la fiabilité indicative. Arrêté 2026 non trouvé."
+  "note": "Seconde lecture : l'arrêté 2024 interdit la zone de bain en été et ne tolère les chiens en laisse que sur la digue. Hors saison, l'interdiction de la plage ne repose que sur la carte de l'office de tourisme (2022), d'où la fiabilité indicative. Arrêté 2026 non trouvé.",
+  "plans": [
+    {
+      "titre": "Carte des plages accessibles aux chiens",
+      "url": "https://www.dunkerque-tourisme.fr/app/uploads/dunkerque/2022/11/SPIRIT_OF_DUNKERQUE_CARTE_LITTORAL_CHIENS.pdf"
+    }
+  ]
 }

@@ -3,15 +3,11 @@
   "nom": "Étel",
   "fiabilite": "verifie",
   "verifieLe": "2026-12-24",
-  "reluLe": "2026-12-24",
   "regles": [],
   "zones": [
     {
       "nom": "Plages le long de la Rivière et au bord du plan d'eau",
-      "plages": [
-        "n13070323795",
-        "w231687966"
-      ],
+      "plages": ["n13070323795", "w231687966", "FRH0456055M056145"],
       "regles": [
         {
           "statut": "interdit",

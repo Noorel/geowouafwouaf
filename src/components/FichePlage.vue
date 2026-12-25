@@ -2,7 +2,14 @@
 import { computed } from 'vue'
 import { FIABILITE, heure, jour, resumer, STATUTS } from '../affichage'
 import { bornes, tranches } from '../horaires'
-import { endroits, statutPlage, type Commune, type Departement, type Instant } from '../regles'
+import {
+  endroits,
+  nomAcces,
+  statutPlage,
+  type Commune,
+  type Departement,
+  type Instant,
+} from '../regles'
 import { SOLS, sourceSol, type Sol } from '../sol'
 import CalendrierRegles from './CalendrierRegles.vue'
 import FriseJour from './FriseJour.vue'
@@ -15,6 +22,8 @@ const props = defineProps<{
   commune?: Commune
   departement?: Departement
   approchee: boolean
+  nomDe?: string
+  sansChemin?: boolean
   sol?: Sol
   solDe?: string
   instant: Instant
@@ -57,6 +66,7 @@ const zones = computed(() => props.commune?.zones.filter((z) => z.plages.include
 const autres = computed(
   () => props.commune?.zones.filter((z) => !z.plages.includes(props.id)) ?? [],
 )
+const siteDuNom = computed(() => props.nomDe && new URL(props.nomDe).hostname.replace(/^www\./, ''))
 const couverte = computed(() => zones.value.some((z) => !z.partielle))
 </script>
 
@@ -105,6 +115,14 @@ const couverte = computed(() => zones.value.some((z) => !z.partielle))
         sourceSol(solDe).nom
       }}</a>
     </p>
+    <p v-if="nomDe" class="discret">
+      Nom lu sur
+      <a :href="nomDe" target="_blank" rel="noopener noreferrer">{{ siteDuNom }}</a>
+    </p>
+    <p v-if="sansChemin" class="discret">
+      Aucun chemin connu à moins de 120 m, d’après OpenStreetMap : accès peut-être difficile, ou par
+      la mer.
+    </p>
     <p v-if="approchee" class="discret">Emprise approximative sur la carte.</p>
 
     <p v-if="!commune" class="discret">
@@ -116,9 +134,24 @@ const couverte = computed(() => zones.value.some((z) => !z.partielle))
         {{ new Date(commune.verifieLe).toLocaleDateString('fr-FR')
         }}{{ commune.reluLe ? ', confirmé par une seconde lecture' : '' }}
       </p>
+      <p v-for="p in commune.plans" :key="p.url" class="plan">
+        <a :href="p.url" target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M9 4 3 6.5v13L9 17l6 3 6-2.5v-13L15 7 9 4Zm0 0v13m6-10v13" />
+          </svg>
+          {{ p.titre }}
+        </a>
+      </p>
       <section v-for="z in zones" :key="z.nom">
         <h3>{{ z.nom }}<template v-if="z.partielle"> (portion)</template></h3>
         <HorairesRegles :instant :regles="z.regles" :sources="commune.sources" />
+        <p v-if="z.acces?.length" class="discret">
+          {{ z.acces.map(nomAcces).join(', ') }} : à repérer sur la carte. Positions :
+          <template v-for="(s, i) in commune.accesDe" :key="s.url"
+            >{{ i ? ', ' : ''
+            }}<a :href="s.url" target="_blank" rel="noopener noreferrer">{{ s.titre }}</a></template
+          >.
+        </p>
         <p v-if="z.note" class="discret">{{ z.note }}</p>
       </section>
       <section v-if="!couverte && commune.regles.length">
@@ -180,6 +213,21 @@ summary {
   stroke: currentColor;
   stroke-width: 2.5;
   stroke-linecap: round;
+}
+.plan a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  margin-top: 0.7rem;
+  font-weight: 600;
+}
+.plan svg {
+  flex: none;
+  width: 1.2rem;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+  stroke-linejoin: round;
 }
 .statut {
   margin: 0.2rem 0 0.9rem;

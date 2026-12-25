@@ -15,8 +15,9 @@ import VectorLayer from 'ol/layer/Vector'
 import { getPointResolution, transformExtent } from 'ol/proj'
 import XYZ from 'ol/source/XYZ'
 import VectorSource from 'ol/source/Vector'
-import { Fill, Icon, Stroke, Style, Text } from 'ol/style'
+import { Circle as CircleStyle, Fill, Icon, Stroke, Style, Text } from 'ol/style'
 import { STATUTS } from '../affichage'
+import { RAYON } from '../doublons'
 import type { Resultat } from '../regles'
 import { carreau, SOLS, type Sol } from '../sol'
 
@@ -25,8 +26,12 @@ const props = defineProps<{
   communes: Feature[]
   /** Portions situées de plages : `plage` porte la plage entière. */
   portions: Feature[]
+  /** Accès numérotés : `nom`, `plage`, et `zone` si une règle les cite. */
+  acces: Feature[]
   statutPortion: (f: FeatureLike) => Resultat
   statut: (f: FeatureLike) => Resultat
+  /** Faux pour un morceau de plage que le filtre écarte. */
+  montre: (plage: Feature, r: Resultat) => boolean
   statutCommune: (f: FeatureLike) => Resultat
   selection: Feature | null
   fond: 'plan' | 'photo'
@@ -50,9 +55,6 @@ const position = defineModel<number[] | null>('vue', { required: true })
 
 /** Au-delà de cette résolution (m/pixel) on montre les communes, en deçà l'emprise des plages. */
 const SEUIL = 60
-/** Rayon en mètres de la zone tracée autour d'une plage dont l'emprise est inconnue. */
-const RAYON = 60
-
 const cible = useTemplateRef('cible')
 function ign(couche: string, format: string) {
   return new TileLayer({
@@ -76,10 +78,15 @@ const sourcePlages = new VectorSource({
 })
 const sourceCommunes = new VectorSource()
 const sourcePortions = new VectorSource()
+const sourceAcces = new VectorSource()
 
 /** En deçà de cette résolution, une plage est assez large pour qu'on lise le motif de son sol. */
-const SEUIL_MOTIF = 8
+const SEUIL_MOTIF = 12
+/** En deçà, tous les accès numérotés s'affichent, et plus seulement ceux que cite une règle. */
+const SEUIL_ACCES = 5
 
+/** OpenLayers dessine les motifs en pixels de l'écran : sans cela, ils rétrécissent sur un écran fin. */
+const DENSITE = 2 ** Math.round(Math.log2(Math.max(1, window.devicePixelRatio)))
 const pinceau = document.createElement('canvas').getContext('2d')!
 
 function styles(epaisseur: number, tirets?: number[], sol?: Sol) {
@@ -91,7 +98,7 @@ function styles(epaisseur: number, tirets?: number[], sol?: Sol) {
       new Style({
         fill: new Fill({
           color: sol
-            ? pinceau.createPattern(carreau(sol, couleur + voile(k)), 'repeat')!
+            ? pinceau.createPattern(carreau(sol, couleur + voile(k), DENSITE), 'repeat')!
             : couleur + voile(k),
         }),
         stroke: new Stroke({ color: couleur, width: epaisseur, lineDash: tirets }),
@@ -149,6 +156,7 @@ const coucheCommunes = new VectorLayer({
   },
 })
 const couchePlages = new VectorLayer({
+  className: 'plages',
   source: sourcePlages,
   maxResolution: SEUIL,
   declutter: true,
@@ -158,16 +166,86 @@ const couchePlages = new VectorLayer({
     const flou = f.get('approchee') || f.getGeometry()!.getType() === 'Point'
     const jeu = props.survol.includes(f as Feature) ? choisi : flou ? approche : net
     const zone = jeu(f, resolution)[s]
-    if (resolution > 12 || !f.get('nom')) return [lisere, zone]
+    const trace = f.get('enNom') || !props.montre(f as Feature, s) ? [] : [lisere, zone]
+    if (resolution > 12 || !f.get('nom')) return trace
     etiquette.getText()!.setText(f.get('nom'))
-    return [lisere, zone, etiquette]
+    return [...trace, etiquette]
   },
 })
 
+type Anneau = [number, number][]
+/** Sous une portion, efface la couleur du reste de la plage : sinon les deux se mélangent. */
+const trou = new Style({
+  // Avant le tracé de la portion ; les deux couches partagent un canevas à part du fond de carte.
+  zIndex: -1,
+  renderer: (points, { context, pixelRatio }) => {
+    const c = context as CanvasRenderingContext2D
+    c.save()
+    c.globalCompositeOperation = 'destination-out'
+    c.beginPath()
+    const formes = points as unknown as Anneau[] | Anneau[][]
+    // Un polygone est une liste d'anneaux ; un multipolygone, une liste de polygones.
+    const anneaux = (Array.isArray(formes[0]?.[0]?.[0]) ? formes.flat() : formes) as Anneau[]
+    for (const anneau of anneaux) {
+      anneau.forEach(([x, y], i) => (i ? c.lineTo(x, y) : c.moveTo(x, y)))
+      c.closePath()
+    }
+    c.fill('evenodd')
+    // Le contour de la plage déborde de moitié, liseré compris.
+    c.lineWidth = 8 * pixelRatio
+    c.stroke()
+    c.restore()
+  },
+  hitDetectionRenderer: () => {},
+})
 const couchePortions = new VectorLayer({
+  className: 'plages',
   source: sourcePortions,
   maxResolution: SEUIL,
-  style: (f, resolution) => [lisere, net(f.get('plage'), resolution)[props.statutPortion(f)]],
+  style: (f, resolution) => {
+    const [plage, s] = [f.get('plage') as Feature, props.statutPortion(f)]
+    return props.montre(plage, s) ? [trou, lisere, net(plage, resolution)[s]] : trou
+  },
+})
+
+/** Panneau numéroté planté au débouché de l'accès. */
+function panneau(fond: string, encre: string, taille: number, dessous = false) {
+  return new Style({
+    image: new CircleStyle({
+      radius: taille / 3.5,
+      fill: new Fill({ color: fond }),
+      stroke: new Stroke({ color: encre, width: 1.5 }),
+      declutterMode: 'obstacle',
+    }),
+    text: new Text({
+      font: `700 ${taille}px "Bricolage Grotesque Variable", system-ui, sans-serif`,
+      fill: new Fill({ color: encre }),
+      backgroundFill: new Fill({ color: fond }),
+      backgroundStroke: new Stroke({ color: encre, width: 1.5 }),
+      padding: [3, 5, 2, 5],
+      offsetY: dessous ? taille + 8 : -taille - 6,
+    }),
+  })
+}
+const voisin = panneau('#fff', '#12302a', 11)
+// Sous la plage : l'épingle, au-dessus, les masquerait.
+const cites = Object.fromEntries(
+  Object.entries(STATUTS).map(([k, { couleur }]) => [k, panneau(couleur, '#fff', 16, true)]),
+) as Record<Resultat, Style>
+// Deux numéros se gênent : celui que cite la règle reste.
+for (const s of Object.values(cites)) s.setZIndex(1)
+
+const coucheAcces = new VectorLayer({
+  source: sourceAcces,
+  maxResolution: 20,
+  declutter: true,
+  style: (f, resolution) => {
+    const cite = f.get('zone')
+    if (!cite && resolution > SEUIL_ACCES) return
+    const s = cite ? cites[props.statutPortion(f)] : voisin
+    s.getText()!.setText(f.get('nom'))
+    return s
+  },
 })
 
 /** Au-dessus de tout : une portion colorée ne doit pas couvrir l'épingle. */
@@ -231,7 +309,7 @@ onMounted(() => {
     controls: controles({ attributionOptions: { collapsible: true, collapsed: false } }),
     // La carte est focalisable au clavier : sans ceci, la molette n'agirait qu'après un clic.
     interactions: interactions({ onFocusOnly: false }),
-    layers: [plan, photo, coucheCommunes, couchePlages, couchePortions, coucheEpingle],
+    layers: [plan, photo, coucheCommunes, couchePlages, couchePortions, coucheAcces, coucheEpingle],
     view: new View({ center: [0, 0], zoom: 6, minZoom: 4, maxZoom: 19 }),
   })
   const vue = carte.getView()
@@ -266,6 +344,7 @@ for (const [source, liste] of [
   [sourcePlages, () => props.plages],
   [sourceCommunes, () => props.communes],
   [sourcePortions, () => props.portions],
+  [sourceAcces, () => props.acces],
 ] as const)
   watch(
     liste,
@@ -284,10 +363,11 @@ watch(
   },
   { immediate: true },
 )
-watch([() => props.statut, () => props.selection, () => props.survol], () => {
+watch([() => props.statut, () => props.montre, () => props.selection, () => props.survol], () => {
   couchePlages.changed()
   coucheCommunes.changed()
   couchePortions.changed()
+  coucheAcces.changed()
 })
 // Le panneau replié découvre des plages : la liste suit.
 watch(() => props.bas, signaler, { flush: 'post' })

@@ -14,34 +14,18 @@
   "zones": [
     {
       "nom": "Cani Plouf, crique du Moulin (extrémité gauche de la plage de la Garonne)",
-      "plages": [
-        "w35786344"
-      ],
-      "partielle": true,
+      "plages": ["w35786344"],
       "regles": [
         {
           "statut": "autorise",
           "source": "https://www.le-pradet.fr/wp-content/uploads/2025/06/2025-ARR-PM-PERM-090-presence_animaux_plages_AR.pdf"
         }
       ],
-      "note": "Chiens sous la responsabilité de leur maître. L'arrêté situe la crique à 100 m au sud de la plage du Moulin (43°05'22,1\"N, 6°01'24,0\"E) : ce point tombe à environ 75 m de la plage la plus proche dessinée sur la carte, qui n'est donc pas rattachée.",
-      "entre": [
-        [
-          6.0245,
-          43.0911
-        ],
-        [
-          6.02383,
-          43.09004
-        ]
-      ],
-      "repere": "toute la petite crique au sud du club nautique de la Garonne, jusqu'aux rochers (OpenStreetMap)"
+      "note": "Chiens sous la responsabilité de leur maître. L'arrêté situe la crique à 100 m au sud de la plage du Moulin (43°05'22,1\"N, 6°01'24,0\"E) : ce point tombe à environ 75 m de la plage la plus proche dessinée sur la carte, qui n'est donc pas rattachée. Toute la petite crique au sud du club nautique de la Garonne, jusqu'aux rochers (OpenStreetMap)."
     },
     {
       "nom": "Plage de la Garonne",
-      "plages": [
-        "w35786343"
-      ],
+      "plages": ["w35786343"],
       "regles": [
         {
           "statut": "laisse",
@@ -57,10 +41,7 @@
     },
     {
       "nom": "Plage des Bonnettes",
-      "plages": [
-        "w35786339",
-        "w35786340"
-      ],
+      "plages": ["w35786339", "w35786340"],
       "regles": [
         {
           "statut": "laisse",
@@ -76,10 +57,7 @@
     },
     {
       "nom": "Plage des Oursinières",
-      "plages": [
-        "w35786341",
-        "r7670623"
-      ],
+      "plages": ["w35786341", "r7670623"],
       "regles": [
         {
           "statut": "laisse",
@@ -95,10 +73,7 @@
     },
     {
       "nom": "Plage du Monaco",
-      "plages": [
-        "w1297772799",
-        "w1297772800"
-      ],
+      "plages": ["w1297772799", "w1297772800"],
       "regles": [
         {
           "statut": "laisse",
@@ -114,9 +89,7 @@
     },
     {
       "nom": "Plage du Pin de Galle",
-      "plages": [
-        "w35786338"
-      ],
+      "plages": ["w35786338"],
       "regles": [
         {
           "statut": "laisse",

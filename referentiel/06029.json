@@ -2,10 +2,10 @@
  "insee": "06029",
  "nom": "Cannes",
  "fiabilite": "verifie",
- "verifieLe": "2026-12-24",
+ "verifieLe": "2026-12-25",
  "regles": [
   {
-   "statut": "autorise",
+   "statut": "laisse",
    "du": "11-01",
    "au": "03-01",
    "de": "06:00",
@@ -13,7 +13,7 @@
    "source": "https://www.cannes.com/_resource/Documents/Cadre%20de%20vie/S%C3%A9curit%C3%A9%20et%20pr%C3%A9vention/Les%20arr%C3%AAt%C3%A9s%20permanents/Mer%20et%20littoral/24-4640%20-%20Portant%20modification%20du%20r%C3%A8glement%20de%20police,%20de%20s%C3%A9curit%C3%A9%20et%20d%E2%80%99exploitation%20des%20plages%20de%20Cannes%20du%2020%20juillet%201990%20et%20r%C3%A9glementant%20l'acc%C3%A8s%20de%20la%20plage%20aux%20animaux.pdf?download=true"
   },
   {
-   "statut": "autorise",
+   "statut": "laisse",
    "du": "11-01",
    "au": "03-01",
    "de": "18:00",
@@ -33,7 +33,7 @@
    ],
    "regles": [
     {
-     "statut": "autorise",
+     "statut": "laisse",
      "du": "11-01",
      "au": "05-01",
      "source": "https://www.cannes.com/_resource/Documents/Mairie/Espace%20com/Cannesoleil/Archives%20Cannesoleil/Cannesoleil%20-%20Ann%C3%A9e%202026/N%C2%B0275%20-%20Novembre%202026.pdf?download=true"
@@ -52,7 +52,7 @@
    "partielle": true,
    "regles": [
     {
-     "statut": "autorise",
+     "statut": "laisse",
      "du": "11-01",
      "au": "05-01",
      "source": "https://www.cannes.com/_resource/Documents/Mairie/Espace%20com/Cannesoleil/Archives%20Cannesoleil/Cannesoleil%20-%20Ann%C3%A9e%202026/N%C2%B0275%20-%20Novembre%202026.pdf?download=true"
@@ -69,7 +69,7 @@
    "plages": [],
    "regles": [
     {
-     "statut": "autorise",
+     "statut": "laisse",
      "du": "11-01",
      "au": "05-01",
      "source": "https://www.cannes.com/_resource/Documents/Mairie/Espace%20com/Cannesoleil/Archives%20Cannesoleil/Cannesoleil%20-%20Ann%C3%A9e%202026/N%C2%B0275%20-%20Novembre%202026.pdf?download=true"
@@ -89,7 +89,7 @@
    ],
    "regles": [
     {
-     "statut": "autorise",
+     "statut": "laisse",
      "du": "11-01",
      "au": "05-01",
      "source": "https://www.cannes.com/fr/mairie/annuaire-pratique/autres/plage-publique-brigitte-bardot-ex-mace.html"
@@ -158,6 +158,13 @@
   },
   {
    "type": "mairie",
+   "url": "https://www.cannes.com/_resource/Documents/Cadre%20de%20vie/Animal%20citadin/guide-animal-citadin-cannes.pdf?download=true",
+   "titre": "Guide de l'animal citadin (Ville de Cannes), arrêté n° 09/821 du 10 avril 2009",
+   "date": "2024-04",
+   "extrait": "Les chiens doivent être tenus en laisse sur tout le territoire de la commune."
+  },
+  {
+   "type": "mairie",
    "url": "https://www.cannes.com/_resource/Documents/Mairie/Espace%20com/Cannesoleil/Archives%20Cannesoleil/Cannesoleil%20-%20Ann%C3%A9e%202026/N%C2%B0275%20-%20Novembre%202026.pdf?download=true",
    "titre": "Cannes Soleil n° 275, magazine municipal, p. 18-19",
    "date": "2026-11",
@@ -184,5 +191,5 @@
    "extrait": "Plage Brigitte Bardot : chiens autorisés du 1er novembre au 1er mai."
   }
  ],
- "note": "Sources municipales contradictoires. L'arrêté 24/4640 (juin 2024) ouvre les plages publiques du 1er novembre au 1er mars, de 6 h à 9 h et de 18 h à minuit. Les publications plus récentes de la Ville (2026) annoncent du 1er novembre au 1er mai, sans horaires, pour Midi, Zamenhof, Gazagnaire et Brigitte Bardot : elles sont retenues pour ces quatre plages, l'arrêté pour les autres. Aucun arrêté postérieur trouvé : se fier aux panneaux. Établissements balnéaires : mêmes heures que l'arrêté, terrasses en laisse. Catégories 1 et 2 muselées et en laisse. L'interdiction hors de ces périodes est déduite : l'arrêté énumère les accès autorisés sans écrire le reste. Doute maintenu : fiche non marquée relue."
+ "note": "Sources municipales contradictoires. L'arrêté 24/4640 (juin 2024) ouvre les plages publiques du 1er novembre au 1er mars, de 6 h à 9 h et de 18 h à minuit. Les publications plus récentes de la Ville (2026) annoncent du 1er novembre au 1er mai, sans horaires, pour Midi, Zamenhof, Gazagnaire et Brigitte Bardot : elles sont retenues pour ces quatre plages, l'arrêté pour les autres. Aucun arrêté postérieur trouvé : se fier aux panneaux. Établissements balnéaires : mêmes heures que l'arrêté, terrasses en laisse. Catégories 1 et 2 muselées et en laisse. L'interdiction hors de ces périodes est déduite : l'arrêté énumère les accès autorisés sans écrire le reste. Laisse : imposée dans toute la commune par l'arrêté 09/821, cité par le guide de la Ville (arrêté lui-même non lu). Mais Cannes Soleil n° 275 évoque des espaces où laisser courir les chiens, plages comprises : la laisse sur le sable en basse saison n'est pas certaine. Doute maintenu : fiche non marquée relue."
 }

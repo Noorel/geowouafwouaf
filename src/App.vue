@@ -13,6 +13,7 @@ import type { FeatureLike } from 'ol/Feature'
 import Feature from 'ol/Feature'
 import GeoJSON from 'ol/format/GeoJSON'
 import { getCenter } from 'ol/extent'
+import Point from 'ol/geom/Point'
 import { fromLonLat } from 'ol/proj'
 import { resumer, versHeure, versJour, versRang } from './affichage'
 import CartePlages from './components/CartePlages.vue'
@@ -29,6 +30,7 @@ import { filtreValide, passe, type Filtre } from './filtre'
 import { memoire } from './memoire'
 import { avecJour, maintenant, momentValide, pleinEte, type Moment } from './moment'
 import { chercher, normaliser, plusProches } from './recherche'
+import { sansDoublons } from './doublons'
 import { decouper } from './portions'
 import {
   endroits,
@@ -37,6 +39,7 @@ import {
   statutCommun,
   statutPlage,
   type Referentiel,
+  type Resultat,
   type Zone,
 } from './regles'
 import type { Cran, Hauteurs } from './tiroir'
@@ -81,6 +84,12 @@ const visibles = shallowRef<Feature[] | null>(null)
 const recherche = ref('')
 const erreur = ref('')
 
+/** Rangs des zones de la commune qui citent la plage : même liste, mêmes règles. */
+const zonesDe = (f: Feature) =>
+  (referentiel.value.communes[f.get('insee')]?.zones ?? []).flatMap((z, i) =>
+    z.plages.includes(f.get('id')) ? i : [],
+  )
+
 async function charger(nom: string) {
   const r = await fetch(`${import.meta.env.BASE_URL}data/${nom}`)
   if (!r.ok) throw new Error(`${nom} : ${r.status}`)
@@ -94,9 +103,13 @@ onMounted(async () => {
     )
     const format = new GeoJSON({ featureProjection: 'EPSG:3857' })
     referentiel.value = regles
-    plages.value = format.readFeatures(geo)
+    const { plages: gardees, remplacants } = sansDoublons(format.readFeatures(geo), (f) =>
+      zonesDe(f).join(),
+    )
+    plages.value = gardees
     communes.value = format.readFeatures(contours)
-    const trouver = (id: string | null) => plages.value.find((f) => f.get('id') === id)
+    const trouver = (id: string | null) =>
+      plages.value.find((f) => f.get('id') === id) ?? remplacants.get(id ?? '')
     // Un lien reçu passe avant la dernière plage consultée.
     const recue = trouver(decodeURIComponent(location.hash.slice(1)))
     if (recue) aller([recue])
@@ -125,11 +138,26 @@ const statut = computed(() => {
 const parCommune = computed(() => Map.groupBy(plages.value, (f) => f.get('insee') as string))
 
 const filtre = memoire<Filtre>('filtre', [], filtreValide)
-/** Plages qui passent le filtre au moment choisi. */
+/** Couleurs que prend une plage sur la carte : la sienne, celle du reste, celles de ses portions. */
+const couleurs = (f: Feature) => [
+  statut.value(f),
+  statutTrace.value(f),
+  ...(portionsDe.value.get(f) ?? []).map(statutPortion.value),
+]
+const passeAvec = (f: Feature, r: Resultat) => passe(filtre.value, r, f.get('sol'))
+/** Plages qui passent le filtre au moment choisi, en entier ou par une portion. */
 const retenues = computed(() =>
   filtre.value.length
-    ? plages.value.filter((f) => passe(filtre.value, statut.value(f), f.get('sol')))
+    ? plages.value.filter((f) => couleurs(f).some((r) => passeAvec(f, r)))
     : plages.value,
+)
+/** Un morceau se dessine si sa couleur passe, ou si la plage passe en entier ou est ouverte. */
+const montre = computed(
+  () => (f: Feature, r: Resultat) =>
+    !filtre.value.length ||
+    f === selection.value ||
+    passeAvec(f, statut.value(f)) ||
+    passeAvec(f, r),
 )
 /** La plage ouverte reste sur la carte même si le filtre l'écarte. */
 const tracees = computed(() => {
@@ -157,24 +185,57 @@ const portions = computed(() =>
     }),
   ),
 )
+/** Accès numérotés ; ceux que cite une règle portent sa zone. Toucher un accès ouvre sa plage. */
+const acces = computed(() =>
+  Object.values(referentiel.value.communes).flatMap((c) =>
+    (c.acces ?? []).flatMap(({ nom, point }) => {
+      const zone = c.zones.find((z) => z.acces?.includes(nom))
+      const ici = fromLonLat(point)
+      const ecart = (f: Feature) => {
+        const [x, y] = f.getGeometry()!.getClosestPoint(ici) as [number, number]
+        return Math.hypot(x - ici[0]!, y - ici[1]!)
+      }
+      const plage = (parCommune.value.get(c.insee) ?? [])
+        .filter((f) => !zone?.plages.length || zone.plages.includes(f.get('id')))
+        .map((f) => ({ f, m: ecart(f) }))
+        .sort((a, b) => a.m - b.m)[0]?.f
+      return plage ? [new Feature({ geometry: new Point(ici), nom, zone, plage })] : []
+    }),
+  ),
+)
+const accesTraces = computed(() => {
+  if (!filtre.value.length) return acces.value
+  const garde = new Set(tracees.value)
+  return acces.value.filter((a) => {
+    const plage = a.get('plage') as Feature
+    const r = a.get('zone') ? statutPortion.value(a) : statutTrace.value(plage)
+    return garde.has(plage) && montre.value(plage, r)
+  })
+})
 const portionsTracees = computed(() => {
   if (!filtre.value.length) return portions.value
   const garde = new Set(tracees.value)
-  return portions.value.filter((p) => garde.has(p.get('plage')))
+  return portions.value.filter((p) => {
+    const plage = p.get('plage') as Feature
+    // Sous une portion écartée, le reste de la plage ne doit pas se voir : la carte la laisse en blanc.
+    const visibles = [statutPortion.value(p), statutTrace.value(plage)]
+    return garde.has(plage) && visibles.some((r) => montre.value(plage, r))
+  })
 })
 const statutPortion = computed(() => {
   const t = instant.value
   return (f: FeatureLike) => statutA((f.get('zone') as Zone).regles, t)
 })
+const portionsDe = computed(() => Map.groupBy(portions.value, (p) => p.get('plage') as Feature))
 /** Couleur du tracé : si toutes les portions sont dessinées, la plage garde celle du reste. */
 const statutTrace = computed(() => {
   const t = instant.value
   const { communes, departements } = referentiel.value
-  const tracees = Map.groupBy(portions.value, (p) => (p.get('plage') as Feature).get('id'))
+  const tracees = portionsDe.value
   return (f: FeatureLike) => {
     const [id, c] = [f.get('id'), communes[f.get('insee')]]
     const n = c?.zones.filter((z) => z.partielle && z.plages.includes(id)).length
-    return n && tracees.get(id)?.length === n
+    return n && tracees.get(f as Feature)?.length === n
       ? statutA(reglesDePlage(c, id, departements[f.get('dep')]), t)
       : statut.value(f)
   }
@@ -186,7 +247,14 @@ const libelle = (f: Feature) => {
 
 const statutCommune = computed(() => {
   const parInsee = new Map(
-    [...parCommuneRetenue.value].map(([insee, fs]) => [insee, statutCommun(fs.map(statut.value))]),
+    [...parCommuneRetenue.value].map(([insee, fs]) => [
+      insee,
+      statutCommun(
+        filtre.value.length
+          ? fs.flatMap((f) => couleurs(f).filter((r) => passeAvec(f, r)))
+          : fs.map(statut.value),
+      ),
+    ]),
   )
   return (f: FeatureLike) => parInsee.get(f.get('insee')) ?? 'inconnu'
 })
@@ -272,8 +340,7 @@ const aConfirmer = (f: Feature) =>
 const classement = computed(() => {
   const { communes, departements } = referentiel.value
   const groupes = Map.groupBy(aClasser.value, (f) => {
-    const zones = communes[f.get('insee')]?.zones ?? []
-    return [f.get('insee'), ...zones.flatMap((z, i) => (z.plages.includes(f.get('id')) ? i : []))].join() // prettier-ignore
+    return [f.get('insee'), ...zonesDe(f)].join()
   })
   return [...groupes].map(([cle, fs]) => {
     const f = fs[0]!
@@ -384,8 +451,10 @@ const couverture = computed(() => {
       :plages="tracees"
       :communes="communesTracees"
       :portions="portionsTracees"
+      :acces="accesTraces"
       :statut-portion
       :statut="statutTrace"
+      :montre="montre"
       :statut-commune
       :selection
       :cadrer
@@ -490,6 +559,8 @@ const couverture = computed(() => {
         :commune="referentiel.communes[selection.get('insee')]"
         :departement="referentiel.departements[selection.get('dep')]"
         :approchee="selection.get('approchee') || selection.getGeometry()?.getType() === 'Point'"
+        :nom-de="selection.get('nomDe')"
+        :sans-chemin="selection.get('sansChemin')"
         :sol="selection.get('sol')"
         :sol-de="selection.get('solDe')"
         :instant

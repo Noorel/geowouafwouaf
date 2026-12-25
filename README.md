@@ -66,6 +66,10 @@ Pour le régénérer, placer dans un dossier :
 
 puis `npm run import:plages -- <dossier>` (une minute environ ; un second argument écrit le résultat ailleurs, pour comparer).
 
+Ce que ces sources ne disent pas est dans `complements/plages.json`, par identifiant de plage : `nom` et `nomDe` (nom lu
+sur le plan d'une ville ou dans un guide, avec son adresse), `sansChemin` (aucun chemin OpenStreetMap à moins de 120 m).
+`npm run referentiel` l'applique à `plages.json` : le relancer après chaque import.
+
 Une plage à cheval sur plusieurs communes est coupée à leur limite, à 10 m près, car chacune a sa règle. Le morceau
 voisin prend l'identifiant du site de baignade déclaré à cet endroit, sinon `<identifiant>-<insee>`. Un débord de
 moins de 60 m de côte reste à la commune principale.
