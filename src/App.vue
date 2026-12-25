@@ -94,7 +94,8 @@ const zonesDe = (f: Feature) =>
   )
 
 async function charger(nom: string) {
-  const r = await fetch(`${import.meta.env.BASE_URL}data/${nom}`)
+  // Revérifié à chaque visite : une page neuve ne doit pas lire des données d'avant sa mise en ligne.
+  const r = await fetch(`${import.meta.env.BASE_URL}data/${nom}`, { cache: 'no-cache' })
   if (!r.ok) throw new Error(`${nom} : ${r.status}`)
   return r.json()
 }
